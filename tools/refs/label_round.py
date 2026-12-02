@@ -15,9 +15,27 @@ references/drafts/round-N/clean/, and writes into references/drafts/round-N/:
 The clean pictures are never changed. looks.json may set "labelled_format"
 to "jpg": the labelled copies and overview pages are then saved as JPEG
 (quality 92), for big rounds where a second full-size PNG of every picture
-would bloat the repo. The clean PNGs stay the lossless originals.
+would bloat the repo. looks.json may also set "clean_format" to "jpg" when
+the clean copies in the repo are JPEGs (round 5 on: the lossless PNGs of very
+big rounds stay out of the repo).
+
+A sheet with "rows": true in looks.json shows its items one above the other
+(the gun sheets), so its number band reads top to bottom.
+
+An overview page fits every picture inside its tile, whatever its shape; the
+tile is as tall as the tallest picture on that page, so keep wide sheets and
+tall close-ups on separate pages.
+
 Run from the repo root:
     python3 tools/refs/label_round.py 2
+    python3 tools/refs/label_round.py 5 --overviews-only
+    python3 tools/refs/label_round.py 5 --out /some/folder --png
+        everything this run writes goes to that folder instead of the round
+        folder; --png saves it as PNG whatever looks.json says (quick, lightly
+        compressed files for handing over, not for the repo)
+    python3 tools/refs/label_round.py 5 --clean /folder/of/lossless --clean-ext png
+        read the clean pictures from another folder (same file names, other
+        extension), for example the lossless originals kept outside the repo
 """
 import json
 import os
@@ -41,9 +59,17 @@ def load(n):
     cfg["pairs"] = [(l["code"], l["name"]) for l in cfg["looks"]]
     cfg["weapons"] = {l["code"]: l.get("weapons") for l in cfg["looks"]}
     cfg["captions"] = {l["code"]: l.get("caption") for l in cfg["looks"]}
-    global SUFFIX
+    cfg["rows"] = {l["code"]: bool(l.get("rows")) for l in cfg["looks"]}
+    global SUFFIX, CLEAN_EXT
     SUFFIX = cfg.get("sheet_suffix", "quick look sheet")
+    CLEAN_EXT = "." + (OPT["clean_ext"] or cfg.get("clean_format", "png"))
+    if OPT["clean"]:
+        cfg["clean"] = OPT["clean"]
     return cfg
+
+
+# command-line options, set in main() and handed to the worker processes
+OPT = {"clean": None, "clean_ext": None, "png": False, "out": None}
 
 
 BAND = (16, 16, 18)
@@ -68,9 +94,14 @@ def font(weight, size):
 
 
 SUFFIX = "quick look sheet"
+CLEAN_EXT = ".png"
 
 
 def clean_name(code, name):
+    return f"{code} - {name} {SUFFIX}{CLEAN_EXT}"
+
+
+def out_name(code, name):
     return f"{code} - {name} {SUFFIX}.png"
 
 
@@ -87,16 +118,23 @@ def wrap(d, text, f, max_w):
     return lines
 
 
-def caption_band(width, weapons, k):
-    """A dark band for under the picture: the weapons numbered left to right."""
+def caption_band(width, weapons, k, rows=False):
+    """A dark band for under the picture: the weapons numbered left to right,
+    or top to bottom when the sheet stacks its items in rows."""
     height = round(200 * k)
     im = Image.new("RGB", (width, height), BAND)
     d = ImageDraw.Draw(im)
     f_num = font("Black", round(76 * k))
     f_name = font("SemiBold", round(40 * k))
-    cell = width / len(weapons)
+    left = 0
+    if rows:
+        f_note = font("SemiBold", round(34 * k))
+        left = round(330 * k)
+        d.text((round(60 * k), height / 2 - round(22 * k)), "TOP TO", font=f_note, fill=MUTED, anchor="lm")
+        d.text((round(60 * k), height / 2 + round(22 * k)), "BOTTOM", font=f_note, fill=MUTED, anchor="lm")
+    cell = (width - left) / len(weapons)
     for i, name in enumerate(weapons):
-        cx = cell * (i + 0.5)
+        cx = left + cell * (i + 0.5)
         num = str(i + 1)
         nw = d.textlength(num, font=f_num)
         gap = round(22 * k)
@@ -127,7 +165,7 @@ def band(width, height, code, name, right_text, k):
     d.text((x, base), code, font=f_code, fill=WHITE, anchor="ls")
     x += d.textlength(code, font=f_code) + round(52 * k)
     size = round(104 * k)
-    while size > 20 and x + d.textlength(name, font=f_name) > width - round(40 * k):
+    while size > 14 and x + d.textlength(name, font=f_name) > width - round(40 * k):
         size -= 2
         f_name = font("Bold", size)
     d.text((x, base), name, font=f_name, fill=YELLOW, anchor="ls")
@@ -159,7 +197,7 @@ def labelled_sheet(cfg, code, name):
     w, h = src.size
     bh = round(210 * w / 2752)
     weapons = cfg["weapons"].get(code)
-    cap = caption_band(w, weapons, w / 2752) if weapons else None
+    cap = caption_band(w, weapons, w / 2752, cfg["rows"].get(code)) if weapons else None
     if cap is None and cfg["captions"].get(code):
         cap = text_band(w, cfg["captions"][code], w / 2752)
     out = Image.new("RGB", (w, h + bh + (cap.size[1] if cap else 0)), BAND)
@@ -182,8 +220,10 @@ def overview(cfg, group=None):
     W = 3840
     gut = 36
     tw = (W - (cols + 1) * gut) // cols
-    first = Image.open(os.path.join(cfg["clean"], clean_name(*pairs[0])))
-    th = round(tw * first.size[1] / first.size[0])
+    th = 0
+    for pair in pairs:
+        w0, h0 = Image.open(os.path.join(cfg["clean"], clean_name(*pair))).size
+        th = max(th, round(tw * h0 / w0))
     k = tw / 2752 * 1.62
     bh = round(210 * k)
     head = 200
@@ -205,7 +245,13 @@ def overview(cfg, group=None):
         x0, y0 = cell(i)
         src = Image.open(os.path.join(cfg["clean"], clean_name(code, name))).convert("RGB")
         page.paste(band(tw, bh, code, name, "", k), (x0, y0))
-        page.paste(src.resize((tw, th), Image.LANCZOS), (x0, y0 + bh))
+        # fit inside the tile, keeping the picture's own shape (rounds can mix
+        # wide sheets and tall close-ups)
+        s = min(tw / src.size[0], th / src.size[1])
+        fw, fh = max(1, round(src.size[0] * s)), max(1, round(src.size[1] * s))
+        if (fw, fh) != (tw, th):
+            page.paste(Image.new("RGB", (tw, th), BAND), (x0, y0 + bh))
+        page.paste(src.resize((fw, fh), Image.LANCZOS), (x0 + (tw - fw) // 2, y0 + bh + (th - fh) // 2))
     note = cfg.get("empty_cell_note")
     if note and len(pairs) % cols:
         x0, y0 = cell(len(pairs))
@@ -219,6 +265,9 @@ def overview(cfg, group=None):
 
 def save(im, png_path, cfg):
     """Save as PNG, or as JPEG when looks.json asks for it. Returns the path."""
+    if OPT["png"]:
+        im.save(png_path, compress_level=3)
+        return png_path
     if cfg.get("labelled_format") == "jpg":
         p = png_path[:-4] + ".jpg"
         im.save(p, quality=92, subsampling=0, optimize=True)
@@ -228,32 +277,54 @@ def save(im, png_path, cfg):
 
 
 def _one(args):
-    n, code, name = args
+    n, code, name, outdir, opt = args
+    OPT.update(opt)
     cfg = load(n)
     im = labelled_sheet(cfg, code, name)
-    p = os.path.join(cfg["dir"], clean_name(code, name))
+    p = os.path.join(outdir or cfg["dir"], out_name(code, name))
     p = save(im, p, cfg)
-    return os.path.relpath(p, ROOT), im.size
+    return (p if outdir else os.path.relpath(p, ROOT)), im.size
 
 
 def main():
-    if len(sys.argv) != 2 or not sys.argv[1].isdigit():
-        sys.exit("usage: label_round.py <round number>")
-    n = int(sys.argv[1])
+    args = sys.argv[1:]
+    outdir = None
+    if "--out" in args:
+        i = args.index("--out")
+        outdir = os.path.abspath(args[i + 1])
+        os.makedirs(outdir, exist_ok=True)
+        del args[i:i + 2]
+    for flag, key in (("--clean", "clean"), ("--clean-ext", "clean_ext")):
+        if flag in args:
+            i = args.index(flag)
+            OPT[key] = os.path.abspath(args[i + 1]) if key == "clean" else args[i + 1].lstrip(".")
+            del args[i:i + 2]
+    OPT["png"] = "--png" in args
+    ov_only = "--overviews-only" in args
+    sheets_only = "--sheets-only" in args
+    args = [a for a in args if a not in ("--overviews-only", "--sheets-only", "--png")]
+    if len(args) != 1 or not args[0].isdigit():
+        sys.exit("usage: label_round.py <round number> [--out DIR] [--png] [--clean DIR] "
+                 "[--clean-ext EXT] [--overviews-only | --sheets-only]")
+    n = int(args[0])
     cfg = load(n)
     missing = [clean_name(c, m) for c, m in cfg["pairs"]
                if not os.path.exists(os.path.join(cfg["clean"], clean_name(c, m)))]
     if missing:
         sys.exit("missing clean sheets: " + ", ".join(missing))
-    with Pool(min(8, len(cfg["pairs"]))) as pool:
-        for rel, size in pool.map(_one, [(n, c, m) for c, m in cfg["pairs"]]):
-            print(rel, f"{size[0]}x{size[1]}")
+    if not ov_only:
+        with Pool(min(8, len(cfg["pairs"]))) as pool:
+            for rel, size in pool.map(_one, [(n, c, m, outdir, dict(OPT)) for c, m in cfg["pairs"]]):
+                print(rel, f"{size[0]}x{size[1]}")
+    if sheets_only:
+        return
     groups = cfg.get("overviews") or [None]
     for g in groups:
         ov = overview(cfg, g)
-        p = os.path.join(cfg["dir"], g["file"] if g else cfg["overview_file"])
+        name = g["file"] if g else cfg["overview_file"]
+        p = os.path.join(outdir or cfg["dir"], name[:-4] + ".png")
         p = save(ov, p, cfg)
-        print(os.path.relpath(p, ROOT), f"{ov.size[0]}x{ov.size[1]}")
+        print(p if outdir else os.path.relpath(p, ROOT), f"{ov.size[0]}x{ov.size[1]}")
 
 
 if __name__ == "__main__":
