@@ -1,0 +1,59 @@
+{
+ "round": 2,
+ "band_note": "Round 2 rough draft",
+ "subtitle": "Round 2 quick looks: new styles, new kinds of weapons. Pick by letter.",
+ "overview_file": "ALL - round 2 quick looks overview.png",
+ "empty_cell_note": [
+  "K to T are nine new looks.",
+  "",
+  "U and V are Sweetheart and Faewing",
+  "from round 1, redrawn with",
+  "new kinds of weapons."
+ ],
+ "looks": [
+  {
+   "code": "K",
+   "name": "Stormcaller"
+  },
+  {
+   "code": "L",
+   "name": "Soulfire"
+  },
+  {
+   "code": "M",
+   "name": "Oni"
+  },
+  {
+   "code": "N",
+   "name": "Phoenix"
+  },
+  {
+   "code": "P",
+   "name": "Trickster"
+  },
+  {
+   "code": "Q",
+   "name": "Bardic"
+  },
+  {
+   "code": "R",
+   "name": "Gorgon"
+  },
+  {
+   "code": "S",
+   "name": "Eldritch"
+  },
+  {
+   "code": "T",
+   "name": "Wyrmscale"
+  },
+  {
+   "code": "U",
+   "name": "Sweetheart new weapons"
+  },
+  {
+   "code": "V",
+   "name": "Faewing new weapons"
+  }
+ ]
+}

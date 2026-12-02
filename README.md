@@ -6,7 +6,7 @@ It follows Fantasy Weapon Pack 1 (repo `Weapon-Asset-Pack1-Blender`) and re-uses
 ## What it delivers
 
 1. The finished weapons, three sets.
-2. One showcase film, Without Prompt only. It re-uses Pack 1's cut, cameras and music with the new weapons.
+2. One showcase film, Without Prompt only. It re-uses Pack 1's cut and music with the new weapons. Cameras are re-framed where the weapon shapes differ.
 3. A portfolio screenshot.
 4. A portfolio looping video of 6 to 9 seconds.
 
@@ -14,12 +14,13 @@ It follows Fantasy Weapon Pack 1 (repo `Weapon-Asset-Pack1-Blender`) and re-uses
 
 Stage: Planning.
 
-Round 1 is done: nine rough-draft looks, one sheet each, in `references/drafts/round-1/`. See `references/drafts/README.md` for the codes.
-Brandon picks three. Nothing is approved yet, so `references/approved/` is empty.
+Round 1 is done: nine rough-draft looks in `references/drafts/round-1/`. Brandon likes A Sweetheart and C Faewing, wants only one girly set, and set the other seven aside. He also asked for different kinds of weapons from Pack 1's.
+Round 2 is done: eleven rough-draft looks in `references/drafts/round-2/`, each with its own six weapons (spears, daggers, whips, shields, pistols, scythes, fans and more). Nine are new looks; two are Sweetheart and Faewing with new weapons.
+See `references/drafts/README.md` for the codes. Brandon chooses the looks and the kinds of weapons. Nothing is approved yet, so `references/approved/` is empty.
 
 ## What comes next, in order
 
-1. Brandon picks three looks.
+1. Brandon picks three looks and the kinds of weapons in each.
 2. High-fidelity master picture of every weapon in the three sets. Approved ones go in `references/approved/`, only on Brandon's word.
 3. The plan, kit and config are written into this repo.
 4. The weapons are built, checked and frozen.

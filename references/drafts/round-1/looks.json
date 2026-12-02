@@ -1,0 +1,44 @@
+{
+ "round": 1,
+ "band_note": "Round 1 rough draft",
+ "subtitle": "Round 1 quick looks, nine rough drafts. Pick three by letter.",
+ "overview_file": "ALL - nine quick looks overview.png",
+ "looks": [
+  {
+   "code": "A",
+   "name": "Sweetheart"
+  },
+  {
+   "code": "B",
+   "name": "Confection"
+  },
+  {
+   "code": "C",
+   "name": "Faewing"
+  },
+  {
+   "code": "D",
+   "name": "Bloodrose"
+  },
+  {
+   "code": "E",
+   "name": "Clockwork"
+  },
+  {
+   "code": "F",
+   "name": "Glacier"
+  },
+  {
+   "code": "G",
+   "name": "Pharaoh"
+  },
+  {
+   "code": "H",
+   "name": "Jade Dynasty"
+  },
+  {
+   "code": "J",
+   "name": "Relic"
+  }
+ ]
+}

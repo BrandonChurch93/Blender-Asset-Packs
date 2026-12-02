@@ -1,37 +1,38 @@
 #!/usr/bin/env python3
-"""Label the round 1 quick-look sheets and build the nine-up overview.
+"""Label a round of quick-look sheets and build its overview page.
 
-Reads the clean sheets in references/drafts/round-1/clean/ and writes, into
-references/drafts/round-1/:
+Reads references/drafts/round-N/looks.json and the clean sheets in
+references/drafts/round-N/clean/, and writes into references/drafts/round-N/:
   - one labelled copy per sheet: the clean picture, untouched, under a dark
     band that carries the code and the name (the band is added above the
     picture, so no weapon is ever covered);
-  - "ALL - nine quick looks overview.png": all nine on one page.
+  - the overview page named in looks.json: every sheet of the round on one page.
 
 The clean pictures are never changed. Run from the repo root:
-    python3 tools/refs/label_round1.py
+    python3 tools/refs/label_round.py 2
 """
+import json
 import os
 import sys
+from multiprocessing import Pool
 
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ROUND = os.path.join(ROOT, "references", "drafts", "round-1")
-CLEAN = os.path.join(ROUND, "clean")
+DRAFTS = os.path.join(ROOT, "references", "drafts")
 
 PROJECT = "Fantasy RPG Weapon Pack 2"
-LOOKS = [
-    ("A", "Sweetheart"),
-    ("B", "Confection"),
-    ("C", "Faewing"),
-    ("D", "Bloodrose"),
-    ("E", "Clockwork"),
-    ("F", "Glacier"),
-    ("G", "Pharaoh"),
-    ("H", "Jade Dynasty"),
-    ("J", "Relic"),
-]
+
+
+def load(n):
+    rnd = os.path.join(DRAFTS, f"round-{n}")
+    with open(os.path.join(rnd, "looks.json")) as f:
+        cfg = json.load(f)
+    cfg["dir"] = rnd
+    cfg["clean"] = os.path.join(rnd, "clean")
+    cfg["pairs"] = [(l["code"], l["name"]) for l in cfg["looks"]]
+    return cfg
+
 
 BAND = (16, 16, 18)
 WHITE = (255, 255, 255)
@@ -82,54 +83,78 @@ def band(width, height, code, name, right_text, k):
     return im
 
 
-def labelled_sheet(code, name):
-    src = Image.open(os.path.join(CLEAN, clean_name(code, name))).convert("RGB")
+def labelled_sheet(cfg, code, name):
+    src = Image.open(os.path.join(cfg["clean"], clean_name(code, name))).convert("RGB")
     w, h = src.size
     bh = round(210 * w / 2752)
     out = Image.new("RGB", (w, h + bh), BAND)
-    out.paste(band(w, bh, code, name, "Round 1 rough draft", w / 2752), (0, 0))
+    out.paste(band(w, bh, code, name, cfg["band_note"], w / 2752), (0, 0))
     out.paste(src, (0, bh))
     return out
 
 
-def overview():
+def overview(cfg):
+    pairs = cfg["pairs"]
+    cols = 3
+    rows = -(-len(pairs) // cols)
     W = 3840
     gut = 36
-    tw = (W - 4 * gut) // 3
-    first = Image.open(os.path.join(CLEAN, clean_name(*LOOKS[0])))
+    tw = (W - (cols + 1) * gut) // cols
+    first = Image.open(os.path.join(cfg["clean"], clean_name(*pairs[0])))
     th = round(tw * first.size[1] / first.size[0])
     k = tw / 2752 * 1.62
     bh = round(210 * k)
     head = 200
-    H = head + 3 * (th + bh) + 4 * gut
+    H = head + rows * (th + bh) + (rows + 1) * gut
     page = Image.new("RGB", (W, H), (38, 38, 42))
     d = ImageDraw.Draw(page)
     d.text((gut + 8, 122), PROJECT, font=font("Black", 86), fill=WHITE, anchor="ls")
     x = gut + 8 + d.textlength(PROJECT, font=font("Black", 86)) + 56
-    d.text((x, 122), "Round 1 quick looks, nine rough drafts. Pick three by letter.",
-           font=font("SemiBold", 50), fill=YELLOW, anchor="ls")
-    for i, (code, name) in enumerate(LOOKS):
-        r, c = divmod(i, 3)
-        x0 = gut + c * (tw + gut)
-        y0 = head + gut + r * (th + bh + gut) - gut // 2
-        src = Image.open(os.path.join(CLEAN, clean_name(code, name))).convert("RGB")
+    d.text((x, 122), cfg["subtitle"], font=font("SemiBold", 50), fill=YELLOW, anchor="ls")
+
+    def cell(i):
+        r, c = divmod(i, cols)
+        return gut + c * (tw + gut), head + gut + r * (th + bh + gut) - gut // 2
+
+    for i, (code, name) in enumerate(pairs):
+        x0, y0 = cell(i)
+        src = Image.open(os.path.join(cfg["clean"], clean_name(code, name))).convert("RGB")
         page.paste(band(tw, bh, code, name, "", k), (x0, y0))
         page.paste(src.resize((tw, th), Image.LANCZOS), (x0, y0 + bh))
+    note = cfg.get("empty_cell_note")
+    if note and len(pairs) % cols:
+        x0, y0 = cell(len(pairs))
+        f = font("SemiBold", 54)
+        y = y0 + bh + 40
+        for line in note:
+            d.text((x0 + 30, y), line, font=f, fill=MUTED if line and not line.startswith("*") else YELLOW)
+            y += 78
     return page
 
 
+def _one(args):
+    n, code, name = args
+    cfg = load(n)
+    im = labelled_sheet(cfg, code, name)
+    p = os.path.join(cfg["dir"], clean_name(code, name))
+    im.save(p, optimize=True)
+    return os.path.relpath(p, ROOT), im.size
+
+
 def main():
-    missing = [clean_name(c, n) for c, n in LOOKS
-               if not os.path.exists(os.path.join(CLEAN, clean_name(c, n)))]
+    if len(sys.argv) != 2 or not sys.argv[1].isdigit():
+        sys.exit("usage: label_round.py <round number>")
+    n = int(sys.argv[1])
+    cfg = load(n)
+    missing = [clean_name(c, m) for c, m in cfg["pairs"]
+               if not os.path.exists(os.path.join(cfg["clean"], clean_name(c, m)))]
     if missing:
         sys.exit("missing clean sheets: " + ", ".join(missing))
-    for code, name in LOOKS:
-        im = labelled_sheet(code, name)
-        p = os.path.join(ROUND, clean_name(code, name))
-        im.save(p, optimize=True)
-        print(os.path.relpath(p, ROOT), f"{im.size[0]}x{im.size[1]}")
-    ov = overview()
-    p = os.path.join(ROUND, "ALL - nine quick looks overview.png")
+    with Pool(min(8, len(cfg["pairs"]))) as pool:
+        for rel, size in pool.map(_one, [(n, c, m) for c, m in cfg["pairs"]]):
+            print(rel, f"{size[0]}x{size[1]}")
+    ov = overview(cfg)
+    p = os.path.join(cfg["dir"], cfg["overview_file"])
     ov.save(p, optimize=True)
     print(os.path.relpath(p, ROOT), f"{ov.size[0]}x{ov.size[1]}")
 
