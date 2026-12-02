@@ -16,11 +16,13 @@ Stage: Planning.
 
 Round 1 is done: nine rough-draft looks in `references/drafts/round-1/`. Brandon likes A Sweetheart and C Faewing, wants only one girly set, and set the other seven aside. He also asked for different kinds of weapons from Pack 1's.
 Round 2 is done: eleven rough-draft looks in `references/drafts/round-2/`, each with its own six weapons (spears, daggers, whips, shields, pistols, scythes, fans and more). Nine are new looks; two are Sweetheart and Faewing with new weapons.
-See `references/drafts/README.md` for the codes. Brandon chooses the looks and the kinds of weapons. Nothing is approved yet, so `references/approved/` is empty.
+Brandon chose three sets: Sweetheart, Bardic and Trickster. He cut some weapons from each and asked for everything to be pushed to look much cooler.
+Round 3 is done: nine sheets in `references/drafts/round-3/`, three per set (a proposed six pushed one step, the same six pushed all out, and six more weapons to swap in).
+See `references/drafts/README.md` for the codes. Brandon chooses the six weapons of each set and how far to push them. Nothing is approved yet, so `references/approved/` is empty.
 
 ## What comes next, in order
 
-1. Brandon picks three looks and the kinds of weapons in each.
+1. Brandon picks the six weapons of each set (Sweetheart, Bardic, Trickster) and how far to push the designs.
 2. High-fidelity master picture of every weapon in the three sets. Approved ones go in `references/approved/`, only on Brandon's word.
 3. The plan, kit and config are written into this repo.
 4. The weapons are built, checked and frozen.

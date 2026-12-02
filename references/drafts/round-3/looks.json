@@ -1,0 +1,117 @@
+{
+ "round": 3,
+ "band_note": "Round 3 rough draft",
+ "sheet_suffix": "sheet",
+ "subtitle": "Round 3, the three chosen sets. Left: step up. Middle: all out. Right: more weapons.",
+ "overview_file": "ALL - round 3 overview.png",
+ "looks": [
+  {
+   "code": "SW1",
+   "name": "Sweetheart step up",
+   "weapons": [
+    "Heart scythe",
+    "Heart daggers (pair)",
+    "Winged rapier",
+    "Cupid longbow",
+    "Heart morning star",
+    "Star-and-heart wand"
+   ]
+  },
+  {
+   "code": "SW2",
+   "name": "Sweetheart all out",
+   "weapons": [
+    "Heart scythe",
+    "Heart daggers (pair)",
+    "Winged rapier",
+    "Cupid longbow",
+    "Heart morning star",
+    "Star-and-heart wand"
+   ]
+  },
+  {
+   "code": "SW3",
+   "name": "Sweetheart more weapons",
+   "weapons": [
+    "Crescent glaive",
+    "Bladed lace fan",
+    "Hoop blades (pair)",
+    "Winged great sword",
+    "Key sword",
+    "Cat-claw gauntlets (pair)"
+   ]
+  },
+  {
+   "code": "BD1",
+   "name": "Bardic step up",
+   "weapons": [
+    "Harp bow",
+    "Violin rapier",
+    "War drum hammer",
+    "Trumpet blunderbuss",
+    "Tuning-fork spear",
+    "Bell flail"
+   ]
+  },
+  {
+   "code": "BD2",
+   "name": "Bardic all out",
+   "weapons": [
+    "Harp bow",
+    "Violin rapier",
+    "War drum hammer",
+    "Trumpet blunderbuss",
+    "Tuning-fork spear",
+    "Bell flail"
+   ]
+  },
+  {
+   "code": "BD3",
+   "name": "Bardic more weapons",
+   "weapons": [
+    "Cello great sword",
+    "Hurdy-gurdy crossbow",
+    "Piano-key whip sword",
+    "Organ-pipe mace",
+    "Chime staff",
+    "War drumsticks (pair)"
+   ]
+  },
+  {
+   "code": "TR1",
+   "name": "Trickster step up",
+   "weapons": [
+    "Harlequin sword",
+    "Trick bombs (three)",
+    "Juggling-club maces (pair)",
+    "Jack-in-the-box hammer",
+    "Pepperbox pistol",
+    "Dice flail"
+   ]
+  },
+  {
+   "code": "TR2",
+   "name": "Trickster all out",
+   "weapons": [
+    "Harlequin sword",
+    "Trick bombs (three)",
+    "Juggling-club maces (pair)",
+    "Jack-in-the-box hammer",
+    "Pepperbox pistol",
+    "Dice flail"
+   ]
+  },
+  {
+   "code": "TR3",
+   "name": "Trickster more weapons",
+   "weapons": [
+    "Grin sabre",
+    "Scissor sword",
+    "Zigzag great sword",
+    "Throwing knives (top)",
+    "Juggling rings (below)",
+    "Marionette claw"
+   ]
+  }
+ ]
+}

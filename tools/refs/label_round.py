@@ -5,7 +5,8 @@ Reads references/drafts/round-N/looks.json and the clean sheets in
 references/drafts/round-N/clean/, and writes into references/drafts/round-N/:
   - one labelled copy per sheet: the clean picture, untouched, under a dark
     band that carries the code and the name (the band is added above the
-    picture, so no weapon is ever covered);
+    picture, so no weapon is ever covered). If looks.json lists the weapons
+    of a sheet, a second band below the picture numbers them left to right;
   - the overview page named in looks.json: every sheet of the round on one page.
 
 The clean pictures are never changed. Run from the repo root:
@@ -31,6 +32,9 @@ def load(n):
     cfg["dir"] = rnd
     cfg["clean"] = os.path.join(rnd, "clean")
     cfg["pairs"] = [(l["code"], l["name"]) for l in cfg["looks"]]
+    cfg["weapons"] = {l["code"]: l.get("weapons") for l in cfg["looks"]}
+    global SUFFIX
+    SUFFIX = cfg.get("sheet_suffix", "quick look sheet")
     return cfg
 
 
@@ -55,8 +59,49 @@ def font(weight, size):
     return ImageFont.truetype(FALLBACK, size)
 
 
+SUFFIX = "quick look sheet"
+
+
 def clean_name(code, name):
-    return f"{code} - {name} quick look sheet.png"
+    return f"{code} - {name} {SUFFIX}.png"
+
+
+def wrap(d, text, f, max_w):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if cur and d.textlength(t, font=f) > max_w:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = t
+    lines.append(cur)
+    return lines
+
+
+def caption_band(width, weapons, k):
+    """A dark band for under the picture: the weapons numbered left to right."""
+    height = round(200 * k)
+    im = Image.new("RGB", (width, height), BAND)
+    d = ImageDraw.Draw(im)
+    f_num = font("Black", round(76 * k))
+    f_name = font("SemiBold", round(40 * k))
+    cell = width / len(weapons)
+    for i, name in enumerate(weapons):
+        cx = cell * (i + 0.5)
+        num = str(i + 1)
+        nw = d.textlength(num, font=f_num)
+        gap = round(22 * k)
+        lines = wrap(d, name, f_name, cell - nw - gap - round(50 * k))
+        tw = max(d.textlength(l, font=f_name) for l in lines)
+        x0 = cx - (nw + gap + tw) / 2
+        d.text((x0, height / 2), num, font=f_num, fill=WHITE, anchor="lm")
+        lh = round(50 * k)
+        y = height / 2 - lh * (len(lines) - 1) / 2
+        for l in lines:
+            d.text((x0 + nw + gap, y), l, font=f_name, fill=YELLOW, anchor="lm")
+            y += lh
+    return im
 
 
 def band(width, height, code, name, right_text, k):
@@ -73,6 +118,10 @@ def band(width, height, code, name, right_text, k):
     x = round(60 * k)
     d.text((x, base), code, font=f_code, fill=WHITE, anchor="ls")
     x += d.textlength(code, font=f_code) + round(52 * k)
+    size = round(104 * k)
+    while size > 20 and x + d.textlength(name, font=f_name) > width - round(40 * k):
+        size -= 2
+        f_name = font("Bold", size)
     d.text((x, base), name, font=f_name, fill=YELLOW, anchor="ls")
     name_end = x + d.textlength(name, font=f_name)
     if right_text:
@@ -87,9 +136,13 @@ def labelled_sheet(cfg, code, name):
     src = Image.open(os.path.join(cfg["clean"], clean_name(code, name))).convert("RGB")
     w, h = src.size
     bh = round(210 * w / 2752)
-    out = Image.new("RGB", (w, h + bh), BAND)
+    weapons = cfg["weapons"].get(code)
+    cap = caption_band(w, weapons, w / 2752) if weapons else None
+    out = Image.new("RGB", (w, h + bh + (cap.size[1] if cap else 0)), BAND)
     out.paste(band(w, bh, code, name, cfg["band_note"], w / 2752), (0, 0))
     out.paste(src, (0, bh))
+    if cap:
+        out.paste(cap, (0, bh + h))
     return out
 
 
@@ -110,7 +163,10 @@ def overview(cfg):
     d = ImageDraw.Draw(page)
     d.text((gut + 8, 122), PROJECT, font=font("Black", 86), fill=WHITE, anchor="ls")
     x = gut + 8 + d.textlength(PROJECT, font=font("Black", 86)) + 56
-    d.text((x, 122), cfg["subtitle"], font=font("SemiBold", 50), fill=YELLOW, anchor="ls")
+    size = 50
+    while size > 24 and x + d.textlength(cfg["subtitle"], font=font("SemiBold", size)) > W - gut:
+        size -= 2
+    d.text((x, 122), cfg["subtitle"], font=font("SemiBold", size), fill=YELLOW, anchor="ls")
 
     def cell(i):
         r, c = divmod(i, cols)
