@@ -1,0 +1,690 @@
+{
+ "round": 4,
+ "band_note": "Round 4 rough draft",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "looks": [
+  {
+   "code": "SW4",
+   "name": "Sweetheart new weapons A",
+   "weapons": [
+    "Unicorn lance",
+    "Winged heart battle axe",
+    "Wing blades (pair)",
+    "Heart crossbow"
+   ]
+  },
+  {
+   "code": "SW5",
+   "name": "Sweetheart new weapons B",
+   "weapons": [
+    "Crystal katana",
+    "Heart trident",
+    "Halo chakram",
+    "Locket spell book"
+   ]
+  },
+  {
+   "code": "SW6",
+   "name": "Sweetheart new weapons C",
+   "weapons": [
+    "Crown war hammer",
+    "Twin heart glaive",
+    "Heart meteor hammer",
+    "Mirror axe"
+   ]
+  },
+  {
+   "code": "SW13",
+   "name": "Sweetheart new weapons D",
+   "weapons": [
+    "Cupid's arrow javelin",
+    "Hairpin stilettos (pair)",
+    "Pearl nunchaku",
+    "Tiara boomerang"
+   ]
+  },
+  {
+   "code": "BD4",
+   "name": "Bardic new weapons A",
+   "weapons": [
+    "Gong battle axe",
+    "War-horn halberd",
+    "Tuning-fork sai (pair)",
+    "Saxophone scythe"
+   ]
+  },
+  {
+   "code": "BD5",
+   "name": "Bardic new weapons B",
+   "weapons": [
+    "Horn great bow",
+    "Cymbal blades (pair)",
+    "Organ-pipe great sword",
+    "Conductor's rapier"
+   ]
+  },
+  {
+   "code": "BD6",
+   "name": "Bardic new weapons C",
+   "weapons": [
+    "Violin-bow sabre",
+    "Harp glaive",
+    "Metronome axe",
+    "Handbell daggers (pair)"
+   ]
+  },
+  {
+   "code": "BD19",
+   "name": "Bardic new weapons D",
+   "weapons": [
+    "Herald's fanfare spear",
+    "Triangle throwing blades (three)",
+    "Castanet gauntlets (pair)",
+    "Music-box morning star"
+   ]
+  },
+  {
+   "code": "TR4",
+   "name": "Trickster new weapons A",
+   "weapons": [
+    "Jester's marotte mace",
+    "Grin scythe",
+    "Comedy and tragedy daggers (pair)",
+    "Knife-thrower's wheel"
+   ]
+  },
+  {
+   "code": "TR5",
+   "name": "Trickster new weapons B",
+   "weapons": [
+    "Carousel lance",
+    "Bladed yo-yo",
+    "Fool's trident",
+    "Laughing moon axe"
+   ]
+  },
+  {
+   "code": "TR6",
+   "name": "Trickster new weapons C",
+   "weapons": [
+    "Harlequin longbow",
+    "Jester-cap flail",
+    "Pinwheel glaive",
+    "Moon and star chain sickle"
+   ]
+  },
+  {
+   "code": "TR15",
+   "name": "Trickster new weapons D",
+   "weapons": [
+    "Ringmaster's cane sword",
+    "Wheel-of-fortune great axe",
+    "Balance-pole twin spear",
+    "Puppet-master's string blades"
+   ]
+  },
+  {
+   "code": "SW7",
+   "name": "Heart scythe three versions",
+   "weapons": [
+    "Refined",
+    "Double crescent",
+    "Wing blade"
+   ]
+  },
+  {
+   "code": "SW8",
+   "name": "Long sword three versions",
+   "weapons": [
+    "Refined",
+    "Ribbon guard",
+    "Crystal blade"
+   ]
+  },
+  {
+   "code": "SW9",
+   "name": "Star-and-heart staff three versions",
+   "weapons": [
+    "Wand",
+    "Sceptre",
+    "Full staff"
+   ]
+  },
+  {
+   "code": "BD7",
+   "name": "War drum hammer three versions",
+   "weapons": [
+    "Refined",
+    "Thunder drum",
+    "Crested drum"
+   ]
+  },
+  {
+   "code": "BD8",
+   "name": "Chime staff three versions",
+   "weapons": [
+    "Refined",
+    "Chime crown",
+    "Winged chimes"
+   ]
+  },
+  {
+   "code": "BD9",
+   "name": "Bell flail three versions",
+   "weapons": [
+    "Two bells",
+    "Great bell",
+    "Five bells"
+   ]
+  },
+  {
+   "code": "BD12",
+   "name": "Bell flail three more versions",
+   "weapons": [
+    "Two bells",
+    "Great spiked bell",
+    "Four bells, clef head"
+   ]
+  },
+  {
+   "code": "BD10",
+   "name": "Trumpet gun three versions",
+   "weapons": [
+    "Trumpet blunderbuss",
+    "Fanfare volley gun",
+    "Herald's long musket"
+   ]
+  },
+  {
+   "code": "BD11",
+   "name": "Brass gun three more versions",
+   "weapons": [
+    "Horn hand cannon",
+    "Petal-horn blunderbuss",
+    "Slide rifle"
+   ]
+  },
+  {
+   "code": "BD17",
+   "name": "Brass gun three heavy versions",
+   "weapons": [
+    "Lion-mouth trumpet cannon",
+    "Pipe-organ volley gun",
+    "Sousaphone shoulder cannon"
+   ]
+  },
+  {
+   "code": "BD18",
+   "name": "Brass gun three sidearm versions",
+   "weapons": [
+    "Bugle revolver",
+    "Twin-bell duelling pistol",
+    "Trombone-slide pump gun"
+   ]
+  },
+  {
+   "code": "TR7",
+   "name": "Grin sabre three versions",
+   "weapons": [
+    "Refined",
+    "Golden teeth",
+    "Open jaws"
+   ]
+  },
+  {
+   "code": "TR11",
+   "name": "Grin sabre three more versions",
+   "weapons": [
+    "Refined",
+    "Golden teeth",
+    "Great grin"
+   ]
+  },
+  {
+   "code": "TR8",
+   "name": "Scissor sword three versions",
+   "weapons": [
+    "Refined",
+    "Two masks",
+    "Great shears"
+   ]
+  },
+  {
+   "code": "TR9",
+   "name": "Zigzag great sword three versions",
+   "weapons": [
+    "Refined",
+    "Harlequin split",
+    "Broken bolt"
+   ]
+  },
+  {
+   "code": "TR10",
+   "name": "Zigzag great sword three more versions",
+   "weapons": [
+    "Refined",
+    "Harlequin split",
+    "Broken bolt"
+   ]
+  },
+  {
+   "code": "SW10",
+   "name": "Heart scythe close-up",
+   "caption": "Close-up of SW7 number 1 (refined heart scythe): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW11",
+   "name": "Crystal long sword close-up",
+   "caption": "Close-up of SW8 number 3 (crystal blade): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW12",
+   "name": "Star-and-heart staff close-up",
+   "caption": "Close-up of SW9 number 3 (full staff): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD13",
+   "name": "War drum hammer close-up",
+   "caption": "Close-up of BD7 number 2 (thunder drum): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD14",
+   "name": "Chime staff close-up",
+   "caption": "Close-up of BD8 number 3 (winged chimes): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD15",
+   "name": "Fanfare volley gun close-up",
+   "caption": "Close-up of BD10 number 2 (fanfare volley gun): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD16",
+   "name": "Horn hand cannon close-up",
+   "caption": "Close-up of BD11 number 1 (horn hand cannon): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR12",
+   "name": "Grin sabre close-up",
+   "caption": "Close-up of TR7 number 2 (golden teeth): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR13",
+   "name": "Scissor sword close-up",
+   "caption": "Close-up of TR8 number 2 (two masks): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SWFX0",
+   "name": "Sweetheart effects off",
+   "caption": "Effects off, on the heart scythe (SW7 number 1): how a weapon looks in the download and for most of the film. Effects 1 to 5 are added to this exact frame."
+  },
+  {
+   "code": "SWFX1",
+   "name": "Sweetheart effect 1 heart burst",
+   "caption": "Heart burst: hearts and stars pop out of the crystal on a music hit. Film only, not in the download."
+  },
+  {
+   "code": "SWFX2",
+   "name": "Sweetheart effect 2 petal swirl",
+   "caption": "Petal swirl: glowing petals spiral up the weapon while it turns. Film only."
+  },
+  {
+   "code": "SWFX3",
+   "name": "Sweetheart effect 3 feathers and halo",
+   "caption": "Feathers and halo: a halo ring of light with slow falling feathers. The halo ring can be a solid part that ships; the feathers are film only."
+  },
+  {
+   "code": "SWFX4",
+   "name": "Sweetheart effect 4 glitter slash",
+   "caption": "Glitter slash: a ribbon of light and glitter follows the blade through one swing. Film only."
+  },
+  {
+   "code": "SWFX5",
+   "name": "Sweetheart effect 5 heart rings",
+   "caption": "Heart rings: heart-shaped ripples of light pulse out of the crystal on the beat. Film only."
+  },
+  {
+   "code": "BDFX0",
+   "name": "Bardic effects off",
+   "caption": "Effects off, on the war drum hammer (BD7 number 2): how a weapon looks in the download and for most of the film. Effects 1 to 5 are added to this exact frame."
+  },
+  {
+   "code": "BDFX1",
+   "name": "Bardic effect 1 sound rings",
+   "caption": "Sound rings: gold shock rings pulse off the drum face on each hit of the music. Film only."
+  },
+  {
+   "code": "BDFX2",
+   "name": "Bardic effect 2 note stream",
+   "caption": "Note stream: a glowing staff ribbon with notes winds around the weapon. Film only."
+  },
+  {
+   "code": "BDFX3",
+   "name": "Bardic effect 3 string waves",
+   "caption": "String waves: threads of light vibrate like plucked strings, in time with the music. Film only."
+  },
+  {
+   "code": "BDFX4",
+   "name": "Bardic effect 4 brass embers",
+   "caption": "Brass embers: a spray of forge sparks off the striking face on the big hit. Film only."
+  },
+  {
+   "code": "BDFX5",
+   "name": "Bardic effect 5 resonance shards",
+   "caption": "Resonance shards: solid gold chime pieces orbit the head. The pieces are real geometry and could ship in the download with a simple spin; the light trails are film only."
+  },
+  {
+   "code": "TRFX0",
+   "name": "Trickster effects off",
+   "caption": "Effects off, on the grin sabre (TR7 number 2): how a weapon looks in the download and for most of the film. Effects 1 to 5 are added to this exact frame."
+  },
+  {
+   "code": "TRFX1",
+   "name": "Trickster effect 1 confetti burst",
+   "caption": "Confetti burst: confetti and streamers pop on the reveal hit. Film only."
+  },
+  {
+   "code": "TRFX2",
+   "name": "Trickster effect 2 stage smoke",
+   "caption": "Stage smoke: violet smoke with gold stars, like a magician's entrance. Film only."
+  },
+  {
+   "code": "TRFX3",
+   "name": "Trickster effect 3 harlequin tiles",
+   "caption": "Harlequin tiles: the diamond pattern lifts off and orbits the weapon. The tiles are real geometry and could ship with a simple spin."
+  },
+  {
+   "code": "TRFX4",
+   "name": "Trickster effect 4 grin afterimage",
+   "caption": "Grin afterimage: a giant glowing grin flashes behind the blade after a swing. Film only."
+  },
+  {
+   "code": "TRFX5",
+   "name": "Trickster effect 5 spark fountain",
+   "caption": "Spark fountain: stage fireworks fire up on both sides at the set reveal. Film only."
+  },
+  {
+   "code": "SWFX6",
+   "name": "Sweetheart effects off staff",
+   "caption": "Effects off, on the star-and-heart staff (SW9 number 3). Effects 6 to 9 are added to this exact frame."
+  },
+  {
+   "code": "SWFX7",
+   "name": "Sweetheart effect 6 star comets",
+   "caption": "Star comets: small stars orbit the head and leave comet trails. The stars can be solid parts that ship with a simple spin; the trails are film only."
+  },
+  {
+   "code": "SWFX8",
+   "name": "Sweetheart effect 7 magic circle",
+   "caption": "Magic circle: a heart-and-star circle lights up on the floor under the weapon. Film only."
+  },
+  {
+   "code": "SWFX9",
+   "name": "Sweetheart effect 8 crystal butterflies",
+   "caption": "Crystal butterflies: glowing crystal butterflies circle the weapon. Film only."
+  },
+  {
+   "code": "SWFX10",
+   "name": "Sweetheart effect 9 ribbon aurora",
+   "caption": "Ribbon aurora: ribbons of light stream up and curl like satin. Film only."
+  },
+  {
+   "code": "BDFX6",
+   "name": "Bardic effects off chime staff",
+   "caption": "Effects off, on the chime staff (BD8 number 3). Effects 6 to 9 are added to this exact frame."
+  },
+  {
+   "code": "BDFX7",
+   "name": "Bardic effect 6 resonance circle",
+   "caption": "Resonance circle: a ring of staff lines lights up on the floor and pulses with the music. Film only."
+  },
+  {
+   "code": "BDFX8",
+   "name": "Bardic effect 7 pillars of light",
+   "caption": "Pillars of light: organ-pipe beams rise behind the weapon, one per note. Film only."
+  },
+  {
+   "code": "BDFX9",
+   "name": "Bardic effect 8 ringing chimes",
+   "caption": "Ringing chimes: every chime gives off a small ring of light and falling gold dust. Film only."
+  },
+  {
+   "code": "BDFX10",
+   "name": "Bardic effect 9 floor shock ring",
+   "caption": "Floor shock ring: a ring of gold dust races out along the floor on a big hit. Film only."
+  },
+  {
+   "code": "TRFX6",
+   "name": "Trickster effects off scissor sword",
+   "caption": "Effects off, on the scissor sword (TR8 number 2). Effects 6 to 9 are added to this exact frame."
+  },
+  {
+   "code": "TRFX7",
+   "name": "Trickster effect 6 puppet strings",
+   "caption": "Puppet strings: strings of light run up from the weapon as if it were a marionette. Film only."
+  },
+  {
+   "code": "TRFX8",
+   "name": "Trickster effect 7 spotlights",
+   "caption": "Spotlights: two stage beams cross on the weapon with drifting glitter. Film only."
+  },
+  {
+   "code": "TRFX9",
+   "name": "Trickster effect 8 cut in the air",
+   "caption": "Cut in the air: the scissors leave a glowing cut with curling ribbon edges. Film only."
+  },
+  {
+   "code": "TRFX10",
+   "name": "Trickster effect 9 mirror shards",
+   "caption": "Mirror shards: broken mirror pieces orbit and flash. The shards are real geometry and could ship with a simple spin."
+  },
+  {
+   "code": "BD20",
+   "name": "Lion-mouth trumpet cannon close-up",
+   "caption": "Close-up of BD17 number 1 (lion-mouth trumpet cannon): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD21",
+   "name": "Pipe-organ volley gun close-up",
+   "caption": "Close-up of BD17 number 2 (pipe-organ volley gun): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW14",
+   "name": "Sweetheart proposed six",
+   "weapons": [
+    "Heart scythe",
+    "Crystal long sword",
+    "Star-and-heart staff",
+    "Winged heart battle axe",
+    "Crown war hammer",
+    "Heart crossbow"
+   ]
+  },
+  {
+   "code": "SW15",
+   "name": "Sweetheart set reveal A",
+   "caption": "Set reveal A: the proposed six on the dark stage as hearts, stars and petals burst from every crystal at once."
+  },
+  {
+   "code": "SW16",
+   "name": "Sweetheart set reveal B",
+   "caption": "Set reveal B: the proposed six on the dark stage, a halo over each weapon and feathers falling."
+  },
+  {
+   "code": "BD22",
+   "name": "Bardic proposed six",
+   "weapons": [
+    "War drum hammer",
+    "Chime staff",
+    "Bell flail",
+    "Fanfare volley gun",
+    "Organ-pipe great sword",
+    "Harp glaive"
+   ]
+  },
+  {
+   "code": "BD23",
+   "name": "Bardic set reveal A",
+   "caption": "Set reveal A: the proposed six on the dark stage as gold sound rings pulse from every weapon on the hit."
+  },
+  {
+   "code": "BD24",
+   "name": "Bardic set reveal B",
+   "caption": "Set reveal B: the proposed six on the dark stage, one glowing staff ribbon with notes weaving through the line-up."
+  },
+  {
+   "code": "TR16",
+   "name": "Trickster proposed six",
+   "weapons": [
+    "Grin sabre",
+    "Scissor sword",
+    "Zigzag great sword",
+    "Jester's marotte mace",
+    "Laughing moon axe",
+    "Harlequin longbow"
+   ]
+  },
+  {
+   "code": "TR17",
+   "name": "Trickster set reveal A",
+   "caption": "Set reveal A: the proposed six on the dark stage with spark fountains at both ends and confetti falling."
+  },
+  {
+   "code": "TR18",
+   "name": "Trickster set reveal B",
+   "caption": "Set reveal B: the proposed six on the dark stage in violet smoke with gold stars and crossing spotlights."
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 4 Sweetheart weapons.png",
+   "subtitle": "Round 4, Sweetheart. Top row: new weapons. Bottom row: three versions of each weapon you liked.",
+   "codes": [
+    "SW4",
+    "SW5",
+    "SW6",
+    "SW13",
+    "SW7",
+    "SW8",
+    "SW9"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 4 Bardic weapons.png",
+   "subtitle": "Round 4, Bardic. New weapons, versions of the weapons you liked, then the guns.",
+   "codes": [
+    "BD4",
+    "BD5",
+    "BD6",
+    "BD19",
+    "BD7",
+    "BD8",
+    "BD9",
+    "BD12",
+    "BD10",
+    "BD11",
+    "BD17",
+    "BD18",
+    "BD15",
+    "BD16",
+    "BD20",
+    "BD21"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 4 Trickster weapons.png",
+   "subtitle": "Round 4, Trickster. New weapons, then versions of the weapons you liked.",
+   "codes": [
+    "TR4",
+    "TR5",
+    "TR6",
+    "TR15",
+    "TR7",
+    "TR11",
+    "TR8",
+    "TR9",
+    "TR10"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 4 close-ups.png",
+   "subtitle": "Round 4, single-weapon close-ups of the versions judged strongest.",
+   "codes": [
+    "SW10",
+    "SW11",
+    "SW12",
+    "BD13",
+    "BD14",
+    "TR12",
+    "TR13"
+   ],
+   "cols": 7
+  },
+  {
+   "file": "ALL - round 4 effects.png",
+   "subtitle": "Round 4, effect options 1 to 5. Each set: effects off, then five effects.",
+   "codes": [
+    "SWFX0",
+    "SWFX1",
+    "SWFX2",
+    "SWFX3",
+    "SWFX4",
+    "SWFX5",
+    "BDFX0",
+    "BDFX1",
+    "BDFX2",
+    "BDFX3",
+    "BDFX4",
+    "BDFX5",
+    "TRFX0",
+    "TRFX1",
+    "TRFX2",
+    "TRFX3",
+    "TRFX4",
+    "TRFX5"
+   ],
+   "cols": 6
+  },
+  {
+   "file": "ALL - round 4 more effects.png",
+   "subtitle": "Round 4, effect options 6 to 9, on a second weapon. Each set: effects off, then four effects.",
+   "codes": [
+    "SWFX6",
+    "SWFX7",
+    "SWFX8",
+    "SWFX9",
+    "SWFX10",
+    "BDFX6",
+    "BDFX7",
+    "BDFX8",
+    "BDFX9",
+    "BDFX10",
+    "TRFX6",
+    "TRFX7",
+    "TRFX8",
+    "TRFX9",
+    "TRFX10"
+   ],
+   "cols": 5
+  },
+  {
+   "file": "ALL - round 4 proposed sets.png",
+   "subtitle": "Round 4, a proposed six per set, then the same six at the set reveal with effects on.",
+   "codes": [
+    "SW14",
+    "SW15",
+    "SW16",
+    "BD22",
+    "BD23",
+    "BD24",
+    "TR16",
+    "TR17",
+    "TR18"
+   ],
+   "cols": 3
+  }
+ ]
+}

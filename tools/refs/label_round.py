@@ -7,9 +7,16 @@ references/drafts/round-N/clean/, and writes into references/drafts/round-N/:
     band that carries the code and the name (the band is added above the
     picture, so no weapon is ever covered). If looks.json lists the weapons
     of a sheet, a second band below the picture numbers them left to right;
-  - the overview page named in looks.json: every sheet of the round on one page.
+    if it gives a caption instead, the band below carries that sentence;
+  - the overview page named in looks.json: every sheet of the round on one page,
+    or several pages when looks.json lists "overviews" (each with its own
+    file name, subtitle, codes and column count).
 
-The clean pictures are never changed. Run from the repo root:
+The clean pictures are never changed. looks.json may set "labelled_format"
+to "jpg": the labelled copies and overview pages are then saved as JPEG
+(quality 92), for big rounds where a second full-size PNG of every picture
+would bloat the repo. The clean PNGs stay the lossless originals.
+Run from the repo root:
     python3 tools/refs/label_round.py 2
 """
 import json
@@ -33,6 +40,7 @@ def load(n):
     cfg["clean"] = os.path.join(rnd, "clean")
     cfg["pairs"] = [(l["code"], l["name"]) for l in cfg["looks"]]
     cfg["weapons"] = {l["code"]: l.get("weapons") for l in cfg["looks"]}
+    cfg["captions"] = {l["code"]: l.get("caption") for l in cfg["looks"]}
     global SUFFIX
     SUFFIX = cfg.get("sheet_suffix", "quick look sheet")
     return cfg
@@ -132,12 +140,28 @@ def band(width, height, code, name, right_text, k):
     return im
 
 
+def text_band(width, text, k):
+    """A dark band for under the picture: one or two lines of plain text."""
+    im = Image.new("RGB", (width, round(200 * k)), BAND)
+    d = ImageDraw.Draw(im)
+    f = font("SemiBold", round(44 * k))
+    lines = wrap(d, text, f, width - round(160 * k))[:3]
+    lh = round(56 * k)
+    y = im.size[1] / 2 - lh * (len(lines) - 1) / 2
+    for l in lines:
+        d.text((round(80 * k), y), l, font=f, fill=YELLOW, anchor="lm")
+        y += lh
+    return im
+
+
 def labelled_sheet(cfg, code, name):
     src = Image.open(os.path.join(cfg["clean"], clean_name(code, name))).convert("RGB")
     w, h = src.size
     bh = round(210 * w / 2752)
     weapons = cfg["weapons"].get(code)
     cap = caption_band(w, weapons, w / 2752) if weapons else None
+    if cap is None and cfg["captions"].get(code):
+        cap = text_band(w, cfg["captions"][code], w / 2752)
     out = Image.new("RGB", (w, h + bh + (cap.size[1] if cap else 0)), BAND)
     out.paste(band(w, bh, code, name, cfg["band_note"], w / 2752), (0, 0))
     out.paste(src, (0, bh))
@@ -146,9 +170,14 @@ def labelled_sheet(cfg, code, name):
     return out
 
 
-def overview(cfg):
+def overview(cfg, group=None):
     pairs = cfg["pairs"]
     cols = 3
+    subtitle = cfg.get("subtitle", "")
+    if group:
+        pairs = [p for p in pairs if p[0] in group["codes"]]
+        cols = group.get("cols", 3)
+        subtitle = group["subtitle"]
     rows = -(-len(pairs) // cols)
     W = 3840
     gut = 36
@@ -164,9 +193,9 @@ def overview(cfg):
     d.text((gut + 8, 122), PROJECT, font=font("Black", 86), fill=WHITE, anchor="ls")
     x = gut + 8 + d.textlength(PROJECT, font=font("Black", 86)) + 56
     size = 50
-    while size > 24 and x + d.textlength(cfg["subtitle"], font=font("SemiBold", size)) > W - gut:
+    while size > 24 and x + d.textlength(subtitle, font=font("SemiBold", size)) > W - gut:
         size -= 2
-    d.text((x, 122), cfg["subtitle"], font=font("SemiBold", size), fill=YELLOW, anchor="ls")
+    d.text((x, 122), subtitle, font=font("SemiBold", size), fill=YELLOW, anchor="ls")
 
     def cell(i):
         r, c = divmod(i, cols)
@@ -188,12 +217,22 @@ def overview(cfg):
     return page
 
 
+def save(im, png_path, cfg):
+    """Save as PNG, or as JPEG when looks.json asks for it. Returns the path."""
+    if cfg.get("labelled_format") == "jpg":
+        p = png_path[:-4] + ".jpg"
+        im.save(p, quality=92, subsampling=0, optimize=True)
+        return p
+    im.save(png_path, optimize=True)
+    return png_path
+
+
 def _one(args):
     n, code, name = args
     cfg = load(n)
     im = labelled_sheet(cfg, code, name)
     p = os.path.join(cfg["dir"], clean_name(code, name))
-    im.save(p, optimize=True)
+    p = save(im, p, cfg)
     return os.path.relpath(p, ROOT), im.size
 
 
@@ -209,10 +248,12 @@ def main():
     with Pool(min(8, len(cfg["pairs"]))) as pool:
         for rel, size in pool.map(_one, [(n, c, m) for c, m in cfg["pairs"]]):
             print(rel, f"{size[0]}x{size[1]}")
-    ov = overview(cfg)
-    p = os.path.join(cfg["dir"], cfg["overview_file"])
-    ov.save(p, optimize=True)
-    print(os.path.relpath(p, ROOT), f"{ov.size[0]}x{ov.size[1]}")
+    groups = cfg.get("overviews") or [None]
+    for g in groups:
+        ov = overview(cfg, g)
+        p = os.path.join(cfg["dir"], g["file"] if g else cfg["overview_file"])
+        p = save(ov, p, cfg)
+        print(os.path.relpath(p, ROOT), f"{ov.size[0]}x{ov.size[1]}")
 
 
 if __name__ == "__main__":
