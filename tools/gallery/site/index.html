@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weapon Pack 2: overnight options</title>
+<meta name="description" content="Every picture kept from the overnight run for Fantasy RPG Weapon Pack 2: Sweetheart, Bardic and Trickster weapons, effects and set reveals.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,700&f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the pictures</a>
+
+<header class="masthead">
+  <h1>Weapon Pack 2: overnight options</h1>
+  <p class="masthead__lede">Every picture kept from the overnight run: <span id="lede-total">1,001</span> sheets across Sweetheart, Bardic and Trickster. Nothing here is approved yet.</p>
+</header>
+
+<div class="bar" id="bar">
+  <nav class="tabs" id="tabs" aria-label="Views"></nav>
+  <div class="tools">
+    <div class="search">
+      <label class="sr-only" for="q">Search by code or by words</label>
+      <span class="search__icon" data-icon="search"></span>
+      <input id="q" type="search" placeholder="Search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+    </div>
+    <div class="seg" role="group" aria-label="Picture size">
+      <button type="button" data-size="s" aria-pressed="false" aria-label="Small pictures">S</button>
+      <button type="button" data-size="m" aria-pressed="true" aria-label="Medium pictures">M</button>
+      <button type="button" data-size="l" aria-pressed="false" aria-label="Large pictures">L</button>
+    </div>
+    <button type="button" class="picks-btn" id="open-picks" aria-haspopup="dialog">
+      <span data-icon="star"></span>
+      <span class="picks-btn__label">My picks</span>
+      <span class="picks-btn__n" id="picks-n">0</span>
+    </button>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="empty">This gallery needs JavaScript to show the pictures.</p></noscript>
+</main>
+
+<button type="button" class="totop" id="totop" aria-label="Back to the top" hidden><span data-icon="up"></span></button>
+<div class="sr-only" id="live" role="status" aria-live="polite"></div>
+
+<dialog id="lightbox" class="lb" aria-labelledby="lb-title">
+  <div class="lb__stage" id="lb-stage">
+    <div class="lb__scroll" id="lb-scroll">
+      <img id="lb-img" alt="" draggable="false">
+    </div>
+    <button type="button" class="lb__nav lb__nav--prev" id="lb-prev" aria-label="Previous picture"><span data-icon="left"></span></button>
+    <button type="button" class="lb__nav lb__nav--next" id="lb-next" aria-label="Next picture"><span data-icon="right"></span></button>
+    <button type="button" class="lb__zoom" id="lb-zoom" aria-label="Zoom in"></button>
+    <p class="lb__err" id="lb-err" hidden>The large picture did not load, so the small one is shown.</p>
+  </div>
+  <div class="lb__info" id="lb-info">
+    <div class="lb__top">
+      <p class="lb__pos" id="lb-pos"></p>
+      <button type="button" class="icon-btn" id="lb-close" aria-label="Close" autofocus><span data-icon="x"></span></button>
+    </div>
+    <button type="button" class="lb__back" id="lb-back" hidden></button>
+    <h2 class="lb__title" id="lb-title"></h2>
+    <p class="lb__meta" id="lb-meta"></p>
+    <div class="lb__body" id="lb-body"></div>
+    <div class="lb__actions">
+      <button type="button" class="btn btn--primary" id="lb-star"><span data-icon="star"></span><span id="lb-star-label">Add to my picks</span></button>
+      <a class="btn" id="lb-full" href="#" target="_blank" rel="noopener noreferrer"><span data-icon="external"></span>Open full size</a>
+    </div>
+    <div class="copyrow">
+      <label class="sr-only" for="lb-url">Link to the full-size picture</label>
+      <input id="lb-url" type="text" readonly>
+      <button type="button" class="btn" id="lb-copy"><span data-icon="copy"></span>Copy link</button>
+    </div>
+    <p class="lb__hint">Arrow keys move between pictures. S stars, Z zooms, Esc closes.</p>
+  </div>
+</dialog>
+
+<dialog id="picks" class="panel" aria-labelledby="picks-title">
+  <div class="panel__inner">
+    <div class="panel__head">
+      <h2 id="picks-title">My picks</h2>
+      <button type="button" class="icon-btn" id="picks-close" aria-label="Close" autofocus><span data-icon="x"></span></button>
+    </div>
+    <div class="panel__body" id="picks-body"></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

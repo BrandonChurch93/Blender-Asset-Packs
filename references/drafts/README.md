@@ -592,5 +592,11 @@ What Brandon said (December 2, 1:04 PM MT), in full:
 How that was read. These are readings, not Brandon's words, and he can correct any of them:
 
 - SWFX41 (round 5, "Sweetheart effect, Seraph scythe halo descent": a halo of light coming down over the Seraph scythe) is recorded as a sheet he likes. It is not read as the choice of Sweetheart's effect, of the scythe, or of anything else. The same idea appears on the first halo sheet (SWFX26), rising instead of descending (SWFX51), on the halberd (SWFX57) and across the whole set (SW70).
-- The sheets attached in the chat did not reach him in a form he could look through. A scrollable gallery of all 1,001 kept pictures of rounds 5 and 6 was built for him in the project chat, grouped by set and by kind, opening on the shortlist and on the decisions that are still open.
+- The sheets attached in the chat did not reach him in a form he could look through. A scrollable gallery of all 1,001 kept pictures of rounds 5 and 6 was built for him and published in the project chat on December 2 at about 2:10 PM MT. It opens on a start page (how to use it, SWFX41 and the sheets closest to it, the newest line-ups, and a shortlist of 24 sheets per set). Each set has its own view, grouped by kind, and the 14 decisions that are still open have a view of their own. He can star pictures and copy their codes back into the chat. Its source is in `tools/gallery/`.
 - Every decision listed under round 5 is still open.
+
+Notes made while the gallery was built:
+
+- Wording corrected. Five captions said Brandon had approved Trickster's reveals A and B. He said he likes them (December 2, 2:29 AM MT); he has not approved them. The captions of TR232 and TR233 now read "loud (the look you liked)", and those of TR234, TR276 and the planned TR298 now read "the reveal you liked". The pictures are unchanged.
+- Six sheets are filed differently in the gallery than on the round 5 overview pages. SWFX49, SWFX59, SWFX66, SWFX71, SWFX72 and SWFX79 each show one weapon, but they sit on the "Sweetheart set reveals" overview pages, because their descriptions use the word "six" (each weapon has six wings). The gallery files them under single-weapon effects, which is where they belong. The overview pages were not remade.
+- The shortlist of 24 sheets per set, the line-ups and the wording of the 14 decisions in the gallery are the assistant's judging. None of them is a choice by Brandon.

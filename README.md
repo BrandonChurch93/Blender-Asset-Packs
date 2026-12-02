@@ -24,7 +24,7 @@ Round 4 is done: 81 pictures in `references/drafts/round-4/` (48 new weapons, th
 Brandon said he likes music notes as the Bardic effect and wants them refined, and that he likes Trickster's set reveals A and B from round 4 and wants those refined and joined by new ideas.
 Round 5 is done: 987 pictures in `references/drafts/round-5/`, made overnight on all three sets. It holds 156 more new weapons and 24 more guns, three all-out versions of each weapon Brandon named, eight proposed line-ups of six per set, the Bardic music-note effect worked through in style, colour, amount and form, Trickster reveals A and B refined and joined by new ideas, and Sweetheart effects and reveals. Each set has a "start here" page of the 24 sheets the maker judged most useful.
 Round 6 is done: 14 pictures in `references/drafts/round-6/`, a short finishing pass made straight after round 5. It holds two more proposed line-ups of six per set (6A and 6B), built from the all-out versions, and effects-off pictures of the eight weapons that are new in 6A. A further 21 sheets were planned and not made; their prompts are kept in `round-6/planned.json`.
-Brandon said that SWFX41 (round 5, a halo of light coming down over the Seraph scythe) looks great. That is recorded as a sheet he likes, not as a choice. He could not look through the sheets attached in the chat, so a scrollable gallery of all 1,001 kept pictures of rounds 5 and 6 was built for him there.
+Brandon said that SWFX41 (round 5, a halo of light coming down over the Seraph scythe) looks great. That is recorded as a sheet he likes, not as a choice. He could not look through the sheets attached in the chat, so a scrollable gallery of all 1,001 kept pictures of rounds 5 and 6 was built for him and published there. Its source is in `tools/gallery/`.
 See `references/drafts/README.md` for the codes. Brandon chooses the weapons of each set and one effect per set. Nothing is approved yet, so `references/approved/` is empty. No Blender work starts before he approves the designs.
 
 ## What comes next, in order
@@ -42,3 +42,4 @@ See `references/drafts/README.md` for the codes. Brandon chooses the weapons of 
 | `references/drafts/` | Every draft picture made for Brandon to choose from, by round |
 | `references/approved/` | Pictures Brandon has approved. Empty until he says which |
 | `tools/refs/` | Small scripts that label the draft pictures |
+| `tools/gallery/` | Source of the gallery page for looking through rounds 5 and 6 (pictures not included) |
