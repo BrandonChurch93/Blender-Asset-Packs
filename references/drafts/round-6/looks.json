@@ -1,0 +1,151 @@
+{
+ "round": 6,
+ "band_note": "Round 6 rough draft",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "clean_format": "jpg",
+ "looks": [
+  {
+   "code": "SW224",
+   "name": "Sweetheart line-up 6A",
+   "weapons": [
+    "Archangel scythe",
+    "Seraph's oath long sword",
+    "Armillary staff",
+    "Winged rose great axe",
+    "Triple heart flail",
+    "Open heart bow"
+   ]
+  },
+  {
+   "code": "SW225",
+   "name": "Sweetheart line-up 6B",
+   "weapons": [
+    "Heart reaper scythe",
+    "Constellation long sword",
+    "Comet staff",
+    "Rose in bloom great axe",
+    "Chandelier heart flail",
+    "Twin swan bow"
+   ]
+  },
+  {
+   "code": "BD234",
+   "name": "Bardic line-up 6A",
+   "weapons": [
+    "Pride of lions hammer",
+    "Noon sun staff",
+    "Cathedral bell flail",
+    "Lion's fanfare hand cannon",
+    "Concert marimba great cleaver",
+    "Lion harp great bow"
+   ]
+  },
+  {
+   "code": "BD235",
+   "name": "Bardic line-up 6B",
+   "weapons": [
+    "Thunder lion hammer",
+    "Eclipse staff",
+    "Bell of war flail",
+    "Double-coil hand cannon",
+    "Bass clef scythe",
+    "Organ harp great bow"
+   ]
+  },
+  {
+   "code": "TR293",
+   "name": "Trickster line-up 6A",
+   "weapons": [
+    "Harvest moon sabre",
+    "Royal shears",
+    "Showtime great sword",
+    "Spring trap great maul",
+    "Carousel charger war axe",
+    "Jackpot man-catcher"
+   ]
+  },
+  {
+   "code": "TR294",
+   "name": "Trickster line-up 6B",
+   "weapons": [
+    "Man in the moon sabre",
+    "Comedy and tragedy shears",
+    "Neon bolt great sword",
+    "King nutcracker great maul",
+    "Black and white knights war axe",
+    "Triple claw man-catcher"
+   ]
+  },
+  {
+   "code": "SWFX84",
+   "name": "Sweetheart effects off Winged rose great axe",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "SWFX85",
+   "name": "Sweetheart effects off Triple heart flail",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "SWFX86",
+   "name": "Sweetheart effects off Open heart bow",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "BDFX166",
+   "name": "Bardic effects off Concert marimba great cleaver",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "BDFX167",
+   "name": "Bardic effects off Lion harp great bow",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "TRFX80",
+   "name": "Trickster effects off Spring trap great maul",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "TRFX81",
+   "name": "Trickster effects off Carousel charger war axe",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "TRFX82",
+   "name": "Trickster effects off Jackpot man-catcher",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 6 line-ups 6A and 6B.png",
+   "subtitle": "Round 6: two more line-ups of six per set, 6A and 6B (the maker's proposals, not decisions).",
+   "codes": [
+    "SW224",
+    "SW225",
+    "BD234",
+    "BD235",
+    "TR293",
+    "TR294"
+   ],
+   "cols": 2
+  },
+  {
+   "file": "ALL - round 6 effects-off pictures.png",
+   "subtitle": "Round 6: effects-off pictures of the weapons that are new in line-up 6A.",
+   "codes": [
+    "SWFX84",
+    "SWFX85",
+    "SWFX86",
+    "BDFX166",
+    "BDFX167",
+    "TRFX80",
+    "TRFX81",
+    "TRFX82"
+   ],
+   "cols": 4
+  }
+ ]
+}

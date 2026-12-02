@@ -531,3 +531,66 @@ What was checked on the pictures (measured or seen on the files, not a judgement
 - Two likenesses to keep out of the film: SW178's castle resembles a well-known theme-park castle, so the film would need its own design; SWFX37's magic circle holds a five-point star that may read as a pentagram.
 - The effect pictures keep the weapon, the camera and the studio of their effects-off frame, with the exceptions listed above. The storyboards and decision sheets redraw the weapon in each panel, so small details can differ from panel to panel.
 - Many of the designs carry sculpted faces, feathered wings, floating parts, glass or very fine parts. Each of these is harder to build cleanly as a game-ready model than it is to draw, and none has been tested in Blender yet.
+
+## Round 6: a short finishing pass, two more line-ups of six per set
+
+14 pictures made on December 2, 2026, between 7:07 and 7:12 AM MT, straight after round 5 was pushed.
+
+Brandon did not ask for this round in a new message. It continues the round 5 request ("please continue to work until 9:00am tomorrow continuing generating new options and refining"), and it follows from what round 5 ended on: every weapon type in line-up 5A now had three all-out versions, and no line-up yet showed six all-out versions side by side.
+
+Nothing in this round is approved, and no Blender work has started.
+
+What the round holds: 14 sheets (Sweetheart 5, Bardic 4, Trickster 5).
+
+| Code | Line-up | Six weapons, left to right |
+|---|---|---|
+| SW224 | Sweetheart 6A | Archangel scythe, Seraph's oath long sword, Armillary staff, Winged rose great axe, Triple heart flail, Open heart bow |
+| SW225 | Sweetheart 6B | Heart reaper scythe, Constellation long sword, Comet staff, Rose in bloom great axe, Chandelier heart flail, Twin swan bow |
+| BD234 | Bardic 6A | Pride of lions hammer, Noon sun staff, Cathedral bell flail, Lion's fanfare hand cannon, Concert marimba great cleaver, Lion harp great bow |
+| BD235 | Bardic 6B | Thunder lion hammer, Eclipse staff, Bell of war flail, Double-coil hand cannon, Bass clef scythe, Organ harp great bow |
+| TR293 | Trickster 6A | Harvest moon sabre, Royal shears, Showtime great sword, Spring trap great maul, Carousel charger war axe, Jackpot man-catcher |
+| TR294 | Trickster 6B | Man in the moon sabre, Comedy and tragedy shears, Neon bolt great sword, King nutcracker great maul, Black and white knights war axe, Triple claw man-catcher |
+
+How 6A and 6B relate to round 5. Each is a proposal of six weapons by the maker, not a decision:
+
+- 6A keeps the weapons of 5A that were already all-out versions and swaps the others for an all-out version of the same weapon. Sweetheart swaps three (the great axe, the flail and the bow, from SW212 to SW214), Bardic swaps two (the great cleaver and the great bow, from BD222 and BD223) and Trickster swaps three (the great maul, the war axe and the man-catcher, from TR281 to TR283).
+- 6B uses a different all-out version of every weapon in 6A. Its first three weapons (four in Bardic) are the ones 5B opens with. In Bardic the fifth weapon is a scythe (the Bass clef scythe from BD224) in place of the great cleaver.
+- The eight other sheets are effects-off pictures, the starting frame for effects, of the eight weapons that are new in 6A: SWFX84 (Winged rose great axe), SWFX85 (Triple heart flail), SWFX86 (Open heart bow), BDFX166 (Concert marimba great cleaver), BDFX167 (Lion harp great bow), TRFX80 (Spring trap great maul), TRFX81 (Carousel charger war axe) and TRFX82 (Jackpot man-catcher).
+
+Files. `round-6/` holds the labelled sheets, `round-6/clean/` the same pictures without the label band, `round-6/looks.json` the codes and weapon names, and `round-6/prompts.json` the prompt and references of each sheet.
+
+| Overview page | What it shows | Sheets |
+|---|---|---|
+| `round-6/ALL - round 6 line-ups 6A and 6B.jpg` | The six line-ups 6A and 6B | 6 |
+| `round-6/ALL - round 6 effects-off pictures.jpg` | Effects-off pictures of the weapons that are new in 6A | 8 |
+
+Planned and not made. The next batch was written and never generated: 21 sheets that would put round 5's shortlisted effects and set reveals on line-up 6A. Their prompts are kept in `round-6/planned.json`, so the batch can be made as written if Brandon wants it:
+
+- Sweetheart: SWFX87 to SWFX89 (an effect on each of the three new weapons) and SW226 to SW229 (the heart drawn in light, the rose-window floor, the bloom and the heart, and the snow globe, on line-up 6A).
+- Bardic: BDFX168 and BDFX169 (a note effect on each of the two new weapons) and BD236 to BD239 (the music box, the great staff, the scale, and call and response, on line-up 6A).
+- Trickster: TRFX83 to TRFX85 (reveal A, reveal B and a new jackpot effect on the three new weapons) and TR295 to TR299 (reveal A, reveal B, both at once, six jack-in-the-boxes with reveal A, and the hoops of fire, on line-up 6A).
+
+How the run ended. The last picture was saved at 7:11 AM MT. The run then stopped, and work resumed at about 12:55 PM MT. Why it stopped is not known. The run was asked to go on until 9:00 AM, so about an hour and three quarters of the requested time was not used, and no wrap-up was sent at 9:00 AM.
+
+What was checked on the pictures (measured or seen on the files, not a judgement of taste):
+
+- 15 pictures were generated and saved in this round and 14 are kept. The first take of BD234 was set aside: it drew glowing music notes beside the bell flail, although line-ups are effects off, and plainer versions of the weapons than the all-out ones asked for. The second take is the one kept.
+- With round 5, the overnight run generated and saved 1,065 pictures, of which 1,001 are kept (Sweetheart 285, Bardic 368, Trickster 348).
+- All six line-ups show their six listed weapons, whole, in the listed order, on plain grey, with effects off.
+- Known flaws: on SW224 the long sword is drawn smaller than the weapons beside it and the scythe's wing comes close to the left edge; on SW225 the Twin swan bow reads as one swan; BD235 and TR293 are crowded, with weapons standing close together, and on TR293 the moon sabre comes close to the left edge; TR294 has a flatter finish than TR293.
+- The Sweetheart and Bardic bows each have one arrow drawn beside them. Whether an arrow ships with a bow is not decided. Trickster has no bow.
+- The sheets were looked at at reduced size, not at full size. A small flaw can have been missed.
+
+## December 2, 1:04 PM MT: Brandon's first reply to the overnight run
+
+What Brandon said (December 2, 1:04 PM MT), in full:
+
+> "SWFX41 looks great.
+>
+> I can't see anything else that you outputting can you put together an artifact for me to kinda scroll through and look at all the different options you spent all night building? Would love to see!"
+
+How that was read. These are readings, not Brandon's words, and he can correct any of them:
+
+- SWFX41 (round 5, "Sweetheart effect, Seraph scythe halo descent": a halo of light coming down over the Seraph scythe) is recorded as a sheet he likes. It is not read as the choice of Sweetheart's effect, of the scythe, or of anything else. The same idea appears on the first halo sheet (SWFX26), rising instead of descending (SWFX51), on the halberd (SWFX57) and across the whole set (SW70).
+- The sheets attached in the chat did not reach him in a form he could look through. A scrollable gallery of all 1,001 kept pictures of rounds 5 and 6 was built for him in the project chat, grouped by set and by kind, opening on the shortlist and on the decisions that are still open.
+- Every decision listed under round 5 is still open.

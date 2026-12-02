@@ -1,0 +1,296 @@
+[
+ {
+  "code": "SWFX87",
+  "name": "Sweetheart effect light through the rose windows on the Winged rose great axe",
+  "kind": "fx",
+  "set": "SW",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Light through the rose windows, on the Winged rose great axe: the axe's own stained glass throws two rose windows of colour on the floor. Film only.",
+  "references": [
+   "round-5-work/raw/SWFX84.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: light through the rose windows: a strong beam of warm white light shines from behind the axe through its two stained-glass windows, and each window throws its pattern, hugely enlarged, into the fine haze and onto the dark floor in front of the axe: two great soft-edged rose windows of coloured light in pinks, rose, pale violet and gold, lying on the floor like the patches of light under a cathedral window, with visible shafts of coloured light running from each window down to its patch. The two glass windows themselves glow brightly from behind, and the halo ring above the spire shines white.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "SWFX88",
+  "name": "Sweetheart effect the heartbeat on the Triple heart flail",
+  "kind": "fx",
+  "set": "SW",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The heartbeat, on the Triple heart flail: three heart-shaped rings spread from the cage like a pulse. Made to land on the beats. Film only.",
+  "references": [
+   "round-5-work/raw/SWFX85.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: the heartbeat: the three heart crystals inside the cage have just pulsed. From the cage three heart-shaped rings of pink-white light spread outward one inside another, like ripples, each a clean, thin, glowing outline of a heart with the cage at its centre: the nearest small and bright, just outside the thorns, the middle one about twice as large, and the farthest about as tall as the whole flail and faint. A little fine glitter drifts from the rings. The three crystals blaze white-pink and light the cage from inside.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "SWFX89",
+  "name": "Sweetheart effect a heart drawn in light on the Open heart bow",
+  "kind": "fx",
+  "set": "SW",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "A heart drawn in light, on the Open heart bow: the heart of light repeats the bow's own outline. Film only.",
+  "references": [
+   "round-5-work/raw/SWFX86.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: a heart drawn in light: one small comet of bright pink-white light has just flown once round the bow and drawn a single large heart in the air round it: one clean, glowing line of pink-white light, as thick as a ribbon, in the shape of a heart, about one and a half times as tall as the bow, with the bow and its arrow at its centre, so that the heart of light repeats the heart shape of the bow itself. The comet, a bright star with a short tail of sparkles, has just reached the point of the heart at the bottom, where the line closes with a small burst of glitter. A little fine glitter falls from the line. The floating heart crystal and the string of the bow glow brightly.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "SW226",
+  "name": "Sweetheart reveal a heart drawn in light on line-up 6A",
+  "kind": "reveal",
+  "set": "SW",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "A heart drawn in light, on line-up 6A (SW224): one comet draws a single big heart round the whole set. One clean shape that reads at thumbnail size; the heart can close on the hit. Film only.",
+  "references": [
+   "round-5-work/raw/SW224.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: a heart drawn in light: one small comet of bright pink-white light has just flown once round the whole line-up and drawn a single enormous heart in the air: one clean, glowing line of pink-white light, as thick as a ribbon, that starts low in front of the middle of the line-up, sweeps up and out round the left end of the row, curves over the top and down into the dip of the heart above the middle weapons, curves up again, sweeps out and down round the right end of the row and comes back to its starting point, so that all six weapons stand inside the outline of one big heart. The comet itself, a bright star with a short tail of sparkles, is just closing the line at the bottom. The line passes behind the weapons, sheds a slow fall of fine glitter and lights the weapons softly in pink. The background stays dark.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "SW227",
+  "name": "Sweetheart reveal the rose-window floor on line-up 6A",
+  "kind": "reveal",
+  "set": "SW",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The rose-window floor, second pass, on line-up 6A (SW224): two rings of petals round the heart and shafts of colour rising from the panes. A flat glowing floor that could ship.",
+  "references": [
+   "round-5-work/raw/SW224.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: the floor blooms, grander: the dark glossy floor under and around the whole line-up lights up as one enormous round rose window lying flat, drawn in glowing light as if the floor were stained glass lit from below: a central heart, round it a ring of twelve large petals, and round that a second ring of twenty-four smaller petals, in pinks, rose, pale violet, warm white and touches of gold, held in fine tracery of rose-gold light, seen in perspective so that it stretches from the front edge of the picture back behind the weapons. From the panes of the floor soft shafts of coloured light rise straight up through a fine haze, like the light of a window turned on its side, and fade out above the weapons; fine glitter rises slowly in them. The light of the floor shines up onto the weapons from below. The background stays dark.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "SW228",
+  "name": "Sweetheart reveal the bloom and the heart on line-up 6A",
+  "kind": "reveal",
+  "set": "SW",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The bloom and the heart, on line-up 6A (SW224): the rose-window floor and the heart drawn in light together, as a last-frame candidate. The floor could ship; the heart is film only.",
+  "references": [
+   "round-5-work/raw/SW224.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: the bloom and the heart, two things at once. First, the dark glossy floor under and around the whole line-up is lit as one enormous round rose window lying flat, like stained glass lit from below: a central heart, round it a ring of twelve large petals and round that a ring of twenty-four smaller petals, in pinks, rose, pale violet, warm white and touches of gold, held in fine tracery of rose-gold light. Second, in the air round the whole line-up hangs a single enormous heart drawn in light: one clean, glowing line of pink-white light, as thick as a ribbon, that sweeps up round the left end of the row, over the top, down into the dip of the heart above the middle weapons, up again and round the right end, and closes at a point low in front of the middle of the line-up, where a small comet of bright light with a tail of sparkles has just arrived. Fine glitter falls from the line. All six weapons are lit from below by the floor.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "SW229",
+  "name": "Sweetheart reveal the snow globe on line-up 6A",
+  "kind": "reveal",
+  "set": "SW",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The snow globe, on line-up 6A (SW224): the whole set inside a giant snow globe, the glitter swirling as if it had just been shaken. The globe is a solid prop that could ship; the swirl is film only. The set is drawn smaller here so that the whole globe fits.",
+  "references": [
+   "round-5-work/raw/SW224.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs and the same order, but draw the whole row smaller, about 60 percent of its present size, standing in the centre of the picture, so that the whole snow globe described below, with its base, fits inside the picture with a clear margin on all four sides. Nothing may be cut off by the edges of the picture: not the top of the globe, not its sides, not its base. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: the snow globe: all six weapons, from the first at the far left to the last at the far right, stand inside one enormous snow globe; not one of them stands outside the glass. The globe is as wide as the picture allows, nearly the whole width of the frame, and its base runs under the whole row: a great sphere of clear, thin glass, wider than the whole row of weapons and taller than the tallest of them, resting on a broad round base of white enamel and rose gold worked with hearts, bows and a row of pearls, with a small rose-gold winding key at its side. The glass shows only by its bright curved reflections and the highlights along its rim, so that every weapon is seen clearly through it. Inside the globe a slow swirl of fine white and pink glitter and tiny star-shaped flakes turns round the weapons, as if the globe had just been shaken, thicker near the top and settling toward the floor; a soft pink-white light glows up from the base. Outside the globe the hall is dark, and the dark glossy floor mirrors the globe.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "BDFX168",
+  "name": "Bardic note effect the run on the Concert marimba great cleaver",
+  "kind": "fx",
+  "set": "BD",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The run, on the Concert marimba great cleaver: every bar throws one note as the mallet runs up it, so the notes climb like a scale. Film only.",
+  "references": [
+   "round-5-work/raw/BDFX166.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: the run: a mallet has just run up the whole row of bars, from the hilt to the tip. Each bar of the long row glows gold where it was struck, the lowest fading and the highest brightest, and from each struck bar one music note has sprung off sideways into the dark beside the blade: about ten notes in a single rising line, each one a little higher and a little larger than the one before, like a scale running up, the lowest small and close to the bars near the hilt and the highest large, level with the tip of the blade. Each is a crisp, correctly drawn quarter note or eighth note of bright gold light with a white-hot core, upright and facing the camera. One thin ring of gold light spreads from the topmost bar. The brass tubes along the back of the blade glow inside, and the cutting edge blazes.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "BDFX169",
+  "name": "Bardic note effect the glissando on the Lion harp great bow",
+  "kind": "fx",
+  "set": "BD",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The glissando, on the Lion harp great bow: one sweep of the strings sends out a ribbon of written music. Film only.",
+  "references": [
+   "round-5-work/raw/BDFX167.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: the glissando: a hand has just swept across all the strings of the harp. Every string glows white-gold and shivers, and from the strings a ribbon of five hair-thin parallel lines of gold light, like a music staff, flows out to the side in one long, slow wave and curls up and away toward the upper corner of the picture, carrying about ten crisp, correctly drawn music notes of bright gold light with a white-hot core, small where the ribbon leaves the strings and large at its far end, the farthest softly out of focus. The lion's eyes and mouth blaze, and a fine shimmer of gold dust hangs beside the strings.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "BD236",
+  "name": "Bardic reveal the music box on line-up 6A",
+  "kind": "reveal",
+  "set": "BD",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The music box, on line-up 6A (BD234): the set stands on the turning disc of a giant music box and the comb plucks notes from it. A turntable for the set that belongs to the set's world; solid props that could ship.",
+  "references": [
+   "round-5-work/raw/BD234.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: the music box: the floor under the whole line-up is the top of one enormous music box: a great round disc of polished brass, wider than the whole row of weapons, seen in perspective as a wide ellipse, punched all over with rings of small slots and raised pins like the disc of an antique music box, with a round engraved sun at its centre. The disc is turning slowly: its rim is streaked a little by the motion. Along the front edge of the disc, low in the picture, lies a long steel comb of many fine tuned teeth, graded from long to short, set in a rosewood frame with brass fittings; where pins on the turning disc pluck the teeth, small, crisp, correctly drawn music notes of bright gold light spring up, about nine of them, rising in a loose line above the comb, the nearest larger and softly out of focus. At the right edge of the picture stands a big brass winding key. Warm gold light glows up through the slots of the disc onto the weapons from below. The disc, the comb and the key are solid objects lit by the studio light. The six weapons stand upright on the disc in sharp focus, rim-lit in warm gold.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "BD237",
+  "name": "Bardic reveal the great staff on line-up 6A",
+  "kind": "reveal",
+  "set": "BD",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The great staff, on line-up 6A (BD234): one giant bar of music behind the set, with a clef and five notes as tall as the weapons. The calmest, boldest reading of the note idea, made to read at thumbnail size. Film only.",
+  "references": [
+   "round-5-work/raw/BD234.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: the great staff: the dark background behind the whole line-up fills with the big, soft, blurred lights of a grand concert hall, the way a camera lens blurs far-off lights: three curving tiers of warm gold balcony lamps sweeping across the picture and a great chandelier high in the centre as a cluster of large light discs, all of it completely out of focus, with a fine warm haze. Behind the line-up, right across the whole width of the picture, hangs one giant bar of written music drawn in light: five long, straight, level lines of gold light, evenly spaced, the lowest at the height of the weapons' middles and the highest above their tops, like the five lines of a music staff as tall as the weapons themselves. On it, behind and between the weapons, stand one giant treble clef at the far left and five giant music notes of bright gold light with a white-hot core, each as tall as a weapon: a quarter note, a beamed pair of eighth notes, a half note, a quarter note and a beamed pair of eighth notes, at different heights on the lines like a melody. Each is a crisp, correctly drawn symbol of written music with a soft gold halo. The six weapons stand in front of it, rim-lit in gold from behind, clearly visible and sharp. There is no dust and there are no small notes.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "BD238",
+  "name": "Bardic reveal the scale on line-up 6A",
+  "kind": "reveal",
+  "set": "BD",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The scale, on line-up 6A (BD234): each weapon sounds one note, the six notes climb from left to right, and one ribbon ties them into a scale. Six weapons, six beats.",
+  "references": [
+   "round-5-work/raw/BD234.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: the scale: the dark background behind the whole line-up fills with the big, soft, blurred lights of a grand concert hall, the way a camera lens blurs far-off lights: three curving tiers of warm gold balcony lamps sweeping across the picture and a great chandelier high in the centre as a cluster of large light discs, all of it completely out of focus, with a fine warm haze. Above each of the six weapons hangs one large music note of bright gold light with a white-hot core, about a quarter as tall as the weapon, six notes in all, each a little higher than the one to its left, so that from left to right they climb like the steps of a rising scale. Each note is joined to the glowing part of the weapon below it by one hair-thin thread of gold light. One wide ribbon of five thin parallel gold light lines, like a music staff, enters at the lower left, passes through all six notes in one long rising sweep above the weapons, so that the notes sit on its lines, and leaves at the upper right, where it widens toward the camera and ends softly out of focus; it begins with one large treble clef at the far left. Each note is a crisp, correctly drawn quarter note with a clear stretch of dark round it. A little fine gold dust falls from the ribbon. The six weapons stand in sharp focus, rim-lit in warm gold.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "BD239",
+  "name": "Bardic reveal call and response on line-up 6A",
+  "kind": "reveal",
+  "set": "BD",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Call and response, on line-up 6A (BD234): a gold phrase arches from the first weapon to the last and a sapphire phrase answers back underneath. Two bars of music, two arches.",
+  "references": [
+   "round-5-work/raw/BD234.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: call and response: the dark background behind the whole line-up fills with the big, soft, blurred lights of a grand concert hall, the way a camera lens blurs far-off lights: three curving tiers of warm gold balcony lamps sweeping across the picture and a great chandelier high in the centre as a cluster of large light discs, all of it completely out of focus, with a fine warm haze. Two phrases of music arch over the line-up. From the first weapon at the far left a ribbon of five thin gold light lines, like a music staff, rises and arches high over the line-up in one long rainbow curve and comes down onto the last weapon at the far right, carrying one treble clef and six large, bold, crisp, correctly drawn notes of bright gold light with a white-hot core: this is the call. Under it, from the last weapon at the far right, a second ribbon of five deep sapphire blue lines arches back the other way in a lower, flatter curve and comes down onto the first weapon at the far left, carrying one bass clef and six large notes of white-gold light with a soft sapphire halo: this is the answer. Both arches stay above the weapons, so that no weapon is crossed by a ribbon. Where each ribbon lands, the weapon's glowing part blazes and a small ring of light spreads. The six weapons stand in sharp focus, rim-lit in warm gold.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TRFX83",
+  "name": "Trickster reveal A sparks on the Spring trap great maul",
+  "kind": "fx",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Reveal A at single-weapon size, on the Spring trap great maul: two spark fountains and falling gold foil. Film only.",
+  "references": [
+   "round-5-work/raw/TRFX80.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: reveal A: Two fountains of bright gold stage-firework sparks rise from the floor, one at each side of the maul and a little behind it, about as tall as the maul, their sparks arcing over and falling; mirror-bright gold foil and a few gold and violet streamers fall from above. The sparks throw warm gold light on the maul and the floor, and the furnace inside the open jaws blazes white-gold.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TRFX84",
+  "name": "Trickster reveal B smoke and spotlights on the Carousel charger war axe",
+  "kind": "fx",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Reveal B at single-weapon size, on the Carousel charger war axe: violet smoke, two crossed spotlights and gold stars. Film only.",
+  "references": [
+   "round-5-work/raw/TRFX81.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: reveal B: A carpet of rolling violet stage smoke, lit from inside, lies round the foot of the axe; two narrow spotlight beams, one violet and one warm gold, come down through a fine haze and cross behind it; and small gold four-point stars twinkle in the haze. The horse's eye glows and the gold stars inlaid in the blade shine.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TRFX85",
+  "name": "Trickster effect the jackpot on the Jackpot man-catcher",
+  "kind": "fx",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The jackpot, on the Jackpot man-catcher: the star blazes, the bulbs light and the machine pays out a fountain of gold stars and moons. A new idea, made for a hit. Film only.",
+  "references": [
+   "round-5-work/raw/TRFX82.png"
+  ],
+  "prompt": "Edit the attached picture. Keep the weapon exactly as it is: same design, same size, same position, same angle, same colours. Keep the dark studio background, the floor and the lighting exactly as they are. Change nothing except adding the one visual effect described below, as it would look in a still frame from a high-end game trailer.\n\nThe effect to add: the jackpot: the machine has just paid out. The big gold star in the claw blazes white-gold with long, thin rays, every small bulb round the rim of the hub is lit, and out of the top of the glass dome a fountain of the tiny prizes inside it, small gold five-point stars and small gold crescent moons, shoots up past the claw and showers down on both sides in two wide arcs, some still rising, some falling and a few bouncing on the dark floor, the nearest softly out of focus. The prizes are bright polished gold and catch the light as they tumble. A few flakes of gold foil fall with them.\n\nThe effect is made of light and small glowing particles that light the weapon and the dark floor a little with their colour. It surrounds the weapon without hiding it: the whole weapon stays clearly visible and sharp. No other effects are added.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TR295",
+  "name": "Trickster reveal A on line-up 6A",
+  "kind": "reveal",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Reveal A, refined, on line-up 6A (TR293): five gold spark fountains and two crossing confetti cannons behind the weapons. The reveal you liked, on the all-out versions of all six. Film only.",
+  "references": [
+   "round-5-work/raw/TR293.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: a symmetrical stage pyrotechnic show: five tall fountains of bright gold stage-firework sparks shooting straight up from the floor in a row behind the weapons, the centre one tallest, their sparks arcing over at the top and falling like the branches of a willow; and from the far left and the far right two confetti cannons have just fired, their two jets of confetti and long curling paper streamers in violet, gold, black and ivory crossing high above the line-up and raining down, a good part of it mirror-bright gold foil that flashes in the key light. The sparks light the weapons with warm gold from behind and from both sides and reflect in the glossy floor.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TR296",
+  "name": "Trickster reveal B on line-up 6A",
+  "kind": "reveal",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Reveal B, refined, on line-up 6A (TR293): deep violet smoke, a field of gold stars and moons, and a fan of five spotlights. The reveal you liked, on the all-out versions of all six. Film only.",
+  "references": [
+   "round-5-work/raw/TR293.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: a deep carpet of thick rolling violet stage smoke covering the floor around the feet of all six weapons and spilling forward toward the camera like dry ice, lit from inside by violet and magenta light; above it a hanging field of gold four-point stars and small gold crescent moons twinkling at different depths, the nearest ones large and softly out of focus; and five narrow stage spotlight beams, three violet and two warm gold, coming down from high above through a fine haze and crossing behind the line-up like an open fan. Each weapon catches a thin gold rim light.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TR297",
+  "name": "Trickster reveal A and B at once on line-up 6A",
+  "kind": "reveal",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Reveals A and B at once, on line-up 6A (TR293): the curtain of lights, violet smoke, crossed spotlights and star lanterns of B with the gold spark fountains and foil of A. The last frame of storyboard TR264, full size.",
+  "references": [
+   "round-5-work/raw/TR293.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: reveals A and B at once: the whole back wall behind the line-up is a black velvet stage curtain hung in deep folds and sewn with many hundreds of tiny warm white and gold lights, like a night sky; a low carpet of rolling violet stage smoke lies on the floor round the feet of the weapons, lit from inside by violet and magenta light, without covering them; two narrow spotlight beams, one violet and one warm gold, come down from high above through a fine haze and cross behind the centre of the line-up; five gold star-shaped lanterns hang at different heights in front of the curtain. And the finale has gone off: in the gaps behind the weapons four tall fountains of bright gold stage-firework sparks shoot straight up, their sparks arcing over at the top and falling like the branches of a willow, and from above falls a light shower of mirror-bright gold foil and a few long thin gold and violet streamers, the nearest softly out of focus. The gold sparks light the violet smoke from within.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TR298",
+  "name": "Trickster reveal six jack-in-the-boxes with reveal A on line-up 6A",
+  "kind": "reveal",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "Six jack-in-the-boxes with reveal A, on line-up 6A (TR293): the boxes go off and the gold spark fountains fire behind them. The night's best new idea joined to the reveal you approved.",
+  "references": [
+   "round-5-work/raw/TR293.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: six jack-in-the-boxes, and the finale goes off behind them: each weapon has just sprung out of its own box. On the dark floor, one at the foot of each weapon, stand six large square toy boxes, each about knee high beside its weapon and each painted differently: black and ivory harlequin diamonds, purple with gold stars, gold with a grinning mask, black with crescent moons, purple and ivory stripes, and ivory with gold spirals, all with gold corner fittings and a small crank handle on the side. Their lids are flung open backward on their hinges. Each weapon rises out of the open top of its box on a thick coiled spring of polished gold that winds round the lowest part of its haft or grip, as if the box had just gone off, and from every box a small burst of confetti, gold foil and little gold stars is flying upward, lit from inside the box by a warm gold flash. The boxes are solid objects. Behind the line-up, in the gaps between the weapons, four tall fountains of bright gold stage-firework sparks shoot straight up, their sparks arcing over at the top and falling like the branches of a willow, and from above falls a light shower of mirror-bright gold foil and a few long thin streamers in gold and deep violet. Every weapon stays in front of the sparks, dark and sharp against them, with a warm gold rim light, and the sparks reflect in the glossy floor. No smoke.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ },
+ {
+  "code": "TR299",
+  "name": "Trickster reveal the hoops of fire on line-up 6A",
+  "kind": "reveal",
+  "set": "TR",
+  "status": "planned, not made: the prompt was written and no picture was generated",
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "caption": "The hoops of fire, on line-up 6A (TR293): each weapon framed in its own ring of gold sparks. The hoops can light one by one on the beats. The hoops are solid; the sparks are film only.",
+  "references": [
+   "round-5-work/raw/TR293.png"
+  ],
+  "prompt": "Edit the attached picture. Keep all six weapons exactly as they are: the same designs, the same order, the same positions and the same sizes. Change only the background, the lighting and add one effect, to make a still from a game trailer at the moment the whole set is revealed.\n\nBackground: replace the grey with a dark film studio, near-black charcoal that fades to black at the edges, with a dark glossy floor under the weapons that reflects them faintly. Lighting: a cinematic key light from the upper left, a thin cool rim light from behind, deep shadows; the weapons' own glowing parts glow.\n\nThe effect to add across the whole line-up: the hoops of fire: behind each of the six weapons stands one large upright hoop, six hoops in a row, each a slim gold ring a little taller than the weapon in front of it, so that each weapon is seen framed inside its own hoop. Every hoop is wreathed all the way round in bright gold stage-firework sparks, like a ring of fire made of sparklers: short, fine sparks fly outward from the whole rim and fall, and the inside of each ring is clear and dark. The hoops stand on short gold feet on the dark glossy floor, which mirrors them. The rings of sparks light every weapon from behind in warm gold.\n\nThe effect surrounds the weapons without hiding them: every weapon stays clearly visible and sharp.\n\nNo text, letters, numbers, logos or watermarks. No characters or hands."
+ }
+]
