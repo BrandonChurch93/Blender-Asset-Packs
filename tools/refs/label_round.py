@@ -154,22 +154,48 @@ def band(width, height, code, name, right_text, k):
     """A dark band: big white code, yellow name, small muted note at right.
 
     k scales every size, so the sheet band and the overview tile band match.
+    The name is never cut off: it shrinks to fit on one line, and when that
+    would make it too small to read it goes on two lines instead (a name too
+    long even for that ends in an ellipsis).
     """
     im = Image.new("RGB", (width, height), BAND)
     d = ImageDraw.Draw(im)
     f_code = font("Black", round(170 * k))
-    f_name = font("Bold", round(104 * k))
     f_note = font("SemiBold", round(50 * k))
     base = round(height * 0.775)
     x = round(60 * k)
     d.text((x, base), code, font=f_code, fill=WHITE, anchor="ls")
     x += d.textlength(code, font=f_code) + round(52 * k)
+    avail = width - round(40 * k) - x
     size = round(104 * k)
-    while size > 14 and x + d.textlength(name, font=f_name) > width - round(40 * k):
+    one_min = max(round(44 * k), 14)
+    f_name = font("Bold", size)
+    while size > one_min and d.textlength(name, font=f_name) > avail:
         size -= 2
         f_name = font("Bold", size)
-    d.text((x, base), name, font=f_name, fill=YELLOW, anchor="ls")
-    name_end = x + d.textlength(name, font=f_name)
+    if d.textlength(name, font=f_name) <= avail:
+        d.text((x, base), name, font=f_name, fill=YELLOW, anchor="ls")
+        name_end = x + d.textlength(name, font=f_name)
+    else:
+        size = round(60 * k)
+        two_min = max(round(30 * k), 15)
+        while True:
+            f_name = font("Bold", size)
+            lines = wrap(d, name, f_name, avail)
+            if len(lines) <= 2 or size <= two_min:
+                break
+            size -= 1
+        if len(lines) > 2:
+            lines = [lines[0], " ".join(lines[1:])]
+            while d.textlength(lines[1] + "\u2026", font=f_name) > avail and " " in lines[1]:
+                lines[1] = lines[1].rsplit(" ", 1)[0]
+            lines[1] += "\u2026"
+        lh = round(size * 1.2)
+        y = height / 2 - lh * (len(lines) - 1) / 2
+        for l in lines:
+            d.text((x, y), l, font=f_name, fill=YELLOW, anchor="lm")
+            y += lh
+        name_end = x + max(d.textlength(l, font=f_name) for l in lines)
     if right_text:
         w = d.textlength(right_text, font=f_note)
         rx = width - round(60 * k) - w

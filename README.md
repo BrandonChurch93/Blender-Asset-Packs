@@ -21,11 +21,13 @@ Round 3 is done: nine sheets in `references/drafts/round-3/`, three per set (a p
 Brandon named the weapons he likes so far: in Sweetheart the heart scythe, the long sword and the star-and-heart wand; in Bardic the war drum hammer, the chime staff, the bell flail and the idea of the trumpet gun; in Trickster the grin sabre, the zigzag great sword and the scissor sword. He wants one gun in the whole pack, in Bardic.
 The pack is headed for the Fab store. Particle effects do not travel with a downloaded weapon, so they are film-only: they switch on at chosen moments of the film (a weapon's spin, the reveal of a set) and are off the rest of the time. The film's cut will change to make room for those moments and must still land on the music.
 Round 4 is done: 81 pictures in `references/drafts/round-4/` (48 new weapons, three versions of each liked weapon, twelve trumpet guns, eleven close-ups, nine effect options per set, and a proposed six per set shown plain and at the set reveal).
+Brandon said he likes music notes as the Bardic effect and wants them refined, and that he likes Trickster's set reveals A and B from round 4 and wants those refined and joined by new ideas.
+Round 5 is done: 987 pictures in `references/drafts/round-5/`, made overnight on all three sets. It holds 156 more new weapons and 24 more guns, three all-out versions of each weapon Brandon named, eight proposed line-ups of six per set, the Bardic music-note effect worked through in style, colour, amount and form, Trickster reveals A and B refined and joined by new ideas, and Sweetheart effects and reveals. Each set has a "start here" page of the 24 sheets the maker judged most useful.
 See `references/drafts/README.md` for the codes. Brandon chooses the weapons of each set and one effect per set. Nothing is approved yet, so `references/approved/` is empty. No Blender work starts before he approves the designs.
 
 ## What comes next, in order
 
-1. Brandon picks the weapons of each set (Sweetheart, Bardic, Trickster) and one effect per set from round 4.
+1. Brandon picks, from rounds 4 and 5: how many weapons each set has and which ones (Sweetheart, Bardic, Trickster), the look of the Bardic music notes, how Trickster uses reveals A and B, one effect for Sweetheart, and the reveal of each set.
 2. High-fidelity master picture of every weapon in the three sets. Approved ones go in `references/approved/`, only on Brandon's word.
 3. The plan, kit and config are written into this repo.
 4. The weapons are built, checked and frozen.

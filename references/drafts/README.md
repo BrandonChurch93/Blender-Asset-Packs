@@ -335,3 +335,199 @@ Fab rules that bear on the effects (read on Epic's Fab pages, December 2, 2026):
 - A listing's pictures and video may show things that are not in the download, but the listing has to say clearly what is not included. Epic recommends naming effects that are not included. Sources: https://dev.epicgames.com/documentation/en-us/fab/publishing-assets-for-sale-or-free-download-in-fab and https://dev.epicgames.com/documentation/fab/using-the-3d-editor-in-fab?lang=en-US
 - A listing video is 1920x1080, at most 300 MB, and Fab uses its first frame as the thumbnail. Listing pictures are at least 1920x1080 and under 3 MB. Source: https://dev.epicgames.com/documentation/fab/asset-file-format-and-structure-requirements-in-fab?lang=en-US
 - The game-ready format carries meshes, materials, textures and simple animation, not particle systems. Source: https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html
+
+## Round 5: an overnight run on all three sets, with music notes for Bardic and reveals A and B for Trickster
+
+987 pictures made overnight on December 2, 2026, between 2:42 and 6:46 AM MT, for Brandon to choose from in the morning.
+
+What Brandon said (December 2, 2:29 AM MT), in full:
+
+> "I like the idea of music notes particles for the bards we should continue to refine and make better versions of that.
+>
+> I like reveal an and b for the trickster let's also refine and come up with new ideas.
+>
+> I'm turning you into max please continue to work until 9:00am tomorrow continuing generating new options and refining."
+
+How that was read. These are readings, not Brandon's words, and he can correct any of them:
+
+- Bardic's effect is glowing music notes (round 4's BDFX2, "Note stream"). The round works on what the notes look like, what colour they are, how many there are and how they leave each weapon.
+- "Reveal an and b" is read as round 4's Trickster set reveal A (TR17: spark fountains and falling confetti) and set reveal B (TR18: violet smoke, gold stars and crossing spotlights). He likes both, so both are refined, tried together and joined by new ideas.
+- "9:00am tomorrow" is read as 9:00 AM Mountain Time on December 2, the morning he wakes up.
+- The questions left open after round 4 are still open: which weapons go in each set, how many, and which effect each set gets. So the round kept working on all three sets, Sweetheart included, although this message does not name it.
+- The rules from his earlier messages still hold: no shields, whips, umbrellas, cards, flute, tambourine or guitar axe; one gun in the whole pack, in Bardic; no heart shapes in Trickster.
+- Nothing in this round is approved, and no Blender work has started.
+
+Where to start. Each set has one page of 24 sheets that the maker judged the most useful of the night. The judging is the maker's, not Brandon's, and no sheet on these pages is a choice made for him:
+
+- `round-5/ALL - round 5 Sweetheart start here.jpg`
+- `round-5/ALL - round 5 Bardic start here.jpg`
+- `round-5/ALL - round 5 Trickster start here.jpg`
+
+What the round holds: 987 sheets (Sweetheart 280, Bardic 364, Trickster 343):
+
+| Kind | What it is | Sweetheart | Bardic | Trickster |
+|---|---|---|---|---|
+| Line-ups | Six weapons put forward as one set, effects off, on plain grey | 8 | 8 | 8 |
+| New weapons | Four new weapons on a sheet | 13 | 13 | 13 |
+| Guns | Three guns on a sheet (Bardic only) | 0 | 8 | 0 |
+| Bolder versions | One weapon redrawn as three versions on a sheet | 14 | 13 | 14 |
+| Close-ups | One weapon, or one pair, alone at a higher finish | 70 | 79 | 69 |
+| Front, side and back | Three views of one weapon, for modelling | 8 | 8 | 8 |
+| Effects-off frames | One weapon in the dark studio with effects off, the starting frame for effects | 9 | 13 | 9 |
+| Single-weapon effects | One effect added to an effects-off frame | 51 | 121 | 47 |
+| Storyboards and decision sheets | Four panels: four moments of one shot, or four options side by side | 25 | 32 | 36 |
+| Set reveals | The whole set on the stage with an effect on | 82 | 69 | 139 |
+
+- New weapons: 39 sheets of four, 156 new weapons in all, 52 per set, none repeated and none a gun. The guns are on their own 8 sheets of three: 24 guns, all Bardic.
+- Bolder versions: 41 sheets of three, 123 versions in all. The ten weapons Brandon named each have an "all-out" sheet (SW169 to SW171, BD177 to BD180, TR228 to TR230), and each of those versions has its own close-up (SW184 to SW192, BD191 to BD202, TR251 to TR259).
+- Line-ups: eight per set, named 2A, 2B, 3A, 3B, 4A, 4B, 5A and 5B. Each is a proposal of six weapons by the maker. The number of weapons per set is still Brandon's to decide; six is only what round 4 assumed.
+- Effects and set reveals are pictures of an idea. None has been built in Blender, so how each looks in motion is not known.
+
+The fifteen waves, in the order they were made. A wave is one batch of sheets made together, looked at, and then used to decide the next batch:
+
+| Wave | Saved (AM, MT) | Sheets | What it added |
+|---|---|---|---|
+| 1 | 2:42 to 2:44 | 43 | First new weapons and guns; first note effects, single-weapon effects and set reveals |
+| 2 | 2:51 to 2:56 | 71 | More single-weapon effects and set reveals; three bolder versions of each weapon Brandon named |
+| 3 | 3:13 to 3:21 | 76 | First close-ups; line-ups 2A and 2B; effects-off frames for more weapons; the first storyboards |
+| 4 | 3:25 to 3:41 | 83 | A wide spread of effect and set-reveal ideas on line-up 2A |
+| 5 | 3:51 to 4:00 | 74 | New weapons; bolder versions of the partner weapons; close-ups; more storyboards |
+| 6 | 4:14 to 4:23 | 81 | New weapons; close-ups; the note ribbon on every weapon; reveals A and B on single weapons |
+| 7 | 4:31 to 4:48 | 77 | Close-ups; new weapons; front, side and back views of line-up 2A; fourth passes of reveals A and B |
+| 8 | 4:46 to 5:00 | 76 | Close-ups; new weapons; bolder versions; line-ups 3A and 3B; extreme close shots of the effects |
+| 9 | 5:09 to 5:23 | 85 | Close-ups; new weapons; more front, side and back views; the first true wide shots |
+| 10 | 5:31 to 5:48 | 85 | Close-ups; new weapons; line-ups 4A and 4B; a storyboard of the spin moment for every weapon of 2A |
+| 11 | 5:58 to 6:14 | 77 | Three all-out versions of each weapon Brandon named; new weapon types; decision sheets for notes and reveal sizes |
+| 12 | 6:15 to 6:27 | 67 | Close-ups of every all-out version and of the wave 11 weapons; more reveal ideas |
+| 13 | 6:27 to 6:38 | 30 | Line-ups 5A and 5B; one four-finalists sheet per set; reveals on the new line-ups |
+| 14 | 6:34 to 6:41 | 35 | All-out versions of the other weapons of 5A; effects on the all-out weapons |
+| 15 | 6:40 to 6:45 | 27 | Close-ups of the wave 14 versions |
+
+The line-ups, as proposed by the maker. Each sheet shows the six weapons left to right in this order:
+
+| Code | Line-up | Weapons, left to right |
+|---|---|---|
+| SW32 | Sweetheart line-up 2A | 1 Seraph scythe, 2 Seraph long sword, 3 Orbit staff, 4 Heartbreaker great sword, 5 Cupid's great bow, 6 Swan-wing halberd |
+| SW33 | Sweetheart line-up 2B | 1 Moon and star scythe, 2 Winged great sword, 3 Moon cradle staff, 4 Starburst morning star, 5 Heart war fans (pair), 6 Crystal claw gauntlets (pair) |
+| SW114 | Sweetheart line-up 3A | 1 Seraph scythe, 2 Seraph long sword, 3 Orbit staff, 4 Rose-window great axe, 5 Chandelier flail, 6 Wax-seal war hammer |
+| SW115 | Sweetheart line-up 3B | 1 Seraph scythe, 2 Seraph long sword, 3 Orbit staff, 4 Heart anchor, 5 Rose bouquet mace, 6 Swan bow |
+| SW150 | Sweetheart line-up 4A | 1 Seraph scythe, 2 Seraph long sword, 3 Orbit staff, 4 Double rose great axe, 5 Heart-cage chandelier flail, 6 Wax-seal war hammer |
+| SW151 | Sweetheart line-up 4B | 1 Seraph scythe, 2 Seraph long sword, 3 Orbit staff, 4 Shooting-star partisan, 5 Prism scimitar, 6 Birdcage lantern mace |
+| SW202 | Sweetheart line-up 5A | 1 Archangel scythe, 2 Seraph's oath long sword, 3 Armillary staff, 4 Double rose great axe, 5 Heart-cage chandelier flail, 6 Cupid's great bow |
+| SW203 | Sweetheart line-up 5B | 1 Heart reaper scythe, 2 Constellation long sword, 3 Comet staff, 4 Petal bardiche, 5 Enchanted-rose mace, 6 Butterfly balisongs |
+| BD45 | Bardic line-up 2A | 1 Lion drum hammer, 2 Sun chimes staff, 3 Tower bell flail, 4 Valve hand cannon, 5 Eighth-note war axe, 6 Harp great bow |
+| BD46 | Bardic line-up 2B | 1 Drum and cymbals hammer, 2 Bell tree staff, 3 Lion's roar flail, 4 Royal fanfare carbine, 5 Carnyx war pike, 6 Stave long sword |
+| BD131 | Bardic line-up 3A | 1 Lion drum hammer, 2 Sun chimes staff, 3 Tower bell flail, 4 Valve hand cannon, 5 Bass-clef scythe, 6 Grand-piano great axe |
+| BD132 | Bardic line-up 3B | 1 Lion drum hammer, 2 Sun chimes staff, 3 Tower bell flail, 4 Music-box revolver, 5 Fermata glaive, 6 Lion harp great bow |
+| BD161 | Bardic line-up 4A | 1 Lion drum hammer, 2 Sun chimes staff, 3 Tower bell flail, 4 Valve hand cannon, 5 Lion's clef scythe, 6 Double-keyboard great axe |
+| BD162 | Bardic line-up 4B | 1 Lion drum hammer, 2 Sun chimes staff, 3 Tower bell flail, 4 Gramophone wheel-lock blunderbuss, 5 Treble-clef great sword, 6 Marcato war spear |
+| BD212 | Bardic line-up 5A | 1 Pride of lions hammer, 2 Noon sun staff, 3 Cathedral bell flail, 4 Lion's fanfare hand cannon, 5 Xylophone great cleaver, 6 Harp great bow |
+| BD213 | Bardic line-up 5B | 1 Thunder lion hammer, 2 Eclipse staff, 3 Bell of war flail, 4 Double-coil hand cannon, 5 Glass-armonica lance, 6 Repeat-sign great sword |
+| TR51 | Trickster line-up 2A | 1 Laughing moon sabre, 2 Grand opening shears, 3 Marquee bolt great sword, 4 Fool's-cap great axe, 5 Jack-in-the-box hammer, 6 Hypnotist's pendulum flail |
+| TR52 | Trickster line-up 2B | 1 Masked sabre, 2 Pinking shears, 3 Forked bolt great sword, 4 Strongman's great mallet, 5 Flame-hoop ring blade, 6 Dice flail |
+| TR164 | Trickster line-up 3A | 1 Laughing moon sabre, 2 Grand opening shears, 3 Marquee bolt great sword, 4 Two-faced great axe, 5 Nutcracker great maul, 6 Moon-face watch flail |
+| TR165 | Trickster line-up 3B | 1 Laughing moon sabre, 2 Grand opening shears, 3 Marquee bolt great sword, 4 Conjurer's staff, 5 Mirror-shard daggers (pair), 6 Wind-up key great sword |
+| TR209 | Trickster line-up 4A | 1 Laughing moon sabre, 2 Grand opening shears, 3 Marquee bolt great sword, 4 Chess-knight war axe, 5 Nutcracker jaws great maul, 6 Magic-lantern flail |
+| TR210 | Trickster line-up 4B | 1 Laughing moon sabre, 2 Grand opening shears, 3 Marquee bolt great sword, 4 Nutcracker general great maul, 5 Jester's-shoe war pick, 6 Mirror-shard daggers |
+| TR271 | Trickster line-up 5A | 1 Harvest moon sabre, 2 Royal shears, 3 Showtime great sword, 4 Nutcracker jaws great maul, 5 Chess-knight war axe, 6 Prize-claw man-catcher |
+| TR272 | Trickster line-up 5B | 1 Man in the moon sabre, 2 Comedy and tragedy shears, 3 Neon bolt great sword, 4 Spring-punch gauntlet, 5 Juggler's bolas, 6 Magician's wand quarterstaff |
+
+Line-up 5A is every weapon pushed furthest; 5B is a second six made of alternates. Any weapon in any line-up can be swapped for any other weapon of the round.
+
+The sheets made for a decision. Each shows four options side by side on the same weapon or the same set:
+
+| Set | Question | Sheets |
+|---|---|---|
+| Bardic | What the notes look like | BDFX143 (four styles: the ribbon, the duet, five big notes, the notes lift off) |
+| Bardic | What colour the notes are | BDFX144 (four colours) |
+| Bardic | How many notes | BDFX95 (four volumes, from very quiet to very loud) |
+| Bardic | How the notes leave the weapon | BDFX161 on the Pride of lions hammer and BDFX155 on the Sun chimes staff (four forms each) |
+| Bardic | The set reveal | BD221 (the duet, the scale, the great staff, the music box) |
+| Trickster | How big reveals A and B are | TR232 (reveal A at four sizes), TR233 (reveal B at four sizes) |
+| Trickster | How to use both reveals | TR264 (storyboard: reveal B builds, then reveal A hits), TR265 and TR275 (both at once) |
+| Trickster | The set reveal | TR280 (reveal A, reveal B, both at once, six jack-in-the-boxes) |
+| Trickster | The effect on a single weapon | TRFX74, TRFX69, TRFX70 (four effects each, on the sabre, the shears and the bolt sword) |
+| Sweetheart | The effect on a single weapon | SWFX79, SWFX75, SWFX72 (four effects each, on the scythe, the staff and the long sword) |
+| Sweetheart | The set reveal | SW211 (a heart drawn in light, the rose-window floor, the snow globe, shooting stars) |
+
+Pictures and files:
+
+- Sizes: 785 at 2752x1536, 139 at 1536x2752, 63 at 1792x2400.
+- The clean pictures are in `round-5/clean/`, named `<code> - <name> sheet.jpg`. Because the round is so large they are stored as JPEG (quality 92, full colour detail), not PNG. The lossless PNG originals are kept in the working folder of the chat that made the round, not in this repo.
+- Labelled copies of the single sheets are not stored for this round. `python3 tools/refs/label_round.py 5 --sheets-only` makes them from the clean pictures.
+- `round-5/looks.json` lists every sheet (code, name, the weapons or the caption) and the overview pages. `round-5/prompts.json` holds the exact wording sent for every sheet, the pictures attached to it, and the history of every retake. Paths in it that start with `round-5-work/` point into the working folder, not into this repo.
+- `round-5/JUDGING.md` is the maker's judging log, wave by wave, written during the night. `round-5/shortlist.json` lists the 24 sheets on each start-here page.
+- Every sheet was made with the same image model as rounds 1 to 4 (`nano_banana_pro`). Before the run, four test pictures compared two other models on the Seraph scythe and the Valve hand cannon; neither was better, so the model was not changed. The test pictures are not in the repo.
+
+Overview pages. Each page shows its sheets small, with the code and name above each one:
+
+| File | What it holds | Sheets |
+|---|---|---|
+| `round-5/ALL - round 5 Sweetheart start here.jpg` | Start here. The maker's shortlist of the night (the maker's judging, not a decision) | 24 |
+| `round-5/ALL - round 5 Bardic start here.jpg` | Start here. The maker's shortlist of the night (the maker's judging, not a decision) | 24 |
+| `round-5/ALL - round 5 Trickster start here.jpg` | Start here. The maker's shortlist of the night (the maker's judging, not a decision) | 24 |
+| `round-5/ALL - round 5 Sweetheart line-ups and new weapons.jpg` | The maker's proposed line-ups, then new weapon sheets | 21 |
+| `round-5/ALL - round 5 Sweetheart bolder versions.jpg` | Three bolder versions of single weapons | 14 |
+| `round-5/ALL - round 5 Sweetheart close-ups 1 of 2.jpg` | Single weapons at a higher finish 1 of 2 | 22 |
+| `round-5/ALL - round 5 Sweetheart close-ups 2 of 2.jpg` | Single weapons at a higher finish 2 of 2 | 21 |
+| `round-5/ALL - round 5 Sweetheart close-ups of pairs and flails 1 of 2.jpg` | Pairs, flails and other wide weapons at a higher finish 1 of 2 | 14 |
+| `round-5/ALL - round 5 Sweetheart close-ups of pairs and flails 2 of 2.jpg` | Pairs, flails and other wide weapons at a higher finish 2 of 2 | 13 |
+| `round-5/ALL - round 5 Sweetheart front side and back views.jpg` | Three views of single weapons for the build: the six of line-up 2A and two of line-up 3A | 8 |
+| `round-5/ALL - round 5 Sweetheart single-weapon effects 1 of 3.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 1 of 3 | 23 |
+| `round-5/ALL - round 5 Sweetheart single-weapon effects 2 of 3.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 2 of 3 | 23 |
+| `round-5/ALL - round 5 Sweetheart single-weapon effects 3 of 3.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 3 of 3 | 21 |
+| `round-5/ALL - round 5 Sweetheart set reveals 1 of 5.jpg` | Effects across the whole set (storyboards first) 1 of 5 | 20 |
+| `round-5/ALL - round 5 Sweetheart set reveals 2 of 5.jpg` | Effects across the whole set (storyboards first) 2 of 5 | 20 |
+| `round-5/ALL - round 5 Sweetheart set reveals 3 of 5.jpg` | Effects across the whole set (storyboards first) 3 of 5 | 20 |
+| `round-5/ALL - round 5 Sweetheart set reveals 4 of 5.jpg` | Effects across the whole set (storyboards first) 4 of 5 | 20 |
+| `round-5/ALL - round 5 Sweetheart set reveals 5 of 5.jpg` | Effects across the whole set (storyboards first) 5 of 5 | 20 |
+| `round-5/ALL - round 5 Bardic line-ups and new weapons 1 of 2.jpg` | The maker's proposed line-ups, then new weapon sheets 1 of 2 | 15 |
+| `round-5/ALL - round 5 Bardic line-ups and new weapons 2 of 2.jpg` | The maker's proposed line-ups, then new weapon sheets 2 of 2 | 14 |
+| `round-5/ALL - round 5 Bardic bolder versions.jpg` | Three bolder versions of single weapons | 13 |
+| `round-5/ALL - round 5 Bardic close-ups 1 of 2.jpg` | Single weapons at a higher finish 1 of 2 | 21 |
+| `round-5/ALL - round 5 Bardic close-ups 2 of 2.jpg` | Single weapons at a higher finish 2 of 2 | 21 |
+| `round-5/ALL - round 5 Bardic close-ups of pairs and flails 1 of 2.jpg` | Pairs, flails and other wide weapons at a higher finish 1 of 2 | 11 |
+| `round-5/ALL - round 5 Bardic close-ups of pairs and flails 2 of 2.jpg` | Pairs, flails and other wide weapons at a higher finish 2 of 2 | 10 |
+| `round-5/ALL - round 5 Bardic close-ups of guns.jpg` | Guns at a higher finish | 16 |
+| `round-5/ALL - round 5 Bardic front side and back views.jpg` | Three views of single weapons for the build: the six of line-up 2A and two of line-up 3A | 8 |
+| `round-5/ALL - round 5 Bardic single-weapon effects 1 of 7.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 1 of 7 | 23 |
+| `round-5/ALL - round 5 Bardic single-weapon effects 2 of 7.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 2 of 7 | 23 |
+| `round-5/ALL - round 5 Bardic single-weapon effects 3 of 7.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 3 of 7 | 23 |
+| `round-5/ALL - round 5 Bardic single-weapon effects 4 of 7.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 4 of 7 | 23 |
+| `round-5/ALL - round 5 Bardic single-weapon effects 5 of 7.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 5 of 7 | 23 |
+| `round-5/ALL - round 5 Bardic single-weapon effects 6 of 7.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 6 of 7 | 23 |
+| `round-5/ALL - round 5 Bardic single-weapon effects 7 of 7.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 7 of 7 | 17 |
+| `round-5/ALL - round 5 Bardic set reveals 1 of 4.jpg` | Effects across the whole set (storyboards first) 1 of 4 | 20 |
+| `round-5/ALL - round 5 Bardic set reveals 2 of 4.jpg` | Effects across the whole set (storyboards first) 2 of 4 | 20 |
+| `round-5/ALL - round 5 Bardic set reveals 3 of 4.jpg` | Effects across the whole set (storyboards first) 3 of 4 | 20 |
+| `round-5/ALL - round 5 Bardic set reveals 4 of 4.jpg` | Effects across the whole set (storyboards first) 4 of 4 | 20 |
+| `round-5/ALL - round 5 Trickster line-ups and new weapons.jpg` | The maker's proposed line-ups, then new weapon sheets | 21 |
+| `round-5/ALL - round 5 Trickster bolder versions.jpg` | Three bolder versions of single weapons | 14 |
+| `round-5/ALL - round 5 Trickster close-ups 1 of 3.jpg` | Single weapons at a higher finish 1 of 3 | 18 |
+| `round-5/ALL - round 5 Trickster close-ups 2 of 3.jpg` | Single weapons at a higher finish 2 of 3 | 18 |
+| `round-5/ALL - round 5 Trickster close-ups 3 of 3.jpg` | Single weapons at a higher finish 3 of 3 | 18 |
+| `round-5/ALL - round 5 Trickster close-ups of pairs and flails.jpg` | Pairs, flails and other wide weapons at a higher finish | 15 |
+| `round-5/ALL - round 5 Trickster front side and back views.jpg` | Three views of single weapons for the build: the six of line-up 2A and two of line-up 3A | 8 |
+| `round-5/ALL - round 5 Trickster single-weapon effects 1 of 3.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 1 of 3 | 23 |
+| `round-5/ALL - round 5 Trickster single-weapon effects 2 of 3.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 2 of 3 | 23 |
+| `round-5/ALL - round 5 Trickster single-weapon effects 3 of 3.jpg` | Effects on one weapon (effects-off pictures first, storyboards last) 3 of 3 | 23 |
+| `round-5/ALL - round 5 Trickster set reveals 1 of 7.jpg` | Effects across the whole set (storyboards first) 1 of 7 | 24 |
+| `round-5/ALL - round 5 Trickster set reveals 2 of 7.jpg` | Effects across the whole set (storyboards first) 2 of 7 | 24 |
+| `round-5/ALL - round 5 Trickster set reveals 3 of 7.jpg` | Effects across the whole set (storyboards first) 3 of 7 | 24 |
+| `round-5/ALL - round 5 Trickster set reveals 4 of 7.jpg` | Effects across the whole set (storyboards first) 4 of 7 | 24 |
+| `round-5/ALL - round 5 Trickster set reveals 5 of 7.jpg` | Effects across the whole set (storyboards first) 5 of 7 | 24 |
+| `round-5/ALL - round 5 Trickster set reveals 6 of 7.jpg` | Effects across the whole set (storyboards first) 6 of 7 | 24 |
+| `round-5/ALL - round 5 Trickster set reveals 7 of 7.jpg` | Effects across the whole set (storyboards first) 7 of 7 | 18 |
+
+What was checked on the pictures (measured or seen on the files, not a judgement of taste):
+
+- 1,050 pictures were generated and saved in this round and 987 are kept. The others: 4 test pictures from the model comparison; 19 second copies from wave 6, where a save step timed out and the same sheets were made twice (the better of each two was kept); and 40 other takes of the 36 sheets that were retaken for a flaw. A request that failed and returned no picture is not counted.
+- The sheets were looked at wave by wave, most of them on contact sheets at reduced size, not one by one at full size. A small flaw (a stray mark, a wrong count of bells or teeth) can have been missed.
+- None of the kept sheets was seen to carry a caption, a logo or a watermark. Music symbols appear where the Bardic effect asks for them.
+- All 24 line-ups show their six listed weapons, whole, in the listed order, on plain grey. SW33 stacks its last two (the war fans above the claw gauntlets) in one column. On BD131 and BD161 the weapons stand close and overlap a little.
+- Weapon sheets with a known flaw: SW57 Heartbreaker versions are squat (a second take was the same); SW58 is soft and looks drawn; SW65 is drawn point-down; SW67 has a faint darker patch at its right edge; SW107 lost the wings and spike of the axe on SW94 and reads like a hand mirror; SW112 Cathedral and BD130 Concert grand read as an object on a stick; SW128 reads as a candle stand; SW133 reads as a flower on a staff; BD72 has three bells where five were asked, a mace that reads like an abacus, and long hard shadows; BD75 War harp is a literal harp with a foot blade; BD78 reads short; BD106 reads as a French horn first; BD129 Grand staff, BD140 and BD95 show strings or frets, close to the guitar look Brandon ruled out; BD147 is very busy with fine curling wires; BD202 is long and thin on a wide sheet; TR89 Five-point cap reads less as an axe; TR93 reads as a two-pronged sword; TR140 reads as a carousel horse on a pole; TR159 is drawn in slight perspective; TR163 Overwound has a curled blade; TR225 has a leaning handle; SW19 shows five items where four were asked; SW30 draws its great sword point-down; BD39 draws one mace in two pieces; TR36 draws the gauntlets' teeth as wind-up teeth; SW76 Ice-skate hand axes, SW134 Bow-knot tonfa, BD87 Scroll-head war club, BD92 Organ-pipe great sword, BD108 Crescendo war fork, BD148 Bellows war fans and TR161 Kite glaive do not read as what they are named; TR185's boomerang repeats the moon sabre's face; TR281 draws the hafts short and its three columns have slightly different greys (TR284 to TR286 show the same mauls at full length); TR282's hafts touch the bottom edge.
+- Front, side and back sheets: BD109 and TR146 show three three-quarter turns, not true front, side and back; TR145 invents a second face on its side view; TR147's side view drops the handle; BD112's top view is drawn standing upright; SW100's middle view is a three-quarter view; SW99 has no bowstring; on BD149 the two dots of the clef float free and would need a thin link when built.
+- Effect and reveal sheets with a known flaw: SW211's snow-globe panel shows four of the six weapons (SW208 and SW179 show the globe with all six); on SW208 the top of the globe runs out of the picture; SW175 draws the scythe's glass jar in two parts; SW84 and TR130 cover the feet of some weapons; SW49 crops the scythe; TR60 crops the cloths; TRFX35 draws the axe three times; BDFX64 redraws the muzzle; BDFX91's third panel turns the whole bow gold; TR217 gives five of the six weapons a top hat, not all six; TR175's crystal ball swallows two weapons; BD119 is a tangle of hoops; BD167 and BD168 are near twins; BDFX81 has some malformed notes; BDFX85 reads close to plain gold; BDFX100 draws the half note with a filled head; BDFX117 is very quiet; BDFX164 draws the gun larger than its effects-off frame; TRFX66's rings fill its last two panels; TRFX77 hides the foot of the sabre in smoke; TRFX78's bolt is thin; TR267, SW199, BD186, BD188 and TR239 draw the weapons small; TR120, TR127, TR213, TR221, TR223, TR240, TR241, TR243, TR268, BD64, BD70, BD152, BD154, BD189 and SW180 are busy or hard to read; SW26, SW44, SW55, BD69 and BD71 are weak or too quiet to read at a glance.
+- Two likenesses to keep out of the film: SW178's castle resembles a well-known theme-park castle, so the film would need its own design; SWFX37's magic circle holds a five-point star that may read as a pentagram.
+- The effect pictures keep the weapon, the camera and the studio of their effects-off frame, with the exceptions listed above. The storyboards and decision sheets redraw the weapon in each panel, so small details can differ from panel to panel.
+- Many of the designs carry sculpted faces, feathered wings, floating parts, glass or very fine parts. Each of these is harder to build cleanly as a game-ready model than it is to draw, and none has been tested in Blender yet.

@@ -78,6 +78,30 @@
    ]
   },
   {
+   "code": "SW202",
+   "name": "Sweetheart line-up 5A",
+   "weapons": [
+    "Archangel scythe",
+    "Seraph's oath long sword",
+    "Armillary staff",
+    "Double rose great axe",
+    "Heart-cage chandelier flail",
+    "Cupid's great bow"
+   ]
+  },
+  {
+   "code": "SW203",
+   "name": "Sweetheart line-up 5B",
+   "weapons": [
+    "Heart reaper scythe",
+    "Constellation long sword",
+    "Comet staff",
+    "Petal bardiche",
+    "Enchanted-rose mace",
+    "Butterfly balisongs"
+   ]
+  },
+  {
    "code": "SW17",
    "name": "Sweetheart new weapons E",
    "weapons": [
@@ -198,6 +222,16 @@
    ]
   },
   {
+   "code": "SW172",
+   "name": "Sweetheart new weapons R",
+   "weapons": [
+    "Ribbon flamberge",
+    "Opera-glove gauntlet sword",
+    "Petal bardiche",
+    "Butterfly balisongs (pair)"
+   ]
+  },
+  {
    "code": "SW29",
    "name": "Heart scythe three bolder versions",
    "weapons": [
@@ -267,6 +301,60 @@
     "Grand ballroom",
     "Winged",
     "Heart cage"
+   ]
+  },
+  {
+   "code": "SW169",
+   "name": "Seraph scythe three all-out versions",
+   "weapons": [
+    "Archangel",
+    "Twin crescent",
+    "Heart reaper"
+   ]
+  },
+  {
+   "code": "SW170",
+   "name": "Seraph long sword three all-out versions",
+   "weapons": [
+    "Seraph's oath",
+    "Winged heart",
+    "Constellation blade"
+   ]
+  },
+  {
+   "code": "SW171",
+   "name": "Orbit staff three all-out versions",
+   "weapons": [
+    "Armillary",
+    "Comet staff",
+    "Crescent orbit"
+   ]
+  },
+  {
+   "code": "SW212",
+   "name": "Double rose great axe three all-out versions",
+   "weapons": [
+    "Cathedral",
+    "Rose in bloom",
+    "Winged rose"
+   ]
+  },
+  {
+   "code": "SW213",
+   "name": "Heart-cage chandelier flail three all-out versions",
+   "weapons": [
+    "Triple heart",
+    "Twin hearts",
+    "Chandelier heart"
+   ]
+  },
+  {
+   "code": "SW214",
+   "name": "Cupid's great bow three all-out versions",
+   "weapons": [
+    "Seraph bow",
+    "Open heart bow",
+    "Twin swan bow"
    ]
   },
   {
@@ -490,6 +578,136 @@
    "caption": "Close-up of SW134 number 4 (Diamond-ring katars (pair)): the same design shown alone, at a higher finish."
   },
   {
+   "code": "SW165",
+   "name": "Enchanted-rose mace close-up",
+   "caption": "Close-up of SW149 number 1 (Enchanted-rose mace): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW166",
+   "name": "Rose-quartz kanabo close-up",
+   "caption": "Close-up of SW149 number 2 (Rose-quartz kanabo): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW167",
+   "name": "Hair-comb sword breakers close-up",
+   "caption": "Close-up of SW149 number 3 (Hair-comb sword breakers (pair)): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW168",
+   "name": "Locket chain sickle close-up",
+   "caption": "Close-up of SW149 number 4 (Locket chain sickle): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW184",
+   "name": "Seraph scythe Archangel close-up",
+   "caption": "Close-up of SW169 number 1 (Archangel): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW185",
+   "name": "Seraph scythe Twin crescent close-up",
+   "caption": "Close-up of SW169 number 2 (Twin crescent): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW186",
+   "name": "Seraph scythe Heart reaper close-up",
+   "caption": "Close-up of SW169 number 3 (Heart reaper): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW187",
+   "name": "Seraph long sword Seraph's oath close-up",
+   "caption": "Close-up of SW170 number 1 (Seraph's oath): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW188",
+   "name": "Seraph long sword Winged heart close-up",
+   "caption": "Close-up of SW170 number 2 (Winged heart): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW189",
+   "name": "Seraph long sword Constellation blade close-up",
+   "caption": "Close-up of SW170 number 3 (Constellation blade): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW190",
+   "name": "Orbit staff Armillary close-up",
+   "caption": "Close-up of SW171 number 1 (Armillary): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW191",
+   "name": "Orbit staff Comet staff close-up",
+   "caption": "Close-up of SW171 number 2 (Comet staff): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW192",
+   "name": "Orbit staff Crescent orbit close-up",
+   "caption": "Close-up of SW171 number 3 (Crescent orbit): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW193",
+   "name": "Ribbon flamberge close-up",
+   "caption": "Close-up of SW172 number 1 (Ribbon flamberge): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW194",
+   "name": "Opera-glove gauntlet sword close-up",
+   "caption": "Close-up of SW172 number 2 (Opera-glove gauntlet sword): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW195",
+   "name": "Petal bardiche close-up",
+   "caption": "Close-up of SW172 number 3 (Petal bardiche): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW196",
+   "name": "Butterfly balisongs close-up",
+   "caption": "Close-up of SW172 number 4 (Butterfly balisongs (pair)): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW215",
+   "name": "Double rose great axe Cathedral close-up",
+   "caption": "Close-up of SW212 number 1 (Cathedral): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW216",
+   "name": "Double rose great axe Rose in bloom close-up",
+   "caption": "Close-up of SW212 number 2 (Rose in bloom): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW217",
+   "name": "Double rose great axe Winged rose close-up",
+   "caption": "Close-up of SW212 number 3 (Winged rose): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW218",
+   "name": "Heart-cage chandelier flail Triple heart close-up",
+   "caption": "Close-up of SW213 number 1 (Triple heart): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW219",
+   "name": "Heart-cage chandelier flail Twin hearts close-up",
+   "caption": "Close-up of SW213 number 2 (Twin hearts): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW220",
+   "name": "Heart-cage chandelier flail Chandelier heart close-up",
+   "caption": "Close-up of SW213 number 3 (Chandelier heart): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW221",
+   "name": "Cupid's great bow Seraph bow close-up",
+   "caption": "Close-up of SW214 number 1 (Seraph bow): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW222",
+   "name": "Cupid's great bow Open heart bow close-up",
+   "caption": "Close-up of SW214 number 2 (Open heart bow): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "SW223",
+   "name": "Cupid's great bow Twin swan bow close-up",
+   "caption": "Close-up of SW214 number 3 (Twin swan bow): the same design shown alone, at a higher finish."
+  },
+  {
    "code": "SW95",
    "name": "Seraph scythe front side back",
    "weapons": [
@@ -589,6 +807,21 @@
   {
    "code": "SWFX48",
    "name": "Sweetheart effects off Swan-wing halberd",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "SWFX76",
+   "name": "Sweetheart effects off Archangel scythe",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "SWFX77",
+   "name": "Sweetheart effects off Seraph's oath long sword",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "SWFX78",
+   "name": "Sweetheart effects off Armillary staff",
    "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
   },
   {
@@ -822,6 +1055,31 @@
    "caption": "Close shot for the Orbit staff's spin moment: the camera goes in on the heart as the two comets race round the rings."
   },
   {
+   "code": "SWFX74",
+   "name": "Sweetheart effect a heart drawn in light",
+   "caption": "A heart drawn in light, on the Seraph scythe: one comet draws one heart round the weapon. One clean shape; the heart can close on the beat. Film only."
+  },
+  {
+   "code": "SWFX80",
+   "name": "Sweetheart effect a heart drawn in light on the Archangel scythe",
+   "caption": "A heart drawn in light, on the Archangel scythe: one comet draws one heart round the weapon. Film only."
+  },
+  {
+   "code": "SWFX81",
+   "name": "Sweetheart effect the rings rise up the Seraph's oath long sword",
+   "caption": "The rings rise, on the Seraph's oath long sword: the sword's own halo rings climb the blade to the point. Can rise one ring per beat. Film only."
+  },
+  {
+   "code": "SWFX82",
+   "name": "Sweetheart effect the orbit on the Armillary staff",
+   "caption": "The orbit, on the Armillary staff: three orbits of light with three small stars riding them, an echo of the staff's own rings. Loops cleanly. Film only."
+  },
+  {
+   "code": "SWFX83",
+   "name": "Sweetheart effect wings of light on the Seraph's oath long sword",
+   "caption": "Wings of light, on the Seraph's oath long sword: the sword's small wings answered by two great ones of light. Made for a hit. Film only."
+  },
+  {
    "code": "SW69",
    "name": "Sweetheart storyboard the wings reveal",
    "caption": "Storyboard, read left to right, top to bottom: blackout, first light, peak, settle. How the wings of light reveal would play across the set."
@@ -855,6 +1113,31 @@
    "code": "SW159",
    "name": "Sweetheart storyboard the grand doors open",
    "caption": "Storyboard, read left to right, top to bottom: doors shut, the first line of light, the doors swing open, settle. The first line of light can land on one beat and the flood on the next."
+  },
+  {
+   "code": "SW174",
+   "name": "Sweetheart storyboard the rose-window floor",
+   "caption": "Storyboard, read left to right, top to bottom: dark, the heart lights, the petals open one by one, full bloom. The petals can light on the beats."
+  },
+  {
+   "code": "SW176",
+   "name": "Sweetheart storyboard the heart-shaped iris",
+   "caption": "Storyboard, read left to right, top to bottom: the film opens from black through a heart-shaped iris. Done in the edit, not in Blender, so it adds nothing to the download."
+  },
+  {
+   "code": "SW182",
+   "name": "Sweetheart storyboard a heart drawn in light",
+   "caption": "Storyboard, read left to right, top to bottom: the comet appears, half a heart, the heart closes, settle. The heart closes on the hit."
+  },
+  {
+   "code": "SW197",
+   "name": "Sweetheart storyboard the snow globe",
+   "caption": "Storyboard, read left to right, top to bottom: still, the shake, the swirl, the settle. The shake lands on the hit. The globe is a solid prop that could ship; the swirl is film only."
+  },
+  {
+   "code": "SW211",
+   "name": "Sweetheart set reveal four finalists",
+   "caption": "Four finalists for the Sweetheart set reveal, read left to right, top to bottom: a heart drawn in light, the rose-window floor, the snow globe, shooting stars. One sheet to choose from; each is shown full size on its own sheet (SW181, SW173, SW179, SW200)."
   },
   {
    "code": "SWFX49",
@@ -900,6 +1183,26 @@
    "code": "SWFX71",
    "name": "Sweetheart storyboard spin moment of the Seraph long sword",
    "caption": "Storyboard for the Seraph long sword's spin moment, read left to right, top to bottom: wide with effects off, the effect starts, push in to the close-up, pull back at full effect."
+  },
+  {
+   "code": "SWFX72",
+   "name": "Sweetheart effect four effects side by side",
+   "caption": "Four effects on the same weapon, read left to right, top to bottom: wings of light, the shattered heart, halo and heart lights, prism light. Pick one for Sweetheart's single-weapon moments."
+  },
+  {
+   "code": "SWFX73",
+   "name": "Sweetheart effect wings of light at four sizes",
+   "caption": "Four sizes of the wings of light, read left to right, top to bottom: very quiet, quiet, loud, very loud. Pick a size for the single-weapon moments and another for the set reveal."
+  },
+  {
+   "code": "SWFX75",
+   "name": "Sweetheart effect four effects on the Orbit staff",
+   "caption": "Four effects on the Orbit staff, read left to right, top to bottom: wings of light, a heart drawn in light, the orbit, the rose window on the floor. Pick one for Sweetheart's single-weapon moments."
+  },
+  {
+   "code": "SWFX79",
+   "name": "Sweetheart effect four effects on the Archangel scythe",
+   "caption": "Four effects on the Archangel scythe, read left to right, top to bottom: a heart drawn in light, wings of light, the halo, the rose window on the floor. Pick one for Sweetheart's single-weapon moments."
   },
   {
    "code": "SW20",
@@ -1217,6 +1520,101 @@
    "caption": "The ballroom on line-up 4B (with the Shooting-star partisan, the Prism scimitar and the Birdcage lantern mace)."
   },
   {
+   "code": "SW173",
+   "name": "Sweetheart reveal the rose-window floor second pass",
+   "caption": "The rose-window floor, second pass, on line-up 2A: two rings of petals round the heart and shafts of colour rising from the panes. A flat glowing floor that could ship."
+  },
+  {
+   "code": "SW175",
+   "name": "Sweetheart reveal under glass",
+   "caption": "Under glass, on line-up 2A: each weapon under its own bell jar, like an enchanted rose; the jars lift away one by one. Solid props that could ship."
+  },
+  {
+   "code": "SW177",
+   "name": "Sweetheart reveal the wide shot the cathedral on line-up 4A",
+   "caption": "The cathedral wide shot on line-up 4A (with the Double rose great axe, the Heart-cage chandelier flail and the Wax-seal war hammer)."
+  },
+  {
+   "code": "SW178",
+   "name": "Sweetheart reveal the wide shot the castle terrace on line-up 4B",
+   "caption": "The castle terrace wide shot on line-up 4B (with the Shooting-star partisan, the Prism scimitar and the Birdcage lantern mace)."
+  },
+  {
+   "code": "SW179",
+   "name": "Sweetheart reveal the snow globe",
+   "caption": "The snow globe, on line-up 2A: the whole set inside a giant snow globe, the glitter swirling as if it had just been shaken. The globe is a solid prop that could ship; the swirl is film only."
+  },
+  {
+   "code": "SW180",
+   "name": "Sweetheart reveal the mobile",
+   "caption": "The mobile, on line-up 2A: a giant nursery mobile of hearts, stars, moons and wings turning above the set. Solid props that could ship."
+  },
+  {
+   "code": "SW181",
+   "name": "Sweetheart reveal a heart drawn in light",
+   "caption": "A heart drawn in light, on line-up 2A: one comet draws a single big heart round the whole set. One clean shape that reads at thumbnail size; the heart can close on the hit. Film only."
+  },
+  {
+   "code": "SW183",
+   "name": "Sweetheart reveal inside the jewellery box second pass",
+   "caption": "Inside the jewellery box, second pass, on line-up 2A: the set stands in a giant open jewellery box with a mirror in its lid. Solid props that could ship, and the set's own brief made literal."
+  },
+  {
+   "code": "SW198",
+   "name": "Sweetheart reveal the bloom and the heart",
+   "caption": "The bloom and the heart, on line-up 2A: the rose-window floor and the heart drawn in light together, as a last-frame candidate. The floor could ship; the heart is film only."
+  },
+  {
+   "code": "SW199",
+   "name": "Sweetheart reveal the chandelier",
+   "caption": "The chandelier, on line-up 2A: one enormous crystal chandelier hangs low over the set and scatters pink and rainbow glints. A solid prop that could ship; it can be lowered in on the beat."
+  },
+  {
+   "code": "SW200",
+   "name": "Sweetheart reveal shooting stars",
+   "caption": "Shooting stars, on line-up 2A: a shower of pink-white shooting stars behind the set, one landing on each beat. Film only."
+  },
+  {
+   "code": "SW201",
+   "name": "Sweetheart reveal the aurora",
+   "caption": "The aurora, on line-up 2A: curtains of pink and violet light ripple behind the set, the ribbon aurora of round 4 at full size. Only light, cheap to build, and it can pulse with the music. Film only."
+  },
+  {
+   "code": "SW204",
+   "name": "Sweetheart reveal the bloom and the heart on line-up 5A",
+   "caption": "The bloom and the heart, on line-up 5A (SW202): the rose-window floor and the heart drawn in light together, as a last-frame candidate. The floor could ship; the heart is film only."
+  },
+  {
+   "code": "SW205",
+   "name": "Sweetheart reveal a heart drawn in light on line-up 5A",
+   "caption": "A heart drawn in light, on line-up 5A (SW202): one comet draws a single big heart round the whole set. One clean shape that reads at thumbnail size; the heart can close on the hit. Film only."
+  },
+  {
+   "code": "SW206",
+   "name": "Sweetheart reveal the rose-window floor on line-up 5A",
+   "caption": "The rose-window floor, second pass, on line-up 5A (SW202): two rings of petals round the heart and shafts of colour rising from the panes. A flat glowing floor that could ship."
+  },
+  {
+   "code": "SW207",
+   "name": "Sweetheart reveal shooting stars on line-up 5A",
+   "caption": "Shooting stars, on line-up 5A (SW202): a shower of pink-white shooting stars behind the set, one landing on each beat. Film only."
+  },
+  {
+   "code": "SW208",
+   "name": "Sweetheart reveal the snow globe on line-up 5A",
+   "caption": "The snow globe, on line-up 5A (SW202): the whole set inside a giant snow globe, the glitter swirling as if it had just been shaken. The globe is a solid prop that could ship; the swirl is film only."
+  },
+  {
+   "code": "SW209",
+   "name": "Sweetheart reveal the bloom and the heart on line-up 5B",
+   "caption": "The bloom and the heart, on line-up 5B (SW203): the rose-window floor and the heart drawn in light together, as a last-frame candidate. The floor could ship; the heart is film only."
+  },
+  {
+   "code": "SW210",
+   "name": "Sweetheart reveal a heart drawn in light on line-up 5B",
+   "caption": "A heart drawn in light, on line-up 5B (SW203): one comet draws a single big heart round the whole set. One clean shape that reads at thumbnail size; the heart can close on the hit. Film only."
+  },
+  {
    "code": "BD45",
    "name": "Bardic line-up 2A",
    "weapons": [
@@ -1286,6 +1684,30 @@
     "Gramophone wheel-lock blunderbuss",
     "Treble-clef great sword",
     "Marcato war spear"
+   ]
+  },
+  {
+   "code": "BD212",
+   "name": "Bardic line-up 5A",
+   "weapons": [
+    "Pride of lions hammer",
+    "Noon sun staff",
+    "Cathedral bell flail",
+    "Lion's fanfare hand cannon",
+    "Xylophone great cleaver",
+    "Harp great bow"
+   ]
+  },
+  {
+   "code": "BD213",
+   "name": "Bardic line-up 5B",
+   "weapons": [
+    "Thunder lion hammer",
+    "Eclipse staff",
+    "Bell of war flail",
+    "Double-coil hand cannon",
+    "Glass-armonica lance",
+    "Repeat-sign great sword"
    ]
   },
   {
@@ -1409,6 +1831,16 @@
    ]
   },
   {
+   "code": "BD181",
+   "name": "Bardic new weapons R",
+   "weapons": [
+    "Repeat-sign great sword",
+    "Natural-sign tonfa (pair)",
+    "Glass-armonica lance",
+    "Piano-hammer war pick"
+   ]
+  },
+  {
    "code": "BD25",
    "name": "Trumpet gun three bolder versions",
    "weapons": [
@@ -1479,6 +1911,16 @@
    "rows": true
   },
   {
+   "code": "BD180",
+   "name": "Valve hand cannon three all-out versions",
+   "weapons": [
+    "Double-coil hand cannon",
+    "Lion's fanfare hand cannon",
+    "Long valve carbine"
+   ],
+   "rows": true
+  },
+  {
    "code": "BD42",
    "name": "War drum hammer three bolder versions",
    "weapons": [
@@ -1539,6 +1981,60 @@
     "Concert grand",
     "Double keyboard",
     "Broken chord"
+   ]
+  },
+  {
+   "code": "BD177",
+   "name": "Lion drum hammer three all-out versions",
+   "weapons": [
+    "Pride of lions",
+    "Thunder lion",
+    "King's drum"
+   ]
+  },
+  {
+   "code": "BD178",
+   "name": "Sun chimes staff three all-out versions",
+   "weapons": [
+    "Noon sun",
+    "Eclipse",
+    "Sun lion"
+   ]
+  },
+  {
+   "code": "BD179",
+   "name": "Tower bell flail three all-out versions",
+   "weapons": [
+    "Cathedral bell",
+    "Bell and echo",
+    "Bell of war"
+   ]
+  },
+  {
+   "code": "BD222",
+   "name": "Xylophone great cleaver three all-out versions",
+   "weapons": [
+    "Concert marimba",
+    "Glockenspiel",
+    "Staircase"
+   ]
+  },
+  {
+   "code": "BD223",
+   "name": "Harp great bow three all-out versions",
+   "weapons": [
+    "Lion harp",
+    "Organ harp",
+    "War harp"
+   ]
+  },
+  {
+   "code": "BD224",
+   "name": "Lion's clef scythe three all-out versions",
+   "weapons": [
+    "Roaring",
+    "Bass clef",
+    "Double lion"
    ]
   },
   {
@@ -1792,6 +2288,151 @@
    "caption": "Close-up of BD148 number 3 (Chime-bar nunchaku): the same design shown alone, at a higher finish."
   },
   {
+   "code": "BD173",
+   "name": "Xylophone great cleaver close-up",
+   "caption": "Close-up of BD160 number 1 (Xylophone great cleaver): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD174",
+   "name": "Sleigh-bell meteor hammer close-up",
+   "caption": "Close-up of BD160 number 2 (Sleigh-bell meteor hammer): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD175",
+   "name": "Rattle-drum flail close-up",
+   "caption": "Close-up: the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD176",
+   "name": "Accent boomerangs close-up",
+   "caption": "Close-up of BD160 number 4 (Accent boomerangs (pair)): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD191",
+   "name": "Lion drum hammer Pride of lions close-up",
+   "caption": "Close-up of BD177 number 1 (Pride of lions): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD192",
+   "name": "Lion drum hammer Thunder lion close-up",
+   "caption": "Close-up of BD177 number 2 (Thunder lion): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD193",
+   "name": "Lion drum hammer King's drum close-up",
+   "caption": "Close-up of BD177 number 3 (King's drum): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD194",
+   "name": "Sun chimes staff Noon sun close-up",
+   "caption": "Close-up of BD178 number 1 (Noon sun): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD195",
+   "name": "Sun chimes staff Eclipse close-up",
+   "caption": "Close-up of BD178 number 2 (Eclipse): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD196",
+   "name": "Sun chimes staff Sun lion close-up",
+   "caption": "Close-up of BD178 number 3 (Sun lion): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD197",
+   "name": "Tower bell flail Cathedral bell close-up",
+   "caption": "Close-up of BD179 number 1 (Cathedral bell): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD198",
+   "name": "Tower bell flail Bell and echo close-up",
+   "caption": "Close-up of BD179 number 2 (Bell and echo): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD199",
+   "name": "Tower bell flail Bell of war close-up",
+   "caption": "Close-up of BD179 number 3 (Bell of war): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD200",
+   "name": "Double-coil hand cannon close-up",
+   "caption": "Close-up of BD180 number 1 (Double-coil hand cannon): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD201",
+   "name": "Lion's fanfare hand cannon close-up",
+   "caption": "Close-up: the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD202",
+   "name": "Long valve carbine close-up",
+   "caption": "Close-up of BD180 number 3 (Long valve carbine): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD203",
+   "name": "Repeat-sign great sword close-up",
+   "caption": "Close-up: the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD204",
+   "name": "Natural-sign tonfa close-up",
+   "caption": "Close-up: the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD205",
+   "name": "Glass-armonica lance close-up",
+   "caption": "Close-up: the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD206",
+   "name": "Piano-hammer war pick close-up",
+   "caption": "Close-up: the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD225",
+   "name": "Xylophone great cleaver Concert marimba close-up",
+   "caption": "Close-up of BD222 number 1 (Concert marimba): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD226",
+   "name": "Xylophone great cleaver Glockenspiel close-up",
+   "caption": "Close-up of BD222 number 2 (Glockenspiel): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD227",
+   "name": "Xylophone great cleaver Staircase close-up",
+   "caption": "Close-up of BD222 number 3 (Staircase): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD228",
+   "name": "Harp great bow Lion harp close-up",
+   "caption": "Close-up of BD223 number 1 (Lion harp): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD229",
+   "name": "Harp great bow Organ harp close-up",
+   "caption": "Close-up of BD223 number 2 (Organ harp): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD230",
+   "name": "Harp great bow War harp close-up",
+   "caption": "Close-up of BD223 number 3 (War harp): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD231",
+   "name": "Lion's clef scythe Roaring close-up",
+   "caption": "Close-up of BD224 number 1 (Roaring): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD232",
+   "name": "Lion's clef scythe Bass clef close-up",
+   "caption": "Close-up of BD224 number 2 (Bass clef): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "BD233",
+   "name": "Lion's clef scythe Double lion close-up",
+   "caption": "Close-up of BD224 number 3 (Double lion): the same design shown alone, at a higher finish."
+  },
+  {
    "code": "BD109",
    "name": "Lion drum hammer front side back",
    "weapons": [
@@ -1906,6 +2547,26 @@
   {
    "code": "BDFX69",
    "name": "Bardic effects off Harp great bow",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "BDFX157",
+   "name": "Bardic effects off Pride of lions hammer",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "BDFX158",
+   "name": "Bardic effects off Noon sun staff",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "BDFX159",
+   "name": "Bardic effects off Cathedral bell flail",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "BDFX160",
+   "name": "Bardic effects off Lion's fanfare hand cannon",
    "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
   },
   {
@@ -2449,6 +3110,71 @@
    "caption": "Close shot for the Sun chimes staff's spin moment: the camera goes in on the sun crystal as the ribbon springs from it."
   },
   {
+   "code": "BDFX146",
+   "name": "Bardic note effect sparks become notes",
+   "caption": "Sparks become notes, on the Eighth-note war axe: the sparks struck from the blade cool into notes as they fly. Made for a hit in the music. Film only."
+  },
+  {
+   "code": "BDFX147",
+   "name": "Bardic note effect ring of music on the floor",
+   "caption": "Ring of music on the floor, under the Sun chimes staff: a circular music staff with notes, flat on the floor. A flat glowing disc that can turn with the weapon, so it could ship."
+  },
+  {
+   "code": "BDFX148",
+   "name": "Bardic note effect the echo",
+   "caption": "The echo, on the Tower bell flail: one bold chord at the bell and four fading repeats leading away. Made for a held note or a reverb tail in the music. Film only."
+  },
+  {
+   "code": "BDFX149",
+   "name": "Bardic note effect five big notes on the Valve hand cannon",
+   "caption": "Five big notes, on the Valve hand cannon: a clef and five large notes on a faint staff. The calm, thumbnail-readable version. Film only."
+  },
+  {
+   "code": "BDFX150",
+   "name": "Bardic note effect five big notes on the Tower bell flail",
+   "caption": "Five big notes, on the Tower bell flail: a clef and five large notes on a faint staff. The calm, thumbnail-readable version. Film only."
+  },
+  {
+   "code": "BDFX151",
+   "name": "Bardic note kit second pass eight symbols in gold light",
+   "caption": "Note kit, second pass: the eight symbols the effect is built from, large, in the gold-light style. The reference for the particle textures if the note effect is approved."
+  },
+  {
+   "code": "BDFX152",
+   "name": "Bardic note effect the music-box turntable",
+   "caption": "The music-box turntable, on the Lion drum hammer: the weapon turns on a music-box disc and each pin plucks a note. Ties the spin, the notes and the beat together; the disc is a solid prop that could ship."
+  },
+  {
+   "code": "BDFX154",
+   "name": "Bardic note effect the shot becomes notes",
+   "caption": "The shot becomes notes, on the Valve hand cannon: the muzzle flash throws sparks that cool into notes, so the gun fires music. Made for a hit. Film only."
+  },
+  {
+   "code": "BDFX156",
+   "name": "Bardic note effect the ring and the rise",
+   "caption": "The ring and the rise, on the Lion drum hammer: a ring of music on the floor, and notes lifting off it into the air. The ring could ship as a flat glowing disc; the rising notes are film only."
+  },
+  {
+   "code": "BDFX162",
+   "name": "Bardic note effect the chimes ring",
+   "caption": "The chimes ring, on the Noon sun staff: each chime throws one note as it sounds, so the effect comes out of the weapon's own parts. Film only."
+  },
+  {
+   "code": "BDFX163",
+   "name": "Bardic note effect the bell tolls",
+   "caption": "The bell tolls, on the Cathedral bell flail: each stroke sends out a ring of written music. Made for a slow, heavy hit. Film only."
+  },
+  {
+   "code": "BDFX164",
+   "name": "Bardic note effect the lion roars notes",
+   "caption": "The lion roars notes, on the Lion's fanfare hand cannon: the muzzle flash throws sparks that cool into notes. Made for a hit. Film only."
+  },
+  {
+   "code": "BDFX165",
+   "name": "Bardic note effect the ring and the rise on the Pride of lions hammer",
+   "caption": "The ring and the rise, on the Pride of lions hammer: a ring of music on the floor, and notes lifting off it. The ring could ship as a flat glowing disc; the rising notes are film only."
+  },
+  {
    "code": "BD80",
    "name": "Bardic storyboard the ribbon reveal",
    "caption": "Storyboard, read left to right, top to bottom: blackout, first note, peak, settle. How the note ribbon reveal would play across the set."
@@ -2477,6 +3203,31 @@
    "code": "BD172",
    "name": "Bardic storyboard the last shot",
    "caption": "Storyboard for the film's last shot, read left to right, top to bottom: dark hall, the house lights rise tier by tier, the peak, settle. Each tier of lamps can come on with a beat."
+  },
+  {
+   "code": "BD184",
+   "name": "Bardic storyboard the scale",
+   "caption": "Storyboard, read left to right, top to bottom: the first weapon sounds, the scale climbs, all six sound, the ribbon ties them together. One weapon per beat."
+  },
+  {
+   "code": "BD188",
+   "name": "Bardic storyboard the amphitheatre",
+   "caption": "Storyboard for the amphitheatre as the last shot, read left to right, top to bottom: starlight, the fire bowls catch, the peak, settle."
+  },
+  {
+   "code": "BD207",
+   "name": "Bardic storyboard the music box",
+   "caption": "Storyboard, read left to right, top to bottom: wound up, the disc starts to turn, the tune plays, the last chord. The turning disc is the set's turntable; the disc, comb and key are solid props that could ship."
+  },
+  {
+   "code": "BD209",
+   "name": "Bardic storyboard call and response",
+   "caption": "Storyboard, read left to right, top to bottom: silence, the call, the answer, both phrases. Two bars of music, two arches."
+  },
+  {
+   "code": "BD221",
+   "name": "Bardic set reveal four finalists",
+   "caption": "Four finalists for the Bardic set reveal, read left to right, top to bottom: the duet, the scale, the great staff, the music box. One sheet to choose from; each is shown full size on its own sheet (BD169, BD183, BD211, BD190)."
   },
   {
    "code": "BDFX50",
@@ -2552,6 +3303,36 @@
    "code": "BDFX142",
    "name": "Bardic storyboard spin moment of the Harp great bow",
    "caption": "Storyboard for the Harp great bow's spin moment, read left to right, top to bottom: wide with effects off, the music starts, push in to the close-up, pull back at full effect."
+  },
+  {
+   "code": "BDFX143",
+   "name": "Bardic note effect four styles side by side",
+   "caption": "Four styles of the note effect on the same weapon, read left to right, top to bottom: the ribbon, the duet, five big notes, the notes lift off. Pick one for the single-weapon moments."
+  },
+  {
+   "code": "BDFX144",
+   "name": "Bardic note effect four colours side by side",
+   "caption": "Four colours of the same ribbon, read left to right, top to bottom: gold, sapphire lines with gold notes, moonlight silver, forged orange. Pick one colour scheme for the whole Bardic set."
+  },
+  {
+   "code": "BDFX145",
+   "name": "Bardic storyboard the count-in",
+   "caption": "Storyboard, read left to right, top to bottom: one new note on each of four beats, then the ribbon ties them together on the downbeat. Made to be cut to the music."
+  },
+  {
+   "code": "BDFX153",
+   "name": "Bardic storyboard sparks become notes",
+   "caption": "Storyboard, read left to right, top to bottom: before the blow, the blow, the sparks cool into notes, the notes fly. Sparks become notes, timed to a hit in the music."
+  },
+  {
+   "code": "BDFX155",
+   "name": "Bardic note effect four forms on the Sun chimes staff",
+   "caption": "Four forms of the note effect on the Sun chimes staff, read left to right, top to bottom: the ring on the floor, the chimes ring, the spiral, five big notes. Shows how the one effect adapts to another weapon."
+  },
+  {
+   "code": "BDFX161",
+   "name": "Bardic note effect four forms on the Pride of lions hammer",
+   "caption": "Four forms of the note effect on the Pride of lions hammer, read left to right, top to bottom: sparks become notes, the ring and the rise, the roar, five big notes."
   },
   {
    "code": "BD31",
@@ -2814,6 +3595,91 @@
    "caption": "Duet in the concert hall on line-up 4B (with the Gramophone blunderbuss, the Treble-clef great sword and the Marcato war spear)."
   },
   {
+   "code": "BD182",
+   "name": "Bardic reveal call and response",
+   "caption": "Call and response, on line-up 2A: a gold phrase arches from the first weapon to the last and a sapphire phrase answers back underneath. Two bars of music, two arches."
+  },
+  {
+   "code": "BD183",
+   "name": "Bardic reveal the scale",
+   "caption": "The scale, on line-up 2A: each weapon sounds one note, the six notes climb from left to right, and one ribbon ties them into a scale. Six weapons, six beats."
+  },
+  {
+   "code": "BD185",
+   "name": "Bardic reveal the wide shot on line-up 4A",
+   "caption": "The wide shot on line-up 4A (with the Lion's clef scythe and the Double-keyboard great axe): the duet seen from the stalls of the concert hall."
+  },
+  {
+   "code": "BD186",
+   "name": "Bardic reveal the wide shot with few very large notes",
+   "caption": "The wide shot with few, very large notes: the calm version of the last shot, made to read at thumbnail size (the Fab listing's first frame)."
+  },
+  {
+   "code": "BD187",
+   "name": "Bardic reveal the amphitheatre second pass",
+   "caption": "The amphitheatre, second pass: a great moon behind the columns, a ring of fire bowls, and the two ribbons crossing in front of the moon. A fantasy setting for the last shot."
+  },
+  {
+   "code": "BD189",
+   "name": "Bardic reveal the metronome",
+   "caption": "The metronome, on line-up 2A: a giant metronome behind the set, its pendulum swinging in time and striking a note at each end of its swing. A solid prop that could ship; the swing is the tempo of the track."
+  },
+  {
+   "code": "BD190",
+   "name": "Bardic reveal the music box",
+   "caption": "The music box, on line-up 2A: the set stands on the turning disc of a giant music box and the comb plucks notes from it. A turntable for the set that belongs to the set's world; solid props that could ship."
+  },
+  {
+   "code": "BD208",
+   "name": "Bardic reveal the wide shot the music box",
+   "caption": "The music box, the wide shot: the set on its giant music-box disc on the stage of the concert hall, seen from the stalls."
+  },
+  {
+   "code": "BD210",
+   "name": "Bardic reveal the notes in the mirror",
+   "caption": "The notes in the mirror, on line-up 2A: the black floor reflects each weapon as one big glowing note. Six clean shapes that read at thumbnail size. Film only."
+  },
+  {
+   "code": "BD211",
+   "name": "Bardic reveal the great staff",
+   "caption": "The great staff, on line-up 2A: one giant bar of music behind the set, with a clef and five notes as tall as the weapons. The calmest, boldest reading of the note idea, made to read at thumbnail size. Film only."
+  },
+  {
+   "code": "BD214",
+   "name": "Bardic reveal the duet on line-up 5A",
+   "caption": "The duet with few large notes, on line-up 5A (BD212): two simple waves and ten big symbols placed in the gaps. Made to read at thumbnail size."
+  },
+  {
+   "code": "BD215",
+   "name": "Bardic reveal the great staff on line-up 5A",
+   "caption": "The great staff, on line-up 5A (BD212): one giant bar of music behind the set, with a clef and five notes as tall as the weapons. The calmest, boldest reading of the note idea, made to read at thumbnail size. Film only."
+  },
+  {
+   "code": "BD216",
+   "name": "Bardic reveal the scale on line-up 5A",
+   "caption": "The scale, on line-up 5A (BD212): each weapon sounds one note, the six notes climb from left to right, and one ribbon ties them into a scale. Six weapons, six beats."
+  },
+  {
+   "code": "BD217",
+   "name": "Bardic reveal the music box on line-up 5A",
+   "caption": "The music box, on line-up 5A (BD212): the set stands on the turning disc of a giant music box and the comb plucks notes from it. A turntable for the set that belongs to the set's world; solid props that could ship."
+  },
+  {
+   "code": "BD218",
+   "name": "Bardic reveal call and response on line-up 5A",
+   "caption": "Call and response, on line-up 5A (BD212): a gold phrase arches from the first weapon to the last and a sapphire phrase answers back underneath. Two bars of music, two arches."
+  },
+  {
+   "code": "BD219",
+   "name": "Bardic reveal the duet on line-up 5B",
+   "caption": "The duet with few large notes, on line-up 5B (BD213): two simple waves and ten big symbols placed in the gaps. Made to read at thumbnail size."
+  },
+  {
+   "code": "BD220",
+   "name": "Bardic reveal the great staff on line-up 5B",
+   "caption": "The great staff, on line-up 5B (BD213): one giant bar of music behind the set, with a clef and five notes as tall as the weapons. The calmest, boldest reading of the note idea, made to read at thumbnail size. Film only."
+  },
+  {
    "code": "TR51",
    "name": "Trickster line-up 2A",
    "weapons": [
@@ -2883,6 +3749,30 @@
     "Nutcracker general great maul",
     "Jester's-shoe war pick",
     "Mirror-shard daggers"
+   ]
+  },
+  {
+   "code": "TR271",
+   "name": "Trickster line-up 5A",
+   "weapons": [
+    "Harvest moon sabre",
+    "Royal shears",
+    "Showtime great sword",
+    "Nutcracker jaws great maul",
+    "Chess-knight war axe",
+    "Prize-claw man-catcher"
+   ]
+  },
+  {
+   "code": "TR272",
+   "name": "Trickster line-up 5B",
+   "weapons": [
+    "Man in the moon sabre",
+    "Comedy and tragedy shears",
+    "Neon bolt great sword",
+    "Spring-punch gauntlet",
+    "Juggler's bolas",
+    "Magician's wand quarterstaff"
    ]
   },
   {
@@ -3006,6 +3896,16 @@
    ]
   },
   {
+   "code": "TR231",
+   "name": "Trickster new weapons R",
+   "weapons": [
+    "Prize-claw man-catcher",
+    "Domino great cleaver",
+    "Spring-punch gauntlet",
+    "Balloon-twist sword"
+   ]
+  },
+  {
    "code": "TR48",
    "name": "Grin sabre three bolder versions",
    "weapons": [
@@ -3075,6 +3975,60 @@
     "Clockwork",
     "Music box",
     "Overwound"
+   ]
+  },
+  {
+   "code": "TR228",
+   "name": "Laughing moon sabre three all-out versions",
+   "weapons": [
+    "Harvest moon",
+    "Waxing and waning",
+    "Man in the moon"
+   ]
+  },
+  {
+   "code": "TR229",
+   "name": "Grand opening shears three all-out versions",
+   "weapons": [
+    "Royal shears",
+    "Comedy and tragedy shears",
+    "Executioner's shears"
+   ]
+  },
+  {
+   "code": "TR230",
+   "name": "Marquee bolt great sword three all-out versions",
+   "weapons": [
+    "Showtime",
+    "Forked marquee",
+    "Neon bolt"
+   ]
+  },
+  {
+   "code": "TR281",
+   "name": "Nutcracker jaws great maul three all-out versions",
+   "weapons": [
+    "Spring trap",
+    "King nutcracker",
+    "Two-faced"
+   ]
+  },
+  {
+   "code": "TR282",
+   "name": "Chess-knight war axe three all-out versions",
+   "weapons": [
+    "Carousel charger",
+    "Black and white knights",
+    "Unicorn knight"
+   ]
+  },
+  {
+   "code": "TR283",
+   "name": "Prize-claw man-catcher three all-out versions",
+   "weapons": [
+    "Jackpot",
+    "Crane",
+    "Triple claw"
    ]
   },
   {
@@ -3293,6 +4247,136 @@
    "caption": "Close-up of TR185 number 4 (Jigsaw great sword): the same design shown alone, at a higher finish."
   },
   {
+   "code": "TR224",
+   "name": "Juggler's bolas close-up",
+   "caption": "Close-up of TR208 number 1 (Juggler's bolas): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR225",
+   "name": "Escape artist's padlock flail close-up",
+   "caption": "Close-up: the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR226",
+   "name": "Carnival dart javelins close-up",
+   "caption": "Close-up of TR208 number 3 (Carnival dart javelins (three)): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR227",
+   "name": "Magician's wand quarterstaff close-up",
+   "caption": "Close-up of TR208 number 4 (Magician's wand quarterstaff): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR251",
+   "name": "Laughing moon sabre Harvest moon close-up",
+   "caption": "Close-up of TR228 number 1 (Harvest moon): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR252",
+   "name": "Laughing moon sabre Waxing and waning close-up",
+   "caption": "Close-up of TR228 number 2 (Waxing and waning): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR253",
+   "name": "Laughing moon sabre Man in the moon close-up",
+   "caption": "Close-up of TR228 number 3 (Man in the moon): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR254",
+   "name": "Grand opening shears Royal shears close-up",
+   "caption": "Close-up of TR229 number 1 (Royal shears): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR255",
+   "name": "Grand opening shears Comedy and tragedy shears close-up",
+   "caption": "Close-up of TR229 number 2 (Comedy and tragedy shears): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR256",
+   "name": "Grand opening shears Executioner's shears close-up",
+   "caption": "Close-up of TR229 number 3 (Executioner's shears): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR257",
+   "name": "Marquee bolt great sword Showtime close-up",
+   "caption": "Close-up of TR230 number 1 (Showtime): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR258",
+   "name": "Marquee bolt great sword Forked marquee close-up",
+   "caption": "Close-up of TR230 number 2 (Forked marquee): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR259",
+   "name": "Marquee bolt great sword Neon bolt close-up",
+   "caption": "Close-up of TR230 number 3 (Neon bolt): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR260",
+   "name": "Prize-claw man-catcher close-up",
+   "caption": "Close-up of TR231 number 1 (Prize-claw man-catcher): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR261",
+   "name": "Domino great cleaver close-up",
+   "caption": "Close-up of TR231 number 2 (Domino great cleaver): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR262",
+   "name": "Spring-punch gauntlet close-up",
+   "caption": "Close-up of TR231 number 3 (Spring-punch gauntlet): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR263",
+   "name": "Balloon-twist sword close-up",
+   "caption": "Close-up of TR231 number 4 (Balloon-twist sword): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR284",
+   "name": "Nutcracker jaws great maul Spring trap close-up",
+   "caption": "Close-up of TR281 number 1 (Spring trap): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR285",
+   "name": "Nutcracker jaws great maul King nutcracker close-up",
+   "caption": "Close-up of TR281 number 2 (King nutcracker): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR286",
+   "name": "Nutcracker jaws great maul Two-faced close-up",
+   "caption": "Close-up of TR281 number 3 (Two-faced): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR287",
+   "name": "Chess-knight war axe Carousel charger close-up",
+   "caption": "Close-up of TR282 number 1 (Carousel charger): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR288",
+   "name": "Chess-knight war axe Black and white knights close-up",
+   "caption": "Close-up of TR282 number 2 (Black and white knights): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR289",
+   "name": "Chess-knight war axe Unicorn knight close-up",
+   "caption": "Close-up of TR282 number 3 (Unicorn knight): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR290",
+   "name": "Prize-claw man-catcher Jackpot close-up",
+   "caption": "Close-up of TR283 number 1 (Jackpot): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR291",
+   "name": "Prize-claw man-catcher Crane close-up",
+   "caption": "Close-up of TR283 number 2 (Crane): the same design shown alone, at a higher finish."
+  },
+  {
+   "code": "TR292",
+   "name": "Prize-claw man-catcher Triple claw close-up",
+   "caption": "Close-up of TR283 number 3 (Triple claw): the same design shown alone, at a higher finish."
+  },
+  {
    "code": "TR142",
    "name": "Laughing moon sabre front side back",
    "weapons": [
@@ -3392,6 +4476,21 @@
   {
    "code": "TRFX39",
    "name": "Trickster effects off Hypnotist's pendulum flail",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "TRFX71",
+   "name": "Trickster effects off Harvest moon sabre",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "TRFX72",
+   "name": "Trickster effects off Royal shears",
+   "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
+  },
+  {
+   "code": "TRFX73",
+   "name": "Trickster effects off Showtime great sword",
    "caption": "Effects switched off: the starting point for the effect pictures made on this weapon."
   },
   {
@@ -3605,6 +4704,31 @@
    "caption": "Close shot of reveal B on the Laughing moon sabre: the grin in the violet smoke. The pair to the reveal A close shot from wave 8."
   },
   {
+   "code": "TRFX75",
+   "name": "Trickster reveal A sparks on the Royal shears",
+   "caption": "Reveal A at single-weapon size, on the Royal shears: two spark fountains and falling gold foil. Film only."
+  },
+  {
+   "code": "TRFX76",
+   "name": "Trickster reveal B smoke and spotlights on the Showtime great sword",
+   "caption": "Reveal B at single-weapon size, on the Showtime great sword: violet smoke, two crossed spotlights and gold stars. Film only."
+  },
+  {
+   "code": "TRFX77",
+   "name": "Trickster reveals A and B at once on the Harvest moon sabre",
+   "caption": "A and B at once at single-weapon size, on the Harvest moon sabre: the smoke and spotlights of B with the spark fountains of A. Film only."
+  },
+  {
+   "code": "TRFX78",
+   "name": "Trickster effect the bolt strikes the Showtime great sword",
+   "caption": "The bolt strikes, on the Showtime great sword: one lightning bolt, every bulb at full power. Made for a hit. The blazing bulbs are material animation and could ship; the bolt is film only."
+  },
+  {
+   "code": "TRFX79",
+   "name": "Trickster effect the ribbon is cut by the Royal shears",
+   "caption": "The ribbon is cut, on the Royal shears: a grand-opening ribbon falls in two. Made for the first beat of the set. Film only."
+  },
+  {
    "code": "TR68",
    "name": "Trickster storyboard reveal A switching on",
    "caption": "Storyboard, read left to right, top to bottom: blackout, ignition, peak, settle. How reveal A (spark fountains and confetti) would play."
@@ -3670,6 +4794,56 @@
    "caption": "Storyboard, read left to right, top to bottom: the spark, the fuse runs past the set, the finale (reveal A), settle. The fuse gives the bars before the hit something to count down."
   },
   {
+   "code": "TR232",
+   "name": "Trickster reveal A four sizes side by side",
+   "caption": "Four sizes of reveal A, read left to right, top to bottom: very quiet, quiet, loud (the approved look), very loud. Pick a size for the set reveal; the quieter ones could serve the single-weapon moments."
+  },
+  {
+   "code": "TR233",
+   "name": "Trickster reveal B four sizes side by side",
+   "caption": "Four sizes of reveal B, read left to right, top to bottom: very quiet, quiet, loud (the approved look), very loud. Pick a size; B can build through the bars before A hits."
+  },
+  {
+   "code": "TR236",
+   "name": "Trickster storyboard six jack-in-the-boxes",
+   "caption": "Storyboard, read left to right, top to bottom: wound up, the first three go off, all six, settle. One box per beat, six beats."
+  },
+  {
+   "code": "TR238",
+   "name": "Trickster storyboard the pop-up book",
+   "caption": "Storyboard, read left to right, top to bottom: the flat page, the paper lifts, the pop-up stands, settle. Everything is paper and solid, so it could ship."
+  },
+  {
+   "code": "TR242",
+   "name": "Trickster storyboard the balloons pop",
+   "caption": "Storyboard, read left to right, top to bottom: six balloons, the first pops, all six, settle. One pop per beat."
+  },
+  {
+   "code": "TR244",
+   "name": "Trickster storyboard the high striker",
+   "caption": "Storyboard, read left to right, top to bottom: dark, the puck climbs, higher, the bell. A three-beat climb and a hit."
+  },
+  {
+   "code": "TR264",
+   "name": "Trickster storyboard reveal B builds and reveal A hits",
+   "caption": "Storyboard, read left to right, top to bottom: reveal B builds over three bars (curtain of lights, smoke, crossed spotlights and lanterns), then reveal A hits on the downbeat. A way to use both reveals you liked."
+  },
+  {
+   "code": "TR266",
+   "name": "Trickster storyboard the clock strikes",
+   "caption": "Storyboard, read left to right, top to bottom: a quarter to, five to, one tick left, the clock strikes. The hands tick on the beat and meet on the hit."
+  },
+  {
+   "code": "TR270",
+   "name": "Trickster storyboard the silk cloth",
+   "caption": "Storyboard, read left to right, top to bottom: covered, the cloth lifts, whisked away, the set. The oldest trick in the book. The cloth is a cloth simulation in Blender; film only."
+  },
+  {
+   "code": "TR280",
+   "name": "Trickster set reveal four finalists",
+   "caption": "Four finalists for the Trickster set reveal, read left to right, top to bottom: reveal A (sparks), reveal B (smoke and spotlights), A and B at once, six jack-in-the-boxes. One sheet to choose from; each is shown full size on its own sheet (TR211, TR166, TR265, TR216)."
+  },
+  {
    "code": "TRFX51",
    "name": "Trickster storyboard out of thin air",
    "caption": "Storyboard, read left to right, top to bottom: empty stage, puff of smoke, the weapon appears, clear. A way to bring each Trickster weapon on for its spin: out of thin air."
@@ -3713,6 +4887,26 @@
    "code": "TRFX67",
    "name": "Trickster storyboard spin moment of the Laughing moon sabre",
    "caption": "Storyboard for the Laughing moon sabre's spin moment, read left to right, top to bottom: wide with effects off, the effect starts, push in to the close-up, pull back at full effect."
+  },
+  {
+   "code": "TRFX68",
+   "name": "Trickster effect four effects side by side",
+   "caption": "Four effects on the same weapon, read left to right, top to bottom: reveal A (sparks), reveal B (smoke and spotlights), the grin in the dark, out of thin air. Pick one for the single-weapon moments."
+  },
+  {
+   "code": "TRFX69",
+   "name": "Trickster effect four effects on the Grand opening shears",
+   "caption": "Four effects on the Grand opening shears, read left to right, top to bottom: reveal A (sparks), reveal B (smoke and spotlights), the ribbon is cut, out of thin air. Pick one for the single-weapon moments."
+  },
+  {
+   "code": "TRFX70",
+   "name": "Trickster effect four effects on the Marquee bolt great sword",
+   "caption": "Four effects on the Marquee bolt great sword, read left to right, top to bottom: reveal A (sparks), reveal B (smoke and spotlights), the bulbs chase, the bolt strikes. The chasing bulbs are only material animation, so they could ship."
+  },
+  {
+   "code": "TRFX74",
+   "name": "Trickster effect four effects on the Harvest moon sabre",
+   "caption": "Four effects on the Harvest moon sabre, read left to right, top to bottom: reveal A (sparks), reveal B (smoke and spotlights), moonrise, out of thin air. Pick one for the single-weapon moments."
   },
   {
    "code": "TR19",
@@ -4288,9 +5482,222 @@
    "code": "TR223",
    "name": "Trickster reveal the giant wind-up keys",
    "caption": "The giant wind-up keys, on line-up 2A: a huge gold toy key turns behind every weapon, as if the set were being wound up. Solid props that could ship; the turn can be timed to the music."
+  },
+  {
+   "code": "TR234",
+   "name": "Trickster reveal six jack-in-the-boxes with reveal A",
+   "caption": "Six jack-in-the-boxes with reveal A, on line-up 2A: the boxes go off and the gold spark fountains fire behind them. The night's best new idea joined to the reveal you approved."
+  },
+  {
+   "code": "TR235",
+   "name": "Trickster reveal six jack-in-the-boxes with reveal B",
+   "caption": "Six jack-in-the-boxes with reveal B, on line-up 2A: the boxes in the violet smoke under the crossed spotlights and the curtain of lights."
+  },
+  {
+   "code": "TR237",
+   "name": "Trickster reveal the wide shot six jack-in-the-boxes",
+   "caption": "The wide shot of six jack-in-the-boxes: the boxes go off on the stage of the small old theatre, seen from the stalls."
+  },
+  {
+   "code": "TR239",
+   "name": "Trickster reveal the wide shot the pop-up book",
+   "caption": "The wide shot of the pop-up book: the whole giant book seen from far back, the set small on its pages in front of the paper fairground."
+  },
+  {
+   "code": "TR240",
+   "name": "Trickster reveal the dominoes",
+   "caption": "The dominoes, on line-up 2A: a row of giant dominoes topples along behind the set. Solid props that could ship; one tile can fall on every beat."
+  },
+  {
+   "code": "TR241",
+   "name": "Trickster reveal the balloons pop",
+   "caption": "The balloons pop, on line-up 2A: a big balloon behind each weapon bursts into confetti, one after another. Six pops for six beats; the balloons are solid props, the bursts film only."
+  },
+  {
+   "code": "TR243",
+   "name": "Trickster reveal the high striker",
+   "caption": "The high striker, on line-up 2A: the puck shoots up the fairground strength tester and rings the bell in a burst of sparks. The puck can climb through the bar before the hit and strike the bell on it. A solid prop that could ship."
+  },
+  {
+   "code": "TR245",
+   "name": "Trickster reveal the golden tickets",
+   "caption": "The golden tickets, on line-up 2A: a shower of blank gold-foil tickets and ticket strips through one spotlight. A calmer cousin of reveal A's gold foil. Film only."
+  },
+  {
+   "code": "TR246",
+   "name": "Trickster reveal the funhouse",
+   "caption": "The funhouse, on line-up 2A: the set stands in front of a giant grinning funhouse entrance, light pouring from its mouth. A solid backdrop that could ship; a bigger cousin of the grin in the dark."
+  },
+  {
+   "code": "TR247",
+   "name": "Trickster reveal the clock strikes",
+   "caption": "The clock strikes, on line-up 2A: a giant carnival clock with thirteen marks behind the set; its hands tick round on the beat and meet at the top on the hit. A solid prop that could ship."
+  },
+  {
+   "code": "TR248",
+   "name": "Trickster reveal A the wide shot on line-up 4A",
+   "caption": "Reveal A, the wide shot, on line-up 4A (with the Chess-knight war axe, the Nutcracker jaws great maul and the Magic-lantern flail)."
+  },
+  {
+   "code": "TR249",
+   "name": "Trickster reveal B the wide shot on line-up 4B",
+   "caption": "Reveal B, the wide shot, on line-up 4B (with the Nutcracker general great maul, the Jester's-shoe war pick and the Mirror-shard daggers)."
+  },
+  {
+   "code": "TR250",
+   "name": "Trickster reveal the wide shot smoke and sparks",
+   "caption": "The wide shot of smoke and sparks: reveals A and B in one, seen from the stalls of the small old theatre."
+  },
+  {
+   "code": "TR265",
+   "name": "Trickster reveal A and B at once",
+   "caption": "Reveals A and B at once, on line-up 2A: the curtain of lights, violet smoke, crossed spotlights and star lanterns of B with the gold spark fountains and foil of A. The last frame of storyboard TR264, full size."
+  },
+  {
+   "code": "TR267",
+   "name": "Trickster reveal the tightrope",
+   "caption": "The tightrope, on line-up 2A: the six weapons balanced on a high wire under the spotlights, a net far below. The rope, poles and net are solid props that could ship."
+  },
+  {
+   "code": "TR268",
+   "name": "Trickster reveal the cannon",
+   "caption": "The cannon, on line-up 2A: a circus cannon fires a blast of sparks, stars and confetti over the set. Made for the biggest hit in the track. The cannon is a solid prop that could ship; the blast is film only."
+  },
+  {
+   "code": "TR269",
+   "name": "Trickster reveal the hoops of fire",
+   "caption": "The hoops of fire, on line-up 2A: each weapon framed in its own ring of gold sparks. The hoops can light one by one on the beats. The hoops are solid; the sparks are film only."
+  },
+  {
+   "code": "TR273",
+   "name": "Trickster reveal A on line-up 5A",
+   "caption": "Reveal A, refined, on line-up 5A (TR271): five gold spark fountains and two crossing confetti cannons behind the all-out weapons. The reveal you liked, on the strongest versions. Film only."
+  },
+  {
+   "code": "TR274",
+   "name": "Trickster reveal B on line-up 5A",
+   "caption": "Reveal B, refined, on line-up 5A (TR271): deep violet smoke, a field of gold stars and moons, and a fan of five spotlights. The reveal you liked, on the strongest versions. Film only."
+  },
+  {
+   "code": "TR275",
+   "name": "Trickster reveal A and B at once on line-up 5A",
+   "caption": "Reveals A and B at once, on line-up 5A (TR271): the curtain of lights, violet smoke, crossed spotlights and star lanterns of B with the gold spark fountains and foil of A. The last frame of storyboard TR264, full size."
+  },
+  {
+   "code": "TR276",
+   "name": "Trickster reveal six jack-in-the-boxes with reveal A on line-up 5A",
+   "caption": "Six jack-in-the-boxes with reveal A, on line-up 5A (TR271): the boxes go off and the gold spark fountains fire behind them. The night's best new idea joined to the reveal you approved."
+  },
+  {
+   "code": "TR277",
+   "name": "Trickster reveal the hoops of fire on line-up 5A",
+   "caption": "The hoops of fire, on line-up 5A (TR271): each weapon framed in its own ring of gold sparks. The hoops can light one by one on the beats. The hoops are solid; the sparks are film only."
+  },
+  {
+   "code": "TR278",
+   "name": "Trickster reveal A and B at once on line-up 5B",
+   "caption": "Reveals A and B at once, on line-up 5B (TR272): the curtain of lights, violet smoke, crossed spotlights and star lanterns of B with the gold spark fountains and foil of A. The last frame of storyboard TR264, full size."
+  },
+  {
+   "code": "TR279",
+   "name": "Trickster reveal the golden tickets on line-up 5B",
+   "caption": "The golden tickets, on line-up 5B (TR272): a shower of blank gold-foil tickets and ticket strips through one spotlight. A calmer cousin of reveal A's gold foil. Film only."
   }
  ],
  "overviews": [
+  {
+   "file": "ALL - round 5 Sweetheart start here.png",
+   "subtitle": "Round 5, Sweetheart: start here. My shortlist of the night (my judging, not a decision).",
+   "codes": [
+    "SW202",
+    "SW203",
+    "SW211",
+    "SW169",
+    "SW170",
+    "SW171",
+    "SW212",
+    "SW213",
+    "SW214",
+    "SWFX79",
+    "SWFX75",
+    "SWFX72",
+    "SWFX73",
+    "SWFX80",
+    "SWFX82",
+    "SWFX83",
+    "SWFX81",
+    "SW205",
+    "SW206",
+    "SW208",
+    "SW204",
+    "SW207",
+    "SW182",
+    "SW174"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Bardic start here.png",
+   "subtitle": "Round 5, Bardic: start here. My shortlist of the night (my judging, not a decision).",
+   "codes": [
+    "BD212",
+    "BD213",
+    "BD221",
+    "BD177",
+    "BD178",
+    "BD179",
+    "BD180",
+    "BD222",
+    "BD223",
+    "BD224",
+    "BDFX143",
+    "BDFX144",
+    "BDFX95",
+    "BDFX161",
+    "BDFX165",
+    "BDFX163",
+    "BDFX162",
+    "BDFX164",
+    "BDFX153",
+    "BD217",
+    "BD214",
+    "BD215",
+    "BD216",
+    "BD218"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Trickster start here.png",
+   "subtitle": "Round 5, Trickster: start here. My shortlist of the night (my judging, not a decision).",
+   "codes": [
+    "TR271",
+    "TR272",
+    "TR280",
+    "TR228",
+    "TR229",
+    "TR230",
+    "TR281",
+    "TR282",
+    "TR283",
+    "TR232",
+    "TR233",
+    "TR264",
+    "TR273",
+    "TR274",
+    "TR275",
+    "TR276",
+    "TRFX74",
+    "TRFX69",
+    "TRFX70",
+    "TRFX75",
+    "TRFX76",
+    "TRFX79",
+    "TR270",
+    "TR277"
+   ],
+   "cols": 4
+  },
   {
    "file": "ALL - round 5 Sweetheart line-ups and new weapons.png",
    "subtitle": "Round 5, Sweetheart: my proposed line-ups, then new weapon sheets.",
@@ -4301,6 +5708,8 @@
     "SW115",
     "SW150",
     "SW151",
+    "SW202",
+    "SW203",
     "SW17",
     "SW18",
     "SW19",
@@ -4312,7 +5721,8 @@
     "SW94",
     "SW111",
     "SW134",
-    "SW149"
+    "SW149",
+    "SW172"
    ],
    "cols": 4
   },
@@ -4327,7 +5737,13 @@
     "SW58",
     "SW59",
     "SW112",
-    "SW113"
+    "SW113",
+    "SW169",
+    "SW170",
+    "SW171",
+    "SW212",
+    "SW213",
+    "SW214"
    ],
    "cols": 4
   },
@@ -4351,7 +5767,12 @@
     "SW78",
     "SW79",
     "SW80",
-    "SW81"
+    "SW81",
+    "SW82",
+    "SW87",
+    "SW88",
+    "SW90",
+    "SW91"
    ],
    "cols": 6
   },
@@ -4359,11 +5780,6 @@
    "file": "ALL - round 5 Sweetheart close-ups 2 of 2.png",
    "subtitle": "Round 5, Sweetheart: single weapons at a higher finish 2 of 2.",
    "codes": [
-    "SW82",
-    "SW87",
-    "SW88",
-    "SW90",
-    "SW91",
     "SW92",
     "SW107",
     "SW108",
@@ -4374,13 +5790,23 @@
     "SW132",
     "SW133",
     "SW146",
-    "SW147"
+    "SW147",
+    "SW165",
+    "SW166",
+    "SW187",
+    "SW189",
+    "SW190",
+    "SW191",
+    "SW192",
+    "SW193",
+    "SW194",
+    "SW195"
    ],
    "cols": 6
   },
   {
-   "file": "ALL - round 5 Sweetheart close-ups of pairs and flails.png",
-   "subtitle": "Round 5, Sweetheart: single weapons at a higher finish.",
+   "file": "ALL - round 5 Sweetheart close-ups of pairs and flails 1 of 2.png",
+   "subtitle": "Round 5, Sweetheart: pairs, flails and other wide weapons at a higher finish 1 of 2.",
    "codes": [
     "SW63",
     "SW64",
@@ -4392,13 +5818,36 @@
     "SW129",
     "SW130",
     "SW131",
-    "SW148"
+    "SW148",
+    "SW167",
+    "SW168",
+    "SW184"
+   ],
+   "cols": 6
+  },
+  {
+   "file": "ALL - round 5 Sweetheart close-ups of pairs and flails 2 of 2.png",
+   "subtitle": "Round 5, Sweetheart: pairs, flails and other wide weapons at a higher finish 2 of 2.",
+   "codes": [
+    "SW185",
+    "SW186",
+    "SW188",
+    "SW196",
+    "SW215",
+    "SW216",
+    "SW217",
+    "SW218",
+    "SW219",
+    "SW220",
+    "SW221",
+    "SW222",
+    "SW223"
    ],
    "cols": 6
   },
   {
    "file": "ALL - round 5 Sweetheart front side and back views.png",
-   "subtitle": "Round 5, Sweetheart: model sheets of my proposed line-up 2A for the build: three views of each weapon.",
+   "subtitle": "Round 5, Sweetheart: three views of single weapons for the build: the six of line-up 2A and two of line-up 3A.",
    "codes": [
     "SW95",
     "SW96",
@@ -4421,6 +5870,9 @@
     "SWFX46",
     "SWFX47",
     "SWFX48",
+    "SWFX76",
+    "SWFX77",
+    "SWFX78",
     "SWFX11",
     "SWFX12",
     "SWFX13",
@@ -4433,7 +5885,8 @@
     "SWFX20",
     "SWFX21",
     "SWFX24",
-    "SWFX25"
+    "SWFX25",
+    "SWFX26"
    ],
    "cols": 4
   },
@@ -4441,7 +5894,6 @@
    "file": "ALL - round 5 Sweetheart single-weapon effects 2 of 3.png",
    "subtitle": "Round 5, Sweetheart: effects on one weapon (effects-off pictures first, storyboards last) 2 of 3.",
    "codes": [
-    "SWFX26",
     "SWFX27",
     "SWFX28",
     "SWFX29",
@@ -4459,7 +5911,12 @@
     "SWFX41",
     "SWFX42",
     "SWFX43",
-    "SWFX44"
+    "SWFX44",
+    "SWFX50",
+    "SWFX51",
+    "SWFX52",
+    "SWFX53",
+    "SWFX54"
    ],
    "cols": 4
   },
@@ -4467,11 +5924,6 @@
    "file": "ALL - round 5 Sweetheart single-weapon effects 3 of 3.png",
    "subtitle": "Round 5, Sweetheart: effects on one weapon (effects-off pictures first, storyboards last) 3 of 3.",
    "codes": [
-    "SWFX50",
-    "SWFX51",
-    "SWFX52",
-    "SWFX53",
-    "SWFX54",
     "SWFX55",
     "SWFX56",
     "SWFX57",
@@ -4481,17 +5933,24 @@
     "SWFX63",
     "SWFX64",
     "SWFX65",
+    "SWFX74",
+    "SWFX80",
+    "SWFX81",
+    "SWFX82",
+    "SWFX83",
     "SWFX58",
     "SWFX67",
     "SWFX68",
     "SWFX69",
-    "SWFX70"
+    "SWFX70",
+    "SWFX73",
+    "SWFX75"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Sweetheart set reveals 1 of 4.png",
-   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 1 of 4.",
+   "file": "ALL - round 5 Sweetheart set reveals 1 of 5.png",
+   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 1 of 5.",
    "codes": [
     "SW69",
     "SW86",
@@ -4500,25 +5959,32 @@
     "SW120",
     "SW145",
     "SW159",
+    "SW174",
+    "SW176",
+    "SW182",
+    "SW197",
+    "SW211",
     "SWFX49",
     "SWFX59",
     "SWFX66",
     "SWFX71",
+    "SWFX72",
+    "SWFX79",
     "SW20",
-    "SW21",
+    "SW21"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Sweetheart set reveals 2 of 5.png",
+   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 2 of 5.",
+   "codes": [
     "SW22",
     "SW23",
     "SW24",
     "SW25",
     "SW26",
-    "SW27"
-   ],
-   "cols": 4
-  },
-  {
-   "file": "ALL - round 5 Sweetheart set reveals 2 of 4.png",
-   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 2 of 4.",
-   "codes": [
+    "SW27",
     "SW42",
     "SW43",
     "SW44",
@@ -4532,19 +5998,19 @@
     "SW53",
     "SW54",
     "SW55",
-    "SW70",
-    "SW71",
-    "SW72",
-    "SW73",
-    "SW74",
-    "SW75"
+    "SW70"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Sweetheart set reveals 3 of 4.png",
-   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 3 of 4.",
+   "file": "ALL - round 5 Sweetheart set reveals 3 of 5.png",
+   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 3 of 5.",
    "codes": [
+    "SW71",
+    "SW72",
+    "SW73",
+    "SW74",
+    "SW75",
     "SW83",
     "SW84",
     "SW85",
@@ -4559,18 +6025,18 @@
     "SW121",
     "SW122",
     "SW123",
-    "SW124",
-    "SW125",
-    "SW137",
-    "SW138",
-    "SW139"
+    "SW124"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Sweetheart set reveals 4 of 4.png",
-   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 4 of 4.",
+   "file": "ALL - round 5 Sweetheart set reveals 4 of 5.png",
+   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 4 of 5.",
    "codes": [
+    "SW125",
+    "SW137",
+    "SW138",
+    "SW139",
     "SW140",
     "SW141",
     "SW142",
@@ -4586,8 +6052,34 @@
     "SW160",
     "SW161",
     "SW162",
-    "SW163",
-    "SW164"
+    "SW163"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Sweetheart set reveals 5 of 5.png",
+   "subtitle": "Round 5, Sweetheart: effects across the whole set (storyboards first) 5 of 5.",
+   "codes": [
+    "SW164",
+    "SW173",
+    "SW175",
+    "SW177",
+    "SW178",
+    "SW179",
+    "SW180",
+    "SW181",
+    "SW183",
+    "SW198",
+    "SW199",
+    "SW200",
+    "SW201",
+    "SW204",
+    "SW205",
+    "SW206",
+    "SW207",
+    "SW208",
+    "SW209",
+    "SW210"
    ],
    "cols": 4
   },
@@ -4601,6 +6093,8 @@
     "BD132",
     "BD161",
     "BD162",
+    "BD212",
+    "BD213",
     "BD28",
     "BD29",
     "BD30",
@@ -4620,13 +6114,15 @@
     "BD128",
     "BD148",
     "BD160",
+    "BD181",
     "BD25",
     "BD26",
     "BD27",
     "BD40",
     "BD41",
     "BD73",
-    "BD107"
+    "BD107",
+    "BD180"
    ],
    "cols": 4
   },
@@ -4640,7 +6136,13 @@
     "BD74",
     "BD75",
     "BD129",
-    "BD130"
+    "BD130",
+    "BD177",
+    "BD178",
+    "BD179",
+    "BD222",
+    "BD223",
+    "BD224"
    ],
    "cols": 4
   },
@@ -4661,7 +6163,14 @@
     "BD90",
     "BD91",
     "BD92",
-    "BD93"
+    "BD93",
+    "BD101",
+    "BD102",
+    "BD103",
+    "BD104",
+    "BD105",
+    "BD124",
+    "BD125"
    ],
    "cols": 6
   },
@@ -4669,26 +6178,33 @@
    "file": "ALL - round 5 Bardic close-ups 2 of 2.png",
    "subtitle": "Round 5, Bardic: single weapons at a higher finish 2 of 2.",
    "codes": [
-    "BD101",
-    "BD102",
-    "BD103",
-    "BD104",
-    "BD105",
-    "BD124",
-    "BD125",
     "BD140",
     "BD143",
     "BD144",
     "BD145",
     "BD146",
     "BD147",
-    "BD158"
+    "BD158",
+    "BD173",
+    "BD175",
+    "BD191",
+    "BD192",
+    "BD193",
+    "BD194",
+    "BD195",
+    "BD196",
+    "BD203",
+    "BD205",
+    "BD206",
+    "BD225",
+    "BD226",
+    "BD227"
    ],
    "cols": 6
   },
   {
-   "file": "ALL - round 5 Bardic close-ups of pairs and flails.png",
-   "subtitle": "Round 5, Bardic: single weapons at a higher finish.",
+   "file": "ALL - round 5 Bardic close-ups of pairs and flails 1 of 2.png",
+   "subtitle": "Round 5, Bardic: pairs, flails and other wide weapons at a higher finish 1 of 2.",
    "codes": [
     "BD50",
     "BD51",
@@ -4698,13 +6214,32 @@
     "BD141",
     "BD142",
     "BD157",
-    "BD159"
+    "BD159",
+    "BD174",
+    "BD176"
+   ],
+   "cols": 6
+  },
+  {
+   "file": "ALL - round 5 Bardic close-ups of pairs and flails 2 of 2.png",
+   "subtitle": "Round 5, Bardic: pairs, flails and other wide weapons at a higher finish 2 of 2.",
+   "codes": [
+    "BD197",
+    "BD198",
+    "BD199",
+    "BD204",
+    "BD228",
+    "BD229",
+    "BD230",
+    "BD231",
+    "BD232",
+    "BD233"
    ],
    "cols": 6
   },
   {
    "file": "ALL - round 5 Bardic close-ups of guns.png",
-   "subtitle": "Round 5, Bardic: single weapons at a higher finish.",
+   "subtitle": "Round 5, Bardic: guns at a higher finish.",
    "codes": [
     "BD53",
     "BD54",
@@ -4718,13 +6253,16 @@
     "BD95",
     "BD121",
     "BD122",
-    "BD123"
+    "BD123",
+    "BD200",
+    "BD201",
+    "BD202"
    ],
    "cols": 4
   },
   {
    "file": "ALL - round 5 Bardic front side and back views.png",
-   "subtitle": "Round 5, Bardic: model sheets of my proposed line-up 2A for the build: three views of each weapon.",
+   "subtitle": "Round 5, Bardic: three views of single weapons for the build: the six of line-up 2A and two of line-up 3A.",
    "codes": [
     "BD109",
     "BD110",
@@ -4738,8 +6276,8 @@
    "cols": 3
   },
   {
-   "file": "ALL - round 5 Bardic single-weapon effects 1 of 6.png",
-   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 1 of 6.",
+   "file": "ALL - round 5 Bardic single-weapon effects 1 of 7.png",
+   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 1 of 7.",
    "codes": [
     "BDFX23",
     "BDFX24",
@@ -4750,6 +6288,10 @@
     "BDFX41",
     "BDFX68",
     "BDFX69",
+    "BDFX157",
+    "BDFX158",
+    "BDFX159",
+    "BDFX160",
     "BDFX11",
     "BDFX12",
     "BDFX13",
@@ -4759,17 +6301,17 @@
     "BDFX17",
     "BDFX18",
     "BDFX19",
-    "BDFX20",
-    "BDFX21",
-    "BDFX22",
-    "BDFX25"
+    "BDFX20"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic single-weapon effects 2 of 6.png",
-   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 2 of 6.",
+   "file": "ALL - round 5 Bardic single-weapon effects 2 of 7.png",
+   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 2 of 7.",
    "codes": [
+    "BDFX21",
+    "BDFX22",
+    "BDFX25",
     "BDFX26",
     "BDFX27",
     "BDFX28",
@@ -4789,16 +6331,16 @@
     "BDFX47",
     "BDFX48",
     "BDFX49",
-    "BDFX51",
-    "BDFX52",
-    "BDFX53"
+    "BDFX51"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic single-weapon effects 3 of 6.png",
-   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 3 of 6.",
+   "file": "ALL - round 5 Bardic single-weapon effects 3 of 7.png",
+   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 3 of 7.",
    "codes": [
+    "BDFX52",
+    "BDFX53",
     "BDFX54",
     "BDFX55",
     "BDFX56",
@@ -4819,15 +6361,15 @@
     "BDFX75",
     "BDFX76",
     "BDFX77",
-    "BDFX78",
-    "BDFX79"
+    "BDFX78"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic single-weapon effects 4 of 6.png",
-   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 4 of 6.",
+   "file": "ALL - round 5 Bardic single-weapon effects 4 of 7.png",
+   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 4 of 7.",
    "codes": [
+    "BDFX79",
     "BDFX80",
     "BDFX81",
     "BDFX82",
@@ -4854,8 +6396,8 @@
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic single-weapon effects 5 of 6.png",
-   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 5 of 6.",
+   "file": "ALL - round 5 Bardic single-weapon effects 5 of 7.png",
+   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 5 of 7.",
    "codes": [
     "BDFX108",
     "BDFX109",
@@ -4878,25 +6420,45 @@
     "BDFX127",
     "BDFX128",
     "BDFX129",
-    "BDFX130"
+    "BDFX130",
+    "BDFX131"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic single-weapon effects 6 of 6.png",
-   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 6 of 6.",
+   "file": "ALL - round 5 Bardic single-weapon effects 6 of 7.png",
+   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 6 of 7.",
    "codes": [
-    "BDFX131",
     "BDFX132",
     "BDFX133",
     "BDFX134",
     "BDFX135",
     "BDFX136",
     "BDFX137",
+    "BDFX146",
+    "BDFX147",
+    "BDFX148",
+    "BDFX149",
+    "BDFX150",
+    "BDFX151",
+    "BDFX152",
+    "BDFX154",
+    "BDFX156",
+    "BDFX162",
+    "BDFX163",
+    "BDFX164",
+    "BDFX165",
     "BDFX50",
     "BDFX70",
     "BDFX71",
-    "BDFX90",
+    "BDFX90"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Bardic single-weapon effects 7 of 7.png",
+   "subtitle": "Round 5, Bardic: effects on one weapon (effects-off pictures first, storyboards last) 7 of 7.",
+   "codes": [
     "BDFX91",
     "BDFX92",
     "BDFX93",
@@ -4907,13 +6469,19 @@
     "BDFX139",
     "BDFX140",
     "BDFX141",
-    "BDFX142"
+    "BDFX142",
+    "BDFX143",
+    "BDFX144",
+    "BDFX145",
+    "BDFX153",
+    "BDFX155",
+    "BDFX161"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic set reveals 1 of 3.png",
-   "subtitle": "Round 5, Bardic: effects across the whole set (storyboards first) 1 of 3.",
+   "file": "ALL - round 5 Bardic set reveals 1 of 4.png",
+   "subtitle": "Round 5, Bardic: effects across the whole set (storyboards first) 1 of 4.",
    "codes": [
     "BD80",
     "BD117",
@@ -4921,6 +6489,11 @@
     "BD138",
     "BD156",
     "BD172",
+    "BD184",
+    "BD188",
+    "BD207",
+    "BD209",
+    "BD221",
     "BD31",
     "BD32",
     "BD33",
@@ -4929,19 +6502,19 @@
     "BD36",
     "BD37",
     "BD38",
-    "BD61",
-    "BD62",
-    "BD63",
-    "BD64",
-    "BD65",
-    "BD66"
+    "BD61"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic set reveals 2 of 3.png",
-   "subtitle": "Round 5, Bardic: effects across the whole set (storyboards first) 2 of 3.",
+   "file": "ALL - round 5 Bardic set reveals 2 of 4.png",
+   "subtitle": "Round 5, Bardic: effects across the whole set (storyboards first) 2 of 4.",
    "codes": [
+    "BD62",
+    "BD63",
+    "BD64",
+    "BD65",
+    "BD66",
     "BD67",
     "BD69",
     "BD70",
@@ -4956,19 +6529,19 @@
     "BD98",
     "BD99",
     "BD100",
-    "BD115",
-    "BD116",
-    "BD119",
-    "BD120",
-    "BD133",
-    "BD134"
+    "BD115"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Bardic set reveals 3 of 3.png",
-   "subtitle": "Round 5, Bardic: effects across the whole set (storyboards first) 3 of 3.",
+   "file": "ALL - round 5 Bardic set reveals 3 of 4.png",
+   "subtitle": "Round 5, Bardic: effects across the whole set (storyboards first) 3 of 4.",
    "codes": [
+    "BD116",
+    "BD119",
+    "BD120",
+    "BD133",
+    "BD134",
     "BD135",
     "BD136",
     "BD137",
@@ -4983,10 +6556,34 @@
     "BD165",
     "BD166",
     "BD167",
-    "BD168",
+    "BD168"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Bardic set reveals 4 of 4.png",
+   "subtitle": "Round 5, Bardic: effects across the whole set (storyboards first) 4 of 4.",
+   "codes": [
     "BD169",
     "BD170",
-    "BD171"
+    "BD171",
+    "BD182",
+    "BD183",
+    "BD185",
+    "BD186",
+    "BD187",
+    "BD189",
+    "BD190",
+    "BD208",
+    "BD210",
+    "BD211",
+    "BD214",
+    "BD215",
+    "BD216",
+    "BD217",
+    "BD218",
+    "BD219",
+    "BD220"
    ],
    "cols": 4
   },
@@ -5000,6 +6597,8 @@
     "TR165",
     "TR209",
     "TR210",
+    "TR271",
+    "TR272",
     "TR36",
     "TR37",
     "TR38",
@@ -5011,7 +6610,8 @@
     "TR141",
     "TR161",
     "TR185",
-    "TR208"
+    "TR208",
+    "TR231"
    ],
    "cols": 4
   },
@@ -5026,13 +6626,19 @@
     "TR90",
     "TR91",
     "TR162",
-    "TR163"
+    "TR163",
+    "TR228",
+    "TR229",
+    "TR230",
+    "TR281",
+    "TR282",
+    "TR283"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Trickster close-ups 1 of 2.png",
-   "subtitle": "Round 5, Trickster: single weapons at a higher finish 1 of 2.",
+   "file": "ALL - round 5 Trickster close-ups 1 of 3.png",
+   "subtitle": "Round 5, Trickster: single weapons at a higher finish 1 of 3.",
    "codes": [
     "TR53",
     "TR54",
@@ -5050,15 +6656,15 @@
     "TR115",
     "TR116",
     "TR117",
-    "TR118"
+    "TR118",
+    "TR133"
    ],
    "cols": 6
   },
   {
-   "file": "ALL - round 5 Trickster close-ups 2 of 2.png",
-   "subtitle": "Round 5, Trickster: single weapons at a higher finish 2 of 2.",
+   "file": "ALL - round 5 Trickster close-ups 2 of 3.png",
+   "subtitle": "Round 5, Trickster: single weapons at a higher finish 2 of 3.",
    "codes": [
-    "TR133",
     "TR134",
     "TR135",
     "TR136",
@@ -5073,13 +6679,41 @@
     "TR183",
     "TR184",
     "TR206",
-    "TR207"
+    "TR207",
+    "TR227",
+    "TR251",
+    "TR252"
+   ],
+   "cols": 6
+  },
+  {
+   "file": "ALL - round 5 Trickster close-ups 3 of 3.png",
+   "subtitle": "Round 5, Trickster: single weapons at a higher finish 3 of 3.",
+   "codes": [
+    "TR253",
+    "TR254",
+    "TR255",
+    "TR256",
+    "TR257",
+    "TR258",
+    "TR259",
+    "TR260",
+    "TR261",
+    "TR262",
+    "TR263",
+    "TR284",
+    "TR285",
+    "TR286",
+    "TR287",
+    "TR289",
+    "TR290",
+    "TR292"
    ],
    "cols": 6
   },
   {
    "file": "ALL - round 5 Trickster close-ups of pairs and flails.png",
-   "subtitle": "Round 5, Trickster: single weapons at a higher finish.",
+   "subtitle": "Round 5, Trickster: pairs, flails and other wide weapons at a higher finish.",
    "codes": [
     "TR59",
     "TR95",
@@ -5090,13 +6724,18 @@
     "TR157",
     "TR159",
     "TR179",
-    "TR205"
+    "TR205",
+    "TR224",
+    "TR225",
+    "TR226",
+    "TR288",
+    "TR291"
    ],
    "cols": 6
   },
   {
    "file": "ALL - round 5 Trickster front side and back views.png",
-   "subtitle": "Round 5, Trickster: model sheets of my proposed line-up 2A for the build: three views of each weapon.",
+   "subtitle": "Round 5, Trickster: three views of single weapons for the build: the six of line-up 2A and two of line-up 3A.",
    "codes": [
     "TR142",
     "TR143",
@@ -5119,6 +6758,9 @@
     "TRFX24",
     "TRFX38",
     "TRFX39",
+    "TRFX71",
+    "TRFX72",
+    "TRFX73",
     "TRFX11",
     "TRFX12",
     "TRFX13",
@@ -5131,7 +6773,8 @@
     "TRFX20",
     "TRFX25",
     "TRFX26",
-    "TRFX27"
+    "TRFX27",
+    "TRFX28"
    ],
    "cols": 4
   },
@@ -5139,7 +6782,6 @@
    "file": "ALL - round 5 Trickster single-weapon effects 2 of 3.png",
    "subtitle": "Round 5, Trickster: effects on one weapon (effects-off pictures first, storyboards last) 2 of 3.",
    "codes": [
-    "TRFX28",
     "TRFX29",
     "TRFX30",
     "TRFX31",
@@ -5157,7 +6799,12 @@
     "TRFX45",
     "TRFX46",
     "TRFX47",
-    "TRFX48"
+    "TRFX48",
+    "TRFX49",
+    "TRFX50",
+    "TRFX52",
+    "TRFX53",
+    "TRFX54"
    ],
    "cols": 4
   },
@@ -5165,16 +6812,16 @@
    "file": "ALL - round 5 Trickster single-weapon effects 3 of 3.png",
    "subtitle": "Round 5, Trickster: effects on one weapon (effects-off pictures first, storyboards last) 3 of 3.",
    "codes": [
-    "TRFX49",
-    "TRFX50",
-    "TRFX52",
-    "TRFX53",
-    "TRFX54",
     "TRFX57",
     "TRFX58",
     "TRFX59",
     "TRFX60",
     "TRFX61",
+    "TRFX75",
+    "TRFX76",
+    "TRFX77",
+    "TRFX78",
+    "TRFX79",
     "TRFX51",
     "TRFX55",
     "TRFX56",
@@ -5183,13 +6830,17 @@
     "TRFX64",
     "TRFX65",
     "TRFX66",
-    "TRFX67"
+    "TRFX67",
+    "TRFX68",
+    "TRFX69",
+    "TRFX70",
+    "TRFX74"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Trickster set reveals 1 of 6.png",
-   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 1 of 6.",
+   "file": "ALL - round 5 Trickster set reveals 1 of 7.png",
+   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 1 of 7.",
    "codes": [
     "TR68",
     "TR69",
@@ -5204,7 +6855,24 @@
     "TR198",
     "TR204",
     "TR220",
-    "TR19",
+    "TR232",
+    "TR233",
+    "TR236",
+    "TR238",
+    "TR242",
+    "TR244",
+    "TR264",
+    "TR266",
+    "TR270",
+    "TR280",
+    "TR19"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Trickster set reveals 2 of 7.png",
+   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 2 of 7.",
+   "codes": [
     "TR20",
     "TR21",
     "TR22",
@@ -5212,14 +6880,7 @@
     "TR24",
     "TR25",
     "TR26",
-    "TR27"
-   ],
-   "cols": 4
-  },
-  {
-   "file": "ALL - round 5 Trickster set reveals 2 of 6.png",
-   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 2 of 6.",
-   "codes": [
+    "TR27",
     "TR28",
     "TR29",
     "TR30",
@@ -5235,20 +6896,20 @@
     "TR43",
     "TR44",
     "TR45",
-    "TR46",
+    "TR46"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Trickster set reveals 3 of 7.png",
+   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 3 of 7.",
+   "codes": [
     "TR60",
     "TR61",
     "TR62",
     "TR63",
     "TR64",
-    "TR65"
-   ],
-   "cols": 4
-  },
-  {
-   "file": "ALL - round 5 Trickster set reveals 3 of 6.png",
-   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 3 of 6.",
-   "codes": [
+    "TR65",
     "TR66",
     "TR67",
     "TR70",
@@ -5266,18 +6927,18 @@
     "TR83",
     "TR84",
     "TR85",
-    "TR86",
-    "TR87",
-    "TR103",
-    "TR104",
-    "TR105"
+    "TR86"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Trickster set reveals 4 of 6.png",
-   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 4 of 6.",
+   "file": "ALL - round 5 Trickster set reveals 4 of 7.png",
+   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 4 of 7.",
    "codes": [
+    "TR87",
+    "TR103",
+    "TR104",
+    "TR105",
     "TR106",
     "TR107",
     "TR108",
@@ -5297,16 +6958,16 @@
     "TR129",
     "TR130",
     "TR131",
-    "TR149",
-    "TR150",
-    "TR151"
+    "TR149"
    ],
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Trickster set reveals 5 of 6.png",
-   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 5 of 6.",
+   "file": "ALL - round 5 Trickster set reveals 5 of 7.png",
+   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 5 of 7.",
    "codes": [
+    "TR150",
+    "TR151",
     "TR152",
     "TR153",
     "TR154",
@@ -5333,8 +6994,8 @@
    "cols": 4
   },
   {
-   "file": "ALL - round 5 Trickster set reveals 6 of 6.png",
-   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 6 of 6.",
+   "file": "ALL - round 5 Trickster set reveals 6 of 7.png",
+   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 6 of 7.",
    "codes": [
     "TR195",
     "TR199",
@@ -5353,7 +7014,38 @@
     "TR219",
     "TR221",
     "TR222",
-    "TR223"
+    "TR223",
+    "TR234",
+    "TR235",
+    "TR237",
+    "TR239",
+    "TR240",
+    "TR241"
+   ],
+   "cols": 4
+  },
+  {
+   "file": "ALL - round 5 Trickster set reveals 7 of 7.png",
+   "subtitle": "Round 5, Trickster: effects across the whole set (storyboards first) 7 of 7.",
+   "codes": [
+    "TR243",
+    "TR245",
+    "TR246",
+    "TR247",
+    "TR248",
+    "TR249",
+    "TR250",
+    "TR265",
+    "TR267",
+    "TR268",
+    "TR269",
+    "TR273",
+    "TR274",
+    "TR275",
+    "TR276",
+    "TR277",
+    "TR278",
+    "TR279"
    ],
    "cols": 4
   }
