@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 2:55 PM Mountain Time: first-look sheets made and saved here so far: 4 of 10 (TV1, SE1, PA1, JB1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 2:58 PM Mountain Time: first-look sheets made and saved here so far: 5 of 10 (TV1, SE1, PA1, JB1, SU1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -168,6 +168,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 | 2 | SE1 | Look 1 Seamstress | 1 of 1 | [labelled sheet](SE1%20-%20Look%201%20Seamstress%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two button discs sit one above the other in their own column. |
 | 3 | PA1 | Look 8 Paper Crane | 2 of 2 | [labelled sheet](PA1%20-%20Look%208%20Paper%20Crane%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing, not a 3D render. Six pieces as listed, 3D look, plain background. The three stars sit above the fans in one column, and the two fans overlap a little. |
 | 4 | JB1 | Look 6 Jewel Beetle | 2 of 2 | [labelled sheet](JB1%20-%20Look%206%20Jewel%20Beetle%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing and its bow had crossed limbs. Six pieces as listed, one row, 3D look. The background is a little lighter in the middle than at the edges. |
+| 5 | SU1 | Look 7 Sunstone | 1 of 1 | [labelled sheet](SU1%20-%20Look%207%20Sunstone%20sheet.jpg) | Six pieces as listed, 3D look, every piece ornamented. The sun disc ring sits above the jaguar claw pair in one column. The claw pair came out as clawed gloves; the small gold knuckle caps are jaguar faces. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -199,9 +200,15 @@ Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached
 
 ### Added from the third sheet on
 
-The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1. Made before it: TV1, SE1.
+The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1. Made before it: TV1, SE1.
 
 > Every one of the six pieces is ornamented as richly as the largest one. Each piece has its own small story detail that belongs to the set, and none of them looks like a plain tool: the small pieces and the pairs get the same carving, inlay, engraving and layered trim as the hero piece.
+
+### Added from the fifth sheet on
+
+The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1.
+
+> Rendering check: show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: every part has real thickness and rounded bevels, glossy surfaces mirror the studio lights with sharp highlights, shading changes smoothly across each curved surface, parts cast small real shadows on the parts beneath them, and there is no black or dark outline around any shape.
 
 ### TV1, Look 10 Tavern
 
@@ -271,4 +278,21 @@ The six pieces, left to right:
 6. A weevil rapier (about 115 cm): a long, slim, straight polished blade that grows out of the long curved snout of a weevil; the weevil's round body is the guard, a glossy shell shifting green to gold to violet and dotted with small engraved pits, with its two bent feelers sweeping back as the knuckle bow and its six bronze legs folded round the grip; the grip is wrapped in dark green leather with fine bronze wire and ends in a small domed shell pommel.
 
 Set style, Jewel Beetle: jewel beetles and other armoured insects rebuilt as one matching set. Glossy, hard, lacquer-smooth shell that shifts colour from emerald green to gold to deep violet as it curves, set on dark antique bronze; thin clear amber wings with fine veins; violet gem eyes; bright polished steel edges; dark green leather grips. Shape language: domed wing cases, forked horns, branching jaws, segmented bodies and feelers, jointed legs that clasp the shafts; engraved rows of dots and fine ridges on the shells. Colours: green, gold and violet shell on dark bronze only; no yellow and black stripes, no honeycomb, no honey, no bees and no flowers. Handsome and armoured, like fine jewellery, not creepy.
+```
+
+### SU1, Look 7 Sunstone
+
+- Materials line: turquoise mosaic of tiny tiles with fine dark grout lines, warm hammered and polished gold, glossy black volcanic glass with rippled chipped facets, dark oiled hardwood, soft bright green feathers and red-brown leather cord
+- Glow line: Nothing on this set glows.
+
+```text
+The six pieces, left to right:
+1. An obsidian-edged sword club (about 125 cm): a broad, flat, paddle-shaped club of dark polished hardwood with a row of large square blades of glossy black volcanic glass set along both long sides, each one chipped to a clean edge; both flat faces are covered in a turquoise mosaic of tiny tiles laid in a stepped pattern around a round gold sun disc with pointed rays; gold bands at the neck, a grip wrapped in red-brown leather cord, a gold pommel cast as a small smiling sun face and a short tassel of bright green feathers.
+2. A feathered serpent spear (about 215 cm): the head is a large leaf-shaped point of glossy black volcanic glass with a rippled chipped surface, held in the open jaws of a gold feathered serpent head with turquoise mosaic scales and a round red shell eye; a thick ruff of long bright green feathers fans out behind the serpent's head, and its body winds three times round the top of the shaft as a raised spiral of turquoise tiles; on a dark hardwood shaft with gold bands, a leather cord grip and a stepped gold butt cap.
+3. A sun disc throwing ring (about 45 cm across): a wide flat ring of bright gold with sixteen pointed sun rays round its outside, each ray tipped with a small triangle of black volcanic glass with a clean edge; the face of the ring is laid with two bands of turquoise mosaic in a stepped pattern and a ring of small gold spirals; one segment of the ring is a grip bar wrapped in red-brown leather cord, and two short green feather tassels hang from gold loops beside it.
+4. A jaguar claw pair (each about 45 cm): two matching hand pieces, each a gold jaguar paw that sits over the fist, with a leather-wrapped cross-bar grip inside and four long curved claws of glossy black volcanic glass; the back of each paw is covered in turquoise mosaic dotted with black rosette spots like a jaguar's coat, the knuckles are capped with small gold jaguar faces, and the cuff is a wide gold band with a stepped border and a short fringe of green feathers; shown side by side and mirrored.
+5. An obsidian dagger pair (each about 50 cm): two matching daggers, each with a broad leaf-shaped blade of glossy black volcanic glass with a rippled chipped surface and a clean edge; the handle of each is a gold eagle whose open beak grips the base of the blade, its head and folded wings covered in turquoise mosaic feathers with a red shell eye; the grip below is wrapped in leather cord and ends in a stepped gold pommel with a small green feather tassel; shown side by side and mirrored.
+6. A sun stone maul (about 150 cm): the head is a thick, heavy round drum of pale carved stone like a great sun calendar stone, mounted with its round face to the front; the face is carved in three rings of stepped and spiral patterns round a central gold sun face, with the rings picked out in turquoise mosaic; the rim is bound in a heavy gold band set with eight blunt square gold striking blocks like short sun rays; a collar of green feathers sits under the head; on a stout dark hardwood haft with gold bands, turquoise mosaic rings, a leather cord grip and a stepped gold end cap.
+
+Set style, Sunstone: the treasury of an ancient sun kingdom rebuilt as one matching set. Turquoise mosaic of tiny hand-cut tiles, bright warm gold, glossy black volcanic glass with rippled chipped edges, dark polished hardwood, red-brown leather cord and trims of bright green feathers. Shape language: stepped borders, round sun discs with pointed rays, feathered serpents, jaguars and eagles, spirals. Colours: turquoise, gold, black and feather green only, with tiny red shell accents; no red enamel, no blue enamel, no pearls and no vines. Bold, sunny and regal. No skulls and no bones.
 ```

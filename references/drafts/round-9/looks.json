@@ -30,6 +30,18 @@
    ]
   },
   {
+   "code": "SU1",
+   "name": "Look 7 Sunstone",
+   "weapons": [
+    "Obsidian-edged sword club",
+    "Feathered serpent spear",
+    "Sun disc throwing ring",
+    "Jaguar claw pair",
+    "Obsidian dagger pair",
+    "Sun stone maul"
+   ]
+  },
+  {
    "code": "PA1",
    "name": "Look 8 Paper Crane",
    "weapons": [
