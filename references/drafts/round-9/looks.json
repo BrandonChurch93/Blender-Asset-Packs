@@ -30,6 +30,18 @@
    ]
   },
   {
+   "code": "CF1",
+   "name": "Look 3 Cactus Flower",
+   "weapons": [
+    "Barrel cactus mace",
+    "Saguaro fork spear",
+    "Agave leaf dagger pair",
+    "Prickly pear throwing discs",
+    "Ocotillo bow",
+    "Aloe leaf sabre"
+   ]
+  },
+  {
    "code": "CB1",
    "name": "Look 4 Cherry Blossom",
    "weapons": [
@@ -112,6 +124,25 @@
     "Cleaver battle axe",
     "Carving-set dagger pair"
    ]
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 9 ten first looks.jpg",
+   "subtitle": "Round 9 first looks: ten new sets (1 to 5 girly, 6 to 10 other). Two join Storybook.",
+   "codes": [
+    "SE1",
+    "GD1",
+    "CF1",
+    "CB1",
+    "LM1",
+    "JB1",
+    "SU1",
+    "PA1",
+    "HL1",
+    "TV1"
+   ],
+   "cols": 3
   }
  ]
 }
