@@ -776,6 +776,11 @@
   function showDialog(d) {
     if (d.open) return;
     d.showModal();
+    // The Close button takes the focus. This is done here and not with an autofocus attribute, because
+    // inside a frame on another site the browser logs an error for every autofocus attribute it meets
+    // while the page loads.
+    const first = d.querySelector('[data-first-focus]');
+    if (first) first.focus({ preventScroll: true });
     openStack.push(d);
     document.documentElement.classList.add('is-modal');
   }
@@ -806,29 +811,35 @@
       }
       toast('Copy did not work here. The text is selected, so copy it by hand.');
     };
+    // The older copy command is tried first. It needs no permission, so it also works when the page is
+    // shown inside a frame on another site, where the newer clipboard interface is refused, and it runs
+    // straight inside the click or tap, which some browsers insist on.
     const legacy = () => {
       let ok = false;
+      let ta = null;
       try {
-        const ta = document.createElement('textarea');
+        ta = document.createElement('textarea');
         ta.value = text;
         ta.setAttribute('readonly', '');
         ta.setAttribute('aria-hidden', 'true');
-        ta.style.cssText = 'position:fixed;left:0;top:0;width:1px;height:1px;opacity:0';
+        ta.style.cssText = 'position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;font-size:16px';
         (topDialog() || document.body).appendChild(ta);
         ta.select();
+        ta.setSelectionRange(0, text.length);
         ok = document.execCommand('copy');
-        ta.remove();
-        if (btn) btn.focus({ preventScroll: true });
       } catch (err) {
         ok = false;
       }
-      if (ok) toast(okMsg);
-      else failed();
+      if (ta) ta.remove();
+      if (btn) btn.focus({ preventScroll: true });
+      return ok;
     };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => toast(okMsg), legacy);
+    if (legacy()) {
+      toast(okMsg);
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => toast(okMsg), failed);
     } else {
-      legacy();
+      failed();
     }
   }
 
@@ -1004,8 +1015,9 @@
       if (hi.decode) hi.decode().then(swap, swap);
       else swap();
     };
-    // GitHub now and then answers one request with an error. Try once more a moment later;
-    // if that fails too, the zoomed picture stays the 1920 px copy from this site.
+    // A request for the original now and then comes back as an error (seen in testing).
+    // Try once more a moment later; if that fails too, the zoomed picture stays the
+    // 1920 px copy from this site.
     hi.onerror = () => {
       if (again) return;
       setTimeout(() => {
