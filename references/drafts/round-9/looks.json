@@ -18,6 +18,18 @@
    ]
   },
   {
+   "code": "JB1",
+   "name": "Look 6 Jewel Beetle",
+   "weapons": [
+    "Stag beetle glaive",
+    "Rhinoceros beetle hammer",
+    "Mantis sickle pair",
+    "Wing-case dagger pair",
+    "Longhorn bow",
+    "Weevil rapier"
+   ]
+  },
+  {
    "code": "PA1",
    "name": "Look 8 Paper Crane",
    "weapons": [

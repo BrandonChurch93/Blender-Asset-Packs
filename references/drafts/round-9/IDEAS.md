@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 2:52 PM Mountain Time: first-look sheets made and saved here so far: 3 of 10 (TV1, SE1, PA1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 2:55 PM Mountain Time: first-look sheets made and saved here so far: 4 of 10 (TV1, SE1, PA1, JB1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -167,6 +167,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 | 1 | TV1 | Look 10 Tavern | 1 of 1 | [labelled sheet](TV1%20-%20Look%2010%20Tavern%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two rings overlap a little; the keg ends are plain oak, not copper plates. |
 | 2 | SE1 | Look 1 Seamstress | 1 of 1 | [labelled sheet](SE1%20-%20Look%201%20Seamstress%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two button discs sit one above the other in their own column. |
 | 3 | PA1 | Look 8 Paper Crane | 2 of 2 | [labelled sheet](PA1%20-%20Look%208%20Paper%20Crane%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing, not a 3D render. Six pieces as listed, 3D look, plain background. The three stars sit above the fans in one column, and the two fans overlap a little. |
+| 4 | JB1 | Look 6 Jewel Beetle | 2 of 2 | [labelled sheet](JB1%20-%20Look%206%20Jewel%20Beetle%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing and its bow had crossed limbs. Six pieces as listed, one row, 3D look. The background is a little lighter in the middle than at the edges. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -198,7 +199,7 @@ Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached
 
 ### Added from the third sheet on
 
-The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1. Made before it: TV1, SE1.
+The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1. Made before it: TV1, SE1.
 
 > Every one of the six pieces is ornamented as richly as the largest one. Each piece has its own small story detail that belongs to the set, and none of them looks like a plain tool: the small pieces and the pairs get the same carving, inlay, engraving and layered trim as the hero piece.
 
@@ -252,4 +253,22 @@ The six pieces, left to right:
 6. A paper-boat battle axe (about 125 cm): the head is a folded paper boat of white lacquered metal mounted with its keel outward, so the long curved keel is the broad polished axe edge and the pointed centre sail rises as the back spike; the hull sides carry red panels with a gold wave pattern and a row of small gold rivets along the fold lines; on a red lacquered haft with gold bands, a white cord-wrapped grip and a gold end cap.
 
 Set style, Paper Crane: folded paper shapes rebuilt as one matching set in metal. Crisp white lacquered metal plates with sharp, clean fold lines and flat facets, like thick folded card; panels of red paper printed with small gold wave, cloud and crane patterns; bright polished steel along the working edges; red lacquered shafts, gold bands and fittings, white cord wraps and short red silk tassels. Shape language: paper cranes, paper planes, paper boats, folded hats, fans and pleats; every form is flat planes and straight folds, with no curves except the fan rims. Colours: white, red and gold only, with polished steel edges; no blue, no green and no black. Neat, light-hearted and precise. No masks, no dragons and no flowers.
+```
+
+### JB1, Look 6 Jewel Beetle
+
+- Materials line: glossy colour-shifting beetle shell with a deep clear-coat shine, dark antique bronze with soft wear on the high points, thin clear amber wing membrane, faceted violet gems, mirror-polished steel and dark green leather
+- Glow line: Nothing on this set glows.
+- Added for take 2: Correction for this take: the last attempt came out as an outlined, painted illustration, which is wrong. Show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: cast bronze with real thickness and rounded bevels, hard glossy shell that mirrors the studio lights with sharp highlights, shading that changes smoothly across each dome, small real shadows where the legs sit on the shafts, and no black or dark outline around any shape. The glaive is the tallest piece, on a long shaft that fills the height of the image. The bow is one single smooth C-shaped bow: the beetle body is the grip in the middle, one long feeler sweeps up and the other sweeps down as the two limbs, and the string runs straight between the two tips; the limbs do not cross.
+
+```text
+The six pieces, left to right:
+1. A stag beetle glaive (about 215 cm): the head is a great stag beetle sculpted in dark bronze with a glossy shell that shifts from emerald green to gold to violet; its two huge branching jaws sweep up and forward as a pair of broad curved blades with bright polished inner edges, the domed wing cases form the socket and are engraved with fine rows of dots, and six small bronze legs clasp the shaft; on a dark bronze shaft with segmented collars like a beetle's body, a grip wrapped in dark green leather and a butt cap shaped like a folded wing tip.
+2. A rhinoceros beetle hammer (about 150 cm): the head is a massive rhinoceros beetle body set across the haft, its high domed shell shifting green, gold and violet; the big forked nose horn curves forward as a thick striking beak and the smaller head horn rises behind it, with a heavy flat bronze striking face on the back end framed by engraved wing-case ridges; six bronze legs grip the collar; on a stout dark bronze haft with segmented bands, a dark green leather grip and a rounded bronze end cap engraved like a beetle's underside.
+3. A mantis sickle pair (each about 60 cm): two matching hand sickles, each one shaped like a praying mantis forearm: a long green-gold shell arm that folds forward into a deeply curved polished blade with a row of small even teeth along its inner edge; a small sculpted mantis head with large violet eyes sits at the joint, a pair of thin folded bronze wings forms the hand guard, and the grip is wrapped in dark green leather with a pointed bronze pommel; shown side by side and mirrored.
+4. A wing-case dagger pair (each about 50 cm): two matching daggers, each blade a single long beetle wing case, broad and leaf-shaped, glossy emerald shifting to gold and violet on the flat with fine engraved lines running its length, and a bright polished steel edge all round; under each blade a thin clear amber inner wing with fine veins fans out as the cross guard; the grip is dark bronze cast as a segmented beetle body with tiny folded legs and a round violet gem pommel; shown side by side and mirrored.
+5. A longhorn bow (about 170 cm): a tall recurve bow whose two limbs are the long, segmented, back-swept feelers of a longhorn beetle in dark bronze, each segment capped with a ring of green-gold shell, tapering to curled tips that hold the string; the grip in the middle is the beetle's body, a glossy green-violet shell with engraved wing cases, six bronze legs wrapped around the handle and two small violet gem eyes; with a fine pale bowstring.
+6. A weevil rapier (about 115 cm): a long, slim, straight polished blade that grows out of the long curved snout of a weevil; the weevil's round body is the guard, a glossy shell shifting green to gold to violet and dotted with small engraved pits, with its two bent feelers sweeping back as the knuckle bow and its six bronze legs folded round the grip; the grip is wrapped in dark green leather with fine bronze wire and ends in a small domed shell pommel.
+
+Set style, Jewel Beetle: jewel beetles and other armoured insects rebuilt as one matching set. Glossy, hard, lacquer-smooth shell that shifts colour from emerald green to gold to deep violet as it curves, set on dark antique bronze; thin clear amber wings with fine veins; violet gem eyes; bright polished steel edges; dark green leather grips. Shape language: domed wing cases, forked horns, branching jaws, segmented bodies and feelers, jointed legs that clasp the shafts; engraved rows of dots and fine ridges on the shells. Colours: green, gold and violet shell on dark bronze only; no yellow and black stripes, no honeycomb, no honey, no bees and no flowers. Handsome and armoured, like fine jewellery, not creepy.
 ```
