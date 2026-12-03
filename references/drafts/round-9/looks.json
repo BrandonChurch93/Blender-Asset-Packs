@@ -1,0 +1,21 @@
+{
+ "round": 9,
+ "band_note": "Round 9 first look",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "clean_format": "jpg",
+ "looks": [
+  {
+   "code": "TV1",
+   "name": "Look 10 Tavern",
+   "weapons": [
+    "Keg maul",
+    "Corkscrew rapier",
+    "Roasting-spit spear",
+    "Barrel-hoop throwing rings",
+    "Cleaver battle axe",
+    "Carving-set dagger pair"
+   ]
+  }
+ ]
+}

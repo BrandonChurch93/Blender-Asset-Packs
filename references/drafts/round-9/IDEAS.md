@@ -1,6 +1,6 @@
-# Round 9: ten new set ideas (words only)
+# Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 2:45 PM Mountain Time: this file is text only. No picture has been made for round 9 yet. Pictures follow one sheet at a time, each pushed here before the next one starts.
+Status on December 3, 2026, 2:47 PM Mountain Time: first-look sheets made and saved here so far: 1 of 10 (TV1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -158,7 +158,55 @@ Look: a fantasy inn turned into weapons, in carved oak barrel staves, iron hoops
 
 Closest earlier look: Corsair (ship's barrels and brass). This one is inn objects on dry land, played for fun the way Trickster is.
 
-## What is not in this file yet
+## The pictures
 
-- The picture prompts. They are added here as each sheet is made.
-- Any picture. None exists for round 9 at the time of this commit.
+First looks only: one concept sheet per idea, six pieces on one sheet. They are made in the order the 3d Asset Manager set (Tavern, Seamstress, Paper Crane, Jewel Beetle, Sunstone, Highland, Geode, Cherry Blossom, Lotus Mahal, Cactus Flower), one take each, with a second take only when a piece came out broken.
+
+| Made | Code | Look | Take used | Sheet | Check |
+|---|---|---|---|---|---|
+| 1 | TV1 | Look 10 Tavern | 1 of 1 | [labelled sheet](TV1%20-%20Look%2010%20Tavern%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two rings overlap a little; the keg ends are plain oak, not copper plates. |
+
+The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
+
+## Picture prompts
+
+Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached to every request to show the rendering only: round 8 Storybook (take 2) and round 8 Paradise (take 1). The full prompt of a sheet is these four parts in order: the reference note, the shared opening, the sheet's own part, the shared closing. `{materials}` and `{glow}` are filled in from the sheet's own two lines. Every prompt exactly as sent is in `prompts.json`.
+
+### Reference note
+
+> Two reference images are attached. They show the required RENDERING ONLY: the same solid 3D game-model look with real reflections, the same soft studio lighting and the same plain flat grey background with no dividing lines. Do not copy any item, shape, motif, colour or material from the reference images; every design comes only from the description below.
+
+### Shared opening
+
+> Most important: this must look like a photograph of real, solid, manufactured objects rendered in a 3D game engine, with hard specular highlights on polished metal, true reflections, and visible material texture and light wear. Every material looks real: {materials}. It must not look like a painting, an illustration or anime art: no ink outlines, no drawn lines, no soft airbrushed shading.
+>
+> Concept sheet for a 3D game asset pack, wide 16:9 landscape. Six original decorative fantasy game prop weapons from one matching set stand side by side in ONE single horizontal row, six separate evenly spaced columns, each shown whole in a flat, straight-on view with no perspective tilt. Never stack one above another. Nothing is cropped, nothing overlaps, there is a clear strip of empty grey between neighbours and a margin on all four sides. Long pieces stand upright with the working end at the top and fill most of the height. Small pieces are drawn larger than true scale, about two thirds of the image height. A piece listed as a pair or a set shows its parts close together in its own column and counts as one of the six. All six clearly belong to the same set. One single continuous grey background: no dividing lines, panels, frames or borders between the items.
+
+### Shared closing
+
+> These are big, bold, chunky hero props with thick, solid, strong working ends, built like the finest collector's pieces and a master craftsman's best work: nothing thin, flimsy, dainty or fragile. Each one has a much larger and more dramatic working end than an ordinary one, one unforgettable signature feature, and rich layers of ornament. Silhouettes stay clean and instantly readable. Every piece has a clear grip sized for a hand and a clear edge, point or striking head.
+>
+> Quality bar: each one must look like the rarest, most wanted legendary item in a AAA fantasy action RPG: a bold, instantly readable silhouette, one clear focal point, and rich layered ornament.
+>
+> Rendering: finished 3D game models shown in a high-end real-time engine render. Physically based materials, accurate metal reflections, crisp bevels, fine surface detail that reads up close, believable construction with collars, pins, wraps and joints. This is a 3D render, not a drawing: no ink outlines, no cel shading, no painterly brush marks. Effects are switched off: no sparkles, smoke, flames, mist, light rays or loose particles. {glow} Plain flat neutral mid-grey studio background, soft even studio light, a small soft contact shadow under each item and no other shadows.
+>
+> The background is one flat, even mid-grey from edge to edge, exactly the same tone behind every item: no vertical bands, no panels, no stripes, no gradients between items.
+>
+> No text, letters, numbers, writing, labels, captions, logos or watermarks anywhere. No characters, hands, stands, racks, extra props or scenery. Original designs only.
+
+### TV1, Look 10 Tavern
+
+- Materials line: oiled oak with real grain, hammered copper, cast brass, forged black iron and mirror-polished steel
+- Glow line: Nothing on this set glows.
+
+```text
+The six pieces, left to right:
+1. A keg maul (about 150 cm): the head is a whole small oak ale keg lying sideways across the top of the haft, made of carved oak staves bound by four thick black iron hoops, with a polished brass tap on its front and a cork bung on top; both round ends are capped with heavy studded copper striking plates; on a thick dark oak haft with copper bands, a leather-wrapped grip and a brass end cap, with a hop vine and pale green hop cones wound around the collar below the keg.
+2. A corkscrew rapier (about 120 cm): the long blade is a thick polished steel corkscrew, an open spiral that narrows steadily to a fine straight point; the hand guard is a domed copper tankard lid with a curved brass tankard handle sweeping down as the knuckle guard; a turned oak grip; the pommel is a brass-capped cork.
+3. A roasting-spit spear (about 220 cm): a long black wrought-iron shaft ending in a broad leaf-shaped polished steel spearhead; just below the head a two-pronged forged iron roasting fork curves up on both sides like a pair of horns, above a round copper drip-pan collar; an oak grip section bound with copper wire sits in the middle, and the butt end is a brass crank handle.
+4. A pair of barrel-hoop throwing rings (each about 40 cm across): two flat rings made from wide black iron barrel hoops with rows of copper rivets, the outer rim ground bright to a clean edge all the way round; across the inside of each ring runs a short carved oak stave as the hand grip, with brass caps where it meets the hoop.
+5. A cleaver battle axe (about 130 cm): the head is one huge kitchen cleaver blade, a wide, heavy rectangle of polished steel with a gently curved cutting edge, a round hanging hole in its top corner, an engraved copper spine and three big brass rivets; a curved black iron pot hook stands on the back as the counterweight; on a stout oak haft with iron bands, a leather-wrapped grip and a brass barrel-tap end cap.
+6. A carving-set dagger pair (each about 45 cm): a matched carving knife and carving fork; the knife has a broad polished steel blade with a clipped point, the fork has two long straight steel prongs; both have thick carved oak barrel-stave handles with a small black iron hoop at each end, copper bolsters and brass end caps.
+
+Set style, Tavern: a merry fantasy inn turned into one matching set. Warm carved oak barrel staves with visible grain, black wrought-iron hoops and rivets, polished copper, bright brass taps and fittings, mirror-polished steel, brown leather wraps, and green hop vines with pale green hop cones as the one living ornament. Shape language: kegs, tankards, taps, corkscrews and kitchen tools. Colours: warm oak brown, black iron, copper, brass and hop green only; no blue, no red and no gold filigree. Hearty, jolly and beautifully made, with carved and engraved detail on every surface.
+```
