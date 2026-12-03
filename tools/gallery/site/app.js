@@ -53,7 +53,10 @@
     groupBy[g.id] = g;
   });
 
-  const HASH = { start: 'start', decisions: 'decisions', SW: 'sweetheart', BD: 'bardic', TR: 'trickster' };
+  const HASH = { start: 'start', decisions: 'decisions' };
+  G.sets.forEach((s) => {
+    HASH[s.key] = s.slug;
+  });
   const FROM_HASH = {};
   Object.keys(HASH).forEach((k) => {
     FROM_HASH[HASH[k]] = k;
@@ -61,7 +64,9 @@
   // Pixel size of the full pictures on GitHub, by shape.
   const FULL = { w: [2752, 1536], t: [1536, 2752], m: [1792, 2400] };
   const KIND_LABEL = {
+    look: 'First look',
     lineup: 'Line-ups',
+    choose: 'Four to choose from, one sheet per kind of weapon',
     new: 'New weapon ideas',
     guns: 'Guns, three to a sheet',
     fxbase: 'Effects switched off',
@@ -169,7 +174,7 @@
         n += 1;
       });
       if (!n) return;
-      if (state.order === 'new') blocks.forEach((b) => b.items.reverse());
+      if (state.order === 'new' && g.id !== 'looks') blocks.forEach((b) => b.items.reverse());
       out.push({ g: g, blocks: blocks, n: n });
     });
     return out;
@@ -182,13 +187,52 @@
   }
 
   // ---------------------------------------------------------------- views
+  const count = (n) => ' <span class="count">' + n + '</span>';
+  const sheetsOf = (codes) => (codes || []).map((c) => by.get(c)).filter(Boolean);
+
+  // The first looks that were not taken further, split the way they were asked for.
+  function otherLooks(level) {
+    const F = G.firstLooks || {};
+    const h = level || 'h3';
+    const part = (label, codes) => {
+      const sheets = sheetsOf(codes);
+      if (!sheets.length) return '';
+      return '<' + h + ' class="sub">' + label + count(sheets.length) + '</' + h + '>' + grids(sheets);
+    };
+    return (
+      '<div data-scope>' +
+      part('Girly', F.girly) +
+      part('To go with Bardic and Trickster', F.other) +
+      '</div>'
+    );
+  }
+
   function viewSet(key) {
     const st = setBy[key];
     const blocks = setBlocks(key);
+    const about = st.about ? '<p class="about">' + esc(st.about) + '</p>' : '';
+    // The set of first looks has one kind and no order, so it is shown without the order switch.
+    if (blocks.length === 1 && blocks[0].g.id === 'looks') {
+      return (
+        '<section class="section section--intro"><div class="view-head"><div><h2 tabindex="-1">' +
+        esc(st.name) +
+        '</h2>' +
+        about +
+        '<p>' +
+        plural(st.count, 'picture', 'pictures') +
+        '. ' +
+        esc(blocks[0].g.note) +
+        '</p></div></div>' +
+        otherLooks('h3') +
+        '</section>'
+      );
+    }
     let html =
       '<section class="section section--intro"><div class="view-head"><div><h2 tabindex="-1">' +
       esc(st.name) +
-      '</h2><p>' +
+      '</h2>' +
+      about +
+      '<p>' +
       fmt(st.count) +
       ' pictures. Within each kind, the ' +
       (state.order === 'new' ? 'newest' : 'oldest') +
@@ -233,46 +277,112 @@
   }
 
   function viewStart() {
-    const liked = G.likedRelated.map((c) => by.get(c));
-    const newest = [];
-    G.sets.forEach((st) => (G.newest[st.key] || []).forEach((c) => newest.push(by.get(c))));
-    let shortN = 0;
-    G.sets.forEach((st) => {
-      shortN += (G.shortlist[st.key] || []).length;
-    });
+    const newSets = G.sets.filter((st) => st.isNew && st.project);
+    const oldSets = G.sets.filter((st) => !st.isNew);
+    const names = (list) => {
+      const n = list.map((st) => st.name);
+      return n.length > 1 ? n.slice(0, -1).join(', ') + ' and ' + n[n.length - 1] : n.join('');
+    };
+    const shortOf = (list) => list.reduce((n, st) => n + (G.shortlist[st.key] || []).length, 0);
+    const shortBlocks = (list) =>
+      list
+        .map((st) => {
+          const sheets = sheetsOf(G.shortlist[st.key]);
+          return '<div data-scope><h3 class="sub">' + esc(st.name) + count(sheets.length) + '</h3>' + grids(sheets) + '</div>';
+        })
+        .join('');
+    const looksLeft = sheetsOf((G.firstLooks.girly || []).concat(G.firstLooks.other || [])).length;
+    const jumps = [
+      ['s-new', 'Three new packs'],
+      ['s-projects', 'Two projects'],
+      ['s-short', 'Shortlist for the new packs'],
+      ['s-looks', 'Other first looks'],
+      ['s-old', names(oldSets)],
+      ['s-all', 'Everything else'],
+    ];
+
     let html =
       '<section class="section section--intro"><h2 tabindex="-1">How to use this page</h2><ol class="steps">' +
-      '<li><strong>Look.</strong> Open a set in the bar above, or search for a code or a word such as “halo”. Select any picture to see it large, with its notes.</li>' +
+      '<li><strong>Look.</strong> Open a pack in the bar above, or search for a code or a word such as “halo”. Select any picture to see it large, with its notes.</li>' +
       '<li><strong>Star.</strong> Star the pictures you want to keep. The star is on every picture and in the large view.</li>' +
       '<li><strong>Send.</strong> Open My picks, copy the codes and paste them into the chat.</li>' +
-      '</ol></section>';
+      '</ol><nav class="chips chips--wrap" aria-label="On this page">' +
+      jumps.map((j) => '<button type="button" class="chip" data-jump="' + j[0] + '">' + esc(j[1]) + '</button>').join('') +
+      '</nav></section>';
+
+    // Three new packs: one row each.
     html +=
-      '<section class="section" data-scope><h2>You liked SWFX41</h2><p>SWFX41 first, then the pictures closest to it: the same scythe with its effect off, the halo on other weapons, the halo over a whole set, and four effects on the newest scythe.</p>' +
-      grids(liked) +
-      '</section>';
-    html +=
-      '<section class="section" data-scope><h2>Newest line-ups</h2><p>Line-ups 6A and 6B for each set, the last sheets made. 6A is line-up 5A with every weapon in an all-out version; 6B is an alternative built from other all-out versions. Six weapons per set is an assumption, and any weapon can be swapped.</p>' +
-      grids(newest) +
-      '</section>';
-    html +=
-      '<section class="section"><h2>Shortlist</h2><p>' +
-      fmt(shortN) +
-      ' pictures, picked by Computer as the strongest of the night. A suggestion, not a decision.</p>';
-    G.sets.forEach((st) => {
-      const sheets = (G.shortlist[st.key] || []).map((c) => by.get(c));
+      '<section class="section" id="s-new"><h2 tabindex="-1">Three new packs</h2>' +
+      '<p>Made overnight on December 3. You asked for ten first looks and said to pick three if no reply came within ten minutes. None came, so at 12:12 AM Computer picked ' +
+      esc(names(newSets)) +
+      '. Every pick and rating in this gallery is Computer’s, and nothing is approved. Any pack can be swapped for one of the ' +
+      looksLeft +
+      ' other first looks.</p>' +
+      '<p>Each row shows where the pack started, then line-ups 6A, 6B and 6C (three different sixes; 6A is Computer’s first choice), then the four set reveals Computer rates highest.</p>';
+    newSets.forEach((st) => {
       html +=
-        '<div data-scope><h3 class="sub">' +
+        '<div class="pack" data-scope><h3 class="sub">' +
         esc(st.name) +
-        ' <span class="count">' +
-        sheets.length +
-        '</span></h3>' +
-        grids(sheets) +
-        '</div>';
+        count(fmt(st.count)) +
+        '</h3><p>' +
+        esc((st.about || '').replace(/^New overnight\.\s*/, '')) +
+        '</p>' +
+        grids(sheetsOf((G.lead || {})[st.key])) +
+        '<p class="more"><button type="button" class="btn" data-view="' +
+        st.key +
+        '">See all ' +
+        fmt(st.count) +
+        ' ' +
+        esc(st.name) +
+        ' pictures</button></p></div>';
     });
+    html += '</section>';
+
+    // Two projects: line-up 6A of every pack, side by side.
     html +=
-      '</section><section class="section"><h2>Everything else</h2><p>All ' +
+      '<section class="section" id="s-projects"><h2 tabindex="-1">Two projects</h2>' +
+      '<p>You said this becomes two projects of three packs each. Line-up 6A of each pack is shown side by side, so you can check that the three packs in a project look different from one another.</p>';
+    (G.projects || []).forEach((pr) => {
+      const sheets = sheetsOf(pr.sets.map((k) => (G.newest[k] || [])[0]));
+      html += '<div data-scope><h3 class="sub">' + esc(pr.title) + '</h3><p>' + esc(pr.note) + '</p>' + grids(sheets) + '</div>';
+    });
+    html += '</section>';
+
+    html +=
+      '<section class="section" id="s-short"><h2 tabindex="-1">Shortlist for the new packs</h2><p>' +
+      fmt(shortOf(newSets)) +
+      ' pictures, picked by Computer as the strongest of the night. A suggestion, not a decision.</p>' +
+      shortBlocks(newSets) +
+      '</section>';
+
+    html +=
+      '<section class="section" id="s-looks"><h2 tabindex="-1">The ' +
+      looksLeft +
+      ' other first looks</h2><p>Not taken further. Any of them can replace one of the three packs: say which, and it gets the same treatment. Computer’s runner-ups were Nocturne for the girly project and Corsair for the other.</p>' +
+      otherLooks('h3') +
+      '</section>';
+
+    // The three earlier packs, unchanged.
+    const newestOld = [];
+    oldSets.forEach((st) => (G.newest[st.key] || []).forEach((c) => newestOld.push(c)));
+    html +=
+      '<section class="section" id="s-old"><h2 tabindex="-1">' +
+      esc(names(oldSets)) +
+      '</h2><p>You said you already know what you want to do with these three and will send the exact pictures. None of their pictures were touched overnight; what follows is the same as before.</p>' +
+      '<div data-scope><h3 class="sub">You liked SWFX41</h3><p>SWFX41 first, then the pictures closest to it: the same scythe with its effect off, the halo on other weapons, the halo over a whole set, and four effects on the newest scythe.</p>' +
+      grids(sheetsOf(G.likedRelated)) +
+      '</div><div data-scope><h3 class="sub">Newest line-ups</h3><p>Line-ups 6A and 6B for each set. 6A is line-up 5A with every weapon in an all-out version; 6B is an alternative built from other all-out versions. Six weapons per set is an assumption, and any weapon can be swapped.</p>' +
+      grids(sheetsOf(newestOld)) +
+      '</div><h3 class="sub">Shortlist' +
+      count(fmt(shortOf(oldSets))) +
+      '</h3><p>Picked by Computer as the strongest of the earlier rounds. A suggestion, not a decision.</p>' +
+      shortBlocks(oldSets) +
+      '</section>';
+
+    html +=
+      '<section class="section" id="s-all"><h2 tabindex="-1">Everything else</h2><p>All ' +
       fmt(G.total) +
-      ' pictures are in the three sets, and the choices that are still open are under Decisions. Rounds 1 to 4 are not in this gallery.</p><div class="chips chips--wrap">' +
+      ' pictures are in the tabs above, and the choices that are still open are under Decisions. Rounds 1 to 4 are not in this gallery.</p><div class="chips chips--wrap">' +
       G.sets
         .map(
           (st) =>
@@ -293,21 +403,42 @@
 
   function viewDecisions() {
     const D = G.decisions;
+    const groups = (G.decisionGroups || []).filter((g) => D.some((d) => d.grp === g.id));
+    const grouped = groups.length > 1;
+    const groupTitle = {};
+    groups.forEach((g) => {
+      groupTitle[g.id] = g.title;
+    });
+    const num = new Map();
+    D.forEach((d, i) => num.set(d.id, i + 1));
+    const toc = (list) =>
+      '<ol class="toc" role="list">' +
+      list
+        .map(
+          (d) =>
+            '<li><button type="button" data-jump="d-' +
+            d.id +
+            '"><span class="toc__n">' +
+            num.get(d.id) +
+            '</span><span>' +
+            esc(d.title) +
+            '</span></button></li>'
+        )
+        .join('') +
+      '</ol>';
     let html =
       '<section class="section section--intro"><h2 tabindex="-1">Open decisions</h2><p>' +
       D.length +
-      ' choices that are still open, each with the pictures that bear on it. Nothing here is decided until you say so.</p><ol class="toc" role="list">' +
-      D.map(
-        (d, i) =>
-          '<li><button type="button" data-jump="d-' +
-          d.id +
-          '"><span class="toc__n">' +
-          (i + 1) +
-          '</span><span>' +
-          esc(d.title) +
-          '</span></button></li>'
-      ).join('') +
-      '</ol></section>';
+      ' choices that are still open, each with the pictures that bear on it. Nothing here is decided until you say so.</p>';
+    if (grouped) {
+      groups.forEach((g) => {
+        const list = D.filter((d) => d.grp === g.id);
+        html += '<h3 class="sub">' + esc(g.title) + count(list.length) + '</h3><p>' + esc(g.note) + '</p>' + toc(list);
+      });
+    } else {
+      html += toc(D);
+    }
+    html += '</section>';
     D.forEach((d, i) => {
       html +=
         '<section class="section" id="d-' +
@@ -316,6 +447,7 @@
         (i + 1) +
         ' of ' +
         D.length +
+        (grouped && groupTitle[d.grp] ? ' · ' + esc(groupTitle[d.grp]) : '') +
         '</p><h3 class="dec-title" tabindex="-1">' +
         esc(d.title) +
         '</h3><p>' +
@@ -363,6 +495,8 @@
           'round' + s.r,
         ].join(' ')
       );
+      // An arbalest is a crossbow, so either word finds the same pictures.
+      if (h.indexOf('arbalest') !== -1 && h.indexOf('crossbow') === -1) h += ' crossbow';
       hay.set(s.c, h);
     }
     return h;
@@ -385,7 +519,7 @@
       return (
         '<section class="section section--intro empty"><h2 tabindex="-1">Nothing matches ' +
         shown +
-        '</h2><p>Try a code such as SWFX41, a weapon such as scythe, or an effect such as halo.</p><p><button type="button" class="btn" data-clear>Clear search</button></p></section>'
+        '</h2><p>Try a code such as PT182, a weapon such as scythe, a pack such as Alchemist, or an effect such as halo.</p><p><button type="button" class="btn" data-clear>Clear search</button></p></section>'
       );
     }
     lastCount = plural(hits.size, 'picture matches', 'pictures match') + ' ' + q;
@@ -429,9 +563,9 @@
   // ---------------------------------------------------------------- tabs, bar and scrolling
   function buildTabs() {
     const items = [
-      ['start', 'Start here', ''],
-      ['decisions', 'Decisions', G.decisions.length + '<span class="sr-only"> open</span>'],
-    ].concat(G.sets.map((s) => [s.key, s.name, fmt(s.count) + '<span class="sr-only"> pictures</span>']));
+      ['start', 'Start here', '', false],
+      ['decisions', 'Decisions', G.decisions.length + '<span class="sr-only"> open</span>', false],
+    ].concat(G.sets.map((s) => [s.key, s.name, fmt(s.count) + '<span class="sr-only"> pictures</span>', !!s.isNew]));
     $('#tabs').innerHTML = items
       .map(
         (it) =>
@@ -439,6 +573,7 @@
           it[0] +
           '">' +
           esc(it[1]) +
+          (it[3] ? '<span class="tab__new"><span class="sr-only">, </span>New</span>' : '') +
           (it[2] ? '<span class="tab__n"><span class="sr-only">, </span>' + it[2] + '</span>' : '') +
           '</button>'
       )
@@ -709,7 +844,7 @@
   }
 
   function linkCodes(text, self) {
-    return esc(text).replace(/\b(?:SW|BD|TR)(?:FX)?\d+\b/g, (c) =>
+    return esc(text).replace(/\b[A-Z]{2}(?:FX)?\d+\b/g, (c) =>
       c !== self && by.has(c) ? '<button type="button" class="codelink" data-goto="' + c + '">' + c + '</button>' : c
     );
   }
@@ -858,7 +993,7 @@
     return { x: px + (cw - w) / 2, y: py + (ch - h) / 2, w: w, h: h, ar: ar };
   }
 
-  function loadFull(s) {
+  function loadFull(s, again) {
     if (img.dataset.from !== 'local') return;
     const hi = new Image();
     const swap = () => {
@@ -868,6 +1003,14 @@
     hi.onload = () => {
       if (hi.decode) hi.decode().then(swap, swap);
       else swap();
+    };
+    // GitHub now and then answers one request with an error. Try once more a moment later;
+    // if that fails too, the zoomed picture stays the 1920 px copy from this site.
+    hi.onerror = () => {
+      if (again) return;
+      setTimeout(() => {
+        if (lb.open && cur() === s && LB.zoom) loadFull(s, true);
+      }, 1200);
     };
     hi.src = G.rawBase + s.u;
   }

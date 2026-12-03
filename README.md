@@ -25,12 +25,14 @@ Brandon said he likes music notes as the Bardic effect and wants them refined, a
 Round 5 is done: 987 pictures in `references/drafts/round-5/`, made overnight on all three sets. It holds 156 more new weapons and 24 more guns, three all-out versions of each weapon Brandon named, eight proposed line-ups of six per set, the Bardic music-note effect worked through in style, colour, amount and form, Trickster reveals A and B refined and joined by new ideas, and Sweetheart effects and reveals. Each set has a "start here" page of the 24 sheets the maker judged most useful.
 Round 6 is done: 14 pictures in `references/drafts/round-6/`, a short finishing pass made straight after round 5. It holds two more proposed line-ups of six per set (6A and 6B), built from the all-out versions, and effects-off pictures of the eight weapons that are new in 6A. A further 21 sheets were planned and not made; their prompts are kept in `round-6/planned.json`.
 Brandon said that SWFX41 (round 5, a halo of light coming down over the Seraph scythe) looks great. That is recorded as a sheet he likes, not as a choice. He could not look through the sheets attached in the chat, so a scrollable gallery of all 1,001 kept pictures of rounds 5 and 6 was built for him and published there. Its source is in `tools/gallery/`.
+Brandon then decided to turn the work into two projects: one with three girly packs, Sweetheart and two new ones, and one with Bardic, Trickster and a third pack. He said he already knows what he wants to do with Sweetheart, Bardic and Trickster and will name the exact pictures himself. What the two projects are called, and whether the second gets a repo of its own, is not decided; until he says, both stay in this repo.
+Round 7 is done: 981 pictures in `references/drafts/round-7/`, made overnight on three new packs. Brandon asked for ten first looks and allowed the maker to pick three if he did not answer within ten minutes. No answer came, so the maker picked Pearl Tide and Faewing (girly) and Alchemist (to go with Bardic and Trickster). The round holds eleven proposed line-ups of six per pack, 232 new weapons, bolder versions, close-ups, front, side and back views, effects and set reveals, and a shortlist of 24 sheets per pack. The three packs, the line-ups and the shortlists are the maker's picks, not Brandon's; he can swap any pack for another of the ten first looks. The gallery in `tools/gallery/` now holds rounds 5 to 7, 1,982 pictures.
 See `references/drafts/README.md` for the codes. Brandon chooses the weapons of each set and one effect per set. Nothing is approved yet, so `references/approved/` is empty. No Blender work starts before he approves the designs.
 
 ## What comes next, in order
 
-1. Brandon picks, from rounds 4, 5 and 6: how many weapons each set has and which ones (Sweetheart, Bardic, Trickster), the look of the Bardic music notes, how Trickster uses reveals A and B, one effect for Sweetheart, and the reveal of each set.
-2. High-fidelity master picture of every weapon in the three sets. Approved ones go in `references/approved/`, only on Brandon's word.
+1. Brandon picks. For Sweetheart, Bardic and Trickster, from rounds 4, 5 and 6, he said he will name the exact pictures: how many weapons each set has and which ones, the look of the Bardic music notes, how Trickster uses reveals A and B, one effect for Sweetheart, and the reveal of each set. For the new packs, from round 7: whether Pearl Tide, Faewing and Alchemist stay or another first look takes a place, then the weapons, one effect and the reveal of each.
+2. High-fidelity master picture of every weapon in every set that goes ahead. Approved ones go in `references/approved/`, only on Brandon's word.
 3. The plan, kit and config are written into this repo.
 4. The weapons are built, checked and frozen.
 5. The film is built with the finished weapons, then the portfolio screenshot, the loop and the public review page.
@@ -42,4 +44,4 @@ See `references/drafts/README.md` for the codes. Brandon chooses the weapons of 
 | `references/drafts/` | Every draft picture made for Brandon to choose from, by round |
 | `references/approved/` | Pictures Brandon has approved. Empty until he says which |
 | `tools/refs/` | Small scripts that label the draft pictures |
-| `tools/gallery/` | Source of the gallery page for looking through rounds 5 and 6 (pictures not included) |
+| `tools/gallery/` | Source of the gallery page for looking through rounds 5 to 7 (pictures not included) |

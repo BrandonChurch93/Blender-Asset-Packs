@@ -189,6 +189,16 @@ strong { font-weight: 600; color: var(--color-text); }
   color: var(--color-text-faint);
   font-variant-numeric: tabular-nums;
 }
+/* Marks the packs that were made in the latest overnight run. */
+.tab__new {
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-full);
+  background: var(--color-primary-highlight);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--color-primary);
+}
 
 .tools {
   display: flex;
@@ -348,6 +358,25 @@ main [tabindex='-1']:focus { outline: none; }
   color: var(--color-text-muted);
 }
 .sub + .grid { margin-top: var(--space-3); }
+/* Text under a sub-heading on the start page, and the short description at the top of a new pack. */
+.section [data-scope] > p {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+}
+.section [data-scope] > p.more { margin-top: var(--space-5); }
+.view-head p.about {
+  font-size: var(--text-base);
+  color: var(--color-text);
+}
+.pack + .pack {
+  margin-top: var(--space-10);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-divider);
+}
+/* The five lead pictures of a new pack sit in one row at the medium tile size when the page is wide enough. */
+@media (min-width: 1200px) {
+  html[data-tile='m'] .pack .grid--w { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
 
 .steps {
   display: grid;
@@ -377,6 +406,8 @@ main [tabindex='-1']:focus { outline: none; }
 }
 .section > p.kicker { margin-top: 0; color: var(--color-primary); }
 .links { font-size: var(--text-sm); }
+/* Text links on a line of their own: tall enough to tap (44 px). */
+.links a { display: inline-block; padding-block: 14px; }
 
 .count {
   font-size: var(--text-xs);
@@ -887,6 +918,7 @@ dialog { color: var(--color-text); }
 }
 
 .codelink {
+  position: relative;
   padding: 0;
   font: inherit;
   font-weight: 500;
@@ -894,6 +926,12 @@ dialog { color: var(--color-text); }
   text-decoration: underline;
   text-underline-offset: 0.2em;
   font-variant-numeric: tabular-nums;
+}
+/* A code inside a sentence stays text-sized; its tap area reaches 11 px above and below the text (45 px tall). */
+.codelink::after {
+  content: "";
+  position: absolute;
+  inset: -11px -2px;
 }
 .codelink:hover { color: var(--color-primary-hover); }
 .codelink:active { color: var(--color-primary-active); }

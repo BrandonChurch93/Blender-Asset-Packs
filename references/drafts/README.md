@@ -8,6 +8,7 @@ Round 1 used A to H and J. Round 2 used K to N and P to V. There is no I and no 
 A letter is never used twice, so a code always means the same picture.
 From round 3 on, the three chosen sets have two-letter codes: SW is Sweetheart, BD is Bardic, TR is Trickster. The number after it is the sheet. A single weapon is named by its sheet and its number on that sheet, for example "TR3 number 2".
 From round 4 on, FX after the set letters marks an effect picture: SWFX0 is the Sweetheart weapon with effects off, SWFX1 to SWFX5 are five effects added to that same frame.
+Round 7 adds three packs with two-letter codes of their own: PT is Pearl Tide, FW is Faewing, AL is Alchemist. Seven more looks have one first-look sheet each and were not taken further: NC Nocturne, PC Porcelain, SN Snow Queen, QB Queen Bee, AT Atelier, FG Forgemaster and CS Corsair.
 These codes belong to Pack 2 only. Pack 1 used some of the same letters for other looks.
 
 File names start with the code. Each labelled picture carries its code and name in a dark band along the top, starting at the top-left corner.
@@ -600,3 +601,235 @@ Notes made while the gallery was built:
 - Wording corrected. Five captions said Brandon had approved Trickster's reveals A and B. He said he likes them (December 2, 2:29 AM MT); he has not approved them. The captions of TR232 and TR233 now read "loud (the look you liked)", and those of TR234, TR276 and the planned TR298 now read "the reveal you liked". The pictures are unchanged.
 - Six sheets are filed differently in the gallery than on the round 5 overview pages. SWFX49, SWFX59, SWFX66, SWFX71, SWFX72 and SWFX79 each show one weapon, but they sit on the "Sweetheart set reveals" overview pages, because their descriptions use the word "six" (each weapon has six wings). The gallery files them under single-weapon effects, which is where they belong. The overview pages were not remade.
 - The shortlist of 24 sheets per set, the line-ups and the wording of the 14 decisions in the gallery are the assistant's judging. None of them is a choice by Brandon.
+
+## Round 7: an overnight run on three new packs, Pearl Tide, Faewing and Alchemist
+
+981 pictures made overnight on December 2 and 3, 2026, between 11:56 PM and 5:41 AM MT, for Brandon to choose from in the morning.
+
+What Brandon said (December 2, 11:49 PM MT), in full:
+
+> "This honestly looks great! Already know what I wanna do with these three weapon packs, but I've actually decided that I want to turn this into two separate projects, one with three girly packs, one of those packs will be sweetheart, and then the other with the trickster and the Bardrick, and then a third. For the three that we already have generated many images for, let's leave those alone for now. I'll tell you the exact pics tomorrow. Tonight what I want you to do is do something similar. Pick three new designs, two girly ones, and one other one, to go with the Bardrick and trickster, and do what you did last night, just continually generate images and approve on them that way when I wake up tomorrow I have a bunch of different options. Plan to stop tomorrow about 9 AM. The last thing you should output is this document that you just shared with me, with the three new weapon pack designs in there for me to review. You may work from start to finish
+>
+> For your very 1st round, if you could, cause I'm a stay awake for a few more minutes, output like 10 different options: if you do not hear from me after 10 minutes of sending it, you may go ahead and pick the 3 that you like the best. Maybe give me six girly options and for non-girly? Just make sure for the options that they're not super repetitive with one another, that they're visually distinct and have their own unique flavor"
+
+How that was read. These are readings, not Brandon's words, and he can correct any of them:
+
+- The work is now two projects. One holds three girly packs: Sweetheart and two new ones. The other holds Bardic (his "Bardrick"), Trickster and one new pack. What the two projects are called, and whether the second gets a repo of its own, is not decided. Until he says, everything stays in this repo.
+- "The three that we already have generated many images for" are Sweetheart, Bardic and Trickster. None of their pictures was touched in this round. He said he will name the exact pictures himself.
+- "10 different options" with "six girly options and for non-girly" is read as six girly looks and four others. The ten first looks were sent at 11:59 PM. Girly: Faewing (FW1), Pearl Tide (PT1), Nocturne (NC1), Porcelain (PC1), Snow Queen (SN1) and Queen Bee (QB1). Others: Alchemist (AL1), Atelier (AT1), Forgemaster (FG1) and Corsair (CS1).
+- No reply came in the ten minutes he gave, so at 12:12 AM the maker picked three, as he had allowed ("you may go ahead and pick the 3 that you like the best"): Pearl Tide and Faewing for the girly project, and Alchemist to go with Bardic and Trickster. The runner-ups were Nocturne and Corsair. These three are the maker's picks, not Brandon's, and he can swap any of them for another first look.
+- Faewing was look C in round 1 and look V in round 2, and Brandon said in round 1 that he liked it. Round 7's Faewing sheets (FW) are all new pictures.
+- "Approve on them" is read as "improve on them": each wave was looked at, and the next wave built on what had worked.
+- "This document that you just shared with me" is read as the gallery page he had just been sent (its source is in `tools/gallery/`). The three new packs were added to it.
+- "Plan to stop tomorrow about 9 AM" is read as 9:00 AM Mountain Time on December 3.
+- The rules from his earlier messages were carried over to the new packs: no shields, whips, umbrellas, cards, flute, tambourine or guitar axe, and no guns, because he said one gun is enough and that it is on the Bardic set. He gave those rules for the first three sets, so applying them to the new packs is a reading.
+- Nothing in this round is approved, and no Blender work has started.
+
+Where to start. Each pack has a shortlist of 24 sheets that the maker judged the most useful of the night. The lists are in `round-7/shortlist.json` and on the start page of the gallery. The judging is the maker's, not Brandon's, and no sheet on these lists is a choice made for him.
+
+What the round holds: 981 sheets (Pearl Tide 320, Faewing 325, Alchemist 329, and one first look for each of the seven looks that were not taken further):
+
+| Kind | What it is | Pearl Tide | Faewing | Alchemist |
+|---|---|---|---|---|
+| First looks | Six weapons in one look; the sheet the pack started from | 1 | 1 | 1 |
+| Line-ups | Six weapons put forward as one set, effects off, on plain grey | 21 | 20 | 21 |
+| Four to choose from | Four candidates for one place in the six, side by side | 6 | 6 | 6 |
+| New weapons | Four new weapons on a sheet | 18 | 21 | 19 |
+| Bolder versions | One weapon redrawn as three versions on a sheet | 32 | 31 | 32 |
+| Close-ups | One weapon, or one pair, alone at a higher finish | 73 | 74 | 74 |
+| Front, side and back | Three views of one weapon, for modelling | 23 | 23 | 25 |
+| Effects-off frames | One weapon in the dark studio with effects off, the starting frame for effects | 21 | 21 | 21 |
+| Single-weapon effects | One effect added to an effects-off frame | 45 | 49 | 48 |
+| Storyboards and decision sheets | Four panels: four moments of one shot, or four options side by side | 29 | 30 | 30 |
+| Set reveals | The whole set on the stage with an effect on | 51 | 49 | 52 |
+
+- First looks: ten sheets. PT1, FW1 and AL1 are in the table; the other seven are NC1, PC1, SN1, QB1, CS1, AT1 and FG1.
+- New weapons: 58 sheets of four, 232 new weapons in all (Pearl Tide 72, Faewing 84, Alchemist 76). Three of them are crossbows, one per pack (see the checks below); none is a gun.
+- Bolder versions: 95 sheets of three, 285 versions in all.
+- Line-ups: eleven named line-ups per pack, 2A, 2B, 3A, 3B, 4A, 4B, 5A, 5B, 6A, 6B and 6C. Each is a proposal of six weapons by the maker. The number of weapons per pack is Brandon's to decide; six is only what the earlier rounds assumed.
+- The other line-up sheets: the three made from each first look in wave 2; earlier passes of a named line-up; line-up 6A in three other colour schemes per pack (PT221 to PT223, FW223 to FW225, AL224 to AL226); Pearl Tide 6A with the Empress trident in place of the High-tide glaive (PT220, and PT233 as its second pass); and the three Alchemist line-ups with plain metal (AL238 to AL240).
+- Four to choose from: six sheets per pack (PT227 to PT232, FW229 to FW234, AL232 to AL237), one for each place in the six.
+- Effects and set reveals are pictures of an idea. None has been built in Blender, so how each looks in motion is not known.
+
+The twelve waves, in the order they were made. A wave is one batch of sheets made together, looked at, and then used to decide the next batch:
+
+| Wave | Saved (MT) | Sheets | What it added |
+|---|---|---|---|
+| 1 | 11:56 to 11:57 PM, December 2 | 10 | Ten first looks: six girly and four others |
+| 2 | 12:15 to 12:17 AM | 42 | For each pack: three line-ups made from its first look (pushed one step, pushed all out, and six new weapons), five sheets of new weapons, and three bolder versions of each first-look weapon |
+| 3 | 12:42 to 12:47 AM | 77 | Line-ups 2A and 2B; the first close-ups; new weapons; bolder versions; the first set reveals; the first effects-off frames |
+| 4 | 1:04 to 1:23 AM | 138 | Line-ups 3A and 3B; new weapons; bolder versions; close-ups; the first front, side and back views; the first single-weapon effects; the first storyboards; set reveals |
+| 5 | 1:37 to 1:49 AM | 122 | Line-ups 4A and 4B; close-ups; front, side and back views; effects; the first sheets of four effects side by side; set reveals |
+| 6 | 1:52 to 2:05 AM | 101 | All-out versions; new weapons; close-ups; front, side and back views; effects and storyboards; set reveals |
+| 7 | 2:11 to 3:07 AM | 124 | Line-ups 5A and 5B; new weapons; bolder versions; close-ups; front, side and back views; effects and storyboards; set reveals |
+| 8 | 3:10 to 3:30 AM | 126 | Close-ups; bolder versions; new weapons; front, side and back views; effects and storyboards; set reveals |
+| 9 | 3:37 to 4:21 AM | 138 | Line-ups 6A and 6B, with a second pass of 6A for Pearl Tide and Faewing; bolder versions; close-ups; front, side and back views; effects and storyboards; set reveals; one four-finalists sheet per pack |
+| 10 | 4:25 to 4:31 AM | 48 | Effects-off frames, effects and four-effects sheets for three more weapons per pack; set reveals |
+| 11 | 5:22 to 5:24 AM | 43 | Line-up 6C; Pearl Tide 6A with the trident; nine colour options; eighteen four-to-choose-from sheets; nine front, side and back views; second passes AL227, AL228 and FWFX88 |
+| 12 | 5:32 to 5:41 AM | 12 | PT233; the Alchemist line-ups with plain metal (AL238 to AL240) and the reveal AL242 made from one of them; reveals behind line-up 6C (PT234, FW235, AL241); close-ups PT235, PT236, FW236 and FW237 |
+
+Waves 7 and 9 each span a stop, of 46 and 31 minutes with no picture saved; see "How the run ended" below.
+
+The line-ups, as proposed by the maker. Each sheet shows the six weapons left to right in this order:
+
+| Code | Line-up | Weapons, left to right |
+|---|---|---|
+| PT182 | Pearl Tide 6A | Empress siren scythe, Empress tide-glass sword, Empress jelly staff, High-tide glaive, Great brain-coral maul, Empress nautilus flail |
+| PT181 | Pearl Tide 6B | Whale-tail great axe, Coral-throne trident, Empress urchin morning star, Empress scallop arbalest, Manta-ray glaive, Lobster-claw war pincer |
+| PT219 | Pearl Tide 6C | Narwhal-tusk lance, Orca great sword, Seahorse empress staff, Great clam axe, Sun-star great mace, Coral great bow |
+| PT122 | Pearl Tide 5A | Empress siren scythe, Tide-glass great sword, Great reef staff, Emperor angelfish axe, Empress trident, Nautilus flail |
+| PT123 | Pearl Tide 5B | Tidal-moon glaive, Orca great sword, Seahorse empress staff, Breaker halberd, Hermit-crab war hammer, Giant-squid partisan |
+| PT97 | Pearl Tide 4A | Siren-tail great scythe, Tide-glass great sword, Coral-tree staff, Angelfish great axe, Waterspout great lance, Nautilus flail |
+| PT98 | Pearl Tide 4B | Queen's trident, Great sawfish sword, Tidecrest sea-dragon scythe, Seahorse king staff, Empress conch maul, Shark-jaw great axe |
+| PT56 | Pearl Tide 3A | Queen's trident, Great sawfish sword, Tidecrest sea-dragon scythe, Kraken staff, Maelstrom great hammer, Moon-jelly flail |
+| PT57 | Pearl Tide 3B | Betta-fin great sword, Oyster great scythe, Empress sceptre mace, Sea-turtle great hammer, Seahorse king staff, Lionfish morning star |
+| PT16 | Pearl Tide 2A | Queen's trident, Sawfish great sword, Sea-dragon great scythe, Seahorse king staff, Queen conch maul, Pearl-cage flail |
+| PT17 | Pearl Tide 2B | Great wave sabre, Queen's sceptre mace, Sailfish glaive, Abalone great cleaver, Pearl moon staff, Fan-tail great axe |
+| FW186 | Faewing 6A | Great luna scythe, Great pea-pod sword, Great passion-flower staff, Great grasshopper halberd, Great toadstool hammer, Empress bluebell flail |
+| FW185 | Faewing 6B | Dragonfly glaive, Ginkgo-leaf great axe, Great hedgehog morning star, Great columbine war pick, Great honeysuckle trident, Firefly lantern staff |
+| FW222 | Faewing 6C | Foxglove war spear, Flytrap war pincer, Frog-prince great mace, Daffodil-bunch war hammer, Maple-seed twinblade, Spider-silk great bow |
+| FW126 | Faewing 5A | Luna empress scythe, Great pea-pod sword, Great willow staff, Great water-lily axe, Toadstool great hammer, Queen bluebell flail |
+| FW127 | Faewing 5B | Grasshopper great halberd, Autumn-leaf great sword, Passion-flower staff, Lotus-crown axe, Pitcher-plant maul, Bulrush great mace |
+| FW103 | Faewing 4A | Snowdrop great scythe, Pea-pod great sword, Willow staff, Water-lily great axe, Hydrangea great mace, Winter-cherry lantern flail |
+| FW104 | Faewing 4B | Luna empress scythe, Fern-frond great sword, Moonflower staff, Atlas-moth great axe, Toadstool great hammer, Queen bluebell flail |
+| FW86 | Faewing 3A | Orchid mantis scythe, Great bramble sword, Great dandelion-clock staff, Twin-beetle great axe, Great bluebell flail, Antler halberd |
+| FW62 | Faewing 3B | Luna queen scythe, Leaf great sword, Moonflower staff, Rhinoceros-beetle war hammer, Atlas-moth great axe, Fairy-ring great ring blade |
+| FW16 | Faewing 2A | Mantis great scythe, Leaf great sword, Dandelion staff, Stag-beetle great axe, Great bluebell flail, Spider-silk great bow |
+| FW17 | Faewing 2B | Luna queen scythe, Bramble great sword, Full-bloom staff, Pine-cone mace, Maple-seed twinblade, Swallowtail glaive |
+| AL186 | Alchemist 6A | Great scorpion scythe, Great hot-glass sword, Great geode staff, King-cobra great axe, Cabinet hammer, Great spiked flask flail |
+| AL187 | Alchemist 6B | Great glass-serpent scythe, Meteoric-iron great sword, Burning-glass staff, Great candelabra trident, Great bell-jar mace, Great still-coil spear |
+| AL223 | Alchemist 6C | Great amber axe, Fool's-gold and emerald hammer, Sulphur-crystal morning star, Ouroboros ring blade, Salamander flamberge, Great candle-flame glaive |
+| AL124 | Alchemist 5A | Great pour axe, Great hot-glass sword, Great geode staff, Apothecary-chest war hammer, Grand flask flail, Scorpion-sting war scythe |
+| AL125 | Alchemist 5B | Cobra-hood great axe, Great shard sword, Crystal-cluster staff, Cauldron maul, Brazier great mace, Candle-flame glaive |
+| AL101 | Alchemist 4A | Crucible-pour great axe, Hot-glass great sword, Geode staff, Apothecary-chest war hammer, Poison-apple flail, Mandrake war club |
+| AL102 | Alchemist 4B | Serpent retort scythe, Salamander flamberge, Great ouroboros staff, Bismuth great axe, Lead-to-gold maul, Caduceus trident |
+| AL58 | Alchemist 3A | Serpent retort scythe, Crystal-grown great sword, Philosopher's-tree staff, Lead-to-gold maul, Great flask flail, Bearded vial axe |
+| AL59 | Alchemist 3B | Quicksilver great scythe, Great work great sword, Serpent-crowned staff, Skull-flask great mace, Star-regulus morning star, Bottle-glass great cleaver |
+| AL16 | Alchemist 2A | Retort great scythe, Transmutation great sword, Glass-blower's staff, Mortar maul, Great flask flail, Vial-rack great axe |
+| AL37 | Alchemist 2B | Reservoir great sword, Serpent-crowned staff, Caduceus spear, Great still hammer, Censer flail, Sun-and-moon great axe |
+
+The sheets made for a decision. The Decisions view of the gallery shows the same lists with their pictures:
+
+| Set | Question | Sheets |
+|---|---|---|
+| All three new packs | Keep or swap the three new packs | The three picked: PT1, FW1, AL1; Girly first looks not picked: NC1, PC1, SN1, QB1; Other first looks not picked: CS1, AT1, FG1 |
+| Pearl Tide | Which six | Line-ups 6A, 6B, 6C, 5A, 5B, 4A, 4B, 3A, 3B, 2A, 2B: PT182, PT181, PT219, PT122, PT123, PT97, PT98, PT56, PT57, PT16, PT17; Line-up 6A with the Empress trident in place of the High-tide glaive: PT233; Four to choose from, one sheet for each place in the six: PT227, PT228, PT229, PT230, PT231, PT232; Line-up 6A in three other colour schemes: lagoon, abyss and sunset reef: PT221, PT222, PT223; Three versions of each of the newest weapons: PT154, PT155, PT156, PT157, PT158, PT183, PT184, PT185 |
+| Pearl Tide | The effect on a single weapon | Four effects per sheet: PTFX84, PTFX81, PTFX78, PTFX72, PTFX69, PTFX66; Single effects the maker rates highest: PTFX64, PTFX65, PTFX67, PTFX70, PTFX79, PTFX83 |
+| Pearl Tide | The set reveal | Finalists, then each one full size: PT213, PT204, PT205, PT207, PT208; More candidates: PT206, PT209, PT212, PT216, PT217, PT218, PT234 |
+| Faewing | Which six | Line-ups 6A, 6B, 6C, 5A, 5B, 4A, 4B, 3A, 3B, 2A, 2B: FW186, FW185, FW222, FW126, FW127, FW103, FW104, FW86, FW62, FW16, FW17; Four to choose from, one sheet for each place in the six: FW229, FW230, FW231, FW232, FW233, FW234; Line-up 6A in three other colour schemes: autumn court, night court and midsummer court: FW223, FW224, FW225; Three versions of each of the newest weapons: FW157, FW158, FW159, FW161, FW187, FW188, FW189, FW190 |
+| Faewing | The effect on a single weapon | Four effects per sheet: FWFX87, FWFX84, FWFX81, FWFX75, FWFX72, FWFX69; Single effects the maker rates highest: FWFX70, FWFX71, FWFX73, FWFX83, FWFX85, FWFX88 |
+| Faewing | The set reveal | Finalists, then each one full size: FW216, FW208, FW209, FW210, FW211; More candidates: FW213, FW215, FW218, FW220, FW221, FW235 |
+| Alchemist | Which six | Line-ups 6A, 6B, 6C, 5A, 5B, 4A, 4B, 3A, 3B, 2A, 2B: AL186, AL187, AL223, AL124, AL125, AL101, AL102, AL58, AL59, AL16, AL37; Line-ups 6A, 6B and 6C with plain metal, without the small engraved marks: AL238, AL239, AL240; Four to choose from, one sheet for each place in the six: AL232, AL233, AL234, AL235, AL236, AL237; Line-up 6A in three other colour schemes: gold-maker, poisoner and quicksilver: AL224, AL225, AL226; Three versions of each of the newest weapons: AL155, AL156, AL157, AL158, AL159, AL188, AL189, AL190 |
+| Alchemist | The effect on a single weapon | Four effects per sheet: ALFX87, ALFX84, ALFX81, ALFX75, ALFX72, ALFX69; Single effects the maker rates highest: ALFX67, ALFX70, ALFX73, ALFX74, ALFX79, ALFX80, ALFX85 |
+| Alchemist | The set reveal | Finalists, then each one full size: AL217, AL209, AL210, AL211, AL212; More candidates: AL219, AL242, AL220, AL213, AL215, AL241 |
+| All three new packs | Whether a crossbow counts as a gun | Pearl Tide: the line-up, the sheet it comes from, three versions, close-ups and effects: PT181, PT124, PT156, PT200, PT159, PTFX75, PTFX82, PTFX83, PTFX84; Faewing: the sheet it comes from, then the close-up: FW156, FW204; Alchemist: the sheet it comes from: AL24 |
+
+Pictures and files:
+
+- 760 sheets are 2752 by 1536 pixels, 203 are 1536 by 2752 (tall close-ups) and 18 are 1792 by 2400 (close-ups of pairs and other wide weapons).
+- `round-7/clean/` holds all 981 as JPEG files (quality 92, full colour detail) with no band. The file name starts with the code. The lossless PNG originals stay in the working folder of the chat that made the round and are not in this repo.
+- No labelled copies and no "ALL" overview pages were made in this round; the gallery replaces them. `python3 tools/refs/label_round.py 7 --sheets-only` makes the labelled copies from `round-7/looks.json` if they are wanted; it was tried on twelve sheets of this round, not on all 981. The page of the ten first looks was shared in the chat only.
+- `round-7/looks.json` holds the code, the name and the weapons or caption of every sheet. `round-7/prompts.json` holds the prompt, the reference pictures and the wave of every sheet. `round-7/JUDGING.md` is the maker's judging log. `round-7/shortlist.json` holds the 24 per pack.
+- All 981 sheets were made with the same picture model, `nano_banana_pro`.
+
+How the run ended. No picture was saved between 2:12 and 2:58 AM or between 3:46 and 4:18 AM: the run had stopped and was started again each time. The last picture was saved at 5:41 AM. Generation ended there, before the 9:00 AM Brandon gave, because the disk of the working folder was nearly full (1.3 GB free of 20 GB). The time after that went to packaging the round and adding it to the gallery.
+
+What was checked on the pictures (measured or seen on the files, not a judgement of taste):
+
+- 981 pictures were generated and saved in this round, and all 981 are kept. 17 of them came from a second request, after the first returned an error and no picture: AL65, AL66, AL131, ALFX34, FW3, FW6, FW190, FW192, FW200, PT114, PT187, PTFX13, PTFX14, PTFX15, PTFX17, PTFX18, PTFX19. The text of those errors was not kept.
+- The sheets were looked at wave by wave on contact sheets at reduced size, not one by one at full size. A small flaw can have been missed.
+- By name, none of the 1,021 weapons listed on the first looks, line-ups, new-weapon sheets, version sheets and four-to-choose-from sheets is a gun, a shield, a whip, an umbrella, a card, a flute, a tambourine or a guitar axe. That was checked on the weapon names, not on every picture.
+- Crossbows. A crossbow is not a gun, but it is a ranged weapon with a stock and a trigger, and each new pack has one among its sheets: twelve sheets in all (AL24, FW156, FW204, PT124, PT156, PT159, PT181, PT200, PTFX75, PTFX82, PTFX83, PTFX84). Only PT181 is a line-up (Pearl Tide 6B, the Empress scallop arbalest). Whether they stay is Brandon's call.
+- Great bows. Pearl Tide line-up 6C (PT219) holds the Coral great bow. Faewing line-ups 2A (FW16) and 6C (FW222) hold the Spider-silk great bow. A bow is not a gun; whether an arrow ships with a bow is an open question from the earlier rounds.
+- Alchemist marks. The small engraved signs on the metal were asked for in the pack's style text. AL186 and AL223 carry them, and AL187 also carries a six-point star and rune-like signs. AL238, AL239 and AL240 show the same three line-ups with plain metal, and the reveal AL242 was made from AL239.
+- Many of the designs carry sculpted creatures, wings, glass, floating parts or very fine parts. Each of these is harder to build cleanly as a game-ready model than it is to draw, and none has been tested in Blender yet.
+
+The 85 sheets with a known flaw, as the maker noted them. The gallery shows the same note on each of these sheets:
+
+| Sheet | Kind | Known flaw |
+|---|---|---|
+| PT4 | Line-up | Looks drawn rather than rendered (PT18 shows the same six as finished renders). |
+| PT5 | New weapons | The Hammerhead maul reads as a shark on a stick. |
+| PT10 | Bolder versions | The hafts run off the bottom edge. |
+| PT11 | Bolder versions | The hafts run off the bottom edge. |
+| PT13 | Bolder versions | The hafts run off the bottom edge. |
+| PT69 | Bolder versions | Cuts the shafts off (PT82 is the second pass). |
+| PT71 | Bolder versions | Shows the heads only (PT83 is the second pass). |
+| PT74 | Set reveal | The sea creatures read as dragons. |
+| PT105 | Close-up | Reads as dragons. |
+| PT129 | Bolder versions | The background is split into bands. |
+| PT130 | Bolder versions | The Three-crescent glaive is built from moons, and moons are a Trickster motif. |
+| PT139 | Close-up | Plain beside the other close-ups. |
+| PT153 | New weapons | The Sand-dollar ring blades are plain. |
+| PT182 | Line-up | The High-tide glaive is built on a crescent moon, and moons also appear in Trickster and among the Sweetheart options. |
+| PT183 | Bolder versions | The Twin-fluke great axe reads like butterfly wings. |
+| PT220 | Line-up | The whole row was redrawn instead of kept: the sword is single-edged, the maul stands head-down, and the scythe and the trident are plainer than in PT182 (PT233 is the second pass). |
+| PT228 | Four to choose from | The background is split into bands. |
+| PT229 | Four to choose from | The background is split into bands. |
+| PTFX20 | Storyboard or decision sheet | The sabre changes size and angle between panels, and panel 3 puts a full moon behind it. |
+| FW3 | Line-up | Looks drawn rather than rendered (FW18 shows the same six as finished renders). |
+| FW5 | New weapons | Looks drawn rather than rendered (FW19 shows the same four as finished renders). |
+| FW6 | New weapons | Looks drawn rather than rendered (FW20 shows the same four as finished renders). |
+| FW9 | New weapons | Looks drawn rather than rendered (FW21 shows the same four as finished renders). |
+| FW10 | Bolder versions | The background is split into three bands. |
+| FW14 | Bolder versions | The hafts run off the bottom edge. |
+| FW61 | Line-up | Came out flat and drawn (FW86 is the second pass). |
+| FW64 | Set reveal | The wings of light read as solid moth and butterfly wings. |
+| FW89 | Close-up | Drawn with two shafts (FW112 is the second pass). |
+| FW97 | Close-up | The guard is a butterfly, and butterflies are a Sweetheart motif. |
+| FW133 | Bolder versions | Small butterflies sit on the staffs, and butterflies are a Sweetheart motif. |
+| FW147 | Set reveal | A full moon fills the frame (moons are a Trickster motif) and the moths read as butterflies. |
+| FW153 | Storyboard or decision sheet | The weapons are small and dark in every frame. |
+| FW160 | Bolder versions | Cluttered, with extra objects around the clubs (FW190 is the second pass). |
+| FW161 | Bolder versions | The Great daffodil hammer carries a small butterfly. |
+| FW188 | Bolder versions | Small butterflies sit on the axes, and butterflies are a Sweetheart motif. |
+| FW189 | Bolder versions | The maces carry moth-like wings. |
+| FW190 | Bolder versions | Small butterflies sit on the clubs, and butterflies are a Sweetheart motif. |
+| FW204 | Close-up | Drawn small. |
+| FW222 | Line-up | The bow's arrow lies level and points at the twinblade. |
+| FW229 | Four to choose from | The Snowdrop great scythe carries its blade at the foot. |
+| FW231 | Four to choose from | The fireflies are drawn lit. |
+| FW237 | Close-up | Adds sprigs of foxglove, thistle, fern and bluebell that the bow in line-up 6C does not carry. |
+| FWFX20 | Single-weapon effect | The briars curl into heart shapes and carry roses, both Sweetheart motifs. |
+| FWFX69 | Storyboard or decision sheet | Printed captions appear inside the panels. |
+| FWFX72 | Storyboard or decision sheet | A stray mushroom sits at a panel edge. |
+| FWFX75 | Storyboard or decision sheet | Panel 3 is a leaf swirl, close to Sweetheart's petal swirl. |
+| FWFX82 | Single-weapon effect | The light trails end in arrowheads, so it reads like a diagram (FWFX88 is the second pass with soft round ends). |
+| FWFX86 | Single-weapon effect | A ribbon of scent, and Sweetheart already has a ribbon effect. |
+| AL2 | Line-up | Gauges on the hammer and the sword, and lettering on the glaive's blade. |
+| AL4 | Line-up | The Balance-scale flail reads as a pair of scales on a stick. |
+| AL6 | New weapons | The background is split into bands, and the trident carries two gauges. |
+| AL15 | Bolder versions | The hafts run off the bottom edge. |
+| AL17 | Line-up | A gauge and handwheels crept in (AL37 is the second pass without them). |
+| AL26 | New weapons | Came out in boxed panels (AL38 is the second pass). |
+| AL31 | Bolder versions | Shows the heads only (AL39 is the second pass). |
+| AL70 | Bolder versions | Came out tangled and cut off (AL83 is the second pass). |
+| AL94 | Close-up | The ring carries rune-like lettering. |
+| AL110 | Close-up | Small symbols are etched on the blade. |
+| AL117 | Set reveal | Reads as a symbol circle. |
+| AL139 | Close-up | A small symbol sits on the collar. |
+| AL140 | Close-up | A small symbol sits on the collar. |
+| AL141 | Close-up | Flames are lit at the guard, so the effects are not fully off, and a pipe elbow at the guard drips. |
+| AL142 | Front, side and back | Shows the flail's head three times at nearly the same angle, not a true front, side and back. |
+| AL153 | New weapons | The Scale-pan twin flail reads as a pair of scales on a stand. |
+| AL177 | Front, side and back | The views show the fire lit, so the effects are not off. |
+| AL187 | Line-up | A six-point star is engraved on the bell jar's base, and a row of rune-like signs runs down the scythe's shaft (AL239 shows the same six with plain metal). |
+| AL188 | Bolder versions | The flames are drawn lit, so the effects are not off. |
+| AL189 | Bolder versions | One highlight is heart-shaped, and a spark is drawn lit. |
+| AL191 | Close-up | A small flame is drawn lit. |
+| AL206 | Front, side and back | Small marks on the tail segments. |
+| AL216 | Set reveal | Dim. |
+| AL221 | Set reveal | A full moon hangs in the sky, and moons are a Trickster motif (AL227 is the second pass without it). |
+| AL222 | Set reveal | Small rune-like marks on the scythe's shaft and on the bell jar's base (AL242 is the third pass without them). |
+| AL223 | Line-up | The candle flame and the salamander's flame are drawn lit. |
+| AL228 | Set reveal | Still carries rune-like marks on the scythe's shaft, the spear's grip and the bell jar's base (AL242 is the third pass without them). |
+| AL230 | Front, side and back | The shafts run off the bottom edge. |
+| AL233 | Four to choose from | The background shifts tone between the weapons. |
+| AL234 | Four to choose from | The background shifts tone between the weapons, and the ouroboros staff's ring carries rune-like lettering. |
+| AL238 | Line-up | The Cabinet hammer's two rows of small drawers became one wide drawer, the red wax seal on the still above it is gone, and the sword's pommel keeps three small raised triangles. |
+| AL239 | Line-up | One small diamond-shaped mark is left on a copper band of the scythe's shaft. |
+| AL240 | Line-up | The candle flame and the salamander's flame are drawn lit, as in AL223. |
+| ALFX19 | Storyboard or decision sheet | Panel 4 draws a six-point star inside a circle, and the weapon is small in every panel. |
+| ALFX26 | Single-weapon effect | The arcs read as lightning. |
+| ALFX43 | Single-weapon effect | Draws the hammer head twice. |
+| ALFX77 | Effects-off frame | The crack in the blade already glows with the effects off. |
