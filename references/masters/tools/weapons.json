@@ -1,0 +1,265 @@
+{
+ "ground": [
+  110,
+  110,
+  112
+ ],
+ "fill": 0.92,
+ "styles": {
+  "Sweetheart": "Set style, Sweetheart: a super girly magical-girl jewellery-box set. Glossy pearl-white and candy-pink enamel, polished rose gold, strings of pearls, pink satin ribbon bows, tiny gold stars, feathered wings, and large heart-cut pink crystals that glow from within. Shape language: hearts, bows, wings and stars. Cute and pretty, and at the same time genuinely dangerous, with sharp edges.",
+  "Bardic": "Set style, Bardic: a battle bard's set. Every piece is a real weapon first, with a musical instrument built into its design. Polished and engraved brass, flamed maple, rosewood and ebony, gilded scrollwork, mother-of-pearl inlay, rope and leather; bells, strings and sound openings glow warm gold as if sounding. Heavy, crafted and proud, like parade arms made by a master instrument maker.",
+  "Trickster": "Set style, Trickster: a sinister carnival jester's set. Black and ivory harlequin diamonds, polished black steel, royal purple velvet, polished gold bells, grinning jester masks, stars and crescent moons, barber-pole striped grips, with a warm gold glow. Bold graphic silhouettes, theatrical and menacing."
+ },
+ "weapons": {
+  "SW184": {
+   "no": "S1",
+   "code": "SW184",
+   "name": "Archangel scythe",
+   "set": "Sweetheart",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a heart scythe with six wings, in a bolder version: the wings are much larger, the top pair spreading as wide as the blade is long, and the feathers of the lowest pair are long blades of pink crystal; the main blade is longer and heavier, with a row of five small heart-shaped windows cut through it along its spine; above the head floats a halo made of a ring of small sharp crystal points, touching nothing",
+   "cut": {},
+   "tiles": null
+  },
+  "SW190": {
+   "no": "S2",
+   "code": "SW190",
+   "name": "Armillary staff",
+   "set": "Sweetheart",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a staff topped by a star and a heart crystal inside two crossed rings, in a bolder version: three rings instead of two, of stepped size, nested and tilted at different angles, each set along its rim with small heart-cut crystals and carrying one tiny gold star; the star and heart at the centre are larger; two pairs of wings below; a tall crystal spire crowns the top of the outer ring",
+   "cut": {},
+   "tiles": null
+  },
+  "SW218": {
+   "no": "S3",
+   "code": "SW218",
+   "name": "Triple heart flail",
+   "set": "Sweetheart",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a flail whose head is an openwork heart-shaped cage with a crystal inside, hanging on a chain, in a bolder version: the cage is larger and its scrollwork ends in long crystal thorns on every side; inside it hang three heart-cut crystals of stepped size, one below another, all glowing; a small crown closes the top of the cage, and the chain is made of little linked hearts",
+   "cut": {},
+   "tiles": null
+  },
+  "SW127": {
+   "no": "S4",
+   "code": "SW127",
+   "name": "Prism scimitar",
+   "set": "Sweetheart",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a curved one-handed scimitar whose broad blade is a single slab of clear, colourless faceted crystal that splits the light: inside the blade and along its edge lie soft bands of rainbow colour, pink, peach, gold, mint, sky blue and violet, like light through a prism, while the spine is rose gold set with a row of pearls; the blade widens toward a clipped point; the guard is a rose-gold crescent with a heart-cut pink crystal and one small white wing; a pearl-white grip with a ribbon wrap; the pommel is a faceted crystal heart with a satin bow",
+   "cut": {},
+   "tiles": null
+  },
+  "SW87": {
+   "no": "S5",
+   "code": "SW87",
+   "name": "Rose bouquet mace",
+   "set": "Sweetheart",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a mace whose head is a tight round bouquet of seven full-blown roses carved from faceted pink crystal, every petal edged in white steel like a small blade, packed together into a dome and glowing softly from inside; beneath them a collar of sharp rose-gold leaves and long thorns fans out like a ring of spikes; the bouquet is tied with a wide satin bow whose long tails hang down; below the bow the stems twist together into a rose-gold haft wound with a spiral of thorned vine; a ribbon-wrapped grip and a heart crystal pommel",
+   "cut": {},
+   "tiles": null
+  },
+  "SW187": {
+   "no": "S6",
+   "code": "SW187",
+   "name": "Seraph's oath long sword",
+   "set": "Sweetheart",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a long, slim winged sword, in a bolder version: a longer, finer blade whose crystal core is cut right through in five slim windows, so that light passes through the blade; three halo rings of stepped size float one above another round the lower blade; the top pair of wings sweeps up beside the blade as two long, sharp parrying prongs",
+   "cut": {},
+   "tiles": null
+  },
+  "SW216": {
+   "no": "S7",
+   "code": "SW216",
+   "name": "Rose in bloom great axe",
+   "set": "Sweetheart",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a double-bitted great axe whose two blades are two stained-glass rose windows, in a bolder version: each blade is an open rose seen from the front: five great overlapping petals of pink crystal edged in white steel round a rose-gold heart, their outer edges forming the round cutting edge; thorned rose-gold stems twine down the haft with pointed leaves as lugs; a crystal rosebud is the top spike",
+   "cut": {},
+   "tiles": null
+  },
+  "BD195": {
+   "no": "B1",
+   "code": "BD195",
+   "name": "Eclipse staff",
+   "set": "Bardic",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a staff topped by a brass sun hung with chimes, in a bolder version: a dark blued-steel moon disc slides across the brass sun and covers half of it, leaving a bright crescent of glowing gold crystal; the rays on the dark side are black steel blades and those on the bright side are brass; the chimes hang from the lower rim in a wide arc, half of them brass and half blued steel",
+   "cut": {},
+   "tiles": null,
+   "extra": "If image 1 shows small pale marks inlaid on the wooden shaft, they are abstract marks, not writing: keep each mark's shape exactly as it is and do not turn them into letters."
+  },
+  "BD191": {
+   "no": "B2",
+   "code": "BD191",
+   "name": "Pride of lions hammer",
+   "set": "Bardic",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a war hammer whose head is a drum with a roaring lion's mask, in a bolder version: a larger drum with a lion's mask on both striking faces, one roaring and one snarling; their manes of brass scrollwork meet over the top of the drum in a tall crest of sharp brass flames; the horn spike stands on top; the drum is laced with red and gold rope ending in tassels",
+   "cut": {},
+   "tiles": null
+  },
+  "BD197": {
+   "no": "B3",
+   "code": "BD197",
+   "name": "Cathedral bell flail",
+   "set": "Bardic",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a two-handed flail carrying one huge bell, in a bolder version: a larger bell cast in high relief, with a band of roaring lions' heads round its shoulder and a band of five raised lines set with raised music notes round its waist; its clapper hangs below the rim as a heavy spiked brass ball glowing gold; the yoke is carved as two lions back to back",
+   "cut": {},
+   "tiles": null
+  },
+  "BD201": {
+   "no": "B4",
+   "code": "BD201",
+   "name": "Lion's fanfare hand cannon",
+   "set": "Bardic",
+   "frame": [
+    3840,
+    2160
+   ],
+   "desc": "a hand cannon built as a brass horn: the bell muzzle is a roaring lion's head in engraved brass, the bore glowing gold deep in its open jaws, its mane sweeping back over the brass coil; three glowing valves with mother-of-pearl buttons; the hammer is a small brass treble clef; a broad blade under the barrel; an ebony grip inlaid with mother-of-pearl, and a red and gold tassel at the butt",
+   "cut": {},
+   "tiles": null
+  },
+  "BD77": {
+   "no": "B5",
+   "code": "BD77",
+   "name": "Harp great bow",
+   "set": "Bardic",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a great war bow built as a harp: a stave of flamed maple with gilded scrollwork and a carved scroll at each tip, a single thick bowstring, and a fan of seven fine harp strings glowing gold inside the curve, shown with its arrow, which has a broad steel head and gold fletching",
+   "cut": {},
+   "tiles": null
+  },
+  "BD140": {
+   "no": "B6",
+   "code": "BD140",
+   "name": "Treble-clef great sword",
+   "set": "Bardic",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a two-handed great sword whose hilt is a treble clef: the guard and knuckle bow are one continuous piece of polished brass in the exact shape of a treble clef, its big lower loop sweeping round the hand as a basket guard, its spiral curling at the cross, and its tall upper loop rising a short way up the flat of the blade; the blade is long, broad and straight, polished steel with a wide fuller inlaid with five fine gold lines like a staff running to the point, set with a few small gold note heads, glowing gold along both edges; a rosewood grip bound in leather, a brass pommel shaped like a round note head and a red and gold tassel",
+   "cut": {},
+   "tiles": null
+  },
+  "TR251": {
+   "no": "T1",
+   "code": "TR251",
+   "name": "Harvest moon sabre",
+   "set": "Trickster",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a sabre whose blade is a grinning crescent moon, in a bolder version: a much bigger, heavier crescent, almost a half circle, with a deeply carved face: a heavy brow, a hooked nose and a wide grin of long gold fangs with a gold glow behind them; the outer edge is a polished cutting edge pierced by a row of small star-shaped holes; three gold stars of different sizes hang from the tip on chains",
+   "cut": {},
+   "tiles": null
+  },
+  "TR287": {
+   "no": "T2",
+   "code": "TR287",
+   "name": "Carousel charger war axe",
+   "set": "Trickster",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a war axe whose head is the head of a chess knight, in a bolder version: the horse is a fairground carousel horse, its head thrown back and its mouth open, with a flying mane of gold and purple locks and a jewelled bridle hung with small bells; a tall twisted gold carousel pole rises behind it as the top spike, with ribbons in purple and gold streaming from it; the axe blade is a wide fan of black steel inlaid with gold stars",
+   "cut": {},
+   "tiles": null
+  },
+  "TR284": {
+   "no": "T3",
+   "code": "TR284",
+   "name": "Spring trap great maul",
+   "set": "Trickster",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a great maul whose head is a toy nutcracker's head that is mostly jaw, in a bolder version: the jaws are far bigger than the rest of the head and are built like a spring trap: two great hinged jaws of black steel with long interlocking gold fangs, open wide, with a coiled gold spring at each hinge and a furnace of gold light deep inside; two small glowing spiral eyes under a heavy gold brow; a lever like a nutcracker's handle sticks out at the back of the head",
+   "cut": {},
+   "tiles": null
+  },
+  "TR157": {
+   "no": "T4",
+   "code": "TR157",
+   "name": "Mirror-shard daggers",
+   "set": "Trickster",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a matched pair of daggers: each blade is one long, jagged shard of broken mirror, an uneven sliver of silvered glass with sharp angled breaks, edged all round with a thin frame of gold so that it is a real blade; the bright mirror face reflects a distorted grinning gold mask with glowing eyes, as if someone were looking out of the glass; the guard is a piece of an ornate gold mirror frame with a small star, the grip is purple velvet with gold wire, and the pommel is a small gold bell",
+   "cut": {
+    "allow_holes": false
+   },
+   "tiles": null
+  },
+  "TR94": {
+   "no": "T5",
+   "code": "TR94",
+   "name": "Strongman's great mallet",
+   "set": "Trickster",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a huge two-handed mallet with a barrel-shaped head of black lacquered wood bound with wide gold bands and black and ivory harlequin diamonds, one striking face a large gold star boss and the other a grinning gold jester mask, on a barber-pole striped haft with a purple velvet grip and a gold bell at the foot",
+   "cut": {},
+   "tiles": null
+  },
+  "TR54": {
+   "no": "T6",
+   "code": "TR54",
+   "name": "Masked sabre",
+   "set": "Trickster",
+   "frame": [
+    2160,
+    3840
+   ],
+   "desc": "a sabre with a wide curved blade of black steel and harlequin checks, a row of glowing gold fangs along its inner edge, gold bells along the spine and a large grinning gold jester mask as the guard",
+   "cut": {},
+   "tiles": null
+  }
+ }
+}

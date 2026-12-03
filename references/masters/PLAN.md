@@ -1,6 +1,6 @@
 # Fantasy RPG Weapon Pack 2: plan for the final pictures (Stage 1)
 
-December 3, 2026, 2:50 PM Mountain Time. By the Building chat: https://www.perplexity.ai/computer/tasks/7f7c664b-afe6-4933-a5df-0920879dd31b
+December 3, 2026, 2:50 PM Mountain Time; changed after the pilot at 3:45 PM (see "What the pilot changed"). By the Building chat: https://www.perplexity.ai/computer/tasks/7f7c664b-afe6-4933-a5df-0920879dd31b
 For Brandon's 19 picks in `BUILDING-CHAT-BRIEF.md`. Nothing here cuts a list or approves a picture.
 
 ## What a final picture is
@@ -9,51 +9,71 @@ For Brandon's 19 picks in `BUILDING-CHAT-BRIEF.md`. Nothing here cuts a list or 
 - 2160x3840 PNG, the whole weapon, centred, filling about 92% of the frame's height (of its width for the wide weapons). The hand cannon is a level gun, so its frame lies on its side: 3840x2160.
 - Ground: one flat grey, RGB 110, 110, 112, no floor, shadow or gradient. It is the grey of Pack 1's approved masters (MEASURED on three).
 - Light: the same soft, even studio light in every prompt. Effects off; glow only from the glowing parts.
-- Model: `nano_banana_pro`, as for the close-ups. One two-picture test against GPT Image 2.6 Sunburst on the first weapon; each prompt file names the model used.
+- Model: `nano_banana_pro`, as for the close-ups. It won the two-picture test on the first weapon (MEASURED, below); each prompt file names the model used.
 
 ## How one weapon is made
 
 1. Base: the close-up is cut from its ground, set on the flat grey and scaled to the frame. No picture model touches this step.
-2. Sections: the base is cut into overlapping sections; each is rendered again closer, at 2400x1792, with the prompt below.
-3. Join: each section is laid back on the base, matched to it in position and colour, and joined.
-4. Check against the close-up at full size: same outline, same parts (counted), same colours, sharp, nothing flat or empty. A section that moved, added or dropped a part is rendered again; if it still fails, the close-up's own pixels stay there, as Pack 1 did for shafts and bow strings.
-5. Save: reduced JPG, prompt and notes are committed and pushed before the next weapon.
+2. Sections: the base is cut into overlapping closer sections, each 1440x1080 pixels of the frame, four to eight a weapon. Each is rendered again at 2400x1792 (1.67 times closer) with the prompt below.
+3. Join: each section is laid back on the base by one fit of position and size. The section gives the detail; the base keeps the colour over broad areas. The cuts between sections follow the path where they agree best. The ground goes back to the one flat grey.
+4. Check, by measure: every section must still be the same picture as the base (fit at least 0.975, colour drift at most 6.5, changed area at most 0.3% of the weapon in view). A section that fails is rendered again; if a part still fails after three takes, the close-up's own pixels stay there, as Pack 1 did for shafts and bow strings.
+5. Check, by eye at full size against the close-up: same outline, same parts (counted), same colours, sharp, nothing flat or empty, no seam.
+6. Save: the full-size PNG goes to `references/masters/full/`, with the reduced JPG, the prompt and the notes beside it, committed and pushed before the next weapon (the manager's word, December 3).
 
-A take is one pass over a weapon's sections. One is planned; a second or third redoes only what failed. Nothing is rendered more than three times.
+A take is one render of one section. One is planned; a second or third redoes only a section that failed. No section is rendered more than three times, and the truest take is the one used.
 
 ## The prompt
 
-One wording for every section. The brackets hold the weapon's description and its set's style, word for word from the prompt that made its close-up (`references/drafts/round-5/prompts.json`). Each weapon's full prompt is committed beside its picture.
+One wording for every section of every weapon. It names no weapon and no style: the pilot showed that a description makes the model restyle parts. A weapon gets one extra line only where it needs one; the Eclipse staff's says its four marks are abstract marks, not letters. Each weapon's full prompt and section record is committed beside its picture.
 
-> Image 1 is one section of a picture of a single fantasy weapon on a plain grey background: [the weapon]. Render image 1 again as the final, ultra high fidelity version of the same picture. It is the same picture made sharper and richer, not a new design. Keep the framing of image 1 exactly, edge to edge. Every part stays where it is, with the same outline, size, proportions and colours. Do not add, remove, move or restyle anything. Raise only the level of finish, as far as it will go: pin-sharp focus, finer surface detail, deeper and cleaner relief in the engraving, crisp bevels and edges, richer and more layered materials, so that it reads as the finished legendary in-game item seen up close. [Set style.] Rendering: a finished 3D game model in a high-end real-time engine render, physically based materials, accurate metal reflections, crystal and glass that refract light; not a drawing, no ink outlines, no brush marks. Effects are switched off: no sparkles, flares, smoke, flames, mist, light rays or loose particles; glow comes only from the glowing parts. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. Light: soft, even, neutral studio light from the front. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+> Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. [The weapon's extra line, if any.] Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+
+## What the pilot changed
+
+Pilot: B1 BD195 Eclipse staff, December 3, 2026, 2:54 to 3:17 PM Mountain Time. All figures MEASURED on that weapon.
+
+- Model test, same section and same prompt: `nano_banana_pro` kept the design and returned 2400x1792 in about 25 seconds. `gpt_image_2_6_sunburst` restyled it (gold engraving added to the rays, a mother-of-pearl rim) and returned 1448x1086. So `nano_banana_pro` is used for all 19.
+- Sections: whole thirds at 1.1 times were true to the pick but gained little (sharpness 1.1 times). Closer sections at 1.67 times are clearly crisper (1.38 times), so a weapon takes four to eight sections, not two or three.
+- Prompt: with the first wording (weapon description and set style) the closer sections were restyled: the dark moon disc turned brass, the wood went lighter, plain collars were engraved. The plain wording above keeps the design (fit 0.986 to 0.999, colour drift 3.4 to 4.2, changed area 0.00%).
+- A second picture of the whole weapon as a style guide gave no gain; it is not used.
+- The model still strays now and then (a glow turned white, the disc turned brushed steel in single takes). The measures catch it and that section is rendered again.
+- A per-pixel warp misread the chimes and bent detail; it is not used. One fit of position and size is enough: the model stretches the height by about 0.45% and shifts a few pixels.
+- Renders spent on the pilot, all told: 3 sections and 1 Sunburst test with the first layout, 2 zoom tests, 6 sections with the first prompt, 6 prompt tests, 6 sections with the final prompt, and 5 re-renders of failed sections. The pilot was the place to find the recipe; the other 18 run it as written.
+- Full-size PNG: 2.9 MB (the flat ground packs well), not the 7 MB first expected.
+
+Three close-ups are prepared before the recipe (`tools/prep.py`); the rest go in as picked:
+
+- S6 SW187 Seraph's oath long sword: the star glints and light streaks on the blade are lens effects. One local edit of the middle of the blade took them off; every pixel outside that area is the close-up's own.
+- B6 BD140 Treble-clef great sword: the close-up is a painted picture. One whole render gives it the 3D look with the design locked (same lines, same ten notes and one ring, same clef), the close-up's colours are carried over, and one local edit lets the tassel hang free instead of lying on a floor.
+- B4 BD201 Lion's fanfare hand cannon: its tassel sticks out level, as if lying on a floor. Reading: it hangs free, as on the great sword. Asked of the manager on December 3; done last in its set.
 
 ## Per weapon
 
-For all 19: format PNG at full size on disk, reduced JPG (2,100 pixels on the long side) in the repo; takes 1 planned, 3 at most. MB is the expected full-size PNG; Pack 1's were 6.2 to 7.6 MB (MEASURED on three).
+For all 19: full-size PNG in `references/masters/full/`, reduced JPG (2,100 pixels on the long side) beside the prompt and notes; takes 1 planned for each section, 3 at most. Expected full-size PNG: about 3 MB each (the pilot's is 2.9 MB, MEASURED).
 
-| No. | Code | Brandon's name | View | Size | Sections | MB | To check, or to say beside the picture |
-|---|---|---|---|---|---|---|---|
-| S1 | SW184 | Archangel scythe | Front | 2160x3840 | 2 | 8 | Wide weapon. Halo floats. Purple-grey ground becomes the flat grey |
-| S2 | SW190 | Armillary staff | Front | 2160x3840 | 3 | 7 | The three rings stay tilted as drawn |
-| S3 | SW218 | Triple heart flail | Front, head hanging beside the handle | 2160x3840 | 2 | 7 | Wide weapon. Heart-link chain, three crystals in the cage |
-| S4 | SW127 | Prism scimitar | Front, with the close-up's slight turn | 2160x3840 | 3 | 5 | Clear blade with the rainbow inside. Floor shadow comes off |
-| S5 | SW87 | Rose bouquet mace | Front | 2160x3840 | 3 | 7 | Roses counted |
-| S6 | SW187 | Seraph's oath long sword | Front | 2160x3840 | 3 | 6 | Star glints on the blade are effects and come off. Three rings float |
-| S7 | SW216 | Rose in bloom great axe | Front | 2160x3840 | 2 | 7 | Wide weapon |
-| B1 | BD195 | Eclipse staff | Front | 2160x3840 | 3 | 7 | Four marks on the shaft look like runes: kept as picked, and said. Chimes counted |
-| B2 | BD191 | Pride of lions hammer | As the close-up, head turned about a third | 2160x3840 | 3 | 8 | The turn shows the roaring mask. The second mask is hidden |
-| B3 | BD197 | Cathedral bell flail | Front, bell hanging, haft beside it | 2160x3840 | 2 | 8 | Wide weapon. Haft leans as in the close-up |
-| B4 | BD201 | Lion's fanfare hand cannon | Side, level, muzzle right | 3840x2160 | 3 | 7 | The one wide frame. Floor shadow comes off |
-| B5 | BD77 | Harp great bow | Side of the bow, arrow upright beside it | 2160x3840 | 3 | 5 | Stays the plainest of Bardic's six: nothing added. Strings counted |
-| B6 | BD140 | Treble-clef great sword | Front | 2160x3840 | 3 | 6 | Close-up reads as a painting: one whole render to the 3D look first, design locked, strings and notes kept. Tassel lies on a floor; my reading: it hangs free |
-| T1 | TR251 | Harvest moon sabre | Front | 2160x3840 | 3 | 7 | Must read as a sabre: the polished outer rim is one clear ground edge, tip to hilt |
-| T2 | TR287 | Carousel charger war axe | Front | 2160x3840 | 3 | 8 | Ribbons and bells counted |
-| T3 | TR284 | Spring trap great maul | Front | 2160x3840 | 3 | 7 | Haft at the close-up's full length |
-| T4 | TR157 | Mirror-shard daggers (pair) | Front, side by side, points up | 2160x3840 | 2 | 7 | Wide. Both daggers in one picture |
-| T5 | TR94 | Strongman's great mallet | As the close-up, slight three-quarter | 2160x3840 | 3 | 7 | Asked for this way so the mask reads. The far striking face is hidden |
-| T6 | TR54 | Masked sabre | Front | 2160x3840 | 3 | 7 | Bells and fangs counted |
+| No. | Code | Brandon's name | View | Size | Sections | To check, or to say beside the picture |
+|---|---|---|---|---|---|---|
+| S1 | SW184 | Archangel scythe | Front | 2160x3840 | 5 | Wide weapon. Halo floats. Purple-grey ground becomes the flat grey |
+| S2 | SW190 | Armillary staff | Front | 2160x3840 | 6 | The three rings stay tilted as drawn |
+| S3 | SW218 | Triple heart flail | Front, head hanging beside the handle | 2160x3840 | 7 | Wide weapon. Heart-link chain, three crystals in the cage |
+| S4 | SW127 | Prism scimitar | Front, with the close-up's slight turn | 2160x3840 | 4 | Clear blade with the rainbow inside. Floor shadow comes off |
+| S5 | SW87 | Rose bouquet mace | Front | 2160x3840 | 6 | Roses counted |
+| S6 | SW187 | Seraph's oath long sword | Front | 2160x3840 | 5 | Star glints on the blade are effects and come off. Three rings float |
+| S7 | SW216 | Rose in bloom great axe | Front | 2160x3840 | 6 | Wide weapon |
+| B1 | BD195 | Eclipse staff | Front | 2160x3840 | 6 | Four marks on the shaft look like runes: kept as picked, and said. Chimes counted |
+| B2 | BD191 | Pride of lions hammer | As the close-up, head turned about a third | 2160x3840 | 6 | The turn shows the roaring mask. The second mask is hidden |
+| B3 | BD197 | Cathedral bell flail | Front, bell hanging, haft beside it | 2160x3840 | 8 | Wide weapon. Haft leans as in the close-up |
+| B4 | BD201 | Lion's fanfare hand cannon | Side, level, muzzle right | 3840x2160 | 4 | The one wide frame. Floor shadow comes off. Tassel sticks out level; my reading: it hangs free |
+| B5 | BD77 | Harp great bow | Side of the bow, arrow upright beside it | 2160x3840 | 7 | Stays the plainest of Bardic's six: nothing added. Strings counted |
+| B6 | BD140 | Treble-clef great sword | Front | 2160x3840 | 4 | Close-up reads as a painting: one whole render to the 3D look first, design locked, lines and notes kept. Tassel lies on a floor; my reading: it hangs free |
+| T1 | TR251 | Harvest moon sabre | Front | 2160x3840 | 7 | Must read as a sabre: the polished outer rim is one clear ground edge, tip to hilt |
+| T2 | TR287 | Carousel charger war axe | Front | 2160x3840 | 6 | Ribbons and bells counted |
+| T3 | TR284 | Spring trap great maul | Front | 2160x3840 | 4 | Haft at the close-up's full length |
+| T4 | TR157 | Mirror-shard daggers (pair) | Front, side by side, points up | 2160x3840 | 7 | Wide. Both daggers in one picture |
+| T5 | TR94 | Strongman's great mallet | As the close-up, slight three-quarter | 2160x3840 | 6 | Asked for this way so the mask reads. The far striking face is hidden |
+| T6 | TR54 | Masked sabre | Front | 2160x3840 | 4 | Bells and fangs counted |
 
-B2 and T5 are not plain front views. I keep the close-up's view there, because a strict front view hides the face Brandon picked. If the manager wants strict front views of those two now, say so; otherwise they come with the side and back views after approval.
+B2 and T5 are not plain front views. They keep the close-up's view, because a strict front view hides the face Brandon picked. The manager confirmed this on December 3: strict front views of those two come with the side and back views after approval.
 
 ## Order
 
@@ -63,9 +83,10 @@ B2 and T5 are not plain front views. I keep the close-up's view there, because a
 
 ## What goes where
 
-- Repo, `references/masters/`: this plan, the recipe scripts, and per weapon a reduced JPG, its prompt and its notes; about 0.5 MB a picture, 10 MB in all.
-- On disk only: the 19 full-size PNGs (about 135 MB) and about 0.6 GB of working files, listed with sizes and checksums in `references/masters/README.md`. The manager says where they are stored.
-- Nothing goes into `references/approved/` before Brandon approves that picture.
+- Repo, `references/masters/`: this plan, the recipe scripts in `tools/`, and per weapon a reduced JPG, its prompt and its notes.
+- Repo, `references/masters/full/`: each weapon's full-size PNG, in the same push as its reduced JPG (the manager's word). About 3 MB each, 60 MB in all. A retake replaces the file under the same name.
+- On disk only: working files (bases, sections, takes), listed in `references/masters/README.md`.
+- Nothing goes into `references/approved/` before Brandon approves that picture; then it moves there with `git mv`.
 
 ## How Brandon sees them
 

@@ -1,0 +1,22 @@
+Fantasy RPG Weapon Pack 2 - B1 BD195 Eclipse staff - prompt for the final picture
+
+Written December 3, 2026, 3:45 PM Mountain Time by masters.py.
+
+Picture model: nano_banana_pro (the model the close-ups were made with).
+Source: references/drafts/round-5/clean/BD195 - Sun chimes staff Eclipse close-up sheet.jpg
+Base: the source cut from its ground, set on flat grey RGB [110, 110, 112], enlarged 1.332 times to fill 92% of the 2160x3840 frame. No picture model in this step.
+Sections: 6, each 1440x1080 px of the frame, rendered at 2400x1792 with the one prompt below and joined.
+
+Prompt, the same for every section (image 1 is the section cut from the base):
+
+Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. If image 1 shows small pale marks inlaid on the wooden shaft, they are abstract marks, not writing: keep each mark's shape exactly as it is and do not turn them into letters. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+
+Sections used (the truest take of each; MEASURED against the base):
+  section 1: row 1, column 1, at x 107 y 93; BD195_s1_t2.png, 1 take(s) rendered; fit 0.999, colour drift 4.2, changed 0.00%
+  section 2: row 1, column 2, at x 613 y 93; BD195_s2_t2.png, 1 take(s) rendered; fit 0.998, colour drift 4.1, changed 0.00%
+  section 3: row 2, column 1, at x 107 y 951; BD195_s3_t3.png, 2 take(s) rendered; fit 0.999, colour drift 3.4, changed 0.00%
+  section 4: row 2, column 2, at x 613 y 951; BD195_s4_t3.png, 2 take(s) rendered; fit 0.999, colour drift 3.8, changed 0.00%
+  section 5: row 3, column 1, at x 360 y 1808; BD195_s5_t2.png, 1 take(s) rendered; fit 0.998, colour drift 3.8, changed 0.00%
+  section 6: row 4, column 1, at x 358 y 2666; BD195_s6_t2.png, 1 take(s) rendered; fit 0.986, colour drift 3.8, changed 0.00%
+
+Joined picture (MEASURED): outline match with the close-up 99.1%, sharpness 1.38 times the enlarged close-up, ground exactly flat: True.
