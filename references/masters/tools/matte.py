@@ -108,7 +108,7 @@ def _poly_mask(h, w, polys):
 
 def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air_boxes=(), sal=None,
             allow_holes=True, ground=None, verbose=True, restore=True, debug=None,
-            k_doubt=8.0, holes_doubt=True, keep_polys=(), air_polys=()):
+            k_doubt=8.0, holes_doubt=True, keep_polys=(), air_polys=(), air_seeds=()):
     """Return (rgb_on_flat_grey uint8, alpha float 0..1, info dict).
 
     air   = ground, floor shadow and the haze round glowing parts: smooth, and
@@ -119,6 +119,13 @@ def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air
     keep_polys / air_polys: the same as outlines, lists of (x, y) points. A kept
             outline is drawn just inside a part the object mask missed (a steel
             bevel the colour of the ground); nothing inside it is removed.
+    air_seeds: points (x, y) or (x, y, k) set by hand in ground or haze that is
+            seen through the weapon but closed in by it (a window in a blade, a
+            gap between strings). The smooth area round each point is removed up
+            to the nearest crisp edge, as far as it stays within k of the ground
+            colour (60 if not given). The object mask does not hold this back, so
+            what each point removed is looked at before it is kept (a point in a
+            glare beside a pale rim took strips of the rim on the great axe).
     k_doubt: how close to the ground colour a pixel must be to be removed where
             the object mask is doubtful (0.5 to 0.9); 0 switches that off.
     holes_doubt: allow enclosed pockets where the object mask is doubtful.
@@ -202,8 +209,19 @@ def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air
         air = air & ~restored
     else:
         removed_report = []
+    seeded = np.zeros((h, w), bool)
+    for sd in air_seeds:
+        x, y = int(sd[0]), int(sd[1]); kmax = float(sd[2]) if len(sd) > 2 else 60.0
+        ok = (smooth & (K < kmax) & ~keepm).astype(np.uint8)
+        if ok[y, x]:
+            _, lab_s = cv2.connectedComponents(ok, connectivity=4)
+            seeded |= lab_s == lab_s[y, x]
+        elif verbose:
+            print(f"  seed ({x}, {y}) is not on smooth ground-like pixels; skipped")
+    seeded &= ~air                               # what the hand-set points removed beyond the rest
+    air = air | seeded
     if debug is not None:
-        debug.update(K=K, G=G, S=S, air=air, restored=restored, removed=removed_report)
+        debug.update(K=K, G=G, S=S, air=air, restored=restored, removed=removed_report, seeded=seeded)
     # edge band: local two-colour estimate
     air_u8 = air.astype(np.uint8)
     near = cv2.dilate(air_u8, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * band + 1, 2 * band + 1))) > 0
@@ -233,7 +251,7 @@ def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air
     out = np.clip(out + 0.5, 0, 255).astype(np.uint8)
     leak = float((air & core).sum()) / max(1, int(core.sum()))
     info = dict(air_frac=float(air.mean()), holes=int(holes.sum()), leak_into_core=leak,
-                given_back_px=int(restored.sum()),
+                given_back_px=int(restored.sum()), seeded_px=int(seeded.sum()),
                 removed_far_from_ground=[r for r in removed_report if r["k"] >= 60 and not r["given_back"]],
                 ground_mean=[float(x) for x in B.reshape(-1, 3).mean(0, dtype=np.float64)])
     if verbose:

@@ -47,6 +47,19 @@ Three close-ups are prepared before the recipe (`tools/prep.py`); the rest go in
 - B6 BD140 Treble-clef great sword: the close-up is a painted picture. One whole render gives it the 3D look with the design locked (same lines, same ten notes and one ring, same clef), the close-up's colours are carried over, and one local edit lets the tassel hang free instead of lying on a floor.
 - B4 BD201 Lion's fanfare hand cannon: its tassel sticks out level, as if lying on a floor. Reading: it hangs free, as on the great sword. Asked of the manager on December 3; done last in its set.
 
+## The cut-out check
+
+Every final picture inherits its cut-out, so all 19 were checked before the other 18 were rendered (December 3, 2026, 3:47 to 4:10 PM Mountain Time). The removed ground was tinted blue over the close-up, and every stretch of outline that does not lie on a sharp edge was marked. 11 were clean as cut. Eight got settings by hand, kept in `tools/weapons.json` under `cut` (points in close-up pixels), and were checked again:
+
+- S3 SW218 Triple heart flail: the pearl on the handle had been taken for ground. A rule now gives back pale parts that are closed in by their own rim (8,346 pixels, MEASURED). The haze of light round the three crystals in the cage is removed.
+- S4 SW127 Prism scimitar: two slivers of floor reflection under the heart crystal are removed. One clear facet that shows the ground through the crystal stays part of the crystal.
+- S6 SW187 Seraph's oath long sword: the blade's windows are open, so the ground seen through them is removed (eight points). The far side of the rings, seen through two of the windows, stays.
+- S7 SW216 Rose in bloom great axe: a bulge of glare outside the right blade's rim is cut along the rim's own circle, fitted to the rim either side of the bulge (within half a pixel, MEASURED).
+- B5 BD77 Harp great bow: the haze of light between and beside the strings is removed; the strings keep their own width.
+- B6 BD140 Treble-clef great sword: an early cut of the prepared source had taken strips of the blade's steel and fuller for ground, because the steel is close to the colour of the ground. The blade is drawn round by hand and given back from the whole render (45,973 pixels, MEASURED; `prep.py restore`).
+- T2 TR287 Carousel charger war axe: a strip of the blade's steel edge had been taken for ground; it is drawn round by hand and kept.
+- T6 TR54 Masked sabre: the slot between the two rows of fangs is read as open, as its top end is. The ground and haze seen through it are removed. Said beside the picture.
+
 ## Per weapon
 
 For all 19: full-size PNG in `references/masters/full/`, reduced JPG (2,100 pixels on the long side) beside the prompt and notes; takes 1 planned for each section, 3 at most. Expected full-size PNG: about 3 MB each (the pilot's is 2.9 MB, MEASURED).

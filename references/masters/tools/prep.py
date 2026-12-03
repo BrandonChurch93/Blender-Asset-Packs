@@ -3,7 +3,8 @@
 
   SW187  the star glints and light streaks on the blade are lens effects; they are taken off in one local edit
   BD140  the close-up is a painted picture; one whole render turns it into a 3D look (same design), and one
-         local edit lets the tassel hang free instead of lying on a floor
+         local edit lets the tassel hang free instead of lying on a floor; `restore` gives the blade back the
+         steel an early cut took for ground
 
 Each command writes into the weapon's work folder; the result is source.png, which `masters.py base` then uses.
 The picture model is called between the `*-in` and `*-out` commands; this script never calls it.
@@ -126,6 +127,34 @@ def cmd_flat(code, src, out, pad_bottom=0):
     M.imwrite(os.path.join(d, out), res)
     M.imwrite(os.path.join(d, out[:-4] + "_alpha.png"), np.clip(alpha * 255 + 0.5, 0, 255).astype(np.uint8))
     print(f"{code}: {out} {res.shape[1]}x{res.shape[0]}, weapon box {M.bbox_of(alpha)}")
+
+
+def cmd_restore(code, src, ref, out, reach=5):
+    """Give a prepared source back what an earlier cut took out of the weapon by mistake.
+
+    Inside the weapon's kept outlines (`keep_polys` in weapons.json) every pixel comes from `ref`, the picture
+    the source was cut from. Within `reach` pixels of an outline, flat-grey pixels that lie between the weapon's
+    own edge pixels in their row are given back as well. Nothing else changes.
+    """
+    d = M.wdir(code)
+    im = M.imread(src)
+    rf = M.imread(ref)
+    h, w = im.shape[:2]
+    hr = min(h, rf.shape[0])
+    polys = (M.CFG["weapons"][code].get("cut") or {}).get("keep_polys") or []
+    pm = matte._poly_mask(h, w, polys)
+    r = int(reach)
+    near = cv2.dilate(pm.astype(np.uint8), np.ones((2 * r + 1, 2 * r + 1), np.uint8)) > 0
+    own = (im != T.astype(np.uint8)).any(axis=2) & near
+    between = np.maximum.accumulate(own, axis=1) & np.maximum.accumulate(own[:, ::-1], axis=1)[:, ::-1]
+    mask = pm | (between & near)
+    mask[hr:] = False
+    was_grey = mask & (im == T.astype(np.uint8)).all(axis=2)
+    res = im.copy()
+    res[mask] = rf[:h][mask] if rf.shape[0] >= h else np.vstack([rf, im[hr:]])[mask]
+    M.imwrite(os.path.join(d, out), res)
+    print(f"{code}: {out} written; {int(mask.sum())} pixels inside the kept outlines, "
+          f"{int(was_grey.sum())} of them had been cut away and are given back")
 
 
 if __name__ == "__main__":

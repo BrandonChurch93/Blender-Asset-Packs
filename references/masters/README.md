@@ -10,10 +10,11 @@ Nothing in this folder is approved. Brandon approves each picture; an approved p
 
 ## Where it stands
 
-December 3, 2026, 3:50 PM Mountain Time.
+December 3, 2026, 4:10 PM Mountain Time.
 
-- Done, not approved: B1 BD195 Eclipse staff (the pilot).
-- Not rendered yet: the other 18. Their cut-outs are being checked first, because every final picture inherits its cut-out. Faults found in that check so far: the pearl on the Triple heart flail's handle, a patch of the steel edge of the Carousel charger war axe, and strips of the Treble-clef great sword's blade were taken for ground. They are being fixed before any render.
+- Done, not approved: B1 BD195 Eclipse staff (the pilot). The manager cleared the recipe for the other 18 at 3:47 PM; that is not approval of the picture.
+- Cut-outs of all 19 checked: 11 clean as cut, eight fixed by hand and checked again (see `PLAN.md`, "The cut-out check").
+- Being rendered now, set by set: the other 18.
 
 ## Working files, on disk only
 

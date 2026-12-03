@@ -468,9 +468,15 @@ def write_prompt_file(code):
          f"Sections: {len(sec['tiles'])}, each {sec['tiles'][0]['w']}x{sec['tiles'][0]['h']} px of the frame, rendered at "
          f"{'2400x1792' if sec['tiles'][0]['aspect'] == '4:3' else '1792x2400'} with the one prompt below and joined.", "",
          "Prompt, the same for every section (image 1 is the section cut from the base):", "", sec["prompt"], ""]
-    if os.path.exists(os.path.join(d, "source_prompt.txt")):
-        L += ["Prompt used to prepare the source before the base (one whole-picture render):", "",
-              open(os.path.join(d, "source_prompt.txt")).read().strip(), ""]
+    for fn, head in (("source_prompt.txt", "Prompt used to prepare the source before the base (see PLAN.md):"),
+                     ("tassel_prompt.txt", "Prompt of the one local edit that lets the tassel hang free:")):
+        if os.path.exists(os.path.join(d, fn)):
+            L += [head, "", open(os.path.join(d, fn)).read().strip(), ""]
+    cut = w.get("cut") or {}
+    if cut:
+        L += ["Cut-out settings set by hand for this weapon after the check of all 19 cut-outs "
+              "(points in close-up pixels; see matte.py):",
+              "  " + "; ".join(f"{k}: {len(v)} set" if isinstance(v, list) else f"{k}: {v}" for k, v in cut.items()), ""]
     L += ["Sections used (the truest take of each; MEASURED against the base):"]
     for t, r in zip(sec["tiles"], jn["sections"]):
         L.append(f"  section {t['n']}: row {t['row']+1}, column {t['col']+1}, at x {t['x']} y {t['y']}; {r['file']}, "
@@ -512,7 +518,8 @@ def cmd_publish(code):
         run("git", "commit", "-m", msg, "--", *files)
         for _ in range(4):
             try:
-                run("git", "pull", "--rebase", "origin", "main"); run("git", "push", "origin", "HEAD:main"); break
+                run("git", "pull", "--rebase", "--autostash", "origin", "main")
+                run("git", "push", "origin", "HEAD:main"); break
             except subprocess.CalledProcessError as e:
                 err = (e.stderr or "")[-300:]
         else:
