@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 3:03 PM Mountain Time: first-look sheets made and saved here so far: 7 of 10 (TV1, SE1, PA1, JB1, SU1, HL1, GD1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 3:06 PM Mountain Time: first-look sheets made and saved here so far: 8 of 10 (TV1, SE1, PA1, JB1, SU1, HL1, GD1, CB1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -171,6 +171,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 | 5 | SU1 | Look 7 Sunstone | 1 of 1 | [labelled sheet](SU1%20-%20Look%207%20Sunstone%20sheet.jpg) | Six pieces as listed, 3D look, every piece ornamented. The sun disc ring sits above the jaguar claw pair in one column. The claw pair came out as clawed gloves; the small gold knuckle caps are jaguar faces. |
 | 6 | HL1 | Look 9 Highland | 2 of 2 | [labelled sheet](HL1%20-%20Look%209%20Highland%20sheet.jpg) | Take 2 used: on take 1 the great sword was upside down and its blade ran off the bottom edge. On take 2 all six pieces are whole with grey margin above and below, solid 3D look, flat grey background, no text. The Lochaber axe came out about the same height as the other pieces rather than the tallest. |
 | 7 | GD1 | Look 2 Geode | 2 of 2 | [labelled sheet](GD1%20-%20Look%202%20Geode%20sheet.jpg) | Take 2 used: take 1 carried stray objects copied from a reference picture (a flamingo head, tropical leaves and hibiscus flowers). Take 2 shows only the six pieces, solid 3D look, no text. The two discs are stacked in their own column, the spear has one crystal point without the ring of smaller points, and the background is a little darker at the corners. |
+| 8 | CB1 | Look 4 Cherry Blossom | 2 of 2 | [labelled sheet](CB1%20-%20Look%204%20Cherry%20Blossom%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing and the two sickles shared one blade. Take 2 has the solid 3D look, six whole pieces, flat grey background, no text. Each sickle now has its own blade; the two blades curve the same way instead of mirrored and the left one overlaps the right a little. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -202,13 +203,13 @@ Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached
 
 ### Added from the third sheet on
 
-The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1, HL1, GD1. Made before it: TV1, SE1.
+The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1, HL1, GD1, CB1. Made before it: TV1, SE1.
 
 > Every one of the six pieces is ornamented as richly as the largest one. Each piece has its own small story detail that belongs to the set, and none of them looks like a plain tool: the small pieces and the pairs get the same carving, inlay, engraving and layered trim as the hero piece.
 
 ### Added from the fifth sheet on
 
-The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1, HL1, GD1.
+The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1, HL1, GD1, CB1.
 
 > Rendering check: show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: every part has real thickness and rounded bevels, glossy surfaces mirror the studio lights with sharp highlights, shading changes smoothly across each curved surface, parts cast small real shadows on the parts beneath them, and there is no black or dark outline around any shape.
 
@@ -333,4 +334,22 @@ The six pieces, left to right:
 6. A crystal crescent sickle (about 70 cm): a hand sickle whose deeply curved blade is one thick crescent of clear violet amethyst, cut in long flat facets along its back and ground to a bright edge along the inside of the curve; the blade grows out of a socket of rough grey stone with three small white quartz points beside it, held in a rose-gold claw setting; the grip is smooth silver-grey wood wound with rose-gold wire and a lilac leather band, and the pommel is a small round slice of banded agate rimmed in rose gold.
 
 Set style, Geode: split-open geodes and crystal points rebuilt as one matching set. Rough, pitted grey stone on the outside; inside, bands of white and lilac agate and hollows packed with deep violet amethyst crystal points; clear white quartz points; warm rose-gold fittings; smooth silver-grey wood; soft lilac leather grips. Shape language: round stones cracked open, six-sided crystal points in clusters, wavy agate bands, claw settings like a jeweller's ring. Colours: grey stone, violet, lilac, white and rose gold only; no blue, no ice, no red, no green and no yellow gold. Pretty and precious, like a jewellery box made from a mountain. No hearts, no flowers and no vines.
+```
+
+### CB1, Look 4 Cherry Blossom
+
+- Materials line: deep plum lacquer with a glassy shine over fine wood grain, pale pink enamel petals with a soft sheen, warm satin gold, mirror-polished steel, pale grey speckled granite and pale pink braided silk cord
+- Glow line: Nothing on this set glows.
+- Added for take 2: Correction for this take: the last attempt came out as a flat outlined drawing, which is wrong. Show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: glassy plum lacquer with sharp bright highlights, mirror-polished steel that reflects the studio lights, thick glossy pink enamel petals with raised gold rims, satin gold with true reflections and speckled granite with a rough grain, and no black or dark outline around any shape. Also, the twin blossom sickles are two separate, complete hand sickles standing side by side: each one has its own full crescent blade, and the two do not touch or share a blade. The hairpin dagger pair is drawn larger, about two thirds of the image height.
+
+```text
+The six pieces, left to right:
+1. A blossom glaive (about 215 cm): a long, broad, gently curved single-edged blade of polished steel; a knotted branch of deep plum lacquered wood climbs along the back of the blade and carries seven five-petal blossoms in pale pink enamel with soft gold centres, and a scatter of small pink petal shapes is inlaid in the flat of the steel as if drifting down it; the collar under the blade is one open soft-gold blossom; on a plum lacquered shaft with soft gold bands, a grip wrapped in pale pink silk cord in a diamond pattern and a gold butt cap shaped like a closed bud.
+2. A hairpin dagger pair (each about 45 cm): two matching daggers made like long ornamental hairpins: each has a slim, straight, tapering polished blade with a fine gold inlaid twig along its flat; the handle is plum lacquer with a soft gold collar, and its top end is crowned with a cluster of three pale pink enamel blossoms with gold centres, from which hang two short strands of tiny gold petal charms; shown side by side and mirrored.
+3. A blossom branch longbow (about 185 cm): a tall bow made as one long, naturally curving, knotted cherry branch in deep plum lacquer, with short side twigs that carry clusters of pale pink enamel blossoms and small gold buds, fullest near the middle; the grip is wrapped in pale pink silk cord between two soft gold collars engraved with petals; gold tips shaped like closed buds hold a fine pale string, and a short pink silk tassel hangs under the grip.
+4. A falling petal sabre (about 105 cm): a gently curved single-edged sabre whose polished blade carries a trail of pink enamel petals inlaid along it, tumbling from the hilt to the tip; the round guard is a thick soft-gold disc pierced in the shape of a five-petal blossom; the long grip is wrapped in pale pink silk cord in a diamond pattern over plum lacquer; and the gold pommel cap is engraved with a small branch and carries a short pink silk tassel.
+5. A stone lantern mace (about 115 cm): the head is a small garden stone lantern carved in pale grey speckled granite: a wide curved roof with four upturned corners and a round ball on top, a square lamp box with one round window and one crescent window lined in soft gold, and a flared base; each of the four roof corners ends in a thick blunt soft-gold knob as a striking stud, and a sprig of pink enamel blossom lies across the roof with two loose petals beside it; on a plum lacquered haft with soft gold bands, a pink silk cord grip and a gold bud end cap.
+6. Twin blossom sickles (each about 60 cm): two matching hand sickles, each with a crescent blade of polished steel springing from the side of a short plum lacquered handle shaped like a knotted twig; where the blade meets the handle sits one full pink enamel blossom with a gold centre and a closed bud beside it, and the flat of the blade carries a small gold inlaid branch; the grip is wrapped in pale pink silk cord and ends in a soft gold ring with a short pink silk tassel; shown side by side and mirrored.
+
+Set style, Cherry Blossom: a cherry orchard in spring rebuilt as one matching set. Deep plum-purple lacquered wood shaped like knotted branches and twigs; five-petal blossoms in pale pink enamel, each petal with a small notch at its tip, with soft gold centres; warm satin gold fittings; polished steel; a little pale grey granite; pale pink silk cord wraps and tassels. Shape language: knotted branches, five-petal blossoms, closed buds, drifting petals and garden lanterns. Colours: pale pink, deep plum, soft gold and steel only, with a little pale grey stone; no green, no red, no blue and no jade. Gentle, elegant and romantic. No dragons, no masks, no hearts, no leaves and no birds. Nothing floats loose in the empty grey space above the shorter pieces.
 ```
