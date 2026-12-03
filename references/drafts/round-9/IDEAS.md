@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 2:47 PM Mountain Time: first-look sheets made and saved here so far: 1 of 10 (TV1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 2:49 PM Mountain Time: first-look sheets made and saved here so far: 2 of 10 (TV1, SE1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -165,6 +165,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 | Made | Code | Look | Take used | Sheet | Check |
 |---|---|---|---|---|---|
 | 1 | TV1 | Look 10 Tavern | 1 of 1 | [labelled sheet](TV1%20-%20Look%2010%20Tavern%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two rings overlap a little; the keg ends are plain oak, not copper plates. |
+| 2 | SE1 | Look 1 Seamstress | 1 of 1 | [labelled sheet](SE1%20-%20Look%201%20Seamstress%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two button discs sit one above the other in their own column. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -209,4 +210,21 @@ The six pieces, left to right:
 6. A carving-set dagger pair (each about 45 cm): a matched carving knife and carving fork; the knife has a broad polished steel blade with a clipped point, the fork has two long straight steel prongs; both have thick carved oak barrel-stave handles with a small black iron hoop at each end, copper bolsters and brass end caps.
 
 Set style, Tavern: a merry fantasy inn turned into one matching set. Warm carved oak barrel staves with visible grain, black wrought-iron hoops and rivets, polished copper, bright brass taps and fittings, mirror-polished steel, brown leather wraps, and green hop vines with pale green hop cones as the one living ornament. Shape language: kegs, tankards, taps, corkscrews and kitchen tools. Colours: warm oak brown, black iron, copper, brass and hop green only; no blue, no red and no gold filigree. Hearty, jolly and beautifully made, with carved and engraved detail on every surface.
+```
+
+### SE1, Look 1 Seamstress
+
+- Materials line: plush velvet with real pile, silk thread with visible strands, iridescent mother-of-pearl, polished gold and mirror-polished steel
+- Glow line: Nothing on this set glows.
+
+```text
+The six pieces, left to right:
+1. A needle rapier (about 125 cm): the blade is one giant polished steel sewing needle, long, round and tapering to a fine point, with a long oval eye near the hilt through which a coral silk thread is tied and wound down around the grip; the hand guard is a cupped mother-of-pearl button with four holes, ringed with gold scrollwork, and the knuckle bow is a curl of gold measuring tape; periwinkle velvet grip, small gold thimble as the pommel.
+2. A stork-scissor dagger pair (each about 50 cm): the two halves of a pair of gold embroidery scissors shaped like a stork, taken apart into two matching daggers shown side by side and mirrored; each long straight polished steel blade is the stork's beak, the gold handle is the stork's body with engraved feathers, and the round finger ring is the grip loop, wrapped in periwinkle velvet.
+3. A pincushion morning star (about 100 cm): the head is a big round tufted pincushion of periwinkle velvet, quilted into plump segments with coral thread and caged in gold bands, with thick pointed steel spikes like oversized pins standing out all around it, each rising from a round pearl bead; on a gold haft wound like a spool with coral thread, with a mother-of-pearl collar and a velvet grip.
+4. A pair of button throwing discs (each about 30 cm across): two large round discs shaped like four-hole coat buttons in iridescent mother-of-pearl, each with a raised gold rim ground to a clean edge all the way round; the four holes are laced with a cross of coral thread, and one hole on each is ringed with periwinkle velvet as the finger grip.
+5. A bobbin spear (about 215 cm): a broad leaf-shaped polished steel spearhead rises from a large gold thread bobbin wound thick with coral thread, whose loose end spirals down the shaft; the shaft is periwinkle lacquer with gold bands and mother-of-pearl inlay, with a velvet grip section, and the butt end is a small gold spool.
+6. A thimble maul (about 150 cm): the head is one giant polished gold thimble set sideways across the haft, its dimpled surface and rolled rim crisp and bright; its closed domed end is the striking face, and its open end is plugged with a tufted periwinkle velvet cushion ringed with pearls; a gold collar with scroll engraving; the haft is periwinkle velvet cross-wound with coral thread, with a mother-of-pearl button as the end cap.
+
+Set style, Seamstress: a royal dressmaker's sewing box turned into one matching set. Periwinkle-blue velvet with quilted tufting, coral silk thread wound and tied, iridescent mother-of-pearl buttons, polished yellow gold with fine scroll engraving, mirror-polished steel needles and blades, and round pearls. Shape language: needles, buttons, bobbins, thimbles, scissors and pincushions. Colours: soft periwinkle, coral, pearl white, gold and steel only; no green, no purple and no dark red. Pretty, neat and precious, with stitched and engraved detail on every surface. No hearts, no wings and no crowns.
 ```

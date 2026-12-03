@@ -6,6 +6,18 @@
  "clean_format": "jpg",
  "looks": [
   {
+   "code": "SE1",
+   "name": "Look 1 Seamstress",
+   "weapons": [
+    "Needle rapier",
+    "Stork-scissor dagger pair",
+    "Pincushion morning star",
+    "Button throwing discs",
+    "Bobbin spear",
+    "Thimble maul"
+   ]
+  },
+  {
    "code": "TV1",
    "name": "Look 10 Tavern",
    "weapons": [
