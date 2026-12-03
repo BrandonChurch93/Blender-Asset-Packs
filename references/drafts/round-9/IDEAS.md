@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 2:58 PM Mountain Time: first-look sheets made and saved here so far: 5 of 10 (TV1, SE1, PA1, JB1, SU1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 3:00 PM Mountain Time: first-look sheets made and saved here so far: 6 of 10 (TV1, SE1, PA1, JB1, SU1, HL1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -169,6 +169,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 | 3 | PA1 | Look 8 Paper Crane | 2 of 2 | [labelled sheet](PA1%20-%20Look%208%20Paper%20Crane%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing, not a 3D render. Six pieces as listed, 3D look, plain background. The three stars sit above the fans in one column, and the two fans overlap a little. |
 | 4 | JB1 | Look 6 Jewel Beetle | 2 of 2 | [labelled sheet](JB1%20-%20Look%206%20Jewel%20Beetle%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing and its bow had crossed limbs. Six pieces as listed, one row, 3D look. The background is a little lighter in the middle than at the edges. |
 | 5 | SU1 | Look 7 Sunstone | 1 of 1 | [labelled sheet](SU1%20-%20Look%207%20Sunstone%20sheet.jpg) | Six pieces as listed, 3D look, every piece ornamented. The sun disc ring sits above the jaguar claw pair in one column. The claw pair came out as clawed gloves; the small gold knuckle caps are jaguar faces. |
+| 6 | HL1 | Look 9 Highland | 2 of 2 | [labelled sheet](HL1%20-%20Look%209%20Highland%20sheet.jpg) | Take 2 used: on take 1 the great sword was upside down and its blade ran off the bottom edge. On take 2 all six pieces are whole with grey margin above and below, solid 3D look, flat grey background, no text. The Lochaber axe came out about the same height as the other pieces rather than the tallest. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -200,13 +201,13 @@ Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached
 
 ### Added from the third sheet on
 
-The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1. Made before it: TV1, SE1.
+The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1, HL1. Made before it: TV1, SE1.
 
 > Every one of the six pieces is ornamented as richly as the largest one. Each piece has its own small story detail that belongs to the set, and none of them looks like a plain tool: the small pieces and the pairs get the same carving, inlay, engraving and layered trim as the hero piece.
 
 ### Added from the fifth sheet on
 
-The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1.
+The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1, HL1.
 
 > Rendering check: show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: every part has real thickness and rounded bevels, glossy surfaces mirror the studio lights with sharp highlights, shading changes smoothly across each curved surface, parts cast small real shadows on the parts beneath them, and there is no black or dark outline around any shape.
 
@@ -295,4 +296,22 @@ The six pieces, left to right:
 6. A sun stone maul (about 150 cm): the head is a thick, heavy round drum of pale carved stone like a great sun calendar stone, mounted with its round face to the front; the face is carved in three rings of stepped and spiral patterns round a central gold sun face, with the rings picked out in turquoise mosaic; the rim is bound in a heavy gold band set with eight blunt square gold striking blocks like short sun rays; a collar of green feathers sits under the head; on a stout dark hardwood haft with gold bands, turquoise mosaic rings, a leather cord grip and a stepped gold end cap.
 
 Set style, Sunstone: the treasury of an ancient sun kingdom rebuilt as one matching set. Turquoise mosaic of tiny hand-cut tiles, bright warm gold, glossy black volcanic glass with rippled chipped edges, dark polished hardwood, red-brown leather cord and trims of bright green feathers. Shape language: stepped borders, round sun discs with pointed rays, feathered serpents, jaguars and eagles, spirals. Colours: turquoise, gold, black and feather green only, with tiny red shell accents; no red enamel, no blue enamel, no pearls and no vines. Bold, sunny and regal. No skulls and no bones.
+```
+
+### HL1, Look 9 Highland
+
+- Materials line: woven wool tartan with visible threads, bright silver with dark tarnish in the recesses of the knotwork, pale stag antler with ridged brown bases, dark oiled bog oak, mirror-polished steel, faceted purple amethysts and black leather cord
+- Glow line: Nothing on this set glows.
+- Added for take 2: Correction for this take: on the last attempt the great sword was upside down and its blade ran off the bottom edge of the picture. Every piece must be shown whole, with a clear margin of grey above and below it. The great sword stands upright with its point at the top and its pommel at the bottom, entirely inside the picture. The Lochaber axe is the tallest piece on the sheet: a long polearm whose shaft fills the height of the image. Keep the solid 3D look of the reference pictures, with no dark outline around any shape.
+
+```text
+The six pieces, left to right:
+1. A claymore great sword (about 150 cm): a long, broad, straight two-edged blade of polished steel with a wide central channel engraved with a band of interlaced silver knotwork; a big cross guard whose two arms slope forward and each end in an open four-ring clover; at the centre of the guard a round silver boss with a stag's head in relief over a deep purple amethyst; a long two-hand grip wrapped in dark green and navy tartan cloth under criss-crossed black leather cord; and a large silver wheel pommel engraved with a thistle.
+2. A Lochaber axe (about 220 cm): a long polearm with a very long, broad, crescent-shaped steel blade fixed to the top of the shaft by two silver knotwork collars, with a big curved hook rising behind its top; the blade face is etched with interlaced knotwork and pierced with one thistle-shaped cut-out; below the head a wrap of tartan cloth is pinned with a round silver stag-head brooch and hangs in a short tail; on a dark oak shaft with silver bands, a black leather grip and a butt cap carved from stag antler.
+3. A dirk dagger pair (each about 50 cm): two matching dirks, each with a long, straight, tapering polished blade with a row of small scallops cut into the back near the hilt and a line of engraved knotwork along the flat; the grip is dark bog oak carved in deep basket-weave knotwork and studded with tiny silver pins, between two silver collars; the flat silver pommel cap is set with a faceted purple amethyst, and a small knot of tartan ribbon is tied under each guard; shown side by side and mirrored.
+4. A thistle mace (about 110 cm): the head is one huge thistle flower in silver: a round bulb covered in rows of thick, pointed, overlapping scales that stand out as short studs, crowned with a dense upright tuft of deep purple enamel bristles; two spiky silver thistle leaves curl out beneath the bulb as a collar; on a dark oak haft bound with three silver knotwork bands, with a tartan-wrapped grip tied in leather cord and an end knob of polished stag antler.
+5. An antler longbow (about 185 cm): a tall bow whose two limbs are a matched pair of long sweeping stag antlers, pale bone with darker ridged bases and polished tips, their short side tines pointing forward; the antlers meet in the middle in a silver knotwork sleeve with a small silver stag-head badge, around a grip wrapped in tartan cloth and black leather cord; silver caps on the two tips hold a fine pale string, and a small silver thistle charm hangs from the grip on a purple ribbon.
+6. A throwing hammer (about 110 cm): a heavy barrel-shaped head of dark forged iron with a round bright silver striking face at each end, each face engraved with a knotwork wheel; the sides of the head carry a silver stag at full run in relief between two bands of knotwork; on a long slim dark oak haft with silver bands, a grip wrapped in tartan cloth and black leather cord, a short tartan ribbon and an end knob of polished stag antler.
+
+Set style, Highland: the Scottish Highlands rebuilt as one matching set. Woven tartan cloth in dark green and navy with thin lines of thistle purple; bright silver cast and engraved in interlaced knotwork; pale stag antler; dark bog oak; polished steel; deep purple amethysts; black leather cord. Shape language: interlaced knots with no beginning and no end, thistles with spiky leaves, stag heads and antlers, round bosses and round brooches. Colours: dark green, navy, thistle purple, silver, antler bone and dark oak only; no gold, no red, no bright blue enamel and no pearls. Proud, rugged and noble. No musical instruments, no flags and no people.
 ```

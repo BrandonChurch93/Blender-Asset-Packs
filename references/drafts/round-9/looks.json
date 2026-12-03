@@ -54,6 +54,18 @@
    ]
   },
   {
+   "code": "HL1",
+   "name": "Look 9 Highland",
+   "weapons": [
+    "Claymore great sword",
+    "Lochaber axe",
+    "Dirk dagger pair",
+    "Thistle mace",
+    "Antler longbow",
+    "Throwing hammer"
+   ]
+  },
+  {
    "code": "TV1",
    "name": "Look 10 Tavern",
    "weapons": [
