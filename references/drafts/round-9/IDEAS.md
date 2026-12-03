@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 2:49 PM Mountain Time: first-look sheets made and saved here so far: 2 of 10 (TV1, SE1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 2:52 PM Mountain Time: first-look sheets made and saved here so far: 3 of 10 (TV1, SE1, PA1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -166,6 +166,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 |---|---|---|---|---|---|
 | 1 | TV1 | Look 10 Tavern | 1 of 1 | [labelled sheet](TV1%20-%20Look%2010%20Tavern%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two rings overlap a little; the keg ends are plain oak, not copper plates. |
 | 2 | SE1 | Look 1 Seamstress | 1 of 1 | [labelled sheet](SE1%20-%20Look%201%20Seamstress%20sheet.jpg) | Six pieces as listed, one row, plain background, 3D look. The two button discs sit one above the other in their own column. |
+| 3 | PA1 | Look 8 Paper Crane | 2 of 2 | [labelled sheet](PA1%20-%20Look%208%20Paper%20Crane%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing, not a 3D render. Six pieces as listed, 3D look, plain background. The three stars sit above the fans in one column, and the two fans overlap a little. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -194,6 +195,12 @@ Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached
 > The background is one flat, even mid-grey from edge to edge, exactly the same tone behind every item: no vertical bands, no panels, no stripes, no gradients between items.
 >
 > No text, letters, numbers, writing, labels, captions, logos or watermarks anywhere. No characters, hands, stands, racks, extra props or scenery. Original designs only.
+
+### Added from the third sheet on
+
+The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1. Made before it: TV1, SE1.
+
+> Every one of the six pieces is ornamented as richly as the largest one. Each piece has its own small story detail that belongs to the set, and none of them looks like a plain tool: the small pieces and the pairs get the same carving, inlay, engraving and layered trim as the hero piece.
 
 ### TV1, Look 10 Tavern
 
@@ -227,4 +234,22 @@ The six pieces, left to right:
 6. A thimble maul (about 150 cm): the head is one giant polished gold thimble set sideways across the haft, its dimpled surface and rolled rim crisp and bright; its closed domed end is the striking face, and its open end is plugged with a tufted periwinkle velvet cushion ringed with pearls; a gold collar with scroll engraving; the haft is periwinkle velvet cross-wound with coral thread, with a mother-of-pearl button as the end cap.
 
 Set style, Seamstress: a royal dressmaker's sewing box turned into one matching set. Periwinkle-blue velvet with quilted tufting, coral silk thread wound and tied, iridescent mother-of-pearl buttons, polished yellow gold with fine scroll engraving, mirror-polished steel needles and blades, and round pearls. Shape language: needles, buttons, bobbins, thimbles, scissors and pincushions. Colours: soft periwinkle, coral, pearl white, gold and steel only; no green, no purple and no dark red. Pretty, neat and precious, with stitched and engraved detail on every surface. No hearts, no wings and no crowns.
+```
+
+### PA1, Look 8 Paper Crane
+
+- Materials line: glossy white lacquer over metal with crisp folded edges, printed red-and-gold paper under clear lacquer, polished gold, mirror-polished steel and white braided cord
+- Glow line: Nothing on this set glows.
+- Added for take 2: Correction for this take: the last attempt came out as a flat outlined drawing, which is wrong. Show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: thick folded metal plates with visible plate thickness and a small rounded bevel on every fold, deep glossy lacquer that mirrors the studio lights, soft shading that changes across each facet, real cast shadows where one plate overlaps another, and no black or dark outline around any shape. Keep all six pieces in one single row of six columns: the three stars close together in their own column and the two fans side by side in the next column, never one above the other.
+
+```text
+The six pieces, left to right:
+1. A crane halberd (about 215 cm): the head is a large folded paper crane made of crisp white lacquered metal plates; one spread wing is drawn out into the broad axe blade with a bright polished edge, the long neck and beak rise as the top spike, and the folded tail is the back hook; the wing and body carry panels of red paper patterned with small gold waves; on a red lacquered shaft with gold bands, a white cord-wrapped grip and a gold end cap folded like a paper cup.
+2. A set of folded throwing stars (each about 25 cm across): three four-pointed stars folded from interlocking strips, each made of white lacquered metal on one face and red-and-gold patterned panels on the other, with crisp fold lines, bright polished edges on every point and a gold ring at the centre; shown as a small fan of three, each with a different gold pattern of waves, cranes or clouds.
+3. A fan blade pair (each about 50 cm): two folding hand fans held half open, each made of nine pleated white lacquered metal leaves whose outer tips form one scalloped polished edge; the leaves carry a red sun disc and gold cloud pattern across the pleats; red lacquered guard sticks with gold fittings, a gold pivot pin and a short red silk tassel on each; shown side by side and mirrored.
+4. A paper-plane javelin (about 190 cm): the head is a long sleek folded paper plane of white lacquered metal, its nose drawn out into a fine polished point and its two swept wings ground to bright edges, with a centre fold line, a red-and-gold patterned underside and a small gold folded collar; on a slim red lacquered shaft with gold bands, a white cord grip in the middle and a small folded gold tail fin at the butt end.
+5. A folded-helmet maul (about 150 cm): the head is a big folded paper helmet, the classic pointed newspaper hat, made of thick white lacquered metal plates and set sideways across the haft; its two pointed ends are capped with heavy faceted gold striking blocks, its turned-up brim carries a band of red paper patterned with gold waves, and a gold folded crest stands on the ridge; on a stout red lacquered haft with gold bands, a white cord-wrapped grip and a gold end cap.
+6. A paper-boat battle axe (about 125 cm): the head is a folded paper boat of white lacquered metal mounted with its keel outward, so the long curved keel is the broad polished axe edge and the pointed centre sail rises as the back spike; the hull sides carry red panels with a gold wave pattern and a row of small gold rivets along the fold lines; on a red lacquered haft with gold bands, a white cord-wrapped grip and a gold end cap.
+
+Set style, Paper Crane: folded paper shapes rebuilt as one matching set in metal. Crisp white lacquered metal plates with sharp, clean fold lines and flat facets, like thick folded card; panels of red paper printed with small gold wave, cloud and crane patterns; bright polished steel along the working edges; red lacquered shafts, gold bands and fittings, white cord wraps and short red silk tassels. Shape language: paper cranes, paper planes, paper boats, folded hats, fans and pleats; every form is flat planes and straight folds, with no curves except the fan rims. Colours: white, red and gold only, with polished steel edges; no blue, no green and no black. Neat, light-hearted and precise. No masks, no dragons and no flowers.
 ```

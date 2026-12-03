@@ -18,6 +18,18 @@
    ]
   },
   {
+   "code": "PA1",
+   "name": "Look 8 Paper Crane",
+   "weapons": [
+    "Crane halberd",
+    "Folded throwing stars",
+    "Fan blade pair",
+    "Paper-plane javelin",
+    "Folded-helmet maul",
+    "Paper-boat battle axe"
+   ]
+  },
+  {
    "code": "TV1",
    "name": "Look 10 Tavern",
    "weapons": [
