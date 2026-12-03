@@ -1,0 +1,43 @@
+Fantasy RPG Weapon Pack 2 - B6 BD140 Treble-clef great sword - prompt for the final picture
+
+Written December 3, 2026, 4:50 PM Mountain Time by masters.py.
+
+Picture model: nano_banana_pro (the model the close-ups were made with).
+Source: /home/user/workspace/mw/BD140/source.png
+Base: the source cut from its ground, set on flat grey RGB [110, 110, 112], enlarged 1.226 times to fill 92% of the 2160x3840 frame. No picture model in this step.
+Sections: 4, each 1440x1080 px of the frame, rendered at 2400x1792 with the one prompt below and joined.
+
+Prompt, the same for every section (image 1 is the section cut from the base):
+
+Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. If image 1 shows the sword's blade: the pale yellow line with a fine dark red border that runs just inside both edges of the blade is a thin flat inlaid line of even colour, no brighter and no wider than in image 1, and it throws no light on the steel beside it; the channel down the middle of the blade is smooth dark slate grey, not wood. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+
+The weapon's own sentence in that prompt ("If image 1 shows the sword's blade: the pale yellow line with a fine dark red border that runs just inside both edges of the blade is a thin flat inlaid line of even colour, no brighter and no wider than in image 1, and it throws no light on the steel beside it; the channel down the middle of the blade is smooth dark slate grey, not wood.") was added at 4:41 PM Mountain Time, after the same misreading came back in two takes. These takes were rendered before it, with the prompt without that sentence: BD140_s1_t1.png, BD140_s1_t2.png, BD140_s2_t1.png, BD140_s3_t1.png, BD140_s3_t2.png, BD140_s4_t1.png, BD140_s4_t2.png.
+
+Prompt used to prepare the source before the base (see PLAN.md):
+
+Most important: image 1 is a painted illustration of one weapon, and the job is to show this exact weapon as a real, solid 3D game model in a high-end real-time engine render, with physically based materials, hard specular highlights and true reflections on polished metal. The design does not change: the same outline, the same parts in the same places, the same proportions and the same colours as image 1. Do not redesign it, and do not add or remove any part.
+
+The weapon is a two-handed great sword whose guard is a treble clef. Blade: long, broad and straight, polished steel, tapering to a point at the top, with a wide dark slate fuller down the middle. Inside the fuller, fine gold lines run the length of the blade like the strings of an instrument, crossed by short gold bars, and small gold note heads sit along them: keep the same number of lines and the same notes in the same positions as image 1, including the one small gold ring. A thin line of warm gold light runs just inside both edges of the blade, exactly as in image 1. Guard: one continuous piece of polished brass in the shape of a treble clef, with its tall narrow loop rising on the left of the blade, its spiral curling over the base of the blade, and its big lower loop sweeping round the grip to meet the pommel; the broad faces of the clef carry the same fine engraved scrollwork as image 1, and the round bars stay smooth. Grip: wrapped in dark red leather. Pommel: a plain polished brass ball. Under the pommel, a red and gold tassel on a small brass ring.
+
+One change only: the tassel hangs straight down, free in the air, with its cords together, and there is no floor and no cast shadow anywhere.
+
+Picture: tall 9:16 portrait with the same framing as image 1: the whole sword, upright, point at the top, in the same place and at the same size, nothing cropped, a margin on all four sides.
+
+Rendering: a finished 3D game model, not a drawing: no ink outlines, no drawn contour lines, no cel shading, no painterly brush marks, no soft airbrushed shading. Crisp bevels, clean engraved relief, fine true-to-material surface detail. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles, and no haze of light round the weapon; the only glow is the thin gold line inside the blade's edges. Background: plain, flat, even mid-grey with soft even studio light; no gradient, no floor, no shadow.
+
+No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+
+Prompt of the one local edit that lets the tassel hang free:
+
+Image 1 is a close crop from a 3D render: the pommel end of a sword on a plain grey background. It shows the lower end of a brass guard and a red leather grip, a polished brass ball pommel, a small brass ring under the ball, and a red and gold tassel tied to that ring. In image 1 the tassel is bent over to the right, as if it were lying on a floor. Render the same picture with one change: the tassel hangs straight down from its ring, free in the air, pulled straight by its own weight. From the ring downward, in one vertical line under the centre of the ball: the short twisted gold cord, the small brass bead, the dark red ribbed head of the tassel with its gold band, and below the band the skirt of dark red cords mixed with a few twisted gold cords, hanging vertically, side by side, close together, ending at about the same level well above the bottom edge of the picture. Nothing lies on a floor; there is no floor. Keep the grip, the brass guard, the brass ball and the ring exactly as in image 1, in the same place and at the same size. Keep the tassel's own design, length, thickness, materials and colours. Rendering: a finished 3D game model with physically based materials; not a drawing, no ink outlines. Background: the plain, flat, even mid-grey of image 1, unchanged, with no gradient, no floor and no shadow. No sparkles or other effects. No text, letters, logos or watermarks.
+
+Cut-out settings set by hand for this weapon after the check of all 19 cut-outs (points in close-up pixels; see matte.py):
+  keep_polys: 1 set
+
+Sections used (the truest take of each; MEASURED against the base):
+  section 1: row 1, column 1, at x 423 y 93; BD140_s1_t3.png, 3 take(s) rendered; fit 0.838, colour drift 36.8, changed 18.16%; base pixels kept where it changed
+  section 2: row 2, column 1, at x 314 y 951; BD140_s2_t1.png, 1 take(s) rendered; fit 0.996, colour drift 3.9, changed 0.00%
+  section 3: row 3, column 1, at x 424 y 1808; BD140_s3_t1.png, 3 take(s) rendered; fit 0.970, colour drift 11.3, changed 0.00%; base pixels kept where it changed
+  section 4: row 4, column 1, at x 478 y 2666; BD140_s4_t3.png, 3 take(s) rendered; fit 0.957, colour drift 7.6, changed 0.39%; base pixels kept where it changed
+
+Joined picture (MEASURED): outline match with the close-up 98.8%, sharpness 1.54 times the enlarged close-up, ground exactly flat: True.
