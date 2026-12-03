@@ -1,0 +1,174 @@
+{
+ "round": 8,
+ "band_note": "Round 8 first look",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "clean_format": "jpg",
+ "looks": [
+  {
+   "code": "RB1",
+   "name": "Look 1 Rainbow",
+   "weapons": [
+    "Rainbow great bow",
+    "Cloud maul",
+    "Raindrop flail",
+    "Unicorn-horn lance",
+    "Sunbeam great sword",
+    "Balloon staff"
+   ]
+  },
+  {
+   "code": "KT1",
+   "name": "Look 2 Kitty",
+   "weapons": [
+    "Paw maul",
+    "Fishbone great sword",
+    "Yarn-ball flail",
+    "Cat-ear great axe",
+    "Cat's-eye staff",
+    "Pouncing-cat glaive"
+   ]
+  },
+  {
+   "code": "PK1",
+   "name": "Look 3 Peacock",
+   "weapons": [
+    "Tail-fan great axe",
+    "Feather glaive",
+    "Plume sabre",
+    "Peacock staff",
+    "Jewelled-egg mace",
+    "Peacock great bow"
+   ]
+  },
+  {
+   "code": "PD1",
+   "name": "Look 4 Paradise",
+   "weapons": [
+    "Flamingo scythe",
+    "Toucan war pick",
+    "Coconut flail",
+    "Monstera great axe",
+    "Palm-frond great sword",
+    "Hibiscus staff"
+   ]
+  },
+  {
+   "code": "TS1",
+   "name": "Look 5 Toadstool",
+   "weapons": [
+    "Toadstool great mace",
+    "Hedgehog morning star",
+    "Shelf-mushroom great axe",
+    "Glowcap staff",
+    "Acorn flail",
+    "Fiddlehead great bow"
+   ]
+  },
+  {
+   "code": "FP1",
+   "name": "Look 6 Fruit Punch",
+   "weapons": [
+    "Watermelon great sword",
+    "Citrus great axe",
+    "Cherry flail",
+    "Pineapple morning star",
+    "Strawberry lance",
+    "Grape staff"
+   ]
+  },
+  {
+   "code": "SB1",
+   "name": "Look 7 Storybook",
+   "weapons": [
+    "Pumpkin-coach maul",
+    "Enchanted-apple flail",
+    "Spinning-wheel halberd",
+    "Tower lance",
+    "Frog-prince staff",
+    "Wolf great sword"
+   ]
+  },
+  {
+   "code": "ZD1",
+   "name": "Look 8 Zodiac",
+   "weapons": [
+    "Ram maul",
+    "Bull great axe",
+    "Scorpion glaive",
+    "Archer great bow",
+    "Crab man-catcher",
+    "Scales flail"
+   ]
+  },
+  {
+   "code": "HT1",
+   "name": "Look 9 Hallowtide",
+   "weapons": [
+    "Jack-o'-lantern maul",
+    "Scarecrow war fork",
+    "Witch's-broom glaive",
+    "Spider-web great axe",
+    "Coffin-lid great sword",
+    "Ghost flail"
+   ]
+  },
+  {
+   "code": "YT1",
+   "name": "Look 10 Yuletide",
+   "weapons": [
+    "Evergreen great sword",
+    "Bauble flail",
+    "Candy-cane scythe",
+    "Star staff",
+    "Holly great axe",
+    "Gift-box maul"
+   ]
+  },
+  {
+   "code": "FS1",
+   "name": "Look 11 Fossil",
+   "weapons": [
+    "Tyrant-skull maul",
+    "Frill great axe",
+    "Plate-back great sword",
+    "Raptor-claw scythe",
+    "Ammonite staff",
+    "Club-tail flail"
+   ]
+  },
+  {
+   "code": "MM1",
+   "name": "Look 12 Mimic",
+   "weapons": [
+    "Mimic-chest maul",
+    "Crown great axe",
+    "Coin-purse flail",
+    "Chest-hilt great sword",
+    "Eye sceptre staff",
+    "Goblet morning star"
+   ]
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 8 twelve first looks.jpg",
+   "subtitle": "Round 8 first looks: twelve new sets (1 to 7 girly, 8 to 12 other). Pick three, by number.",
+   "codes": [
+    "RB1",
+    "KT1",
+    "PK1",
+    "PD1",
+    "TS1",
+    "FP1",
+    "SB1",
+    "ZD1",
+    "HT1",
+    "YT1",
+    "FS1",
+    "MM1"
+   ],
+   "cols": 3
+  }
+ ]
+}

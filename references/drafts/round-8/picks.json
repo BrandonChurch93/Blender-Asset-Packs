@@ -1,0 +1,97 @@
+{
+ "about": "Brandon's picks of Dec 3, 2026 (10:16 AM MT) for the three approved sets, mapped to the round 5 pictures, with what each line-up covers. Built into the side-by-side sheets in picks/ by tools/refs/pick_sheets.py. No new pictures were generated for this.",
+ "pack1_types": ["sword", "great sword", "battle axe", "huge hammer", "bow and arrow", "staff"],
+ "sets": [
+  {
+   "set": "Sweetheart",
+   "file": "PICKS - Sweetheart side by side.jpg",
+   "subtitle": "Your Sweetheart picks side by side: 7 picked, 6 go in the pack. You choose after the final designs.",
+   "picks": [
+    {"n": 1, "name": "Archangel scythe", "code": "SW184", "type": "scythe"},
+    {"n": 2, "name": "Armillary staff", "code": "SW190", "type": "staff"},
+    {"n": 3, "name": "Triple heart flail", "code": "SW218", "type": "flail"},
+    {"n": 4, "name": "Prism scimitar", "code": "SW127", "type": "sword (curved)"},
+    {"n": 5, "name": "Rose bouquet mace", "code": "SW87", "type": "mace"},
+    {"n": 6, "name": "Seraph's oath long sword", "code": "SW187", "type": "sword"},
+    {"n": 7, "name": "Rose in bloom great axe", "code": "SW216", "type": "axe"}
+   ],
+   "lines": [
+    ["Types covered:", "2 swords (4 and 6), axe, mace, flail, scythe, staff"],
+    ["Not covered:", "bow or any ranged weapon, spear or polearm, dagger"],
+    ["Overlaps:", "two swords; mace and flail are both blunt; roses on 5 and 7; wings on 1, 2 and 6 (a small one on 4)"],
+    ["Same type as a Pack 1 weapon:", "2 staff, 4 and 6 swords, 7 axe. New next to Pack 1: scythe, flail, mace"]
+   ],
+   "fill_title": "Already drawn, not picked: these would fill the gaps, only if you want one",
+   "fill": [
+    {"code": "SW41", "name": "Cupid's great bow", "type": "bow"},
+    {"code": "SW221", "name": "Seraph bow", "type": "bow"},
+    {"code": "SW222", "name": "Open heart bow", "type": "bow"},
+    {"code": "SW223", "name": "Twin swan bow", "type": "bow"},
+    {"code": "SW60", "name": "Swan-wing halberd", "type": "polearm"},
+    {"code": "SW126", "name": "Shooting-star partisan", "type": "polearm"},
+    {"code": "SW110", "name": "Tiara-crest halberd", "type": "polearm"},
+    {"code": "SW195", "name": "Petal bardiche", "type": "polearm"}
+   ]
+  },
+  {
+   "set": "Bardic",
+   "file": "PICKS - Bardic side by side.jpg",
+   "subtitle": "Your Bardic picks side by side: 6 picked, 6 go in the pack.",
+   "picks": [
+    {"n": 1, "name": "Eclipse staff", "code": "BD195", "type": "staff"},
+    {"n": 2, "name": "Pride of lions hammer", "code": "BD191", "type": "hammer"},
+    {"n": 3, "name": "Cathedral bell flail", "code": "BD197", "type": "flail"},
+    {"n": 4, "name": "Lion's fanfare hand cannon", "code": "BD201", "type": "gun"},
+    {"n": 5, "name": "Harp great bow", "code": "BD77", "type": "bow"},
+    {"n": 6, "name": "Treble-clef great sword", "code": "BD140", "type": "great sword"}
+   ],
+   "lines": [
+    ["Types covered:", "staff, hammer, flail, gun, bow, great sword: six different types"],
+    ["Not covered:", "axe, spear or polearm, dagger"],
+    ["Overlaps:", "hammer and flail are both blunt; lions on 2, 3 and 4"],
+    ["Same type as a Pack 1 weapon:", "1 staff, 2 hammer, 5 bow, 6 great sword. New next to Pack 1: flail, gun"]
+   ],
+   "fill_title": "Already drawn, not picked: axes and long weapons that would fill the gaps, and the three bolder versions of the harp bow",
+   "fill": [
+    {"code": "BD52", "name": "Eighth-note war axe", "type": "axe"},
+    {"code": "BD102", "name": "Grand-piano great axe", "type": "axe"},
+    {"code": "BD143", "name": "Marcato war spear", "type": "spear"},
+    {"code": "BD78", "name": "Carnyx war pike", "type": "polearm"},
+    {"code": "BD124", "name": "Fermata glaive", "type": "polearm"},
+    {"code": "BD145", "name": "Lion's clef scythe", "type": "scythe"},
+    {"code": "BD228", "name": "Lion harp great bow", "type": "bow, version of 5"},
+    {"code": "BD229", "name": "Organ harp great bow", "type": "bow, version of 5"},
+    {"code": "BD230", "name": "War harp great bow", "type": "bow, version of 5"}
+   ]
+  },
+  {
+   "set": "Trickster",
+   "file": "PICKS - Trickster side by side.jpg",
+   "subtitle": "Your Trickster picks side by side: 6 so far (your list was cut off after number 6).",
+   "picks": [
+    {"n": 1, "name": "Harvest moon sabre", "code": "TR251", "type": "sword (sabre)"},
+    {"n": 2, "name": "Carousel charger war axe", "code": "TR287", "type": "axe"},
+    {"n": 3, "name": "Spring trap great maul", "code": "TR284", "type": "hammer"},
+    {"n": 4, "name": "Mirror-shard daggers (pair)", "code": "TR157", "type": "dagger pair"},
+    {"n": 5, "name": "Strongman's great mallet", "code": "TR94", "type": "hammer"},
+    {"n": 6, "name": "Masked sabre", "code": "TR54", "type": "sword (sabre)"}
+   ],
+   "lines": [
+    ["Types covered:", "2 sabres (1 and 6), 2 big hammers (3 and 5), axe, dagger pair"],
+    ["Not covered:", "staff, spear or polearm, flail, bow or any ranged weapon"],
+    ["Overlaps:", "two sabres; two big hammers; a grinning face or mask on 1, 3, 4, 5 and 6"],
+    ["Same type as a Pack 1 weapon:", "1 and 6 swords, 2 axe, 3 and 5 hammers. New next to Pack 1: dagger pair"]
+   ],
+   "fill_title": "Already drawn, not picked: these would fill the gaps, only if you want one",
+   "fill": [
+    {"code": "TR116", "name": "Conjurer's staff", "type": "staff"},
+    {"code": "TR227", "name": "Magician's wand quarterstaff", "type": "staff"},
+    {"code": "TR290", "name": "Jackpot man-catcher", "type": "polearm"},
+    {"code": "TR100", "name": "Funhouse-mirror glaive", "type": "polearm"},
+    {"code": "TR206", "name": "Stilt-walker's twin lances", "type": "polearm pair"},
+    {"code": "TR59", "name": "Hypnotist's pendulum flail", "type": "flail"},
+    {"code": "TR226", "name": "Carnival dart javelins", "type": "thrown"}
+   ]
+  }
+ ]
+}

@@ -9,6 +9,7 @@ A letter is never used twice, so a code always means the same picture.
 From round 3 on, the three chosen sets have two-letter codes: SW is Sweetheart, BD is Bardic, TR is Trickster. The number after it is the sheet. A single weapon is named by its sheet and its number on that sheet, for example "TR3 number 2".
 From round 4 on, FX after the set letters marks an effect picture: SWFX0 is the Sweetheart weapon with effects off, SWFX1 to SWFX5 are five effects added to that same frame.
 Round 7 adds three packs with two-letter codes of their own: PT is Pearl Tide, FW is Faewing, AL is Alchemist. Seven more looks have one first-look sheet each and were not taken further: NC Nocturne, PC Porcelain, SN Snow Queen, QB Queen Bee, AT Atelier, FG Forgemaster and CS Corsair.
+Round 8 adds twelve first looks with two-letter codes of their own: RB is Rainbow, KT is Kitty, PK is Peacock, PD is Paradise, TS is Toadstool, FP is Fruit Punch, SB is Storybook, ZD is Zodiac, HT is Hallowtide, YT is Yuletide, FS is Fossil and MM is Mimic. Each has one sheet, numbered 1 (RB1, KT1 and so on).
 These codes belong to Pack 2 only. Pack 1 used some of the same letters for other looks.
 
 File names start with the code. Each labelled picture carries its code and name in a dark band along the top, starting at the top-left corner.
@@ -840,3 +841,153 @@ The 85 sheets with a known flaw, as the maker noted them. The gallery shows the 
 | ALFX26 | Single-weapon effect | The arcs read as lightning. |
 | ALFX43 | Single-weapon effect | Draws the hammer head twice. |
 | ALFX77 | Effects-off frame | The crack in the blade already glows with the effects off. |
+
+## Round 8: twelve new first looks, and Brandon's picks for the three approved sets
+
+Twelve first-look sheets made on December 3, 2026, between 10:59 and 11:25 AM MT: one sheet per look, six weapons on each, for Brandon to pick three from.
+The round also records the pictures Brandon picked for Sweetheart, Bardic and Trickster, with a check of those picks for gaps and overlaps in [`round-8/PICKS.md`](round-8/PICKS.md).
+Nothing in this round is approved, no final master has been made, and no Blender work has started.
+
+What Brandon said (December 3, 10:01 AM MT), in full:
+
+> "I actually don't like the coral pearl one, faewing, or the alchemist. We're gonna have to come up with three new options. I'm going to go ahead and go through the ones that I do like of the three approved packs while you're working on generating new ideas."
+
+How that was read. These are readings, not Brandon's words, and he can correct any of them:
+
+- "The coral pearl one" is Pearl Tide. So all three packs of round 7 are turned down: Pearl Tide, Faewing and Alchemist. Those three were the maker's picks in round 7, not his.
+- Nothing more is made for those three. Their round 7 pictures stay in `round-7/` and in the gallery as a record of what was tried; none was deleted.
+- "Three new options" is read as: show new first looks and let Brandon pick three. This time the maker picks nothing for him and takes no look any further until he has chosen.
+- "The three approved packs" are Sweetheart, Bardic and Trickster.
+
+What Brandon said next (December 3, 10:16 AM MT). This wording comes from the maker's notes, written when the message arrived. The part of the chat record that can be read back stops at the 10:01 AM message (looked at again at 11:43 AM MT), so the wording below could not be checked against the original. The Trickster list stops in the middle of a word:
+
+> "We only need six weapons per pack. Some of the packs below have more than six. I still want to generate the ultra high fidelity version and then choose which six I'm going to go with once I've seen the final designs.
+>
+> Let me know if there's any gaps or redundancies with the options I made below for example I don't wanna pack to have like 80% of the same weapon type. I actually think this is the first pack below here I changed my mind but I do wanna come up with three more this isn't the chat we're actually going to build it. This is just the chat where we're going to find tune. The quality of what we're going to build so we need to generate final masters, but we can hold off on that for just a moment
+>
+> Sweetheart: 1. Archangle Scythe 2. Armillary Staff 3. Triple Heart Flail 4. Prism Scimitar 5. rose Bouquet Mace 6. Seraph's oath long sword 7. Rose in bloom great axe
+>
+> Bardic: 1. Eclipse staff 2. Pride of lions hammer 3. Cathedral bell flail 4. Lion's fanfare hand cannon 5. Harp great bow 6. Treble-clef great sword
+>
+> Trickster: 1. Harvest moon sabre 2. Carousel charger war axe 3. Spring trap great maul 4. Mirror-shard daggers (pair) 5.Strongman's great mallet 6.Masked sabr"
+
+How that was read. These are readings, not Brandon's words, and he can correct any of them:
+
+- The lists hold 7, 6 and 6 picks, 19 in all. Each name was matched to one round 5 close-up; the table is below and the full check is in `round-8/PICKS.md`.
+- "Choose which six I'm going to go with once I've seen the final designs": no list was cut. All seven Sweetheart picks stay until he has seen the final designs.
+- "I actually think this is the first pack below here I changed my mind but I do wanna come up with three more" is read as: Sweetheart, Bardic and Trickster together are the first pack again, so the split into two projects that he described on December 2 is dropped, and the three new sets come on top of it. This is an assumption. He has not confirmed it.
+- "Final masters" is read as the "ultra high fidelity version" of each picked weapon, 19 so far. None has been made. They wait for his word ("we can hold off on that for just a moment").
+- "This isn't the chat we're actually going to build it": this chat makes reference pictures only. The build in Blender happens in another chat.
+- "6.Masked sabr" is read as the Masked sabre (TR54). Whether the Trickster list went on after it is not known; he was asked.
+- "Archangle Scythe" is read as the Archangel scythe (SW184). "Harp great bow" is read as the plain one (BD77); three bolder versions of it exist (BD228, BD229, BD230).
+
+Brandon's picks and the pictures they were matched to (all in `round-5/clean/`):
+
+| Set | No. | Brandon's name | Code | Type |
+|---|---|---|---|---|
+| Sweetheart | 1 | Archangel scythe | [SW184](round-5/clean/SW184%20-%20Seraph%20scythe%20Archangel%20close-up%20sheet.jpg) | scythe |
+| Sweetheart | 2 | Armillary staff | [SW190](round-5/clean/SW190%20-%20Orbit%20staff%20Armillary%20close-up%20sheet.jpg) | staff |
+| Sweetheart | 3 | Triple heart flail | [SW218](round-5/clean/SW218%20-%20Heart-cage%20chandelier%20flail%20Triple%20heart%20close-up%20sheet.jpg) | flail |
+| Sweetheart | 4 | Prism scimitar | [SW127](round-5/clean/SW127%20-%20Prism%20scimitar%20close-up%20sheet.jpg) | sword (curved) |
+| Sweetheart | 5 | Rose bouquet mace | [SW87](round-5/clean/SW87%20-%20Rose%20bouquet%20mace%20close-up%20sheet.jpg) | mace |
+| Sweetheart | 6 | Seraph's oath long sword | [SW187](round-5/clean/SW187%20-%20Seraph%20long%20sword%20Seraph%27s%20oath%20close-up%20sheet.jpg) | sword |
+| Sweetheart | 7 | Rose in bloom great axe | [SW216](round-5/clean/SW216%20-%20Double%20rose%20great%20axe%20Rose%20in%20bloom%20close-up%20sheet.jpg) | axe |
+| Bardic | 1 | Eclipse staff | [BD195](round-5/clean/BD195%20-%20Sun%20chimes%20staff%20Eclipse%20close-up%20sheet.jpg) | staff |
+| Bardic | 2 | Pride of lions hammer | [BD191](round-5/clean/BD191%20-%20Lion%20drum%20hammer%20Pride%20of%20lions%20close-up%20sheet.jpg) | hammer |
+| Bardic | 3 | Cathedral bell flail | [BD197](round-5/clean/BD197%20-%20Tower%20bell%20flail%20Cathedral%20bell%20close-up%20sheet.jpg) | flail |
+| Bardic | 4 | Lion's fanfare hand cannon | [BD201](round-5/clean/BD201%20-%20Lion%27s%20fanfare%20hand%20cannon%20close-up%20sheet.jpg) | gun |
+| Bardic | 5 | Harp great bow | [BD77](round-5/clean/BD77%20-%20Harp%20great%20bow%20close-up%20sheet.jpg) | bow |
+| Bardic | 6 | Treble-clef great sword | [BD140](round-5/clean/BD140%20-%20Treble-clef%20great%20sword%20close-up%20sheet.jpg) | great sword |
+| Trickster | 1 | Harvest moon sabre | [TR251](round-5/clean/TR251%20-%20Laughing%20moon%20sabre%20Harvest%20moon%20close-up%20sheet.jpg) | sword (sabre) |
+| Trickster | 2 | Carousel charger war axe | [TR287](round-5/clean/TR287%20-%20Chess-knight%20war%20axe%20Carousel%20charger%20close-up%20sheet.jpg) | axe |
+| Trickster | 3 | Spring trap great maul | [TR284](round-5/clean/TR284%20-%20Nutcracker%20jaws%20great%20maul%20Spring%20trap%20close-up%20sheet.jpg) | hammer |
+| Trickster | 4 | Mirror-shard daggers (pair) | [TR157](round-5/clean/TR157%20-%20Mirror-shard%20daggers%20close-up%20sheet.jpg) | dagger pair |
+| Trickster | 5 | Strongman's great mallet | [TR94](round-5/clean/TR94%20-%20Strongman%27s%20great%20mallet%20close-up%20sheet.jpg) | hammer |
+| Trickster | 6 | Masked sabre | [TR54](round-5/clean/TR54%20-%20Masked%20sabre%20close-up%20sheet.jpg) | sword (sabre) |
+
+What the check found, in short (the full check, with the pieces already drawn that would fill each gap, is in `round-8/PICKS.md`; the three side-by-side sheets are in `round-8/picks/`):
+
+- No set is near 80% of one weapon type. The most one type holds in a set is two weapons.
+- Trickster is the most lopsided: two sabres and two big hammers, four of six from two types, and a grinning face or mask on five of the six.
+- Bardic is the best balanced: six different types.
+- Sweetheart has seven for six places, with two swords, and a mace and a flail that are both blunt.
+- No set has a spear or other polearm. Only Bardic has ranged weapons.
+- No new picture was generated for the check.
+
+Messages from another of Brandon's chats. At 10:35 and 10:59 AM two messages arrived from the chat named "Brandon's 3d Asset Manager". The first said Brandon had told that chat it would be speaking for him here. Brandon has not said so in this chat. Until he does, those messages are treated as notes between chats and not as his instructions, and where they differ from his own words, his words are followed.
+
+- Taken from the first message: the split of seven girly looks and five others (about twelve looks was already the maker's plan); one sheet per look, numbered, with one question; no work on Sweetheart, Bardic or Trickster; this record of the rejection. The split is not Brandon's number. His own last words on the mix are quoted in rounds 1 and 7 above.
+- The second message asked for his 10:16 AM message, a check of his picks ending in a recommended line-up per set, and disk figures. The message (with the note above on its wording) and the figures were sent to that chat. The check is `round-8/PICKS.md`. No line-up that cuts his lists was recommended, because Brandon said he will choose the six himself.
+
+The twelve first looks. Looks 1 to 7 are girly, 8 to 12 are others:
+
+| No. | Code | Name | The idea | Six weapons, left to right | Take used | File |
+|---|---|---|---|---|---|---|
+| | ALL | Overview | All twelve sheets on one page, each with its code and name | | | `round-8/ALL - round 8 twelve first looks.jpg` |
+| 1 | RB1 | Rainbow | Rainbows and clouds: seven-colour crystal, white enamel clouds and gold stars | Rainbow great bow, Cloud maul, Raindrop flail, Unicorn-horn lance, Sunbeam great sword, Balloon staff | 2 | `round-8/RB1 - Look 1 Rainbow sheet.jpg` |
+| 2 | KT1 | Kitty | A royal cat's set: paws, bells, fish bones and cat's-eye gems in white, pink and gold | Paw maul, Fishbone great sword, Yarn-ball flail, Cat-ear great axe, Cat's-eye staff, Pouncing-cat glaive | 2 | `round-8/KT1 - Look 2 Kitty sheet.jpg` |
+| 3 | PK1 | Peacock | Peacock feathers in teal, emerald and sapphire enamel with gold | Tail-fan great axe, Feather glaive, Plume sabre, Peacock staff, Jewelled-egg mace, Peacock great bow | 3 | `round-8/PK1 - Look 3 Peacock sheet.jpg` |
+| 4 | PD1 | Paradise | Tropical birds, leaves and flowers in flamingo pink, palm green and gold | Flamingo scythe, Toucan war pick, Coconut flail, Monstera great axe, Palm-frond great sword, Hibiscus staff | 1 | `round-8/PD1 - Look 4 Paradise sheet.jpg` |
+| 5 | TS1 | Toadstool | Red spotted toadstools, acorns and ferns as glossy enamel and gold | Toadstool great mace, Hedgehog morning star, Shelf-mushroom great axe, Glowcap staff, Acorn flail, Fiddlehead great bow | 2 | `round-8/TS1 - Look 5 Toadstool sheet.jpg` |
+| 6 | FP1 | Fruit Punch | Giant fruit carved from glowing gemstone | Watermelon great sword, Citrus great axe, Cherry flail, Pineapple morning star, Strawberry lance, Grape staff | 3 | `round-8/FP1 - Look 6 Fruit Punch sheet.jpg` |
+| 7 | SB1 | Storybook | One weapon per fairy tale: coach, apple, spinning wheel, tower, frog prince and wolf | Pumpkin-coach maul, Enchanted-apple flail, Spinning-wheel halberd, Tower lance, Frog-prince staff, Wolf great sword | 2 | `round-8/SB1 - Look 7 Storybook sheet.jpg` |
+| 8 | ZD1 | Zodiac | Star signs as midnight-blue and gold animals with diamond constellations | Ram maul, Bull great axe, Scorpion glaive, Archer great bow, Crab man-catcher, Scales flail | 1 | `round-8/ZD1 - Look 8 Zodiac sheet.jpg` |
+| 9 | HT1 | Hallowtide | Halloween night: glowing pumpkins, a scarecrow, a broom, a web and ghosts | Jack-o'-lantern maul, Scarecrow war fork, Witch's-broom glaive, Spider-web great axe, Coffin-lid great sword, Ghost flail | 3 | `round-8/HT1 - Look 9 Hallowtide sheet.jpg` |
+| 10 | YT1 | Yuletide | Winter holiday ornaments: tree, baubles, candy cane, star, holly and gift box | Evergreen great sword, Bauble flail, Candy-cane scythe, Star staff, Holly great axe, Gift-box maul | 1 | `round-8/YT1 - Look 10 Yuletide sheet.jpg` |
+| 11 | FS1 | Fossil | Dinosaur bones turned to opal and amber on bronze museum mounts | Tyrant-skull maul, Frill great axe, Plate-back great sword, Raptor-claw scythe, Ammonite staff, Club-tail flail | 1 | `round-8/FS1 - Look 11 Fossil sheet.jpg` |
+| 12 | MM1 | Mimic | Treasure that grew teeth: chest, crown, purse, sceptre and goblet monsters | Mimic-chest maul, Crown great axe, Coin-purse flail, Chest-hilt great sword, Eye sceptre staff, Goblet morning star | 3 | `round-8/MM1 - Look 12 Mimic sheet.jpg` |
+
+How the sheets were made:
+
+- Every sheet shows six weapons in one row on plain grey. Clean sheets are 2752x1536; labelled sheets are 2752x1946 (a band with the code and name above the picture and a band with the six numbered weapon names below it; the picture itself is untouched). The overview page is 3840x3740.
+- All pictures were made with the same picture model, `nano_banana_pro`, at 16:9. The first take of every sheet came from a written description only, with no reference picture.
+- Rules carried over from Brandon's earlier messages: no gun (he said one gun is enough and that it is on the Bardic set), no shield, whip, umbrella, cards, flute, tambourine or guitar axe, and no writing on the pictures. None of the 72 weapon names is one of these, and none was seen on the twelve sheets. Four looks have a great bow (Rainbow, Peacock, Toadstool, Zodiac); none has a crossbow.
+- No look repeats a theme shown in rounds 1, 2 or 7.
+- One idea on the first list, Firecracker, was replaced by Yuletide before any picture was made.
+
+Takes. The usual rule in this project is one take per picture. In this round eight of the twelve sheets got a second or a third take, because the first came out wrong in a way that would have made the look hard to judge. 24 pictures were made in all; 12 are used and 12 are not. No take was overwritten or deleted.
+
+- The rule used to choose a take: each take gets one point for each of these: six complete weapons as listed; no dividing lines or bands; a 3D render look. The highest score is used, and a tie keeps the earliest take. The scoring is the maker's.
+- Take 1, 10:59 AM: all twelve sheets.
+- Take 2, 11:04 to 11:05 AM: seven sheets made again from the same description (KT1, PK1, TS1, FP1, SB1, HT1, MM1). Two pictures were added as references for the rendering only: the take 1 sheets of Zodiac and Paradise.
+- Take 3, 11:10 AM: four edits of an earlier take (PK1, FP1, HT1, MM1).
+- Take 2 of RB1, 11:25 AM: an edit of take 1. The missing handle was found at the last check before the sheets were sent.
+
+| Code | Take used | Points per take | Why |
+|---|---|---|---|
+| RB1 | 2 | take 1: 2, take 2: 3 | Take 1 was a clean 3D render, but its raindrop flail had no handle (three chains hanging under a small cloud); take 2 is take 1 with the handle added and nothing else changed. |
+| KT1 | 2 | take 1: 1, take 2: 3 | Take 1 came out as a flat painting with panel lines between the weapons; take 2 is a 3D render with no lines. |
+| PK1 | 3 | take 1: 2, take 2: 2, take 3: 3 | Takes 1 and 2 came out as flat paintings; take 3 re-renders the take 1 designs as 3D models. |
+| PD1 | 1 | take 1: 3 | First take already a clean 3D render with six complete weapons. |
+| TS1 | 2 | take 1: 2, take 2: 3 | Take 1 came out as a flat painting; take 2 is a 3D render. |
+| FP1 | 3 | take 1: 2, take 2: 2, take 3: 3 | Takes 1 and 2 came out as flat paintings; take 3 re-renders the take 1 designs as 3D models. |
+| SB1 | 2 | take 1: 2, take 2: 3 | Take 1 came out as a flat painting; take 2 is a 3D render. |
+| ZD1 | 1 | take 1: 3 | First take already a clean 3D render with six complete weapons. |
+| HT1 | 3 | take 1: 2, take 2: 2, take 3: 3 | Take 1 was a flat painting; take 2 was 3D but the ghost flail had no handle; take 3 is take 2 with the handle added. |
+| YT1 | 1 | take 1: 3 | First take already a clean 3D render with six complete weapons. |
+| FS1 | 1 | take 1: 3 | First take already a clean 3D render with six complete weapons. |
+| MM1 | 3 | take 1: 1, take 2: 2, take 3: 3 | Take 1 was a flat painting and its coin-purse flail had no handle; take 2 was 3D but the maul was a wooden hammer standing behind a separate chest; take 3 is take 2 with the chest made the hammer head. |
+
+What was checked on the pictures (measured or seen on the files, not a judgement of taste):
+
+- Each of the twelve sheets was looked at whole, at reduced size, and every flail was looked at close up (eleven flails; Peacock has none). All twelve show six complete weapons, a 3D render look and no dividing lines, and every flail has a handle.
+- The Scales flail on the Zodiac sheet reads as a pair of scales on a handle more than as a flail.
+- The Evergreen great sword on the Yuletide sheet reads as a decorated tree on a wooden grip more than as a sword.
+- These are first looks. Many of the designs carry sculpted animals, glass, chains or very fine parts; each is harder to build cleanly as a game-ready model than it is to draw, and none has been tested in Blender.
+
+Pictures and files:
+
+- `round-8/clean/` holds the twelve sheets in use as JPEG files (quality 92, full colour detail) with no band.
+- `round-8/other-takes/` holds the twelve takes that are not used, as JPEG files, so the choice can be checked.
+- The lossless PNG originals of all 24 takes (123 MB) stay in the working folder of the chat that made the round and are not in this repo.
+- `round-8/looks.json` holds the code, the name and the six weapons of every sheet. `round-8/prompts.json` holds, for every sheet, the prompt, the take used, the points and the reason, and the prompt and reference pictures of every later take.
+- `round-8/picks.json`, `round-8/PICKS.md` and `round-8/picks/` hold Brandon's picks and the check.
+- The labelled sheets and the overview are made by `python3 tools/refs/label_round.py 8`. The side-by-side sheets of the picks are made by `python3 tools/refs/pick_sheets.py 8 --src <folder with the round 5 originals> --ext webp`.
+- Disk of the working folder at 11:42 AM MT: 589 MB free of 20,150 MB. Nothing of Sweetheart, Bardic or Trickster was deleted to make room.
+
+What is open:
+
+- Which three of the twelve Brandon wants taken further, or none of them and what is missing.
+- Whether the Trickster list went on after number 6.
+- Whether the directions from the "3d Asset Manager" chat count as Brandon's own.
+- The final masters of his picks wait for his word.
