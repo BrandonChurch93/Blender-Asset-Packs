@@ -75,10 +75,10 @@ def imread(p):
 
 def imwrite(p, rgb, q=None):
     bgr = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR) if rgb.ndim == 3 else rgb
-    if q:
-        cv2.imwrite(p, bgr, [cv2.IMWRITE_JPEG_QUALITY, q])
-    else:
-        cv2.imwrite(p, bgr, [cv2.IMWRITE_PNG_COMPRESSION, 6])
+    os.makedirs(os.path.dirname(os.path.abspath(p)), exist_ok=True)
+    ok = cv2.imwrite(p, bgr, [cv2.IMWRITE_JPEG_QUALITY, q] if q else [cv2.IMWRITE_PNG_COMPRESSION, 6])
+    if not ok:
+        raise IOError("could not write " + p)
 
 
 def bbox_of(alpha, thr=0.5, min_area=40):
@@ -343,6 +343,9 @@ def cmd_join(code, sigma=28.0, feather=4.0):
     S = cv2.GaussianBlur(balpha, (0, 0), 2.0)
     fin, falpha, minfo = matte.cut_out(joined, sal=S, ground=T, verbose=False,
                                        allow_holes=(w.get("cut") or {}).get("allow_holes", True))
+    # nothing may stay where the base had clear ground well outside the weapon (a haze the model put back)
+    far = (S < 0.02) & (falpha > 0)
+    fin[far] = T.astype(np.uint8); falpha[far] = 0.0
     fname = final_name(code)
     imwrite(os.path.join(d, fname), fin)
     imwrite(os.path.join(d, "final_alpha.png"), np.clip(falpha * 255 + 0.5, 0, 255).astype(np.uint8))
@@ -353,10 +356,13 @@ def cmd_join(code, sigma=28.0, feather=4.0):
                outline_match=float((fa & ba).sum() / max(1, (fa | ba).sum())),
                sharpness_gain=lap(fin, mm) / max(1e-6, lap(base.astype(np.uint8), mm)),
                ground_exact=bool((fin[falpha == 0] == T.astype(np.uint8)).all()),
-               ground_share=float((falpha == 0).mean()), bbox=list(bbox_of(falpha)))
+               ground_share=float((falpha == 0).mean()), bbox=list(bbox_of(falpha)),
+               stray_px=int(far.sum()))
     json.dump(res, open(os.path.join(d, "join.json"), "w"), indent=1)
     print(f"{code}: joined -> {fname}\n  outline match {res['outline_match']*100:.1f}%, sharpness x{res['sharpness_gain']:.2f}, "
-          f"ground exact: {res['ground_exact']}")
+          f"ground exact: {res['ground_exact']}"
+          + (f"\n  {res['stray_px']} pixels the sections put on clear ground were set back to grey; "
+             "look at the check views there" if res['stray_px'] > 400 else ""))
 
 
 def takes_of(d, code, n):
@@ -468,6 +474,11 @@ def write_prompt_file(code):
          f"Sections: {len(sec['tiles'])}, each {sec['tiles'][0]['w']}x{sec['tiles'][0]['h']} px of the frame, rendered at "
          f"{'2400x1792' if sec['tiles'][0]['aspect'] == '4:3' else '1792x2400'} with the one prompt below and joined.", "",
          "Prompt, the same for every section (image 1 is the section cut from the base):", "", sec["prompt"], ""]
+    for e in sec.get("earlier_prompts", []):
+        extra = CFG["weapons"][code].get("extra", "").strip()
+        L += [f"The weapon's own sentence in that prompt (\"{extra}\") was added at {e['until']}, after the same misreading "
+              f"came back in two takes. These takes were rendered before it, with the prompt without that sentence: "
+              + (", ".join(e["takes"]) or "none") + ".", ""]
     for fn, head in (("source_prompt.txt", "Prompt used to prepare the source before the base (see PLAN.md):"),
                      ("tassel_prompt.txt", "Prompt of the one local edit that lets the tassel hang free:")):
         if os.path.exists(os.path.join(d, fn)):
@@ -527,8 +538,38 @@ def cmd_publish(code):
         print(f"{code}: committed and pushed, {run('git', 'rev-parse', '--short', 'HEAD')}")
 
 
+def cmd_prompt(code):
+    """Write the weapon's present prompt into its section record without cutting the sections again."""
+    p = os.path.join(wdir(code), "sections.json")
+    import datetime, zoneinfo
+    sec = json.load(open(p))
+    new = build_prompt(code)
+    if new != sec["prompt"]:                         # the record keeps the wording the earlier takes were made with
+        now = datetime.datetime.now(zoneinfo.ZoneInfo("America/Boise")).strftime("%-I:%M %p Mountain Time")
+        have = sorted(os.path.basename(f) for f in glob.glob(os.path.join(wdir(code), "sections", f"{code}_s*_t*.png")))
+        sec.setdefault("earlier_prompts", []).append(dict(until=now, prompt=sec["prompt"], takes=have))
+    sec["prompt"] = new
+    json.dump(sec, open(p, "w"), indent=1)
+    print(f"{code}: prompt in sections.json is now {len(sec['prompt'])} characters")
+
+
+def _slot():
+    """At most two heavy steps at a time on this machine (it has two processors)."""
+    import fcntl, time
+    fs = [open(os.path.join(WORK, f".slot{i}"), "w") for i in (0, 1)]
+    while True:
+        for f in fs:
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                return f
+            except OSError:
+                pass
+        time.sleep(1.0)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
+    _held = _slot() if cmd in ("base", "join", "sheet") else None
     if cmd == "crop":
         cmd_crop(*sys.argv[2:])
     else:
