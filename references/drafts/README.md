@@ -454,7 +454,7 @@ The sheets made for a decision. Each shows four options side by side on the same
 Pictures and files:
 
 - Sizes: 785 at 2752x1536, 139 at 1536x2752, 63 at 1792x2400.
-- The clean pictures are in `round-5/clean/`, named `<code> - <name> sheet.jpg`. Because the round is so large they are stored as JPEG (quality 92, full colour detail), not PNG. The lossless PNG originals are kept in the working folder of the chat that made the round, not in this repo.
+- The clean pictures are in `round-5/clean/`, named `<code> - <name> sheet.jpg`. Because the round is so large they are stored as JPEG (quality 92, full colour detail), not PNG. The lossless originals are kept in the working folder of the chat that made the round, not in this repo. Since December 3 they are lossless WebP files with the same pixels, not PNG (see "What was done to the files of the earlier packs" under round 7).
 - Labelled copies of the single sheets are not stored for this round. `python3 tools/refs/label_round.py 5 --sheets-only` makes them from the clean pictures.
 - `round-5/looks.json` lists every sheet (code, name, the weapons or the caption) and the overview pages. `round-5/prompts.json` holds the exact wording sent for every sheet, the pictures attached to it, and the history of every retake. Paths in it that start with `round-5-work/` point into the working folder, not into this repo.
 - `round-5/JUDGING.md` is the maker's judging log, wave by wave, written during the night. `round-5/shortlist.json` lists the 24 sheets on each start-here page.
@@ -733,6 +733,13 @@ Pictures and files:
 - All 981 sheets were made with the same picture model, `nano_banana_pro`.
 
 How the run ended. No picture was saved between 2:12 and 2:58 AM or between 3:46 and 4:18 AM: the run had stopped and was started again each time. The last picture was saved at 5:41 AM. Generation ended there, before the 9:00 AM Brandon gave, because the disk of the working folder was nearly full (1.3 GB free of 20 GB). The time after that went to packaging the round and adding it to the gallery.
+
+What was done to the files of the earlier packs. Brandon asked for Sweetheart, Bardic and Trickster to be left alone for now. No picture of those packs was made, remade, judged again, renamed or taken out, and nothing about them changed in this repo or in the gallery. Measured on December 3 at 8:10 AM: between the last commit before his message (`6d32402`, December 2, 2:12 PM) and the end of the round no file in `round-3/` to `round-6/` changed; the 2,002 picture files of those packs in the gallery were last written before his message; and the 1,001 entries of those packs in the gallery's data, their order, the three shortlists and the 14 earlier decisions are the same as in the gallery of December 2 (each decision gained a group label, nothing else).
+
+Two things were done to copies in the working folder all the same. Both were done to free disk space, and neither was asked for:
+
+- Between 12:55 and 1:44 AM the 1,005 lossless originals of rounds 5 and 6 (the 1,001 sheets and four model-test pictures) were stored again as lossless WebP, and the PNG files were deleted. That freed about 1.17 GB. The script deleted a PNG only after its WebP had been read back and compared with it pixel for pixel, and its log shows no mismatch. So the pixels are the same, but the original PNG files are gone, and so is the text label that some of them carried (`Made with Google AI`, as IPTC and XMP text). Of the 78 round-5 PNG files that were not converted, 36 carry that label; how many of the 1,005 carried it is not known. A PNG with the same pixels can be written back from each WebP. Checked again at 8:11 AM: all 1,005 WebP files open and decode in full; the 987 sheets of round 5 have the sizes written down for them above on December 2 (785 at 2752 by 1536, 139 at 1536 by 2752, 63 at 1792 by 2400) and the 14 of round 6 are 2752 by 1536; and each of the 1,001 is the same picture as its copy in the gallery (reduced to 192 by 107 pixels, the mean difference is 0.3 to 1.4 on a scale of 255).
+- A folder of JPEG copies of the round-5 sheets that had been shared in the chat (881 MB by a note made earlier that night) is no longer in the working folder. The listing of the folder above it last changed at 3:33 AM, so it was most likely deleted then. Sheets with the same names are in `round-5/clean/` in this repo; the two sets of files were not compared before the copies went.
 
 What was checked on the pictures (measured or seen on the files, not a judgement of taste):
 
