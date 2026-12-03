@@ -1,0 +1,23 @@
+Fantasy RPG Weapon Pack 2 - T3 TR284 Spring trap great maul - prompt for the final picture
+
+Written December 3, 2026, 4:58 PM Mountain Time by masters.py.
+
+Picture model: nano_banana_pro (the model the close-ups were made with).
+Source: references/drafts/round-5/clean/TR284 - Nutcracker jaws great maul Spring trap close-up sheet.jpg
+Base: the source cut from its ground, set on flat grey RGB [110, 110, 112], enlarged 1.330 times to fill 92% of the 2160x3840 frame. No picture model in this step.
+Sections: 4, each 1440x1080 px of the frame, rendered at 2400x1792 with the one prompt below and joined.
+
+Prompt, the same for every section (image 1 is the section cut from the base):
+
+Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+
+Cut-out settings set by hand for this weapon after the check of all 19 cut-outs (points in close-up pixels; see matte.py):
+  solid_polys: 1 set; air_polys: 1 set
+
+Sections used (the truest take of each; MEASURED against the base):
+  section 1: row 1, column 1, at x 382 y 94; TR284_s1_t1.png, 1 take(s) rendered; fit 0.999, colour drift 4.6, changed 0.00%
+  section 2: row 2, column 1, at x 342 y 952; TR284_s2_t1.png, 1 take(s) rendered; fit 0.999, colour drift 4.0, changed 0.00%
+  section 3: row 3, column 1, at x 347 y 1809; TR284_s3_t1.png, 1 take(s) rendered; fit 0.994, colour drift 6.5, changed 0.00%
+  section 4: row 4, column 1, at x 360 y 2667; TR284_s4_t1.png, 1 take(s) rendered; fit 0.997, colour drift 3.9, changed 0.00%
+
+Joined picture (MEASURED): outline match with the close-up 99.1%, sharpness 1.09 times the enlarged close-up, ground exactly flat: True.
