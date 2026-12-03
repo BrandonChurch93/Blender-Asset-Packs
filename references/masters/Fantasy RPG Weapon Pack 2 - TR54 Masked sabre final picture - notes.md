@@ -20,7 +20,7 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 - Outline match 99.3% (MEASURED).
 - Bells counted in both pictures: 14 (9 on rings along the spine, 1 on the front of the cap, 2 on the cap's horns, 2 on the pommel's arms) (MEASURED by eye at full size).
 - Fangs counted in both pictures: 27 (14 on the inner gold strip, 13 on the outer gold strip), each at the same height in both (MEASURED from the outline of the slot, and by eye).
-- Also counted in both: 5 small triangles on the outer gold strip; in the mask's mouth 2 long upper fangs with 4 teeth between them and 2 lower fangs with 4 teeth between them; 3 purple and 3 black turns of the grip in view.
+- Also counted in both: 5 small triangles on the outer gold strip; in the mask's mouth 2 long upper fangs with 4 teeth between them, and a lower row of 6 teeth with the two outer ones taller; on the grip 3 purple turns and 2 full black turns, with a sliver of black at each end.
 - Jester mask compared at full size beside the close-up: the same face, the same cap and scrollwork.
 - Sections: 4; takes rendered: 4 (one each); colour drift 4.1 to 5.4 (limit 6.5), changed area 0.00% (MEASURED). No section failed.
 - Sharpness 1.28 times the enlarged close-up (MEASURED).
