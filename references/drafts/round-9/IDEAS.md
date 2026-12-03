@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 3:00 PM Mountain Time: first-look sheets made and saved here so far: 6 of 10 (TV1, SE1, PA1, JB1, SU1, HL1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 3:03 PM Mountain Time: first-look sheets made and saved here so far: 7 of 10 (TV1, SE1, PA1, JB1, SU1, HL1, GD1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -170,6 +170,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 | 4 | JB1 | Look 6 Jewel Beetle | 2 of 2 | [labelled sheet](JB1%20-%20Look%206%20Jewel%20Beetle%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing and its bow had crossed limbs. Six pieces as listed, one row, 3D look. The background is a little lighter in the middle than at the edges. |
 | 5 | SU1 | Look 7 Sunstone | 1 of 1 | [labelled sheet](SU1%20-%20Look%207%20Sunstone%20sheet.jpg) | Six pieces as listed, 3D look, every piece ornamented. The sun disc ring sits above the jaguar claw pair in one column. The claw pair came out as clawed gloves; the small gold knuckle caps are jaguar faces. |
 | 6 | HL1 | Look 9 Highland | 2 of 2 | [labelled sheet](HL1%20-%20Look%209%20Highland%20sheet.jpg) | Take 2 used: on take 1 the great sword was upside down and its blade ran off the bottom edge. On take 2 all six pieces are whole with grey margin above and below, solid 3D look, flat grey background, no text. The Lochaber axe came out about the same height as the other pieces rather than the tallest. |
+| 7 | GD1 | Look 2 Geode | 2 of 2 | [labelled sheet](GD1%20-%20Look%202%20Geode%20sheet.jpg) | Take 2 used: take 1 carried stray objects copied from a reference picture (a flamingo head, tropical leaves and hibiscus flowers). Take 2 shows only the six pieces, solid 3D look, no text. The two discs are stacked in their own column, the spear has one crystal point without the ring of smaller points, and the background is a little darker at the corners. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -201,13 +202,13 @@ Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached
 
 ### Added from the third sheet on
 
-The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1, HL1. Made before it: TV1, SE1.
+The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1, HL1, GD1. Made before it: TV1, SE1.
 
 > Every one of the six pieces is ornamented as richly as the largest one. Each piece has its own small story detail that belongs to the set, and none of them looks like a plain tool: the small pieces and the pairs get the same carving, inlay, engraving and layered trim as the hero piece.
 
 ### Added from the fifth sheet on
 
-The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1, HL1.
+The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1, HL1, GD1.
 
 > Rendering check: show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: every part has real thickness and rounded bevels, glossy surfaces mirror the studio lights with sharp highlights, shading changes smoothly across each curved surface, parts cast small real shadows on the parts beneath them, and there is no black or dark outline around any shape.
 
@@ -314,4 +315,22 @@ The six pieces, left to right:
 6. A throwing hammer (about 110 cm): a heavy barrel-shaped head of dark forged iron with a round bright silver striking face at each end, each face engraved with a knotwork wheel; the sides of the head carry a silver stag at full run in relief between two bands of knotwork; on a long slim dark oak haft with silver bands, a grip wrapped in tartan cloth and black leather cord, a short tartan ribbon and an end knob of polished stag antler.
 
 Set style, Highland: the Scottish Highlands rebuilt as one matching set. Woven tartan cloth in dark green and navy with thin lines of thistle purple; bright silver cast and engraved in interlaced knotwork; pale stag antler; dark bog oak; polished steel; deep purple amethysts; black leather cord. Shape language: interlaced knots with no beginning and no end, thistles with spiky leaves, stag heads and antlers, round bosses and round brooches. Colours: dark green, navy, thistle purple, silver, antler bone and dark oak only; no gold, no red, no bright blue enamel and no pearls. Proud, rugged and noble. No musical instruments, no flags and no people.
+```
+
+### GD1, Look 2 Geode
+
+- Materials line: rough pitted grey stone, clear translucent violet amethyst that bends and refracts the light with bright sparkle inside, milky white quartz, banded agate polished like glass, warm polished rose gold, smooth silver-grey wood and soft lilac leather
+- Glow line: Nothing on this set glows; the crystals only catch and bend the studio light.
+- Added for take 2: Correction for this take: the last attempt copied objects out of the reference pictures: a flamingo head with a gold blade, green tropical leaves, a palm frond and two hibiscus flowers. That is wrong. The two reference pictures only show the rendering quality, the lighting and the layout; nothing that appears in them may appear in this picture. Show exactly the six pieces listed and nothing else: no flowers, no leaves, no birds, no gold and no pink or green anywhere. The empty space above the shorter pieces stays plain grey background. Keep the solid 3D look, with no dark outline around any shape.
+
+```text
+The six pieces, left to right:
+1. A split geode maul (about 150 cm): the head is one huge round geode of rough grey stone set across the haft and cracked wide open down its front, so the hollow inside shows: a ring of white and lilac banded agate, then hundreds of deep violet amethyst crystal points packed together; the two outer ends of the stone are capped with thick rose-gold striking plates, each engraved with a ring of small crystal shapes; two riveted rose-gold straps hold the stone to the haft; on a stout haft of smooth silver-grey wood with rose-gold bands, a lilac leather grip and an end cap set with one small white quartz point.
+2. A crystal cluster spear (about 210 cm): the head is one tall six-sided amethyst crystal point, clear pale violet at the tip and deep purple at the base, with a crown of five smaller crystal points clustered round its foot, all growing out of a knob of rough grey stone; a rose-gold collar with six claws like a jeweller's ring setting grips the stone, above a band of small white quartz beads; on a shaft of smooth silver-grey wood with rose-gold bands, a lilac leather grip and a butt cap made from a small half geode with violet crystals showing.
+3. A pair of agate slice throwing discs (each about 35 cm across): two flat round slices cut straight through a geode, each with a thin rough grey stone rim, then wavy rings of white, lilac and violet banded agate polished like glass, and an open hole at the centre lined with tiny sparkling crystals; each disc is bound round its outside in a rose-gold band ground to a clean bright edge, and a small rose-gold grip bar wrapped in lilac leather crosses the centre hole; the two discs sit close together in their own column, each with a different band pattern.
+4. A crystal point dagger pair (each about 50 cm): two matching daggers, each blade one long, slim, six-sided amethyst crystal point with clean flat facets, clear at the tip and deep violet at the root, its two side edges ground bright; the guard is a small crown of white quartz points held in rose-gold claws; the grip is a core of smooth grey stone wound with rose-gold wire and a lilac leather band; and the pommel is a small round half geode with violet crystals showing; shown side by side and mirrored.
+5. A geode half battle axe (about 125 cm): the head is half of a big geode, like half of a hollow stone bowl seen from its open side: the open side shows rings of white and lilac banded agate round a deep hollow packed with violet amethyst crystal points, and the rough grey stone shows round the back; the curved front rim is bound in a broad rose-gold blade band ground to a clean bright edge; one clear white quartz point stands out at the back as a spike; riveted rose-gold straps hold the head; on a haft of smooth silver-grey wood with rose-gold bands, a lilac leather grip and a rose-gold end cap.
+6. A crystal crescent sickle (about 70 cm): a hand sickle whose deeply curved blade is one thick crescent of clear violet amethyst, cut in long flat facets along its back and ground to a bright edge along the inside of the curve; the blade grows out of a socket of rough grey stone with three small white quartz points beside it, held in a rose-gold claw setting; the grip is smooth silver-grey wood wound with rose-gold wire and a lilac leather band, and the pommel is a small round slice of banded agate rimmed in rose gold.
+
+Set style, Geode: split-open geodes and crystal points rebuilt as one matching set. Rough, pitted grey stone on the outside; inside, bands of white and lilac agate and hollows packed with deep violet amethyst crystal points; clear white quartz points; warm rose-gold fittings; smooth silver-grey wood; soft lilac leather grips. Shape language: round stones cracked open, six-sided crystal points in clusters, wavy agate bands, claw settings like a jeweller's ring. Colours: grey stone, violet, lilac, white and rose gold only; no blue, no ice, no red, no green and no yellow gold. Pretty and precious, like a jewellery box made from a mountain. No hearts, no flowers and no vines.
 ```

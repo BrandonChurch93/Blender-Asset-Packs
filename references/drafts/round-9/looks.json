@@ -18,6 +18,18 @@
    ]
   },
   {
+   "code": "GD1",
+   "name": "Look 2 Geode",
+   "weapons": [
+    "Split geode maul",
+    "Crystal cluster spear",
+    "Agate slice throwing discs",
+    "Crystal point dagger pair",
+    "Geode half battle axe",
+    "Crystal crescent sickle"
+   ]
+  },
+  {
    "code": "JB1",
    "name": "Look 6 Jewel Beetle",
    "weapons": [
