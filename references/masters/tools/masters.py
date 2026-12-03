@@ -102,10 +102,14 @@ def cmd_base(code):
     x0, y0, x1, y1 = bbox_of(alpha)
     FW, FH = w["frame"]
     fill = w.get("fill", CFG["fill"])
-    s = min(fill * FH / (y1 - y0), fill * FW / (x1 - x0))
-    # affine: scale about the bbox centre, to the frame centre
-    cx, cy = (x0 + x1) / 2.0, (y0 + y1) / 2.0
-    M = np.array([[s, 0, FW / 2.0 - s * cx], [0, s, FH / 2.0 - s * cy]], np.float32)
+    if w.get("place"):
+        # the weapon keeps the place it had when its cut-out is mended later, so the sections that did not change stay good
+        M = np.array(w["place"], np.float32); s = float(M[0, 0])
+    else:
+        s = min(fill * FH / (y1 - y0), fill * FW / (x1 - x0))
+        # affine: scale about the bbox centre, to the frame centre
+        cx, cy = (x0 + x1) / 2.0, (y0 + y1) / 2.0
+        M = np.array([[s, 0, FW / 2.0 - s * cx], [0, s, FH / 2.0 - s * cy]], np.float32)
     base = cv2.warpAffine(out, M, (FW, FH), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_CONSTANT,
                           borderValue=[float(v) for v in T])
     a = cv2.warpAffine(alpha, M, (FW, FH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0)
@@ -286,7 +290,9 @@ def cmd_join(code, sigma=28.0, feather=4.0):
             if best is None or score < best[0]:
                 best = (score, outp, al, info, dlow, bad, drift, changed)
         score, outp, al, info, dlow, bad, drift, changed = best
-        info["fails"] = bool(drift > DRIFT_MAX or changed > CHANGED_MAX or info["ecc"] < FIT_MIN)
+        # a weapon made mostly of glowing crystal comes back a shade off in tone everywhere; the join sets that back,
+        # so such a weapon may carry its own, wider limit for tone alone (`drift_max`); changed parts and fit stay as they are
+        info["fails"] = bool(drift > w.get("drift_max", DRIFT_MAX) or changed > CHANGED_MAX or info["ecc"] < FIT_MIN)
         badf = cv2.GaussianBlur(cv2.dilate(bad, np.ones((21, 21), np.uint8)).astype(np.float32), (0, 0), 8)
         m = al + cv2.GaussianBlur(ref - al, (0, 0), sigma)      # the base's colour, the section's detail
         m = m * (1 - badf[..., None]) + ref * badf[..., None]
@@ -341,7 +347,10 @@ def cmd_join(code, sigma=28.0, feather=4.0):
     imwrite(os.path.join(d, "joined_raw.png"), joined)
     # the ground goes back to the one flat grey; the weapon's own edge pixels are kept
     S = cv2.GaussianBlur(balpha, (0, 0), 2.0)
-    fin, falpha, minfo = matte.cut_out(joined, sal=S, ground=T, verbose=False,
+    # what is well inside the base's weapon stays: a pale part the colour of the ground (the grey underside of a white
+    # petal) is not ground. Only the edge itself is cut again.
+    inside = cv2.erode((balpha > 0.5).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+    fin, falpha, minfo = matte.cut_out(joined, sal=S, ground=T, verbose=False, keep_mask=inside,
                                        allow_holes=(w.get("cut") or {}).get("allow_holes", True))
     # nothing may stay where the base had clear ground well outside the weapon (a haze the model put back)
     far = (S < 0.02) & (falpha > 0)

@@ -108,7 +108,7 @@ def _poly_mask(h, w, polys):
 
 def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air_boxes=(), sal=None,
             allow_holes=True, ground=None, verbose=True, restore=True, debug=None,
-            k_doubt=8.0, holes_doubt=True, keep_polys=(), air_polys=(), air_seeds=()):
+            k_doubt=8.0, holes_doubt=True, keep_polys=(), air_polys=(), air_seeds=(), keep_mask=None, solid_polys=()):
     """Return (rgb_on_flat_grey uint8, alpha float 0..1, info dict).
 
     air   = ground, floor shadow and the haze round glowing parts: smooth, and
@@ -126,6 +126,9 @@ def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air
             colour (60 if not given). The object mask does not hold this back, so
             what each point removed is looked at before it is kept (a point in a
             glare beside a pale rim took strips of the rim on the great axe).
+    solid_polys: outlines drawn ON the true edge of a part whose own colour is close to the ground's (the shaded
+            side of a pearl). Nothing inside is removed and nothing inside is blended towards the new ground.
+    keep_mask: pixels that are the weapon for certain (true/false picture); never removed.
     k_doubt: how close to the ground colour a pixel must be to be removed where
             the object mask is doubtful (0.5 to 0.9); 0 switches that off.
     holes_doubt: allow enclosed pockets where the object mask is doubtful.
@@ -158,6 +161,10 @@ def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air
     keepm = _poly_mask(h, w, keep_polys)
     for (x0, y0, x1, y1) in keep_boxes:
         keepm[y0:y1, x0:x1] = True
+    if keep_mask is not None:
+        keepm |= keep_mask
+    solidm = _poly_mask(h, w, solid_polys)
+    keepm |= solidm
     airm = _poly_mask(h, w, air_polys)
     for (x0, y0, x1, y1) in air_boxes:
         airm[y0:y1, x0:x1] = True
@@ -246,6 +253,7 @@ def cut_out(rgb, g_air=5.0, k_cap=400.0, k_hole=40.0, band=4, keep_boxes=(), air
         alpha[bandm] = a_band[bandm]
         out = img.copy()                        # edges are already blended against this ground
     else:
+        alpha[solidm & ~air] = 1.0
         out = img + (1.0 - alpha[..., None]) * (T_GREY - Bl)
     out[air] = T_GREY
     out = np.clip(out + 0.5, 0, 255).astype(np.uint8)
