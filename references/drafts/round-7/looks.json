@@ -1,0 +1,157 @@
+{
+ "round": 7,
+ "band_note": "Round 7 rough draft",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "clean_format": "jpg",
+ "looks": [
+  {
+   "code": "FW1",
+   "name": "Faewing first look",
+   "weapons": [
+    "Dragonfly-wing glaive",
+    "Luna-moth war scythe",
+    "Leaf-blade long sword",
+    "Bluebell flail",
+    "Blossom staff",
+    "Fairy-wing great bow"
+   ]
+  },
+  {
+   "code": "PT1",
+   "name": "Pearl Tide first look",
+   "weapons": [
+    "Royal trident",
+    "Conch war hammer",
+    "Wave sabre",
+    "Seahorse staff",
+    "Nautilus ring blades (pair)",
+    "Tail-fin great axe"
+   ]
+  },
+  {
+   "code": "NC1",
+   "name": "Nocturne first look",
+   "weapons": [
+    "Bat-wing great scythe",
+    "Cathedral great sword",
+    "Black-rose morning star",
+    "Candelabra war fork",
+    "Crescent sickles (pair)",
+    "Spire staff"
+   ]
+  },
+  {
+   "code": "PC1",
+   "name": "Porcelain first look",
+   "weapons": [
+    "Teapot war hammer",
+    "Cake-knife great sword",
+    "Dessert-fork trident",
+    "Sugar-bowl flail",
+    "Plate ring blades (pair)",
+    "Cake-server halberd"
+   ]
+  },
+  {
+   "code": "QB1",
+   "name": "Queen Bee first look",
+   "weapons": [
+    "Stinger lance",
+    "Hive maul",
+    "Honey-dipper mace",
+    "Bee-wing glaive",
+    "Queen's sceptre staff",
+    "Honeycomb great axe"
+   ]
+  },
+  {
+   "code": "SN1",
+   "name": "Snow Queen first look",
+   "weapons": [
+    "Snowflake great axe",
+    "Icicle great sword",
+    "Frost-crown staff",
+    "Skate-blade sabres (pair)",
+    "Antler great bow",
+    "Icicle morning star"
+   ]
+  },
+  {
+   "code": "AL1",
+   "name": "Alchemist first look",
+   "weapons": [
+    "Alembic war hammer",
+    "Injector lance",
+    "Flask flail",
+    "Vial great sword",
+    "Crucible glaive",
+    "Philosopher's-stone staff"
+   ]
+  },
+  {
+   "code": "AT1",
+   "name": "Atelier first look",
+   "weapons": [
+    "Great brush glaive",
+    "Palette-knife great sword",
+    "Paint-tube war hammer",
+    "Pen-nib lance",
+    "Palette axe",
+    "Colour-wheel staff"
+   ]
+  },
+  {
+   "code": "FG1",
+   "name": "Forgemaster first look",
+   "weapons": [
+    "Anvil maul",
+    "Unquenched great sword",
+    "Tongs polearm",
+    "Ember-cage flail",
+    "Smith's hammers (pair)",
+    "Horseshoe great axe"
+   ]
+  },
+  {
+   "code": "CS1",
+   "name": "Corsair first look",
+   "weapons": [
+    "Anchor maul",
+    "Helm great axe",
+    "Kraken cutlass",
+    "Harpoon lance",
+    "Grapnel flail",
+    "Ship's-lantern staff"
+   ]
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 7 ten first looks.png",
+   "subtitle": "Round 7 first looks: ten new sets. Pick two girly and one other, by code.",
+   "codes": [
+    "FW1",
+    "PT1",
+    "NC1",
+    "PC1",
+    "QB1",
+    "SN1",
+    "AL1",
+    "AT1",
+    "FG1",
+    "CS1"
+   ],
+   "cols": 3
+  }
+ ],
+ "empty_cell_note": [
+  "Girly: FW1, PT1, NC1, PC1, QB1, SN1",
+  "",
+  "Not girly: AL1, AT1, FG1, CS1",
+  "",
+  "Pick two girly and one other.",
+  "Sweetheart, Bardic and Trickster",
+  "are left untouched."
+ ]
+}
