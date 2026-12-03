@@ -42,6 +42,18 @@
    ]
   },
   {
+   "code": "LM1",
+   "name": "Look 5 Lotus Mahal",
+   "weapons": [
+    "Lotus bud mace",
+    "Lotus trident",
+    "Katar dagger pair",
+    "Lotus chakram",
+    "Talwar sabre",
+    "Crescent battle axe"
+   ]
+  },
+  {
    "code": "JB1",
    "name": "Look 6 Jewel Beetle",
    "weapons": [

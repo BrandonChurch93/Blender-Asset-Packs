@@ -1,6 +1,6 @@
 # Round 9: ten new set ideas and their first-look pictures
 
-Status on December 3, 2026, 3:06 PM Mountain Time: first-look sheets made and saved here so far: 8 of 10 (TV1, SE1, PA1, JB1, SU1, HL1, GD1, CB1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
+Status on December 3, 2026, 3:08 PM Mountain Time: first-look sheets made and saved here so far: 9 of 10 (TV1, SE1, PA1, JB1, SU1, HL1, GD1, CB1, LM1). The sheets are made one at a time, each pushed here before the next one starts. Nothing is picked: which two join Storybook is Brandon's choice.
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
@@ -172,6 +172,7 @@ First looks only: one concept sheet per idea, six pieces on one sheet. They are 
 | 6 | HL1 | Look 9 Highland | 2 of 2 | [labelled sheet](HL1%20-%20Look%209%20Highland%20sheet.jpg) | Take 2 used: on take 1 the great sword was upside down and its blade ran off the bottom edge. On take 2 all six pieces are whole with grey margin above and below, solid 3D look, flat grey background, no text. The Lochaber axe came out about the same height as the other pieces rather than the tallest. |
 | 7 | GD1 | Look 2 Geode | 2 of 2 | [labelled sheet](GD1%20-%20Look%202%20Geode%20sheet.jpg) | Take 2 used: take 1 carried stray objects copied from a reference picture (a flamingo head, tropical leaves and hibiscus flowers). Take 2 shows only the six pieces, solid 3D look, no text. The two discs are stacked in their own column, the spear has one crystal point without the ring of smaller points, and the background is a little darker at the corners. |
 | 8 | CB1 | Look 4 Cherry Blossom | 2 of 2 | [labelled sheet](CB1%20-%20Look%204%20Cherry%20Blossom%20sheet.jpg) | Take 2 used: take 1 came out as an outlined drawing and the two sickles shared one blade. Take 2 has the solid 3D look, six whole pieces, flat grey background, no text. Each sickle now has its own blade; the two blades curve the same way instead of mirrored and the left one overlaps the right a little. |
+| 9 | LM1 | Look 5 Lotus Mahal | 2 of 2 | [labelled sheet](LM1%20-%20Look%205%20Lotus%20Mahal%20sheet.jpg) | Take 2 used: take 1 had pale vertical dividing lines between the pieces and the sabre was upside down. Take 2 has one plain grey background, six whole pieces, solid 3D look, no text, and the sabre stands hilt down. The tip of the sabre comes close to the axe blade, and the trident is no taller than the mace. |
 
 The same pictures without the label bands are in `clean/`. A take that was not used is in `other-takes/`. The lossless originals stay outside the repo, in the working folder of the chat that made them.
 
@@ -203,13 +204,13 @@ Picture model nano_banana_pro, 16:9 (2752x1536). Two earlier sheets are attached
 
 ### Added from the third sheet on
 
-The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1, HL1, GD1, CB1. Made before it: TV1, SE1.
+The 3d Asset Manager's note after the first sheet: the throwing rings and the carving pair on Tavern looked plain beside the keg maul, so every piece on the sheets still to come should be as rich as the hero piece. This paragraph goes between the sheet's own part and the shared closing. Made with it: PA1, JB1, SU1, HL1, GD1, CB1, LM1. Made before it: TV1, SE1.
 
 > Every one of the six pieces is ornamented as richly as the largest one. Each piece has its own small story detail that belongs to the set, and none of them looks like a plain tool: the small pieces and the pairs get the same carving, inlay, engraving and layered trim as the hero piece.
 
 ### Added from the fifth sheet on
 
-The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1, HL1, GD1, CB1.
+The first takes of Paper Crane and Jewel Beetle came out as outlined drawings instead of 3D renders, and each needed its one retry. From the fifth sheet on this paragraph goes in after the one above, so the first take has a better chance. Made with it: SU1, HL1, GD1, CB1, LM1.
 
 > Rendering check: show these as real, heavy, three-dimensional objects photographed in a studio, exactly like the two reference pictures: every part has real thickness and rounded bevels, glossy surfaces mirror the studio lights with sharp highlights, shading changes smoothly across each curved surface, parts cast small real shadows on the parts beneath them, and there is no black or dark outline around any shape.
 
@@ -352,4 +353,22 @@ The six pieces, left to right:
 6. Twin blossom sickles (each about 60 cm): two matching hand sickles, each with a crescent blade of polished steel springing from the side of a short plum lacquered handle shaped like a knotted twig; where the blade meets the handle sits one full pink enamel blossom with a gold centre and a closed bud beside it, and the flat of the blade carries a small gold inlaid branch; the grip is wrapped in pale pink silk cord and ends in a soft gold ring with a short pink silk tassel; shown side by side and mirrored.
 
 Set style, Cherry Blossom: a cherry orchard in spring rebuilt as one matching set. Deep plum-purple lacquered wood shaped like knotted branches and twigs; five-petal blossoms in pale pink enamel, each petal with a small notch at its tip, with soft gold centres; warm satin gold fittings; polished steel; a little pale grey granite; pale pink silk cord wraps and tassels. Shape language: knotted branches, five-petal blossoms, closed buds, drifting petals and garden lanterns. Colours: pale pink, deep plum, soft gold and steel only, with a little pale grey stone; no green, no red, no blue and no jade. Gentle, elegant and romantic. No dragons, no masks, no hearts, no leaves and no birds. Nothing floats loose in the empty grey space above the shorter pieces.
+```
+
+### LM1, Look 5 Lotus Mahal
+
+- Materials line: polished white marble with faint grey veins and a soft waxy shine, flush stone inlay in pink and leaf green with hair-thin gold outlines, bright polished gold, mirror-polished steel and rose silk cord and tassels
+- Glow line: Nothing on this set glows.
+- Added for take 2: Correction for this take: the last attempt drew pale vertical dividing lines between the pieces, which is wrong. The background is one single, continuous, plain grey surface with no lines, bars, panels or seams anywhere. Also, the talwar sabre stands upright with its hilt at the bottom and its curved blade pointing up; each katar dagger has two straight, parallel cross-grips between its side bars, not crossed; and the lotus trident is a long polearm whose shaft fills most of the height of the image. Keep the same solid 3D look, with no dark outline around any shape.
+
+```text
+The six pieces, left to right:
+1. A lotus bud mace (about 110 cm): the head is one large closed lotus bud carved in white marble, made of eight thick overlapping petals; each petal is inlaid with a pink stone petal shape outlined in hair-thin gold, and its tip curls outward into a blunt gold point that stands out as a striking stud; a gold onion-dome finial sits on top and a collar of leaf-green stone sepals sits under the bud; on a white marble haft inlaid with a climbing stem of pink flowers and green leaves, with gold bands, a grip wrapped in rose silk cord and a gold end cap with a rose silk tassel.
+2. A lotus trident (about 210 cm): three polished steel prongs rise out of an open lotus flower: the centre prong is long and leaf-shaped, and the two side prongs curve out and back in like petals; the flower is white marble with two rows of petals inlaid in pink stone, sitting on a leaf-green stone cup ringed with gold beads above a gold onion-dome knob; on a slim white marble shaft inlaid with a spiral of small pink blossoms and green leaves, with gold bands, a rose silk cord grip and a gold dome butt cap with a rose tassel.
+3. A katar dagger pair (each about 45 cm): two matching punch daggers, each with a broad triangular polished steel blade with a raised centre rib and a gold lotus inlaid at its base; two straight side bars of white marble, inlaid with pink flowers and green leaves, run back from the blade and are joined by two gold cross-grips wrapped in rose silk; the ends of the bars carry small gold dome finials; shown side by side and mirrored.
+4. A lotus chakram (about 40 cm across): a flat throwing ring whose outer rim is bright polished steel ground to a clean edge all the way round; its broad face is white marble inlaid with a wreath of sixteen pink stone lotus petals and leaf-green leaves outlined in hair-thin gold, and its inner rim is lined with a row of gold beads; one short part of the inner rim is wrapped in rose silk cord as the grip, with a small rose tassel.
+5. A talwar sabre (about 100 cm): a deeply curved single-edged blade of polished steel that widens a little toward the tip, with a gold lotus stem and buds inlaid along its back; the hilt is white marble inlaid with pink blossoms and green leaves: a short cross guard with a lotus bud at each end, a swelling grip, a curved gold knuckle bow, and a wide flat disc pommel topped with a small gold dome; a rose silk tassel hangs from the pommel.
+6. A crescent battle axe (about 120 cm): a wide crescent blade of polished steel like a new moon; near the socket the flat of the blade is pierced with a lattice screen of small stars and hexagons, and gold lotus scrolls are inlaid along the rest; the back of the head carries a white marble lotus bud tipped with a gold point as a back spike, and a gold onion-dome finial crowns the top; the socket is a white marble collar inlaid with pink petals; on a white marble haft with inlaid flower bands, gold bands, a rose silk cord grip and a gold end cap with a rose tassel.
+
+Set style, Lotus Mahal: a white marble palace with flower inlay rebuilt as one matching set. Polished white marble with faint grey veins, inlaid flush with pink stone lotus flowers and leaf-green stone leaves outlined in hair-thin gold; bright gold onion-dome finials, bead rings and bands; polished steel; rose silk cord wraps and tassels. Shape language: lotus buds and open lotus flowers, onion domes, pointed arches, pierced lattice screens and scrolling flower stems. Colours: white, pink, leaf green, gold and steel only, with rose silk; no blue, no red and no black. Serene, royal and graceful. No feathers, no birds and no people. Nothing floats loose in the empty grey space above the shorter pieces.
 ```
