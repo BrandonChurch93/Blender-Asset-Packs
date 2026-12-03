@@ -1,0 +1,30 @@
+Fantasy RPG Weapon Pack 2 - S6 SW187 Seraph's oath long sword - prompt for the final picture
+
+Written December 3, 2026, 4:45 PM Mountain Time by masters.py.
+
+Picture model: nano_banana_pro (the model the close-ups were made with).
+Source: /home/user/workspace/mw/SW187/source.png
+Base: the source cut from its ground, set on flat grey RGB [110, 110, 112], enlarged 1.370 times to fill 92% of the 2160x3840 frame. No picture model in this step.
+Sections: 5, each 1440x1080 px of the frame, rendered at 2400x1792 with the one prompt below and joined.
+
+Prompt, the same for every section (image 1 is the section cut from the base):
+
+Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. The heart-shaped crystal in the guard glows from inside: its middle is a bright white-pink light, exactly as bright as in image 1. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+
+The weapon's own sentence in that prompt ("The heart-shaped crystal in the guard glows from inside: its middle is a bright white-pink light, exactly as bright as in image 1.") was added at 4:38 PM Mountain Time, after the same misreading came back in two takes. These takes were rendered before it, with the prompt without that sentence: SW187_s1_t1.png, SW187_s2_t1.png, SW187_s3_t1.png, SW187_s3_t2.png, SW187_s4_t1.png, SW187_s5_t1.png.
+
+Prompt used to prepare the source before the base (see PLAN.md):
+
+Image 1 is a close crop from a 3D render: the middle of a fantasy sword's blade on a plain grey background. The blade has white enamel flats with rose-gold edge lines and a pink crystal core with slim windows cut right through it; a rose-gold ring floats round the blade near the bottom. Render image 1 again as the exact same picture, with the same framing edge to edge, and with one change: the lens flare comes off. Remove every star-shaped glint, every white hot spot at the tips of the windows, and every thin pink light streak that crosses the blade and the grey background. Where a glint was, show what lies underneath it: the pink crystal core and the clean rim of the window, lit evenly like the rest of the core. The white enamel flats are clean and unmarked. The grey background is plain and even right up to the edges of the blade, with no pink haze in the air. Keep everything else exactly as in image 1: the shape, position and size of the blade, the windows with the grey background showing through them and their softly glowing pink rims, the pink colour and fine sparkle texture of the crystal, the rose-gold lines, and the ring. No sparkles, flares, glints, light rays, mist or particles anywhere. No text, letters, logos or watermarks.
+
+Cut-out settings set by hand for this weapon after the check of all 19 cut-outs (points in close-up pixels; see matte.py):
+  air_seeds: 8 set
+
+Sections used (the truest take of each; MEASURED against the base):
+  section 1: row 1, column 1, at x 366 y 96; SW187_s1_t1.png, 1 take(s) rendered; fit 0.997, colour drift 3.5, changed 0.00%
+  section 2: row 2, column 1, at x 360 y 953; SW187_s2_t1.png, 1 take(s) rendered; fit 0.998, colour drift 4.0, changed 0.00%
+  section 3: row 3, column 1, at x 288 y 1809; SW187_s3_t3.png, 3 take(s) rendered; fit 0.997, colour drift 3.9, changed 0.00%
+  section 4: row 3, column 2, at x 432 y 1809; SW187_s4_t1.png, 1 take(s) rendered; fit 0.997, colour drift 4.7, changed 0.00%
+  section 5: row 4, column 1, at x 360 y 2666; SW187_s5_t1.png, 1 take(s) rendered; fit 0.996, colour drift 4.7, changed 0.00%
+
+Joined picture (MEASURED): outline match with the close-up 98.4%, sharpness 1.39 times the enlarged close-up, ground exactly flat: True.
