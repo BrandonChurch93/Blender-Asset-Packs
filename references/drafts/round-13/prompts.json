@@ -1,0 +1,457 @@
+[
+ {
+  "code": "G1",
+  "name": "Goblin Sneak",
+  "kind": "posed final, one creature alone on white",
+  "file": "G1 - Goblin Sneak posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 G1 Goblin Sneak - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "goblin 1 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/G1 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "goblin 1 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    255,
+    255,
+    255
+   ],
+   "floor_shadow_cleared": false,
+   "scale_applied": 1.0,
+   "fill_of_width": 0.868,
+   "fill_of_height": 0.77,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "A low dart. Hood with holes, rope belt, one belt pouch (the sheet shows two), a narrow face of its own. The stiletto is in the left hand; the sheet and the prompt have it in the right. Background pure white as generated.",
+  "prompt": "Image 1 is the design reference: one goblin, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1. One more thing changes: its face. In image 1 this goblin shares one face with the rest of its pack; give it the face described under FACE, so that it is clearly its own individual.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the goblin sneak, complete from the tip of its hood to the claws of its feet, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it darts in low and fast, almost on all fours, like a rat crossing a floor. The body is pitched so far forward that the back is nearly level; the head is low and thrust out in front with the chin up, eyes on its victim. One leg is bent deep under the body with the foot flat on the ground; the other is stretched out behind, pushing off from the toes. The free left hand reaches down and forward with its claws spread, the fingertips just above the ground, like a third leg. The right hand holds the stiletto low beside the hip, drawn back, with the point aimed forward, ready to stab upward. The ragged cloak trails back along the body, lifted by its speed.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a goblin, a small monster about 90 cm tall. It is squat and hunched, with a head too large for its body, enormous bat-like pointed ears that stick out sideways with notched edges and pinkish insides, a low heavy brow, small orange eyes that are glossy like wet glass (they do not glow), a very wide mouth with crooked, yellowed needle teeth, long sinewy arms, big hands with dark claws, short bowed legs and broad clawed feet. Leathery swamp-green skin with yellowish warts. No hair and no tail. It is a monster, not a small human, a child or a cute cartoon character.\n\nIts gear (keep exactly as in the reference): a ragged hooded cloak of mud-brown stitched sackcloth with holes worn in it, hood up, the two big ears sticking out at the sides of the hood; under it a ragged brown loincloth held by a rope belt knotted in front, with two small leather pouches on the hips. In its right hand a long, thin, rusty stiletto dagger. Nothing else is added and nothing is left out. It is the thinnest of its pack, wiry and long-armed.\n\nFACE (its own, different from the reference): a narrow, gaunt, pinched face under the hood, clearly lit: hollow cheeks, a long, thin, sharply pointed nose, a narrow pointed chin, eyes narrowed to cruel slits, thin lips drawn back in a tight hiss over small, even, needle-fine teeth.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: leathery skin with pores and warts, wet gums and teeth, pitted and rusted iron, worn leather, coarse cloth, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the feet simply rest on white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "G2",
+  "name": "Goblin Scrapper",
+  "kind": "posed final, one creature alone on white",
+  "file": "G2 - Goblin Scrapper posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 G2 Goblin Scrapper - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "goblin 2 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/G2 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "goblin 2 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    255,
+    255,
+    255
+   ],
+   "floor_shadow_cleared": false,
+   "scale_applied": 0.9595,
+   "fill_of_width": 0.795,
+   "fill_of_height": 0.88,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "In the air in mid-leap. The saw-edged dagger is raised in the right hand, the pauldron is on the left shoulder; crossed straps, wrist wraps, scars. Background pure white as generated.",
+  "prompt": "Image 1 is the design reference: one goblin, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1. One more thing changes: its face. In image 1 this goblin shares one face with the rest of its pack; give it the face described under FACE, so that it is clearly its own individual.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the goblin scrapper, complete from the point of its raised dagger to the claws of its feet, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it is in the air, at the top of a leap, with both feet off the ground. The knees are pulled up high and apart in front of the belly, and the clawed feet are thrust forward with the toes spread, like a pouncing cat. The right arm is stretched straight up above the head, the saw-toothed dagger gripped point-down in the fist, at the top of a downward stab. The left arm is flung out forward and to the side, hand open, claws spread to seize. The back is arched and the head is thrown forward, screaming at its victim.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a goblin, a small monster about 90 cm tall. It is squat and hunched, with a head too large for its body, enormous bat-like pointed ears that stick out sideways with notched edges and pinkish insides, a low heavy brow, small orange eyes that are glossy like wet glass (they do not glow), a very wide mouth with crooked, yellowed needle teeth, long sinewy arms, big hands with dark claws, short bowed legs and broad clawed feet. Leathery swamp-green skin with yellowish warts. No hair and no tail. It is a monster, not a small human, a child or a cute cartoon character.\n\nIts gear (keep exactly as in the reference): a patchwork jerkin of mismatched brown boiled-leather scraps laced together with cord, with a strap across the chest and a leather belt with an iron buckle; one stolen human iron shoulder plate, rusty and far too big, strapped to its left shoulder; leather wraps wound round both wrists. In its right hand a broad dagger with a chipped, saw-toothed blade. Nothing else is added and nothing is left out. It is wiry, scarred and quick.\n\nFACE (its own, different from the reference): a battered fighter's face: a broken nose, mashed flat and bent to one side; a pale scar that runs from the brow across one eyelid down to the lip; a short blunt jaw. Its mouth is stretched wide open in a scream, showing the dark throat, a pointed tongue and uneven teeth with two gaps where teeth were knocked out. The tip of one ear is torn off.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: leathery skin with pores and warts, wet gums and teeth, pitted and rusted iron, worn leather, coarse cloth, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor, no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the figure hangs in empty white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "G3",
+  "name": "Goblin Brute",
+  "kind": "posed final, one creature alone on white",
+  "file": "G3 - Goblin Brute posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 G3 Goblin Brute - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "goblin 3 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/G3 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "goblin 3 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    242,
+    242,
+    242
+   ],
+   "floor_shadow_cleared": true,
+   "scale_applied": 1.0,
+   "fill_of_width": 0.844,
+   "fill_of_height": 0.835,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "Charging at a run. Pot helmet, breastplate, chain belt, loincloth, warts, and the face of the sheet, bellowing. The dagger is in the left hand; the sheet and the prompt have it in the right. Came back on light grey (242) with a floor shadow.",
+  "prompt": "Image 1 is the design reference: one goblin, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the goblin brute, complete from the top of its pot helmet to the claws of its feet, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it charges like a battering ram, caught in mid-stride at a full run. The heavy body is pitched forward, the pot-helmeted head is lowered and the left shoulder is driven forward. The left foot is planted flat ahead with the knee bent, taking the weight; the right leg is stretched out behind, the foot just off the ground. The left arm reaches forward, the big hand open and the thick claws spread to grab. The right arm is drawn back beside the hip with the elbow bent, the heavy dagger gripped in the fist with the blade pointing forward, ready to punch upward. It bellows at its victim.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a goblin, a small monster about 90 cm tall. It is squat and hunched, with a head too large for its body, enormous bat-like pointed ears that stick out sideways with notched edges and pinkish insides, a low heavy brow, small orange eyes that are glossy like wet glass (they do not glow), a very wide mouth with crooked, yellowed needle teeth, long sinewy arms, big hands with dark claws, short bowed legs and broad clawed feet. Leathery swamp-green skin with yellowish warts. No hair and no tail. It is a monster, not a small human, a child or a cute cartoon character.\n\nIts gear (keep exactly as in the reference: same shapes, same dents, same rust): a dented dark iron cooking pot worn upside-down as a helmet, with its rolled rim, its two small side lugs and the two leather chin straps that run down past the ears; a breastplate hammered from two grey iron scrap plates with rusty edges, dents and gouges, hung from two brown leather shoulder straps and strapped round the ribs; a belt of several loops of heavy dark iron chain slung round the hips; a ragged, torn mud-brown loincloth hanging from the chain. In its right fist a short, heavy stabbing dagger with a broad, thick, triangular blade of pitted iron, a crude round iron guard and an iron ring for a pommel. Nothing else is added and nothing is left out. It is the widest and heaviest of its pack, with a pot belly and yellowish warts on the shoulders and upper arms.\n\nFACE: the same face as in image 1, unchanged: a broad heavy face with a low brow, a hooked nose and a very wide mouth. Here the mouth is open in a bellow, the lips pulled back from the crooked needle teeth.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: leathery skin with pores and warts, wet gums and teeth, pitted and rusted iron, worn leather, coarse cloth, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the feet simply rest on white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "G4",
+  "name": "Goblin Bone-Wearer",
+  "kind": "posed final, one creature alone on white",
+  "file": "G4 - Goblin Bone-Wearer posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 G4 Goblin Bone-Wearer - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "goblin 4 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/G4 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "goblin 4 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    255,
+    255,
+    255
+   ],
+   "floor_shadow_cleared": false,
+   "scale_applied": 0.9752,
+   "fill_of_width": 0.86,
+   "fill_of_height": 0.88,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "Standing wide with the obsidian dagger raised. Skull cap, fur mantle, tooth necklace, red wraps on both forearms, the left upper arm and the right shin, a fur loincloth with a small skull and a rat tail, ash on the face, one milky eye. The dagger is in the left hand; the sheet and the prompt have it in the right. The free hand is an open claw; the prompt asked for a pointing hand. Background pure white as generated.",
+  "prompt": "Image 1 is the design reference: one goblin, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1. One more thing changes: its face. In image 1 this goblin shares one face with the rest of its pack; give it the face described under FACE, so that it is clearly its own individual.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the goblin bone-wearer, complete from the point of its raised dagger to the claws of its feet, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it stands its ground and drives the others on. The feet are planted wide apart, the knees bent, the hunched body leaning forward from the hips. The left arm is thrust out straight in front of it at shoulder height, pointing at its victim with one long clawed finger. The right arm is raised high above its head, holding the black obsidian dagger aloft with the blade up, like a signal to attack. The head is thrust forward on its thin neck, shrieking.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a goblin, a small monster about 90 cm tall. It is squat and hunched, with a head too large for its body, enormous bat-like pointed ears that stick out sideways with notched edges and pinkish insides, a low heavy brow, small orange eyes that are glossy like wet glass (they do not glow), a very wide mouth with crooked, yellowed needle teeth, long sinewy arms, big hands with dark claws, short bowed legs and broad clawed feet. Leathery swamp-green skin with yellowish warts. No hair and no tail. It is a monster, not a small human, a child or a cute cartoon character.\n\nIts gear (keep exactly as in the reference): a small animal skull tied on top of its head as a cap with red cord; a shoulder mantle of grey rat pelts; a necklace of small animal bones and teeth; strips of red cloth wound round both forearms, one upper arm and one shin; a loincloth of grey fur with a small animal skull at the front and a rat's tail hanging from it. In its right hand a curved dagger of chipped black obsidian lashed to a bone handle with red cloth. Nothing else is added and nothing is left out. It is the oldest of its pack, hunched, with a bony chest and a small pot belly.\n\nFACE (its own, different from the reference): an old, shrivelled face: deep wrinkles, sunken cheeks, heavy bags under the eyes, a long nose that droops over the upper lip, ear tips that sag a little, a few stiff white bristles on the chin. One eye is clouded milky white and blind; the other is bright orange. Grey-white ash is smeared across the brow and the cheekbones. Its mouth is wide open in a shriek, showing long, sparse, yellow-brown teeth with gaps between them.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: leathery skin with pores and warts, wet gums and teeth, pitted and rusted iron, worn leather, coarse cloth, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the feet simply rest on white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "G5",
+  "name": "Goblin Thief",
+  "kind": "posed final, one creature alone on white",
+  "file": "G5 - Goblin Thief posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 G5 Goblin Thief - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "goblin 5 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/G5 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "goblin 5 cut from the round 12 GB1 sheet, take 3 as generated (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    255,
+    255,
+    255
+   ],
+   "floor_shadow_cleared": false,
+   "scale_applied": 0.9615,
+   "fill_of_width": 0.88,
+   "fill_of_height": 0.715,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "Running, a dagger in each hand. Velvet doublet, two gold chains, belt with a brass buckle, cream cuffs, long nose, smirk. The ear ring and the split hanging sleeves of the sheet cannot be seen in this view. Background pure white as generated.",
+  "prompt": "Image 1 is the design reference: one goblin, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1. One more thing changes: its face. In image 1 this goblin shares one face with the rest of its pack; give it the face described under FACE, so that it is clearly its own individual.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the goblin thief, complete from the tips of its ears to the claws of its feet, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it bounds in with one long, light leap, caught in the air with both feet off the ground. The leading leg is stretched far forward with the toes reaching; the trailing leg is stretched out behind; the body is low and long, like a running hare. Both arms are swept wide open to the sides and a little back, a fine dagger in each hand with the blades pointing forward, like two pincers about to snap shut on its victim. The head is up, smirking. The tails of the velvet doublet, the hanging sleeves and the gold chains fly back.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a goblin, a small monster about 90 cm tall. It is squat and hunched, with a head too large for its body, enormous bat-like pointed ears that stick out sideways with notched edges and pinkish insides, a low heavy brow, small orange eyes that are glossy like wet glass (they do not glow), a very wide mouth with crooked, yellowed needle teeth, long sinewy arms, big hands with dark claws, short bowed legs and broad clawed feet. Leathery swamp-green skin with yellowish warts. No hair and no tail. It is a monster, not a small human, a child or a cute cartoon character.\n\nIts gear (keep exactly as in the reference): a stolen nobleman's doublet of faded wine-red velvet, far too large, with brass buttons down the front, split hanging sleeves and cream linen cuffs; a wide brown leather belt with a big brass buckle; two tarnished gold chains round its neck and a gold ring in one ear. In each hand a slim, fine steel dagger with a narrow straight blade and a small cross guard: the only clean, well-made blades in its pack. Nothing else is added and nothing is left out.\n\nFACE (its own, different from the reference): a sly, smug, clever face, smoother and cleaner than the rest of its pack: a long, sharp, upturned nose, high cheekbones, heavy-lidded eyes half closed in amusement, one brow raised, and a thin, lopsided smirk pulled up at one corner of the mouth, showing a neat row of small sharp teeth.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: leathery skin with pores and warts, wet gums and teeth, pitted and rusted iron, worn leather, coarse cloth, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor, no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the figure hangs in empty white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "W1",
+  "name": "Wraith Reaper",
+  "kind": "posed final, one creature alone on white",
+  "file": "W1 - Wraith Reaper posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 W1 Wraith Reaper - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:47 AM Mountain Time",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "wraith 1 cut from the round 12 WR1 sheet (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "not used: the scythe's shaft is bent in a curve, like a bow; the sheet shows a straight shaft",
+    "file": "unused/W1 take 1 (not used).jpg"
+   },
+   {
+    "take": "2",
+    "references": [
+     "round 13 W1 take 1 (the picture to correct)",
+     "wraith 1 cut from the round 12 WR1 sheet (design only)"
+    ],
+    "made": "2026-12-04, 11:47 AM Mountain Time",
+    "result": "used: an edit of take 1 that straightens the shaft and keeps the rest",
+    "as_generated_file": "as-generated/W1 take 2 as generated.jpg"
+   }
+  ],
+  "references": [
+   "round 13 W1 take 1 (the picture to correct)",
+   "wraith 1 cut from the round 12 WR1 sheet (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    240,
+    239,
+    242
+   ],
+   "floor_shadow_cleared": false,
+   "scale_applied": 1.0,
+   "fill_of_width": 0.83,
+   "fill_of_height": 0.85,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "Take 2. Diving, the scythe held in both hands, its shaft straight from the butt through both hands to the head. Pointed hood, no face, two pale-blue points of light, shoulder mantle, sash, chains on both forearms and on the sash, bone hands, ribbon hems, no feet. Came back on light grey (240).",
+  "prompt": "Image 1 is the picture to correct: a hooded wraith with a war scythe, a game character model on a plain light background. Image 2 is the design reference for the same wraith and its scythe (do not copy its standing pose or its grey background).\n\nImage 1 has ONE error: the wooden shaft of the scythe is bent in a curve, like a bow. A scythe shaft is rigid, and in image 2 it is straight. Correct only this: redraw the shaft perfectly straight from its butt end to the scythe head, as one straight, gnarled, dark wooden pole of the same thickness, passing through both skeletal hands, which keep gripping it. The butt end stays at the lower left where it is now, and the scythe head with its crescent blade stays at the upper right, at the same size, with the same shape, notches, rust and small hooked spike at its back.\n\nKeep everything else exactly as it is in image 1: the same figure in the same diving pose, the pointed hood with the two small pale-blue points of light and no face, the ragged shoulder mantle, the black and charcoal robes, the sash, the rusty chains round both forearms and hanging from the sash, the bone hands, the streaming ribbon hems, the same size and position of the figure in the frame, and the same soft even light. Square 1:1 image, ONE figure, complete, nothing cropped.\n\nBackground: plain flat pure white from edge to edge, with no floor, no gradient, no vignette, no cast shadow. Nothing glows except the two small points of light inside the hood, which cast no rays and no haze.\n\nNo text, letters, numbers, labels, logos or watermarks. No second figure, no extra views, no props, no base. No blood. Original design only."
+ },
+ {
+  "code": "W2",
+  "name": "Wraith King",
+  "kind": "posed final, one creature alone on white",
+  "file": "W2 - Wraith King posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 W2 Wraith King - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "wraith 2 cut from the round 12 WR1 sheet (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/W2 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "wraith 2 cut from the round 12 WR1 sheet (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    244,
+    244,
+    246
+   ],
+   "floor_shadow_cleared": false,
+   "scale_applied": 0.9555,
+   "fill_of_width": 0.768,
+   "fill_of_height": 0.88,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "Sword raised in the right hand, the left bone hand reaching. Spiked crown on the hood, no face, rusted pauldrons, breastplate and bracers, teal robe, belt with tassets, ribbon hems, no feet. Came back on light grey (244).",
+  "prompt": "Image 1 is the design reference: one wraith, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the wraith king, complete from the point of its raised sword to the ends of its ribbon hems, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it bears down on its victim, upright and tall, like a king passing sentence; the body leans forward about 20 degrees as it glides. The right arm is raised high, the long sword held up above the crown with the blade pointing up and slightly back, at the top of a downward cut. The left arm is stretched straight out in front at shoulder height, the skeletal hand open with the long bone fingers spread and hooked, reaching to seize. The crowned hood faces its victim. The cape and the long ribbon hems of the robes stream out behind it.\n\nThe pose must read clearly as a solid sculpture: both arms, both skeletal hands, the hood and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a wraith, a tall hooded shape of layered, tattered robes with nothing alive inside, about 210 cm from the top of the hood to the lowest ragged hem. It has no legs and no feet: below the waist the robes hang into long torn ribbons that end in the air, and the whole figure floats. Inside the deep hood there is only flat darkness, with two small cold pale-blue points of light where the eyes would be, and no face. The hands are long, thin and skeletal, grey withered bone, reaching out of wide ragged sleeves. It is not a person in a cloak.\n\nIts gear (keep exactly as in the reference): a tarnished crown of iron spikes set on a deep teal hood; a corroded iron breastplate of layered plates and two spiked shoulder plates worn over the robes; rusted iron guards on both forearms; a leather belt with a long hanging strap; long robes of deep teal over charcoal, and a long ragged teal cape. In its right hand a pitted ancient long sword with a plain cross guard and a round pommel. Nothing else is added and nothing is left out. It is the tallest and broadest of the three wraiths.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: old, heavy, frayed cloth, tarnished and corroded iron, rusty chain, grey withered bone, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: the only light is the two small pale-blue points inside the hood, which keep their sharp shape and cast no rays, no haze and no blue halo on the white background; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor, no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the figure hangs in empty white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "W3",
+  "name": "Wraith Lantern-Bearer",
+  "kind": "posed final, one creature alone on white",
+  "file": "W3 - Wraith Lantern-Bearer posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 W3 Wraith Lantern-Bearer - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "wraith 3 cut from the round 12 WR1 sheet (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/W3 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "wraith 3 cut from the round 12 WR1 sheet (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    255,
+    255,
+    255
+   ],
+   "floor_shadow_cleared": false,
+   "scale_applied": 1.0,
+   "fill_of_width": 0.819,
+   "fill_of_height": 0.888,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "Lantern held out in the left hand, sickle in the right, a ring of keys at the left hip. Veil with a band, no face, no feet. A faint bluish haze round the lantern. The pose is calmer than the prompt asked. Background pure white as generated.",
+  "prompt": "Image 1 is the design reference: one wraith, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the wraith warden, complete from the top of its lantern to the ends of its ribbon hems, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it swoops in from above on a curving path, the body tilted and twisted. The left arm is thrust up and forward, holding the lantern out at full reach in front of it, toward its victim, the lantern swinging on its ring. The right arm is swept far back and out to the side, the sickle held wide with the hooked blade turned forward, ready to rake across. The veiled hood faces its victim over the lantern arm. The veil, the sleeves and the ribbon hems stream back behind it in long solid ribbons, and the ring of keys swings out from the hip.\n\nThe pose must read clearly as a solid sculpture: both arms, both skeletal hands, the hood and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a wraith, a tall hooded shape of layered, tattered robes with nothing alive inside, about 210 cm from the top of the hood to the lowest ragged hem. It has no legs and no feet: below the waist the robes hang into long torn ribbons that end in the air, and the whole figure floats. Inside the deep hood there is only flat darkness, with two small cold pale-blue points of light where the eyes would be, and no face. The hands are long, thin and skeletal, grey withered bone, reaching out of wide ragged sleeves. It is not a person in a cloak.\n\nIts gear (keep exactly as in the reference): a hood covered by a long, thin, torn veil of grey gauze, held by a narrow band round the head; robes of charcoal over deep teal with a teal sash; a heavy iron ring of big old keys hanging from the sash at the hip. In its left hand a corroded six-sided iron lantern hanging from a ring, its panes lit cold pale blue from inside; in its right hand a short sickle with a curved, pitted iron blade. Nothing else is added and nothing is left out.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: old, heavy, frayed cloth, tarnished and corroded iron, rusty chain, grey withered bone, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: the only light is the two small pale-blue points inside the hood and the cold pale-blue panes of the lantern, which keep their sharp shape and cast no rays, no haze and no blue halo on the white background; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor, no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the figure hangs in empty white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "T1",
+  "name": "Troll",
+  "kind": "posed final, one creature alone on white",
+  "file": "T1 - Troll posed final.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 T1 Troll - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:34 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "the troll cut from the round 12 TL1 sheet, take 2 as generated (design only)"
+    ],
+    "made": "2026-12-04, 11:34 AM Mountain Time",
+    "result": "used",
+    "as_generated_file": "as-generated/T1 take 1 as generated.jpg"
+   }
+  ],
+  "references": [
+   "the troll cut from the round 12 TL1 sheet, take 2 as generated (design only)"
+  ],
+  "after_generation": {
+   "background_as_generated_rgb": [
+    239,
+    239,
+    239
+   ],
+   "floor_shadow_cleared": true,
+   "scale_applied": 0.9788,
+   "fill_of_width": 0.873,
+   "fill_of_height": 0.88,
+   "largest_change_2px_inside_figure": 0.0
+  },
+  "check": "Lunging. The club is raised behind the head in the left (far) hand; the right (near) forearm, with the bracer, reaches forward with the hand open. Cauldron and chain at the left hip, rope belt, stitched hide loincloth, tusks, moss. Matches the sheet. Came back on light grey (239) with a floor shadow.",
+  "prompt": "Image 1 is the design reference: one troll, an enemy creature for a fantasy game, shown in a standing line-up pose on a grey studio background. Draw this exact individual again: the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, dents, rust and wear. Only the pose and the view change, as described here. Do not copy the standing pose, the grey background, the floor or the floor shadow from image 1.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the troll, complete from the top of its raised club to the soles of its feet, with its whole weapon. View: a front three-quarter view. The creature attacks toward a point a little to one side of the camera, so the camera sees its front and one flank at once, with the body turned about 30 to 40 degrees away from facing the camera. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening. The whole figure, with its weapon and everything that trails from it, is centred and fills about 85 percent of the image; there is an even empty margin on all four sides and nothing is cropped.\n\nPose: it lunges at its victim in one enormous stride, roaring. The right foot is planted flat far ahead with the knee bent under the weight; the left leg is stretched out behind, pushing off from the toes; the huge stooped torso is pitched forward over the leading knee. The left arm is swung up and back, holding the tree-trunk club high above and behind its head with the thick, nailed end uppermost, at the very top of its swing, about to come smashing down. The right arm, with the breastplate arm guard, is stretched forward and down toward its victim, the huge hand wide open and the thick fingers spread to grab. The head is thrust forward and the mouth is stretched wide open in a roar, showing both tusks, the lower teeth and the tongue; the small eyes are fixed on its victim. The cauldron and the chain swing out from the belt.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. The weapon does not cross in front of the face or the chest and is not hidden behind the body. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a troll, a giant monster about 320 cm tall, lanky and stooped: a hunched back, arms so long that the knuckles hang at knee height, huge hands with thick cracked nails, a small head that hangs forward on a thick neck, a big drooping nose, a heavy underbite with two blunt yellowed tusks, small pale eyes deep under a stony brow, long tattered pointed ears, a sagging belly, thick bowed legs and wide flat feet. The skin looks like wet river stone, grey-green, knobbly and cracked, with patches of moss and pale lichen on the shoulders, the back and the arms. No hair. It is not a tall man: it is a huge, cruel animal that is half made of stone.\n\nIts gear (keep exactly as in the reference): a kilt of stitched animal hides held by a belt of thick dark rope knotted in front; a dented iron cooking cauldron and a length of rusty chain hanging from the belt at its left hip; a dented human knight's breastplate strapped to its right forearm with leather straps as an arm guard, far too small for it. Its club: an uprooted tree trunk, splintered at the thick end, bound with two rusted iron bands and studded with big square iron nails, gripped by the thin end in its left hand. Nothing else is added and nothing is left out.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: stone-like skin with cracks, moss and lichen, yellowed tusks and nails, stitched hide, thick rope, rusted iron, splintered wood with bark, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the feet simply rest on white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+ },
+ {
+  "code": "M4",
+  "name": "The moment, built from the nine posed finals",
+  "kind": "the moment, one 16:9 picture",
+  "file": "M4 - The Moment first look.jpg",
+  "clean_file": "clean/M4 - The Moment first look.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 13 M4 The Moment (First Look) - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 11:58 AM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "the layout collage of the nine posed finals (layout/M4 layout collage.jpg)",
+     "the five posed goblin finals on one white sheet",
+     "the three posed wraith finals on one white sheet",
+     "the posed troll final on white"
+    ],
+    "made": "2026-12-04, 11:58 AM Mountain Time",
+    "result": "shown as a first look: the nine finals were placed by hand as a collage (layout/), and the model was asked to light them as one scene and keep every creature where it is"
+   }
+  ],
+  "references": [
+   "the layout collage of the nine posed finals (layout/M4 layout collage.jpg)",
+   "the five posed goblin finals on one white sheet",
+   "the three posed wraith finals on one white sheet",
+   "the posed troll final on white"
+  ],
+  "check": "Nine creatures, each where the layout collage puts it: the troll in the centre, lunging toward the right of the frame with the club raised behind its head in its left hand and its right hand reaching; the scrapper in the air at the left front; the bone-wearer, the sneak and the brute along the bottom; the thief behind the brute; the lantern-bearer at the upper left, the king at the upper middle and the reaper at the upper right. Gear and sides are as in the finals: the scrapper's pauldron on its left shoulder, the bone-wearer's red wraps, the reaper's straight shaft, the king's sword in the right hand, the lantern in the left hand with the keys at the left hip, the troll's bracer on its right forearm and its cauldron at the left hip. The thief's second dagger is hidden behind the brute. The wraiths have no faces and no feet. No blood: the red-brown on the scrapper's blade and on the brute's breastplate is rust, as in the finals. Wet trampled earth with clods frozen in the air, grey mist, nothing else behind. The scene is seen a little from the side: the scrapper, the bone-wearer and the lantern-bearer face the viewer; the troll, the sneak, the thief and the brute move across the frame. The goblins are 385 to 880 px tall in the layout, set by hand to give depth, not measured against the scale of 90, 210 and 320 cm.",
+  "prompt": "Image 1 is a rough layout collage: nine cut-out renders of game creatures pasted onto a plain grey gradient. It is the composition plan for one picture. It fixes the camera, where each creature is in the frame, how large it is, which creature is in front of which, and each creature's pose. Images 2, 3 and 4 show the same nine creatures at larger size on white (image 2: the five goblins; image 3: the three hooded wraiths; image 4: the troll). Use them for the exact faces, outfits, gear and weapons.\n\nTask: turn the layout into ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic. Keep every creature where image 1 puts it, at that size, in that pose, facing the way it faces there, with the same overlaps. Do not rearrange them, do not spread them out into a row, do not turn or re-pose them, and do not add or leave out a creature. There are exactly nine: five goblins, three hooded wraiths and one troll.\n\nThe moment: an ambush lands. The picture is what the victim sees in that instant. The troll lunges with its club raised behind its head and its free hand grabbing toward the viewer; five goblins rush in beneath it with their daggers, one of them already in the air at the left; three wraiths sweep in overhead. Everything is frozen, like a photograph taken at 1/8000 of a second.\n\nWhat you add, to make it one real scene instead of a collage:\n- One light for everything: cold, overcast dusk light from above and from behind the viewer's left shoulder, soft but with a clear direction, so every form is modelled, and a faint cold rim of light from behind that separates the figures from the mist. The lantern carried by the wraith at the left gives a small pool of pale blue light that touches only what is close to it. Inside each wraith's hood there are two small pale-blue points of light and no face. Nothing else glows.\n- Ground: bare, dark, wet, trampled earth with small stones, flat, running back into mist. Feet press into it. Every creature that stands or runs has a contact shadow under its feet, and the troll's weight breaks the mud. The leaping goblin at the left is in the air, with its shadow on the ground below it. The wraiths have no legs or feet: their robes end in ragged ribbons and they hover above the ground. Clods of mud, small stones and drops of water thrown up by the feet hang in the air, sharp and frozen.\n- Depth: the nearest creatures (the leaping goblin at the left and the goblins along the bottom of the frame) are crisp, dark and contrasty; the troll behind them is a little paler; the wraiths are further back and veiled by thin mist. Low ground mist drifts between the legs. No lens blur anywhere: everything is in focus.\n- The pasted look goes: no white or light fringes, no cut-out edges, no outlines, no flat stuck-on shadows. Where one creature is in front of another, it really overlaps it and casts a soft shadow onto it.\n- Background: nothing but grey mist, darker toward the top of the frame. No trees, rocks, ruins, buildings, sky detail, moon or sun: the place is not decided yet.\n\nMaterials stay as in the references: leathery green goblin skin, the troll's grey hide with moss and lichen, pitted and rusted iron, worn leather, fur, bone, velvet, ragged cloth. The creatures are monsters, not people.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no magic effects, no fire, no lightning. No text, letters, numbers, logos, watermarks, frames or borders."
+ }
+]

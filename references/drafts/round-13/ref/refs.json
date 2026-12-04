@@ -1,0 +1,191 @@
+{
+ "G1-sneak": {
+  "source": "../round-12/gen/take3/GB1-take3.png",
+  "box": [
+   408,
+   386,
+   869,
+   1203
+  ],
+  "figure_box": [
+   402,
+   426,
+   829,
+   1163
+  ],
+  "upscale": 2.0,
+  "size": [
+   922,
+   1634
+  ],
+  "painted_out_px": 24004
+ },
+ "G2-scrapper": {
+  "source": "../round-12/gen/take3/GB1-take3.png",
+  "box": [
+   723,
+   300,
+   1312,
+   1206
+  ],
+  "figure_box": [
+   763,
+   340,
+   1272,
+   1166
+  ],
+  "upscale": 2.0,
+  "size": [
+   1178,
+   1812
+  ],
+  "painted_out_px": 44032
+ },
+ "G3-brute": {
+  "source": "../round-12/gen/take3/GB1-take3.png",
+  "box": [
+   1195,
+   313,
+   1828,
+   1205
+  ],
+  "figure_box": [
+   1235,
+   353,
+   1788,
+   1165
+  ],
+  "upscale": 2.0,
+  "size": [
+   1266,
+   1784
+  ],
+  "painted_out_px": 29548
+ },
+ "G4-bonewearer": {
+  "source": "../round-12/gen/take3/GB1-take3.png",
+  "box": [
+   1712,
+   385,
+   2296,
+   1204
+  ],
+  "figure_box": [
+   1752,
+   425,
+   2256,
+   1164
+  ],
+  "upscale": 2.0,
+  "size": [
+   1168,
+   1638
+  ],
+  "painted_out_px": 30274
+ },
+ "G5-thief": {
+  "source": "../round-12/gen/take3/GB1-take3.png",
+  "box": [
+   2183,
+   410,
+   2752,
+   1202
+  ],
+  "figure_box": [
+   2223,
+   450,
+   2728,
+   1162
+  ],
+  "upscale": 2.0,
+  "size": [
+   1138,
+   1584
+  ],
+  "painted_out_px": 11130
+ },
+ "W1-reaper": {
+  "source": "../round-12/gen/WR1.png",
+  "box": [
+   549,
+   44,
+   1331,
+   1379
+  ],
+  "figure_box": [
+   589,
+   84,
+   1291,
+   1339
+  ],
+  "upscale": 1.25,
+  "size": [
+   978,
+   1669
+  ],
+  "painted_out_px": 1972
+ },
+ "W2-king": {
+  "source": "../round-12/gen/WR1.png",
+  "box": [
+   1275,
+   92,
+   1999,
+   1380
+  ],
+  "figure_box": [
+   1315,
+   132,
+   1959,
+   1340
+  ],
+  "upscale": 1.25,
+  "size": [
+   905,
+   1610
+  ],
+  "painted_out_px": 6491
+ },
+ "W3-lantern": {
+  "source": "../round-12/gen/WR1.png",
+  "box": [
+   1916,
+   178,
+   2717,
+   1355
+  ],
+  "figure_box": [
+   1956,
+   218,
+   2677,
+   1315
+  ],
+  "upscale": 1.25,
+  "size": [
+   1001,
+   1471
+  ],
+  "painted_out_px": 6420
+ },
+ "T1-troll": {
+  "source": "../round-12/gen/take2/TL1-take2.png",
+  "box": [
+   958,
+   10,
+   2281,
+   1490
+  ],
+  "figure_box": [
+   998,
+   50,
+   2241,
+   1450
+  ],
+  "upscale": 1.0,
+  "size": [
+   1323,
+   1480
+  ],
+  "painted_out_px": 0
+ }
+}

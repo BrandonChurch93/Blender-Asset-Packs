@@ -1,0 +1,294 @@
+{
+ "Front": {
+  "source_take": "GB1-3-front.png",
+  "margin_added_px": {
+   "left_right": 26,
+   "top_bottom": 26
+  },
+  "as_generated": {
+   "frame": [
+    2048,
+    2048
+   ],
+   "subject_box": [
+    269,
+    102,
+    1809,
+    1924
+   ],
+   "subject_px": [
+    1541,
+    1823
+   ],
+   "fill_of_width": 0.752,
+   "fill_of_height": 0.89,
+   "margins_px": {
+    "left": 269,
+    "top": 102,
+    "right": 238,
+    "bottom": 123
+   },
+   "background_rgb": [
+    242,
+    243,
+    243
+   ],
+   "background_darkest": 216,
+   "background_brightest": 249
+  },
+  "as_delivered": {
+   "frame": [
+    2100,
+    2100
+   ],
+   "subject_box": [
+    295,
+    128,
+    1835,
+    1950
+   ],
+   "subject_px": [
+    1541,
+    1823
+   ],
+   "fill_of_width": 0.734,
+   "fill_of_height": 0.868,
+   "margins_px": {
+    "left": 295,
+    "top": 128,
+    "right": 264,
+    "bottom": 149
+   },
+   "background_rgb": [
+    242,
+    242,
+    242
+   ],
+   "background_darkest": 215,
+   "background_brightest": 249
+  },
+  "repo_file": "GB1 goblin 3 - A-pose front.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 12 Tripo Format Test GB1 Goblin 3 - Front - 2100x2100.png"
+ },
+ "Side": {
+  "source_take": "GB1-3-side-take2.png",
+  "margin_added_px": {
+   "left_right": 26,
+   "top_bottom": 26
+  },
+  "as_generated": {
+   "frame": [
+    2048,
+    2048
+   ],
+   "subject_box": [
+    716,
+    100,
+    1363,
+    1950
+   ],
+   "subject_px": [
+    648,
+    1851
+   ],
+   "fill_of_width": 0.316,
+   "fill_of_height": 0.904,
+   "margins_px": {
+    "left": 716,
+    "top": 100,
+    "right": 684,
+    "bottom": 97
+   },
+   "background_rgb": [
+    244,
+    243,
+    243
+   ],
+   "background_darkest": 217,
+   "background_brightest": 253
+  },
+  "as_delivered": {
+   "frame": [
+    2100,
+    2100
+   ],
+   "subject_box": [
+    742,
+    126,
+    1389,
+    1976
+   ],
+   "subject_px": [
+    648,
+    1851
+   ],
+   "fill_of_width": 0.309,
+   "fill_of_height": 0.881,
+   "margins_px": {
+    "left": 742,
+    "top": 126,
+    "right": 710,
+    "bottom": 123
+   },
+   "background_rgb": [
+    244,
+    243,
+    244
+   ],
+   "background_darkest": 217,
+   "background_brightest": 253
+  },
+  "repo_file": "GB1 goblin 3 - A-pose side.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 12 Tripo Format Test GB1 Goblin 3 - Side - 2100x2100.png"
+ },
+ "Back": {
+  "source_take": "GB1-3-back.png",
+  "margin_added_px": {
+   "left_right": 26,
+   "top_bottom": 26
+  },
+  "as_generated": {
+   "frame": [
+    2048,
+    2048
+   ],
+   "subject_box": [
+    272,
+    101,
+    1798,
+    1915
+   ],
+   "subject_px": [
+    1527,
+    1815
+   ],
+   "fill_of_width": 0.746,
+   "fill_of_height": 0.886,
+   "margins_px": {
+    "left": 272,
+    "top": 101,
+    "right": 249,
+    "bottom": 132
+   },
+   "background_rgb": [
+    244,
+    244,
+    244
+   ],
+   "background_darkest": 217,
+   "background_brightest": 252
+  },
+  "as_delivered": {
+   "frame": [
+    2100,
+    2100
+   ],
+   "subject_box": [
+    298,
+    127,
+    1824,
+    1941
+   ],
+   "subject_px": [
+    1527,
+    1815
+   ],
+   "fill_of_width": 0.727,
+   "fill_of_height": 0.864,
+   "margins_px": {
+    "left": 298,
+    "top": 127,
+    "right": 275,
+    "bottom": 158
+   },
+   "background_rgb": [
+    244,
+    244,
+    243
+   ],
+   "background_darkest": 217,
+   "background_brightest": 252
+  },
+  "repo_file": "GB1 goblin 3 - A-pose back.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 12 Tripo Format Test GB1 Goblin 3 - Back - 2100x2100.png"
+ },
+ "Dagger": {
+  "source_take": "GB1-3-dagger.png",
+  "margin_added_px": {
+   "left_right": 128,
+   "top_bottom": 72
+  },
+  "as_generated": {
+   "frame": [
+    2752,
+    1536
+   ],
+   "subject_box": [
+    106,
+    389,
+    2643,
+    1164
+   ],
+   "subject_px": [
+    2538,
+    776
+   ],
+   "fill_of_width": 0.922,
+   "fill_of_height": 0.505,
+   "margins_px": {
+    "left": 106,
+    "top": 389,
+    "right": 108,
+    "bottom": 371
+   },
+   "background_rgb": [
+    239,
+    239,
+    239
+   ],
+   "background_darkest": 233,
+   "background_brightest": 247
+  },
+  "as_delivered": {
+   "frame": [
+    3008,
+    1680
+   ],
+   "subject_box": [
+    234,
+    461,
+    2771,
+    1236
+   ],
+   "subject_px": [
+    2538,
+    776
+   ],
+   "fill_of_width": 0.844,
+   "fill_of_height": 0.462,
+   "margins_px": {
+    "left": 234,
+    "top": 461,
+    "right": 236,
+    "bottom": 443
+   },
+   "background_rgb": [
+    239,
+    239,
+    238
+   ],
+   "background_darkest": 233,
+   "background_brightest": 247
+  },
+  "repo_file": "GB1 goblin 3 - dagger alone.png",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 12 Tripo Format Test GB1 Goblin 3 - Dagger - 3008x1680.png"
+ },
+ "page": {
+  "size": [
+   3840,
+   1308
+  ],
+  "repo_file": "ALL - GB1 goblin 3 three views and dagger.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 12 Tripo Format Test GB1 Goblin 3 - Three Views and Dagger - 3840x1308.jpg"
+ }
+}

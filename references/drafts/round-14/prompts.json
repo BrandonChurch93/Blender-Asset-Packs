@@ -1,0 +1,151 @@
+[
+ {
+  "code": "SC1",
+  "name": "Goblin Scene",
+  "kind": "scene first look, one 16:9 picture, no place or background chosen",
+  "file": "SC1 - Goblin Scene first look.jpg",
+  "clean_file": "clean/SC1 - Goblin Scene first look.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 14 SC1 Goblin Scene (First Look) - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 12:19 PM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "position sketch SC1 (make_layout14.py: the five posed goblin finals of round 13, cut out and placed by hand, nothing mirrored)",
+     "round 13 G1 Goblin Sneak posed final",
+     "round 13 G2 Goblin Scrapper posed final",
+     "round 13 G3 Goblin Brute posed final",
+     "round 13 G4 Goblin Bone-Wearer posed final",
+     "round 13 G5 Goblin Thief posed final"
+    ],
+    "made": "2026-12-04, 12:19 PM Mountain Time",
+    "size": [
+     2752,
+     1536
+    ],
+    "result": "shown as a first look"
+   }
+  ],
+  "how_made": "the five posed goblin finals of round 13 were cut out and placed by hand on a grey gradient as a position sketch (layout/SC1 position sketch.jpg; nothing is mirrored). The model was given the sketch and the five finals, and asked to keep the placement, to turn every goblin to the lens and to light them as one scene.",
+  "references": [
+   "position sketch SC1 (make_layout14.py: the five posed goblin finals of round 13, cut out and placed by hand, nothing mirrored)",
+   "round 13 G1 Goblin Sneak posed final",
+   "round 13 G2 Goblin Scrapper posed final",
+   "round 13 G3 Goblin Brute posed final",
+   "round 13 G4 Goblin Bone-Wearer posed final",
+   "round 13 G5 Goblin Thief posed final"
+  ],
+  "after_generation": "none: the picture is as generated; the labelled file adds a 150 px band above it",
+  "check": "Five goblins, each where the position sketch puts it: the thief at the far left in the air, the scrapper left of centre in the air and the largest, the bone-wearer in the centre at the back and the smallest, the sneak right of centre at the bottom, the brute at the right. The prompt asked for every goblin to be turned to come straight at the lens; the picture keeps the three-quarter views of the finals instead. The scrapper, the bone-wearer and the sneak look at the viewer; the thief looks toward the right of the frame and the brute toward the left, so both face the middle. Gear and sides are as in the finals: the scrapper's saw-toothed dagger in its right hand, its pauldron on its left shoulder, crossed straps, wrist wraps; the bone-wearer's obsidian dagger raised in its left hand, skull cap, fur mantle, tooth necklace, red wraps, fur loincloth with a small skull; the sneak's stiletto in its left hand, hood, rope belt, one pouch; the brute's dagger in its left hand and its right hand reaching, pot helmet, breastplate, chain belt; the thief's two daggers, red velvet doublet, gold chains, belt with a brass buckle, cream cuffs, smirk. Two differences from the finals: both of the bone-wearer's eyes are red-orange, where its final has one milky eye (the prompt says the goblins' eyes are red-orange and does not name the milky eye), and its ear ring cannot be seen. The two goblins in the air cast large shadows on the ground at the lower left. Clods of mud hang in the air; bare wet earth with small stones and puddles; grey mist behind. No blood: the red-brown on the scrapper's and the sneak's blades and on the brute's breastplate is rust, as in the finals. No writing.",
+  "prompt": "Image 1 is a rough position sketch: five cut-out renders of goblins pasted onto a plain grey gradient. It is the composition plan for one picture. It fixes where each goblin is in the frame, how large it is, which goblin is in front of which, and what each goblin is doing. Images 2 to 6 show the same five goblins one at a time, larger, on white. Use them for the exact faces, bodies, outfits, gear and weapons: image 2 is the hooded sneak, image 3 the leather-clad scrapper, image 4 the pot-helmet brute, image 5 the bone-wearer, image 6 the thief in the red velvet coat.\n\nTask: turn the sketch into ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic.\n\nThe moment: a goblin pack springs its ambush, and the camera is the victim. This is the last thing the victim sees: five small, vicious goblins, each about 90 cm (3 ft) tall, coming straight at the lens at once. Everything is frozen, like a photograph taken at 1/8000 of a second.\n\nCamera: low, at the goblins' own eye level, close to them, with a wide-angle lens (about 24 mm), so that whatever is nearest to the lens (a clawed hand, clawed feet, a blade) is large and foreshortened. Everything is in focus.\n\nKeep each goblin where image 1 puts it, at that size, doing what it does there, with the same overlaps and the same empty space between them. Do not rearrange them, do not line them up in an even row, and do not add or leave out a goblin: there are exactly five, and there is no other creature and no person in the picture.\n\nOne thing changes from the sketch. In the sketch each goblin is pasted in as a three-quarter view and looks its own way. In the finished picture every goblin attacks the camera itself: its body is turned to come straight toward the lens, its head faces the lens and its eyes are locked on the lens.\n\nThe five, from left to right in the frame:\n1. Far left, in the air in a long, low bound: the thief (image 6). Red velvet coat, gold chains. Both arms are swept wide, a fine straight dagger in each hand with the points toward the lens. It smirks.\n2. Left of centre, the nearest and the largest, in the air at the top of its leap, a little above the camera and about to land on it: the scrapper (image 3). Its knees are pulled up and its clawed feet are thrust toward the lens. Its right arm is stretched up with the saw-toothed dagger gripped point-down in the fist; its left hand reaches for the lens with the claws spread. It wears one iron pauldron, on its left shoulder. It screams.\n3. Centre, the furthest back and the smallest: the bone-wearer (image 5). It stands with its feet planted wide and holds the black obsidian dagger aloft in its left hand; its right hand is a spread claw. Skull cap, fur mantle, tooth necklace, red wraps. It shrieks the pack on.\n4. Right of centre, at the bottom of the frame, the nearest one on the ground: the sneak (image 2). It darts in low, almost on all fours, hood up, the thin stiletto held low in its left hand, its right hand clawing forward just above the ground.\n5. Right, large: the brute (image 4). It charges at a full run with its head lowered under the dented pot helmet, bellowing; its right hand reaches forward to grab and the heavy dagger is drawn back in its left hand. Dented breastplate, chain belt.\n\nWhat you add, to make it one real scene instead of a collage:\n- One light for everything: cold, overcast dusk light from above and from behind the camera's left shoulder, soft but with a clear direction, so every form is modelled, and a faint cold rim of light from behind that separates the figures from the mist. Nothing glows. The goblins' eyes are red-orange, as in the references.\n- Ground: bare, dark, wet, trampled earth with small stones, flat, running back into mist. Feet press into it, and every goblin that stands or runs has a contact shadow under its feet. The two goblins in the air (the thief at the far left and the scrapper) cast their shadows on the ground below them. Clods of mud, small stones and drops of water thrown up by the feet hang in the air, sharp and frozen.\n- Depth: the nearest goblins are crisp, dark and contrasty; the bone-wearer at the back is a little paler, veiled by thin mist. Low ground mist drifts between the legs. No lens blur anywhere.\n- The pasted look goes: no white or light fringes, no cut-out edges, no outlines, no flat stuck-on shadows. Where one creature is in front of another, it really overlaps it and casts a soft shadow onto it.\n- Background: nothing but grey mist, darker toward the top of the frame. No trees, rocks, ruins, buildings, sky detail, moon or sun: the place is not decided yet.\n\nMaterials stay as in the references: leathery green goblin skin with warts and scars, pitted and rusted iron, worn leather, fur, bone, velvet, ragged cloth. The goblins are monsters, not people: big bat ears, long noses, sharp teeth, clawed hands and feet.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no fire, no lightning. No text, letters, numbers, logos, watermarks, frames or borders. No magic effects."
+ },
+ {
+  "code": "SC2",
+  "name": "Wraith Scene",
+  "kind": "scene first look, one 16:9 picture, no place or background chosen",
+  "file": "SC2 - Wraith Scene first look.jpg",
+  "clean_file": "clean/SC2 - Wraith Scene first look.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 14 SC2 Wraith Scene (First Look) - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 12:21 PM Mountain Time",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "position sketch SC2 (make_layout14.py: the three posed wraith finals of round 13, cut out and placed by hand, nothing mirrored)",
+     "round 13 W2 Wraith King posed final",
+     "round 13 W3 Wraith Lantern-Bearer posed final",
+     "round 13 W1 Wraith Reaper posed final (take 2)"
+    ],
+    "made": "2026-12-04, 12:19 PM Mountain Time",
+    "size": [
+     2752,
+     1536
+    ],
+    "result": "not used: asked to turn every wraith to the lens, the model redrew all three head-on and changed the designs. A skull face in the hood of the king and of the reaper, and eyes in a face above the lantern-bearer's veil (the designs have no faces). Legs and booted feet on the king (the designs have no legs or feet). The lantern in the lantern-bearer's right hand and the sickle in its left (the design has them the other way round). A round storm lantern in place of the six-sided one. The reaper's arms spread with the scythe in one hand (the design has both hands on it), and its shaft slightly curved.",
+    "file": "unused/SC2 take 1 (not used).jpg"
+   },
+   {
+    "take": "2",
+    "references": [
+     "position sketch SC2 (make_layout14.py: the three posed wraith finals of round 13, cut out and placed by hand, nothing mirrored)",
+     "round 13 W2 Wraith King posed final",
+     "round 13 W3 Wraith Lantern-Bearer posed final",
+     "round 13 W1 Wraith Reaper posed final (take 2)"
+    ],
+    "made": "2026-12-04, 12:21 PM Mountain Time",
+    "size": [
+     2752,
+     1536
+    ],
+    "result": "shown as a first look: a new picture from the same position sketch, asked to keep every wraith as the sketch shows it; nothing is turned to the lens"
+   }
+  ],
+  "how_made": "the three posed wraith finals of round 13 were cut out and placed by hand on a grey gradient as a position sketch (layout/SC2 position sketch.jpg; nothing is mirrored). The model was given the sketch and the three finals. Take 1 asked for every wraith to be turned to the lens; take 2 asked for every wraith to be kept as the sketch shows it.",
+  "references": [
+   "position sketch SC2 (make_layout14.py: the three posed wraith finals of round 13, cut out and placed by hand, nothing mirrored)",
+   "round 13 W2 Wraith King posed final",
+   "round 13 W3 Wraith Lantern-Bearer posed final",
+   "round 13 W1 Wraith Reaper posed final (take 2)"
+  ],
+  "after_generation": "none: the picture is as generated; the labelled file adds a 150 px band above it",
+  "check": "Take 2. Three wraiths, each where the position sketch puts it and posed as in its final: the king at the left, the lantern-bearer in the centre and the largest, the reaper at the right. King: spiked crown on the hood, the sword raised in its right hand, its left bone hand reaching, rusted pauldrons, breastplate and bracers, teal robe, belt with tassets, cape and ribbon hems streaming toward the right of the frame. Lantern-bearer: veil with a band, the six-sided lantern in its left hand (right side of the picture), the sickle in its right hand (left side of the picture), a ring of keys at its left hip. Reaper: pointed hood, both bone hands on the scythe, the shaft straight from end to end, chains on both wrists and round the waist. No wraith has a face: each hood holds darkness and two pale-blue points of light. No wraith has legs or feet. The white patch round the lantern in the sketch is gone; the lantern gives a pale-blue glow. A strip of wet earth under mist runs along the bottom; grey mist behind. No blood, no writing. The lantern-bearer faces the viewer. The king is turned a little toward the right of the frame and the reaper dives toward the left of the frame: the two outer wraiths close on the middle, not on the lens. Take 2 did not ask for any wraith to be turned or re-posed.",
+  "prompt": "Image 1 is a rough layout collage: three cut-out renders of hooded wraiths pasted onto a plain grey gradient. It is the composition plan for one picture. It fixes the camera, where each wraith is in the frame, how large it is, and each wraith's pose. Images 2 to 4 show the same three wraiths one at a time, larger, on white (image 2: the crowned king; image 3: the veiled lantern-bearer; image 4: the reaper with the scythe). Use them for the exact hoods, robes, armour, gear and weapons.\n\nTask: turn the layout into ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic.\n\nKeep every wraith exactly as image 1 shows it: where it is, at that size, in that pose, facing the way it faces there, holding each thing in the hand that holds it there. Do not rearrange them, do not turn them, do not re-pose them, do not redesign them, and do not add or leave out a wraith: there are exactly three, and there is no other creature and no person in the picture.\n\nThe moment: three wraiths come down on their victim out of the mist, and the camera is the victim. Each wraith is about 210 cm (7 ft) tall and floats in the air. Everything is frozen, like a photograph taken at 1/8000 of a second.\n\nThe three, from left to right in the frame:\n1. Left, further back: the king (image 2). A spiked iron crown on its hood, rusted armour over dark teal robes. The long sword is raised in its right hand; its left bone hand reaches out; the cape and the ribbon hems stream out behind it.\n2. Centre, the nearest and the largest: the lantern-bearer (image 3). A ragged grey veil hangs over its hood. The six-sided iron lantern with pale-blue glass hangs from its left hand (on the right side of the picture), held out. The sickle is in its right hand (on the left side of the picture), held out wide. A ring of large keys hangs at its left hip.\n3. Right, further back: the reaper (image 4). A pointed black hood; it dives at a slant. Both bone hands grip the scythe. The shaft of the scythe is one perfectly straight pole from end to end. Rusted chains are wound round its wrists and waist.\n\nThe wraiths have no faces. Inside each hood there is only darkness and two small pale-blue points of light: no skull, no mask, no nose, no mouth, no teeth. They have no legs and no feet: below the waist there are only robes that end in long ragged ribbons, floating clear of the ground. Their hands are bare bone.\n\nWhat you add, to make it one real scene instead of a collage:\n- One light for everything: cold, overcast dusk light from above and from behind the camera's left shoulder, soft but with a clear direction, so every form is modelled, and a faint cold rim of light from behind that separates the figures from the mist. The lantern gives a small pool of pale blue light that falls on the lantern-bearer's own arm, veil and robes and touches nothing far from it. Nothing else glows.\n- Ground: only at the very bottom of the frame, a strip of bare, dark, wet earth under low mist. The wraiths hover well above it; each casts a soft shadow on the ground below it.\n- Depth: the lantern-bearer is crisp, dark and contrasty; the king and the reaper are a little paler, veiled by thin mist. No lens blur anywhere: everything is in focus.\n- The pasted look goes: no white or light fringes, no cut-out edges, no outlines, no flat stuck-on shadows. Where one creature is in front of another, it really overlaps it and casts a soft shadow onto it. The white patch round the lantern in image 1 is a cutting mistake: in the finished picture there is no white patch, only the lantern's own soft glow.\n- Background: nothing but grey mist, darker toward the top of the frame. No trees, rocks, ruins, buildings, sky detail, moon or sun: the place is not decided yet.\n\nMaterials stay as in the references: heavy, ragged, weathered cloth, pitted and rusted iron, old bone.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no fire, no lightning. No text, letters, numbers, logos, watermarks, frames or borders. No magic effects other than the lantern's light and the points of light in the hoods: no smoke trails, no auras, no sparks."
+ },
+ {
+  "code": "SC3",
+  "name": "Troll Scene",
+  "kind": "scene first look, one 16:9 picture, no place or background chosen",
+  "file": "SC3 - Troll Scene first look.jpg",
+  "clean_file": "clean/SC3 - Troll Scene first look.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 14 SC3 Troll Scene (First Look) - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "made": "2026-12-04, 12:19 PM Mountain Time",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "references": [
+     "round 13 T1 Troll posed final"
+    ],
+    "made": "2026-12-04, 12:19 PM Mountain Time",
+    "size": [
+     2752,
+     1536
+    ],
+    "result": "shown as a first look"
+   }
+  ],
+  "how_made": "no sketch. The model was given the troll's posed final of round 13 alone and asked to show the same troll in the same lunge from in front, with every piece of gear named by the troll's side and by the side of the picture.",
+  "references": [
+   "round 13 T1 Troll posed final"
+  ],
+  "after_generation": "none: the picture is as generated; the labelled file adds a 150 px band above it",
+  "check": "One troll, seen from in front, in the lunge of its final. Its right arm (left side of the picture) reaches at the lens, the hand open with four fingers and a thumb as in the final; the iron bracer with leather straps is on that forearm. Its left hand (right side of the picture) holds the club above the head, the thick end uppermost, with two iron bands and nails as in the final. The thick end is cut by the top edge of the frame (measured: see measures.json); the prompt asked for the end of the club inside the frame. The head is thrust forward, the mouth open in a roar, with two tusks, pointed ears and moss on the shoulders as in the final. Its right foot is planted ahead and breaks the ground; clods and stones hang in the air; its left foot is on the ground behind. The cauldron hangs on its chain at the left hip (right side of the picture); rope belt; stitched hide loincloth. The ground is churned, rocky mud with a little moss and puddles, where the prompt asked for flat earth with small stones. Grey mist behind. No blood, no writing.",
+  "prompt": "Image 1 shows a troll, an enemy creature for a fantasy game, on white, in a lunging attack pose, as a three-quarter view. Use it for the exact creature: the same face, body, hide, gear and weapon, with the same shapes, materials, colours, moss, dents, rust and wear. Use it also for the pose.\n\nTask: make ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic. It shows this same troll in this same lunge at the same instant, seen from a new place: from in front, through the eyes of its victim. Do not copy the white background or the three-quarter view of image 1.\n\nThe moment: the troll runs its victim down, and the camera is the victim. This is the last thing the victim sees. The troll is about 320 cm (10 and a half ft) tall, nearly twice the height of a person. It is in the middle of one enormous stride straight toward the lens, roaring, its club at the top of its swing, and its open hand is about to close on the camera. Everything is frozen, like a photograph taken at 1/8000 of a second.\n\nCamera: at a standing person's eye level, about 165 cm above the ground, close to the troll, looking up at it, with a wide-angle lens (about 20 mm), so that the reaching hand is huge and strongly foreshortened and the troll towers over the viewer. Everything is in focus.\n\nThe pose is the pose of image 1, now seen from in front:\n- Its right arm (on the left side of the picture) is stretched forward and down toward the lens. The hand is wide open with the palm toward the lens and the thick fingers spread to grab. It is the nearest thing to the camera and the largest thing in the lower left part of the frame. This forearm wears the troll's only piece of armour, the dented iron arm guard strapped on with leather, as in image 1.\n- Its left arm (on the right side of the picture) is swung up and back and holds the spiked tree-trunk club high above and behind its head, with the thick nailed end uppermost, at the very top of its swing.\n- The head is thrust forward and low between the shoulders, in the upper middle of the frame. The mouth is stretched wide open in a roar that shows both tusks, the lower teeth and the tongue. The small eyes are fixed on the lens.\n- Its right foot is planted flat far ahead, toward the camera, with the knee bent under the weight; its left leg is stretched out behind, pushing off from the toes. The huge stooped torso is pitched forward over the leading knee.\n- At its left hip (on the right side of the picture) the small iron cauldron swings out on its chain from the rope belt. Stitched hide loincloth, as in image 1.\n\nFraming: the troll fills the height of the frame and stands in the middle of it. The end of the club, the reaching hand and the leading foot are all inside the frame. There is exactly one troll, and there is no other creature and no person in the picture: the viewer is the victim.\n\nThe scene around it:\n- One light for everything: cold, overcast dusk light from above and from behind the camera's left shoulder, soft but with a clear direction, so every form is modelled, and a faint cold rim of light from behind that separates the figures from the mist. Nothing glows.\n- Ground: bare, dark, wet, trampled earth with small stones, flat, running back into mist. The leading foot presses into it and breaks it: clods of mud, small stones and drops of water thrown up by the foot hang in the air, sharp and frozen. The troll casts a contact shadow on the ground.\n- Low ground mist drifts round its legs. No lens blur anywhere.\n- Background: nothing but grey mist, darker toward the top of the frame. No trees, rocks, ruins, buildings, sky detail, moon or sun: the place is not decided yet.\n\nMaterials stay as in image 1: thick grey hide with moss and lichen, pitted and rusted iron, worn leather, rope, rough wood with iron nails. The troll is a monster, not a person.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no fire, no lightning. No text, letters, numbers, logos, watermarks, frames or borders. No magic effects."
+ }
+]

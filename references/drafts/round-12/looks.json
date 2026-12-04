@@ -1,0 +1,78 @@
+{
+ "round": 12,
+ "band_note": "Round 12 first look",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "clean_format": "jpg",
+ "looks": [
+  {
+   "code": "GB1",
+   "name": "Look 1 Goblins",
+   "caption": "Goblins: five small cave raiders, about 3 ft tall, a dagger each, five different outfits. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "SK1",
+   "name": "Look 2 Skeletons",
+   "caption": "Skeletons: four armed dead, human height: swordsman, archer, spearman, fallen captain. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "OR1",
+   "name": "Look 3 Orcs",
+   "caption": "Orcs: a war party of three, about 7 ft tall: berserker, warlord, breaker. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "TL1",
+   "name": "Look 4 Troll",
+   "caption": "Troll: one giant, about 10 ft tall, with a tree-trunk club and looted gear. The option without a group. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "LZ1",
+   "name": "Look 5 Lizardfolk",
+   "caption": "Lizardfolk: a hunting party of four, about 6.5 ft: spear hunter, champion, shaman, skirmisher. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "GN1",
+   "name": "Look 6 Gnolls",
+   "caption": "Gnolls: a raiding pack of four hyena-headed beasts, about 7 ft: flail, hooked polearm, bow, twin cleavers. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "WR1",
+   "name": "Look 7 Wraiths",
+   "caption": "Wraiths: three hooded spectres floating above the floor, about 7 ft: reaper, fallen king, warden. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "DM1",
+   "name": "Look 8 Demons",
+   "caption": "Demons: three horned fiends, 6 to 8 ft: winged fiend with war fork, brute with maul, lash-master with whip and blade. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "GL1",
+   "name": "Look 9 Golems",
+   "caption": "Golems: three stone guardians, about 9 ft: granite with slab shield, basalt with maul, sandstone with glaive. Grey figure: a 5 ft 7 person, for scale."
+  },
+  {
+   "code": "MN1",
+   "name": "Look 10 Minotaurs",
+   "caption": "Minotaurs: a pair of bull-headed giants, about 8.5 ft: gatekeeper with great axe, crusher with war hammer. Grey figure: a 5 ft 7 person, for scale."
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 12 ten enemy types.jpg",
+   "subtitle": "Round 12 first looks: ten enemy types. Goblins are Brandon's; the other nine are candidates for two places.",
+   "codes": [
+    "GB1",
+    "SK1",
+    "OR1",
+    "TL1",
+    "LZ1",
+    "GN1",
+    "WR1",
+    "DM1",
+    "GL1",
+    "MN1"
+   ],
+   "cols": 3
+  }
+ ]
+}

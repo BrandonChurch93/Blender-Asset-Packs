@@ -1,0 +1,86 @@
+{
+ "GB1": {
+  "source": "take 3",
+  "silhouette_px": 1087,
+  "goblin_px_before": 700.5,
+  "ratio_before": 0.644,
+  "scale_applied": 0.8215,
+  "goblin_px_after": 575.5,
+  "ratio_after": 0.529,
+  "goblin_cm_before": 110,
+  "goblin_cm_after": 90,
+  "row_x_before": [
+   402,
+   2680
+  ],
+  "row_x_after": [
+   639,
+   2511
+  ],
+  "floor_y": 1156,
+  "silhouette_box": [
+   28,
+   69,
+   398,
+   1156
+  ],
+  "head_tops_y": {
+   "goblin 2 (bare head)": 459,
+   "goblin 5 (bare head)": 452
+  },
+  "figure_outline_repair": {
+   "symmetry_iou": 0.9207,
+   "axis_x": 213.0,
+   "hidden_px": 891,
+   "box": [
+    340,
+    489,
+    405,
+    551
+   ]
+  },
+  "grain": {
+   "block": [
+    416,
+    16,
+    320
+   ],
+   "std": 1.02
+  },
+  "not_backdrop_share": 0.481
+ },
+ "TL1": {
+  "source": "take 2",
+  "silhouette_px_before": 732,
+  "troll_px": 1116,
+  "ratio_before": 0.656,
+  "scale_applied": 0.8099,
+  "silhouette_px_after": 593,
+  "ratio_after": 0.531,
+  "troll_cm_before": 259,
+  "troll_cm_after": 320,
+  "floor_y": 1446,
+  "troll_head_top_y": 330,
+  "silhouette_box_before": [
+   509,
+   714,
+   750,
+   1446
+  ],
+  "silhouette_box_after": [
+   532,
+   853,
+   727,
+   1446
+  ],
+  "grain": {
+   "block": [
+    352,
+    16,
+    320
+   ],
+   "std": 0.86
+  },
+  "not_backdrop_share": 0.418
+ }
+}

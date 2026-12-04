@@ -1,0 +1,299 @@
+{
+ "G1": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 G1 Goblin Sneak - 2100x2100.png",
+  "source_take": "G1-sneak.png",
+  "name": "Goblin Sneak",
+  "floor_shadow_cleared": false,
+  "background_rgb_as_generated": [
+   255,
+   255,
+   255
+  ],
+  "background_darkest_far_from_figure": 249,
+  "enclosed_background_holes": 3,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.6886,
+  "subject_px_as_generated": [
+   1822,
+   1617
+  ],
+  "scale": 1.0,
+  "subject_px_delivered": [
+   1822,
+   1617
+  ],
+  "fill_of_width": 0.868,
+  "fill_of_height": 0.77,
+  "margins_px": {
+   "left": 139,
+   "top": 241,
+   "right": 139,
+   "bottom": 242
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "G2": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 G2 Goblin Scrapper - 2100x2100.png",
+  "source_take": "G2-scrapper.png",
+  "name": "Goblin Scrapper",
+  "floor_shadow_cleared": false,
+  "background_rgb_as_generated": [
+   255,
+   255,
+   255
+  ],
+  "background_darkest_far_from_figure": 248,
+  "enclosed_background_holes": 1,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.7597,
+  "subject_px_as_generated": [
+   1740,
+   1926
+  ],
+  "scale": 0.9595,
+  "subject_px_delivered": [
+   1670,
+   1848
+  ],
+  "fill_of_width": 0.795,
+  "fill_of_height": 0.88,
+  "margins_px": {
+   "left": 215,
+   "top": 126,
+   "right": 215,
+   "bottom": 126
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "G3": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 G3 Goblin Brute - 2100x2100.png",
+  "source_take": "G3-brute.png",
+  "name": "Goblin Brute",
+  "floor_shadow_cleared": true,
+  "background_rgb_as_generated": [
+   242,
+   242,
+   242
+  ],
+  "background_darkest_far_from_figure": 215,
+  "enclosed_background_holes": 2,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.7197,
+  "subject_px_as_generated": [
+   1773,
+   1754
+  ],
+  "scale": 1.0,
+  "subject_px_delivered": [
+   1773,
+   1754
+  ],
+  "fill_of_width": 0.844,
+  "fill_of_height": 0.835,
+  "margins_px": {
+   "left": 163,
+   "top": 173,
+   "right": 164,
+   "bottom": 173
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "G4": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 G4 Goblin Bone-Wearer - 2100x2100.png",
+  "source_take": "G4-bonewearer.png",
+  "name": "Goblin Bone-Wearer",
+  "floor_shadow_cleared": false,
+  "background_rgb_as_generated": [
+   255,
+   255,
+   255
+  ],
+  "background_darkest_far_from_figure": 250,
+  "enclosed_background_holes": 0,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.716,
+  "subject_px_as_generated": [
+   1853,
+   1895
+  ],
+  "scale": 0.9752,
+  "subject_px_delivered": [
+   1807,
+   1848
+  ],
+  "fill_of_width": 0.86,
+  "fill_of_height": 0.88,
+  "margins_px": {
+   "left": 146,
+   "top": 126,
+   "right": 147,
+   "bottom": 126
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "G5": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 G5 Goblin Thief - 2100x2100.png",
+  "source_take": "G5-thief.png",
+  "name": "Goblin Thief",
+  "floor_shadow_cleared": false,
+  "background_rgb_as_generated": [
+   255,
+   255,
+   255
+  ],
+  "background_darkest_far_from_figure": 249,
+  "enclosed_background_holes": 0,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.7415,
+  "subject_px_as_generated": [
+   1922,
+   1561
+  ],
+  "scale": 0.9615,
+  "subject_px_delivered": [
+   1848,
+   1501
+  ],
+  "fill_of_width": 0.88,
+  "fill_of_height": 0.715,
+  "margins_px": {
+   "left": 126,
+   "top": 299,
+   "right": 126,
+   "bottom": 300
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "W1": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 W1 Wraith Reaper - 2100x2100.png",
+  "source_take": "W1-reaper-take2.png",
+  "name": "Wraith Reaper",
+  "floor_shadow_cleared": false,
+  "background_rgb_as_generated": [
+   240,
+   239,
+   242
+  ],
+  "background_darkest_far_from_figure": 234,
+  "enclosed_background_holes": 4,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.7174,
+  "subject_px_as_generated": [
+   1743,
+   1785
+  ],
+  "scale": 1.0,
+  "subject_px_delivered": [
+   1743,
+   1785
+  ],
+  "fill_of_width": 0.83,
+  "fill_of_height": 0.85,
+  "margins_px": {
+   "left": 178,
+   "top": 157,
+   "right": 179,
+   "bottom": 158
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "W2": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 W2 Wraith King - 2100x2100.png",
+  "source_take": "W2-king.png",
+  "name": "Wraith King",
+  "floor_shadow_cleared": false,
+  "background_rgb_as_generated": [
+   244,
+   244,
+   246
+  ],
+  "background_darkest_far_from_figure": 239,
+  "enclosed_background_holes": 1,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.7524,
+  "subject_px_as_generated": [
+   1687,
+   1934
+  ],
+  "scale": 0.9555,
+  "subject_px_delivered": [
+   1612,
+   1848
+  ],
+  "fill_of_width": 0.768,
+  "fill_of_height": 0.88,
+  "margins_px": {
+   "left": 244,
+   "top": 126,
+   "right": 244,
+   "bottom": 126
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "W3": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 W3 Wraith Lantern-Bearer - 2100x2100.png",
+  "source_take": "W3-lantern.png",
+  "name": "Wraith Lantern-Bearer",
+  "floor_shadow_cleared": false,
+  "background_rgb_as_generated": [
+   255,
+   255,
+   255
+  ],
+  "background_darkest_far_from_figure": 239,
+  "enclosed_background_holes": 5,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.7199,
+  "subject_px_as_generated": [
+   1719,
+   1865
+  ],
+  "scale": 1.0,
+  "subject_px_delivered": [
+   1719,
+   1865
+  ],
+  "fill_of_width": 0.819,
+  "fill_of_height": 0.888,
+  "margins_px": {
+   "left": 190,
+   "top": 117,
+   "right": 191,
+   "bottom": 118
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ },
+ "T1": {
+  "file": "Fantasy RPG Enemies (Pack 3) - Round 13 T1 Troll - 2100x2100.png",
+  "source_take": "T1-troll.png",
+  "name": "Troll",
+  "floor_shadow_cleared": true,
+  "background_rgb_as_generated": [
+   239,
+   239,
+   239
+  ],
+  "background_darkest_far_from_figure": 214,
+  "enclosed_background_holes": 0,
+  "largest_change_2px_inside_figure": 0.0,
+  "background_pixels_share": 0.704,
+  "subject_px_as_generated": [
+   1873,
+   1888
+  ],
+  "scale": 0.9788,
+  "subject_px_delivered": [
+   1833,
+   1848
+  ],
+  "fill_of_width": 0.873,
+  "fill_of_height": 0.88,
+  "margins_px": {
+   "left": 133,
+   "top": 126,
+   "right": 134,
+   "bottom": 126
+  },
+  "background_delivered_darkest_far_from_figure": 255
+ }
+}

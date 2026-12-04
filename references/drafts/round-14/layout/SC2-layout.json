@@ -1,0 +1,38 @@
+{
+ "W2": {
+  "box": [
+   90,
+   50,
+   857,
+   930
+  ],
+  "height_px": 880,
+  "haze": 0.14,
+  "on_ground": false,
+  "cropped_by_frame": false
+ },
+ "W1": {
+  "box": [
+   1925,
+   30,
+   2735,
+   860
+  ],
+  "height_px": 830,
+  "haze": 0.14,
+  "on_ground": false,
+  "cropped_by_frame": false
+ },
+ "W3": {
+  "box": [
+   832,
+   250,
+   1923,
+   1430
+  ],
+  "height_px": 1180,
+  "haze": 0.0,
+  "on_ground": false,
+  "cropped_by_frame": false
+ }
+}
