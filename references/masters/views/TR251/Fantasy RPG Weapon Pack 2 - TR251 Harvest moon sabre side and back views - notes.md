@@ -1,6 +1,6 @@
 # TR251 Harvest moon sabre - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:25 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:27 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -23,10 +23,10 @@ Placed takes (MEASURED):
 |---|---|---|---|---|
 | side_t3 | TR251_side_t3.png | 1.3972 | 152-3685 | 725-1786 |
 | side_t5 | TR251_side_t5.png | 1.4027 | 152-3685 | 726-1736 |
-| side_t5m | TR251_side_t5.png | 1.4027 | 152-3685 | 726-1358 |
+| side_t5m | TR251_side_t5.png | 1.4027 | 152-3685 | 726-1736 |
 
 Hand mends of `side_t5m` (MEASURED; done after placing, the take itself is unchanged):
-- floating glow right of the weapon set to ground: box cols 1462-1757, rows 795-1068; 24159 cut-out px and 29099 picture px off the ground colour set to 110,110,112; detached blob(s) x,y,w,h,area [(1483, 816, 254, 231, 24144)]; 191 px of air between the weapon and the box; 0 px off the ground in a 6 px ring round the box afterwards
+- box cols 1475-1743, rows 808-1055 set to ground 110,110,112: 28332 px off the ground colour (27310 of them more than 12 levels off), not joined to the weapon. floating star-shaped glow right of the weapon, the big star drawn a second time out of place
 
 ## Takes
 
@@ -38,9 +38,9 @@ MEASURED: 5 picture calls, 5 pictures, none failed. The cap of 5 was reached.
 | side_t2 | `side2` | no | not a side view: the front view again with a second, head-on face set into it |
 | side_t3 | `side3` | no | thin side column; the big star floats alone, sharp, right of the weapon (cols 1480-1786, rows about 740-1140 when placed); only two small star shapes on the middle line |
 | side_t4 | `side4` | no | thin side column, but all three stars float right of the weapon again, and a fourth star sits on the brow |
-| side_t5 | `side5` | yes, as `side_t5m` | thin side column, the big star on the middle line in front of the brow at the front's height; one blurred star-shaped glow floated right of the weapon. Kept because the cap was reached and this is the take that puts the stars where the reading says they are. `side_t5m` is the same take with the floating glow set to ground by hand (`TR251/mend_glow.py`), as the lead asked. |
+| side_t5 | `side5` | yes, as `side_t5m` | thin side column, the big star on the middle line in front of the brow at the front's height; one blurred star-shaped glow floated right of the weapon. Kept because the cap was reached and this is the take that puts the stars where the reading says they are. `side_t5m` is the same take with the floating glow set to ground by hand with `tools/mend.py`, as the lead asked. |
 
-Hand mend (MEASURED): the glow was one detached blob of the cut-out, cols 1483-1736, rows 816-1046, 24,144 px, with 191 px of air between it and the weapon. Inside the box cols 1462-1757, rows 795-1068 every pixel was set to the ground colour 110,110,112: 24,159 cut-out px and 29,099 picture px. Nothing outside the box was changed and the box does not touch the weapon; in a ring 6 px wide round the box no pixel is off the ground colour afterwards. No part of the weapon was painted.
+Hand mend (MEASURED, from the record of `tools/mend.py` in `work/side_t5m.json`): the glow was one detached blob of the cut-out, cols 1483-1736, rows 816-1046, 24,144 px, about 190 px of air between it and the weapon. The box cols 1475-1743, rows 808-1055 was set to the ground colour 110,110,112: 28,332 px off the ground colour, 27,310 of them more than 12 levels off. The tool checked that the box holds no pixel of the weapon. No part of the weapon was painted.
 
 All with the reduced front picture as the only reference image. Side taken: camera 90 degrees to the right, looking at the moon's nose. The left side was not tried (no calls left).
 
@@ -80,7 +80,7 @@ All MEASURED on side_t5m with profile.py (as changed at 12:23 AM: both pictures 
 
 ## Faults
 
-- The take had a blurred, star-shaped orange glow floating in the air right of the weapon: cols 1483-1736, rows 816-1046 (MEASURED from the cut-out, 254 x 231 px). It was not a part: the big star of the front drawn again, out of place and out of focus. The prompt wording was changed four times to remove it; it came back in some form in four of five takes. It is taken out of the out picture by the hand mend above (see Takes); it is still in the take file `TR251/takes/TR251_side_t5.png` and in `work/side_t5.png`.
+- The take had a blurred, star-shaped orange glow floating in the air right of the weapon: cols 1483-1736, rows 816-1046 (MEASURED from the cut-out, 254 x 231 px). It was not a part: the big star of the front drawn again, out of place and out of focus. The prompt wording was changed four times to remove it; it came back in some form in four of five takes. It was cut by hand out of the out picture (28,332 px, see Takes); it is still in the take file `TR251/takes/TR251_side_t5.png` and in `work/side_t5.png`.
 - Stars and chains: the front has three chains and three stars (two small, one big). The side view shows one chain, one small double-pointed star shape (rows about 600-790) and the big star (widest at row 940, front 935). STATED: seen from this side the three chains hang one behind the other, so one chain is right, and the double shape may be the two small stars one behind the other; it does not show that clearly.
 - The big star lies right against the brow and overlaps it. How far in front of the face the stars hang cannot be read.
 - Blade: the steel rim, the dark band and the 15 star holes of the front are not in the side view (they would face away or be seen edge-on). The steel point on top and the steel stub above the guard are the model's own.
@@ -113,7 +113,7 @@ The back column of the sheet is the approved front flipped by script. It is righ
 
 ## Verdict
 
-Usable with named cautions. Good for: the heights of the parts (largest offset 0.42 % of the length, read by eye; 0.25 % from the outline), the round parts of the collars and pommel (within 0.5 % of the front's width), and the idea that the whole head is one thin upright column on the grip's axis. Cautions: a floating glow was set to ground by hand (box cols 1462-1757, rows 795-1068); take no thickness of the blade or the face from it; the head-on face, the steel point on top, the steel stub above the guard and the slotted middle bell are made up. If a clean picture is wanted, it needs more calls than the cap allows.
+Usable with named cautions. Good for: the heights of the parts (largest offset 0.42 % of the length, read by eye; 0.25 % from the outline), the round parts of the collars and pommel (within 0.5 % of the front's width), and the idea that the whole head is one thin upright column on the grip's axis. Cautions: a floating glow was set to ground by hand (box cols 1475-1743, rows 808-1055); take no thickness of the blade or the face from it; the head-on face, the steel point on top, the steel stub above the guard and the slotted middle bell are made up. If a clean picture is wanted, it needs more calls than the cap allows.
 
 ## Cost
 

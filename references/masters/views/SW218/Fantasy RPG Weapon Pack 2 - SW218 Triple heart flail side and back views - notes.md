@@ -1,8 +1,8 @@
 # SW218 Triple heart flail - side and back views - notes
 
-**SIDE: head turned a quarter turn; handle and chain are the front again and mean nothing here.** (This line, here and on the sheet, was added by `SW218/label_head_only.py`.)
+**SIDE: head turned a quarter turn; handle and chain are the front again and mean nothing here.** (This line was added by `SW218/label_head_only.py`; the sheet says the same over its SIDE column.)
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:25 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:30 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -47,9 +47,9 @@ Weapon length 3193 px (rows 322 to 3514 in the front). MEASURED. The take is sca
 | crown widest | from the outline | 1133 | 1127 | -0.19 | 367 / 367 | +0.0 % | ok |
 | link under the cage's cone narrowest | from the outline | 2464 | 2464 | +0.00 | 23 / 19 | - | ok |
 | tassel large pearl widest | from the outline | 2578 | 2579 | +0.03 | 129 / 132 | +2.3 % | ok |
-| handle top collar upper rim widest | from the outline | 1871 | 1872 | +0.03 | 176 / 176 | +0.0 % | ok |
-| handle middle collar widest | from the outline | 2701 | 2703 | +0.06 | 176 / 181 | +2.8 % | ok |
-| handle end pearl widest | from the outline | 3363 | 3367 | +0.13 | 185 / 183 | -1.1 % | ok |
+| handle top collar upper rim widest | from the outline | 1871 | 1872 | +0.03 | 176 / 176 | - | ok |
+| handle middle collar widest | from the outline | 2701 | 2703 | +0.06 | 176 / 181 | - | ok |
+| handle end pearl widest | from the outline | 3363 | 3367 | +0.13 | 185 / 183 | - | ok |
 | handle end pearl bottom | end, set by placing | 3456 | 3458 | +0.06 | - | - | ok |
 | tassel drop tip (bottom) | end, set by placing | 3514 | 3518 | +0.13 | - | - | ok |
 
