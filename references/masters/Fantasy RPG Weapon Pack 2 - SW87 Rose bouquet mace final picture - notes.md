@@ -1,6 +1,6 @@
 # S5 SW87 Rose bouquet mace: notes on the final picture
 
-Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
+Cut from Pack 2 by Brandon on December 3, 2026, 10:56 PM Mountain Time: "For sweetheart, I think that's the only one that needs a cut right? We can cut the rose mace." The picture is kept here as made; it is not approved and not in the pack. Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
 
 - Full size: `full/Fantasy RPG Weapon Pack 2 - SW87 Rose bouquet mace final picture - 2160x3840.png`
 - Reduced: `Fantasy RPG Weapon Pack 2 - SW87 Rose bouquet mace final picture - 1181x2100.jpg`

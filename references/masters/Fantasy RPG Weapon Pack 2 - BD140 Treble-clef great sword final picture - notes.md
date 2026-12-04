@@ -1,8 +1,8 @@
 # B6 BD140 Treble-clef great sword: notes on the final picture
 
-Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
+Approved by Brandon on December 3, 2026, 10:56 PM Mountain Time: "Everything looks great as far as the finals go." Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
 
-- Full size: `full/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword final picture - 2160x3840.png`
+- Full size, approved: `../approved/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword final picture - 2160x3840.png`
 - Reduced: `Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword final picture - 1181x2100.jpg`
 - Prompt and section record: `Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword final picture - prompt.txt`
 - Close-up it was made from: `references/drafts/round-5/clean/BD140 - Treble-clef great sword close-up sheet.jpg`

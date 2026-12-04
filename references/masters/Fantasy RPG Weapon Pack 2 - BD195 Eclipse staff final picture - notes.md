@@ -1,6 +1,6 @@
 # B1 BD195 Eclipse staff: notes on the final picture
 
-Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat, as the pilot of the recipe in `PLAN.md`.
+In the pack; the picture is not moved to `references/approved/` yet. Brandon on December 3, 2026, 10:56 PM Mountain Time: "Everything looks great as far as the finals go." He has not yet said which shaft he takes, A as picked or B with the invented marks (below), so both versions wait in `full/` for that word. Made December 3, 2026 (Mountain Time) by the Building chat, as the pilot of the recipe in `PLAN.md`.
 
 - Full size: `full/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - 2160x3840.png`
 - Reduced: `Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - 1181x2100.jpg`

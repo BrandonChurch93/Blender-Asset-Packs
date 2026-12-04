@@ -1,8 +1,8 @@
 # B4 BD201 Lion's fanfare hand cannon: notes on the final picture
 
-Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
+Approved by Brandon on December 3, 2026, 10:56 PM Mountain Time: "Everything looks great as far as the finals go." Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
 
-- Full size: `full/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon final picture - 3840x2160.png`
+- Full size, approved: `../approved/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon final picture - 3840x2160.png`
 - Reduced: `Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon final picture - 2100x1181.jpg`
 - Prompt and section record: `Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon final picture - prompt.txt`
 - Close-up it was made from: `references/drafts/round-5/clean/BD201 - Lion's fanfare hand cannon close-up sheet.jpg`

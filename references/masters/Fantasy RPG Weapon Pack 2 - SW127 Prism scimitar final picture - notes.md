@@ -1,6 +1,6 @@
 # S4 SW127 Prism scimitar: notes on the final picture
 
-Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
+Not approved. Brandon on December 3, 2026, 10:56 PM Mountain Time asked for a change to the blade: "the carrots or cut of the blade. I wish it had more of those in it. It's a bit kind of bland. I'd like to see the blade have much more cracks and crystallization. [...] I want to complicate the blade a little bit. Also make it look a bit sharper." ("carrots or cut" is read as carats or cut, that is, facets.) Two recut versions of the blade are being made from this picture; everything but the blade stays as it is here. This picture stays as delivered until he picks. Made December 3, 2026 (Mountain Time) by the Building chat with the recipe in `PLAN.md`.
 
 - Full size: `full/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar final picture - 2160x3840.png`
 - Reduced: `Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar final picture - 1181x2100.jpg`
