@@ -1,6 +1,6 @@
 # SW187 Seraph's oath long sword - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:15 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:28 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.

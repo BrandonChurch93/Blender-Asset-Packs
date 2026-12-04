@@ -11,7 +11,7 @@
   112
  ],
  "length_runs_along": "rows",
- "gate": "PASS: 11 landmarks, largest row offset -0.37 % (level ring top, far rim), largest round-width offset +4.3 % (crown collar ring, 161 px in the front, 168 px in the side; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)",
+ "gate": "PASS: 9 landmarks, largest row offset -0.37 % (level ring top, far rim), largest round-width offset +4.3 % (crown collar ring, 161 px in the front, 168 px in the side; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)",
  "cautions": "The middle ring is drawn as a slanted bar over the right rows but 925 px across where a round ring tilted 42.4 degrees gives 744, and as a rod with capped ends where it is a ring seen edge-on; the upright ring's oval is 804 px wide where the front gives 729. Take the rings' sizes and tilts from the front. Third redraw: stronger pinks, dark drawn outlines, coarser scrollwork, a faint pink glow on the oval's band near its bottom. The two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known)",
  "side_view_take": "side_t8",
  "strict_front_take": null,
