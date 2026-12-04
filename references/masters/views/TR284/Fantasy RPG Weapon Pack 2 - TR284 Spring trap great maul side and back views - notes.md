@@ -148,3 +148,38 @@ Prompt `edit_t1_b` (1884 characters):
 
 > Image 1 is the orthographic side view of one fantasy weapon, a 3D game model on a plain grey background: a great maul whose head is a nutcracker's head with a purple fur hat and a gold crown, the face in profile looking left, a gold lever standing at the back on the right. Draw image 1 again exactly as it is: the same framing, the same scale, every part in the same place, the same size, the same shape, the same colours and the same light. Make only this one correction. The correction: the gold lever on the right behind the hat is too tall. Make it shorter from the top. Slide its rolled top end straight down, so that the very top of the lever is now level with the first link of the short chain that hangs straight down from the large round gold button on the side of the hat, just under that button's lower edge. The lever's lower end stays where it is. The lever keeps the look it has in image 1: it is seen edge-on, one single thin upright gold bar with its rolled end at the top, the same thickness, in the same place left to right. Do not turn it, do not lean it over, do not show its broad face. Where the upper part of the lever was there is now only the plain grey background. Nothing else changes: the crown, the hat, the round button and the stud on the hat with their chains, the face, the eye, the fangs, the jaws, the chequered collar points, the spring cap, the bells, the jester mask, the chains, the moon, the pole, the grip and the bell at the bottom stay exactly as in image 1, at the same heights and the same widths. Nothing is added. There is exactly one lever. No perspective. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. No sparkles, flares, haze, light rays or particles. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By bardic_worker, Friday Dec 4, 2026, 1:00 AM Mountain Time.
+Looked at: the side view PNG (2160x3840) at 100 % in 6 overlapping pieces, rows 130 to 3708, each beside the same rows of the approved front (front reduced to 43 %); two places again enlarged (the back of the head, rows 840 to 960, at 400 and 500 %; the pole, rows 2150 to 2450, at 200 and 300 %).
+
+### Marks
+- none found beyond what the notes name. The crescent moons hang edge-on in the side view and read as dark bars, not as crescents. No writing, letters, numbers or runes.
+
+### Not named in the notes
+- Ragged cut edge at the back of the head, between the cream head and the lever: rows about 880 to 945, cols about 1295 to 1315 (by eye at 400 and 500 %). The grey ground runs into the cream in a ragged tongue with a pale fringe beside it. A patch of exact ground of 1,279 px lies there, rows 856 to 949, cols 1301 to 1339 (MEASURED). Part of it is real air between head and lever; the ragged left edge is not. The notes say nothing bitten was found.
+- Pole stripes: at rows about 2225 to 2370 one dark band is about twice as wide as the others, with a fine seam line across it; the cream band between two dark bands is missing there (by eye at 200 and 300 %). The front's stripes are even.
+- Jester mask and crescent chain (rows about 1510 to 1990): in the side view the chain with the crescent hangs from under the mask's chin, in one line. In the front the mask and the crescent chain hang from two different places (mask under the spring's outer end, chain nearer the head) (by eye).
+- 42 loose slivers of 1 to 6 px off the main piece along the outline (MEASURED). Not seen by eye.
+- Other patches of exact ground shut inside (MEASURED, 5 of 40 px and up, rows 1323 to 1515, cols 1292 to 1374): gaps between the hanging chain, the bells and the purple back; they look like real air (by eye).
+
+### Notes that are wrong
+- "Cut-out: nothing bitten or shut found": see the ragged edge above.
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- The ragged cut edge at the back of the head (rows about 880 to 945) is being looked at on the raw take and mended from it if the take shows the head whole there (trickster_a_worker); the result is recorded under "Hand mends" above when it is in.
+- The wide pole band with a seam (rows about 2225 to 2370) and the crescent chain hanging from the mask's chin stay, named: stripes and hanging places come from the front.
+
+<!-- second look: end -->

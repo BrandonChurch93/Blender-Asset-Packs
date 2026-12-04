@@ -1,0 +1,230 @@
+{
+ "code": "TR54",
+ "name": "Masked sabre",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 9 landmarks, largest row offset -0.28 % (cap bell rim, read by eye), largest round-width offset +2.0 %. Seven of the nine rows are read by eye, good to about 15 px; the nine spine bells each sit within 10 px of the front's",
+ "cautions": "The back of the head is made up (a plain rounded brass back); the cap peak is drawn as a hook curling forward; a two-ring collar is added between mask and grip; the blade strip (95 to 98 px) does not taper and is a guess; the top 120 px of the spine have the wrong colour",
+ "side_view_take": "side_t3",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   153,
+   3688
+  ],
+  "side": [
+   152,
+   3688
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 7.0,
+   "max_px": 255.0,
+   "min_px": -2.0,
+   "lines_over_8px": 57,
+   "lines": 3536
+  },
+  "side": {
+   "median_px": 1.0,
+   "p99_px": 6.0,
+   "max_px": 126.0,
+   "min_px": -1.0,
+   "lines_over_8px": 15,
+   "lines": 3537
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1843927,
+   "mask_px_exactly_ground_pct": 0.0001,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.4823,
+   "overlap_with_colour_rule_pct": 97.45
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 711522,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.1875,
+   "overlap_with_colour_rule_pct": 97.78
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR54 Masked sabre final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/TR54/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/TR54/out/Fantasy RPG Weapon Pack 2 - TR54 Masked sabre side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/TR54/work/side_t3_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t3",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre final picture - 2160x3840.png",
+  "length_px": 3537,
+  "ends_by_landmarks_py": {
+   "front": [
+    152,
+    3688
+   ],
+   "side": [
+    149,
+    3688
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "blade top",
+    "kind": "top",
+    "front_row": 152,
+    "side_row": 149,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "top bell on the spine, middle",
+    "kind": "by_eye",
+    "front_row": 655,
+    "side_row": 650,
+    "offset_pct_of_length": -0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ninth (lowest) bell on the spine, middle",
+    "kind": "by_eye",
+    "front_row": 1910,
+    "side_row": 1910,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "cap bell (on the peak), rim",
+    "kind": "by_eye",
+    "front_row": 2195,
+    "side_row": 2185,
+    "offset_pct_of_length": -0.28,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "eye, middle",
+    "kind": "by_eye",
+    "front_row": 2425,
+    "side_row": 2425,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "side-horn bell, rim",
+    "kind": "by_eye",
+    "front_row": 2570,
+    "side_row": 2575,
+    "offset_pct_of_length": 0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "underside of the nose",
+    "kind": "by_eye",
+    "front_row": 2582,
+    "side_row": 2578,
+    "offset_pct_of_length": -0.11,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "chin bottom",
+    "kind": "by_eye",
+    "front_row": 2870,
+    "side_row": 2872,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper ring of the lower collar widest",
+    "kind": "widest",
+    "front_row": 3364,
+    "side_row": 3368,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "front_width": 204,
+    "side_width": 208,
+    "width_offset_pct": 2.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower collar widest",
+    "kind": "widest",
+    "front_row": 3399,
+    "side_row": 3408,
+    "offset_pct_of_length": 0.25,
+    "round": true,
+    "front_width": 237,
+    "side_width": 235,
+    "width_offset_pct": -0.8,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel bottom",
+    "kind": "bottom",
+    "front_row": 3688,
+    "side_row": 3688,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "code": "BD140",
+ "name": "Treble-clef great sword",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; every rigid part passes (largest row offset +0.25 %, neck 77/74, ball 216/218). Taken by the lead with the fail named, the gate not changed",
+ "cautions": "The clef is drawn as two brass plates, one in front of and one behind the blade; its depth and layout are made up and differed in all five takes. Blade 24 to 71 px thick is a guess; the ring under the ball is drawn face-on; five cords on the tassel skirt in the front, three here",
+ "side_view_take": "side_t2",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   153,
+   3685
+  ],
+  "side": [
+   150,
+   3687
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 5.0,
+   "max_px": 333.0,
+   "min_px": -3.0,
+   "lines_over_8px": 11,
+   "lines": 3533
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 5.0,
+   "max_px": 22.0,
+   "min_px": 0.0,
+   "lines_over_8px": 6,
+   "lines": 3538
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 880429,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2285,
+   "overlap_with_colour_rule_pct": 94.61
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 348992,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.1926,
+   "overlap_with_colour_rule_pct": 95.42
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/BD140/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/BD140/out/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/BD140/work/side_t2_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t2",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword final picture - 2160x3840.png",
+  "length_px": 3536,
+  "ends_by_landmarks_py": {
+   "front": [
+    151,
+    3686
+   ],
+   "side": [
+    146,
+    3688
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "blade tip (top)",
+    "kind": "top",
+    "front_row": 151,
+    "side_row": 146,
+    "offset_pct_of_length": -0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "clef top",
+    "kind": "by_eye",
+    "front_row": 1472,
+    "side_row": 1464,
+    "offset_pct_of_length": -0.23,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "grip top (lower edge of the upper collar)",
+    "kind": "by_eye",
+    "front_row": 2212,
+    "side_row": 2213,
+    "offset_pct_of_length": 0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck under the lower collar narrowest",
+    "kind": "narrowest",
+    "front_row": 2755,
+    "side_row": 2760,
+    "offset_pct_of_length": 0.14,
+    "round": true,
+    "front_width": 77,
+    "side_width": 74,
+    "width_offset_pct": -3.9,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ball widest",
+    "kind": "widest",
+    "front_row": 2868,
+    "side_row": 2870,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 216,
+    "side_width": 218,
+    "width_offset_pct": 0.9,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bead on the cord widest",
+    "kind": "widest",
+    "front_row": 3156,
+    "side_row": 3159,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "front_width": 67,
+    "side_width": 67,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "tassel head band narrowest",
+    "kind": "narrowest",
+    "front_row": 3194,
+    "side_row": 3198,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "front_width": 59,
+    "side_width": 60,
+    "width_offset_pct": 1.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "tassel skirt widest (upper half)",
+    "kind": "widest",
+    "front_row": 3364,
+    "side_row": 3373,
+    "offset_pct_of_length": 0.25,
+    "round": true,
+    "front_width": 109,
+    "side_width": 117,
+    "width_offset_pct": 7.3,
+    "inside_the_gate": false
+   },
+   {
+    "name": "tassel bottom",
+    "kind": "bottom",
+    "front_row": 3686,
+    "side_row": 3688,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

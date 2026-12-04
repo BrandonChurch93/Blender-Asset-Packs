@@ -1,0 +1,206 @@
+{
+ "code": "BD197",
+ "name": "Cathedral bell flail",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 7 landmarks, largest row offset +0.49 % (bell rim, just inside the line: the front shows the bell a little from below), largest round-width offset -0.2 %",
+ "cautions": "Only the head is turned a quarter turn; haft and chain are the front again. Rope, knot and both tassels are missing; the lion seen from the yoke's end reads as sitting upright (take both lions from the front); the end plate is invented; yoke depth 259 to 268 px is a guess; the bell is round, so the side adds little",
+ "side_view_take": "side_t2",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   284,
+   3554
+  ],
+  "side": [
+   280,
+   3555
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 2.0,
+   "p99_px": 8.0,
+   "max_px": 593.0,
+   "min_px": -1.0,
+   "lines_over_8px": 64,
+   "lines": 3271
+  },
+  "side": {
+   "median_px": 3.0,
+   "p99_px": 11.0,
+   "max_px": 803.0,
+   "min_px": -1.0,
+   "lines_over_8px": 104,
+   "lines": 3276
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2289933,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.9101,
+   "overlap_with_colour_rule_pct": 97.67
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1684509,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.6878,
+   "overlap_with_colour_rule_pct": 97.37
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/BD197/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/BD197/out/Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/BD197/work/side_t2_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t2",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail final picture - 2160x3840.png",
+  "length_px": 3274,
+  "ends_by_landmarks_py": {
+   "front": [
+    281,
+    3554
+   ],
+   "side": [
+    277,
+    3558
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "chain top (highest link)",
+    "kind": "top",
+    "front_row": 281,
+    "side_row": 277,
+    "offset_pct_of_length": -0.12,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bell lion-mask band widest",
+    "kind": "widest_ext",
+    "front_row": 1528,
+    "side_row": 1526,
+    "offset_pct_of_length": -0.06,
+    "round": true,
+    "front_width": 868,
+    "side_width": 866,
+    "width_offset_pct": -0.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bell waist narrowest",
+    "kind": "narrowest_ext",
+    "front_row": 1676,
+    "side_row": 1684,
+    "offset_pct_of_length": 0.24,
+    "round": true,
+    "front_width": 696,
+    "side_width": 696,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bell rim widest (from col 440)",
+    "kind": "widest_ext",
+    "front_row": 2254,
+    "side_row": 2270,
+    "offset_pct_of_length": 0.49,
+    "round": false,
+    "front_width": 1107,
+    "side_width": 1096,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "spiked ball widest, spike tip to spike tip",
+    "kind": "widest_ext",
+    "front_row": 2568,
+    "side_row": 2566,
+    "offset_pct_of_length": -0.06,
+    "round": true,
+    "front_width": 526,
+    "side_width": 527,
+    "width_offset_pct": 0.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "spiked ball lowest spike tip",
+    "kind": "bottom",
+    "front_row": 2830,
+    "side_row": 2829,
+    "offset_pct_of_length": -0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "haft brass ring above the grip widest",
+    "kind": "widest_ext",
+    "front_row": 2370,
+    "side_row": 2378,
+    "offset_pct_of_length": 0.24,
+    "round": false,
+    "front_width": 181,
+    "side_width": 179,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "haft end cap widest",
+    "kind": "widest_ext",
+    "front_row": 3498,
+    "side_row": 3498,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": 182,
+    "side_width": 181,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "haft end cap bottom",
+    "kind": "bottom",
+    "front_row": 3554,
+    "side_row": 3558,
+    "offset_pct_of_length": 0.12,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

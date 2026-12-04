@@ -1,0 +1,442 @@
+{
+ "code": "TR94",
+ "name": "Strongman's great mallet",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS, twice. Strict front against the approved picture: 11 landmarks, largest row offset -0.25 % (star's top point, read by eye), widths within +1.7 %. Side view against the strict front: 10 landmarks, largest row offset +0.45 % (grip's widest stretch, close to the line), round widths within +2.0 %. One landmark was split in two during the check (its window held two notches and the script picked a different one in each picture; both new ones pass, the old window is in the findings). Head ring 1197 px across the stud tips in the side view against 1143 px tall in the strict front (+4.7 %, a hand measure, just inside the line)",
+ "cautions": "The approved picture is in its close-up's turned view; the strict front and the side view are the picture model's redrawing, and the approved picture rules where they differ. Barrel length in the strict front (1631 px) is the model's choice; the mask's nose tip stands about 53 px past the right ring; the side view shows 16 studs on a narrow dull band outside the ring face (a trace of perspective) and the mask from straight in front; the bell shows slots to both sides. The far striking face and a star on the back are not known",
+ "side_view_take": "side_t2",
+ "strict_front_take": "front_t1",
+ "weapon_ends_in_the_csv": {
+  "approved": [
+   153,
+   3684
+  ],
+  "front": [
+   152,
+   3685
+  ],
+  "side": [
+   150,
+   3689
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "approved": {
+   "median_px": 1.0,
+   "p99_px": 4.0,
+   "max_px": 535.0,
+   "min_px": -1.0,
+   "lines_over_8px": 27,
+   "lines": 3532
+  },
+  "front": {
+   "median_px": 2.0,
+   "p99_px": 5.0,
+   "max_px": 378.0,
+   "min_px": 0.0,
+   "lines_over_8px": 38,
+   "lines": 3534
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 11.0,
+   "max_px": 55.0,
+   "min_px": -1.0,
+   "lines_over_8px": 130,
+   "lines": 3540
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "approved",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2400985,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2117,
+   "overlap_with_colour_rule_pct": 98.05
+  },
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2197381,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2602,
+   "overlap_with_colour_rule_pct": 97.41
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1491203,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2706,
+   "overlap_with_colour_rule_pct": 98.75
+  }
+ ],
+ "files": {
+  "approved": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/TR94/final_alpha.png"
+  },
+  "front": {
+   "picture": "/home/user/workspace/mw/views/TR94/out/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet strict front view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/TR94/work/front_t1_mask.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/TR94/out/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/TR94/work/side_t2_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t2",
+  "measured_on": "front_t1.png",
+  "length_px": 3536,
+  "ends_by_landmarks_py": {
+   "front": [
+    152,
+    3687
+   ],
+   "side": [
+    149,
+    3691
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "head top",
+    "kind": "top",
+    "front_row": 152,
+    "side_row": 149,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "mask's nose, underside",
+    "kind": "by_eye",
+    "front_row": 808,
+    "side_row": 805,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "head underside at the collar",
+    "kind": "by_eye",
+    "front_row": 1284,
+    "side_row": 1292,
+    "offset_pct_of_length": 0.23,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the head, lowest ring widest",
+    "kind": "widest",
+    "front_row": 1433,
+    "side_row": 1431,
+    "offset_pct_of_length": -0.06,
+    "round": true,
+    "front_width": 197,
+    "side_width": 201,
+    "width_offset_pct": 2.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar above the grip widest",
+    "kind": "widest",
+    "front_row": 2610,
+    "side_row": 2610,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 236,
+    "side_width": 237,
+    "width_offset_pct": 0.4,
+    "inside_the_gate": true
+   },
+   {
+    "name": "groove above the collar's lower ring narrowest",
+    "kind": "narrowest",
+    "front_row": 2650,
+    "side_row": 2652,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 177,
+    "side_width": 176,
+    "width_offset_pct": -0.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar's lower ring above the grip widest",
+    "kind": "widest",
+    "front_row": 2662,
+    "side_row": 2663,
+    "offset_pct_of_length": 0.03,
+    "round": true,
+    "front_width": 185,
+    "side_width": 187,
+    "width_offset_pct": 1.1,
+    "inside_the_gate": true
+   },
+   {
+    "name": "grip widest",
+    "kind": "widest",
+    "front_row": 2937,
+    "side_row": 2953,
+    "offset_pct_of_length": 0.45,
+    "round": true,
+    "front_width": 224,
+    "side_width": 224,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the grip widest",
+    "kind": "widest",
+    "front_row": 3284,
+    "side_row": 3286,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 237,
+    "side_width": 241,
+    "width_offset_pct": 1.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck above the bell narrowest",
+    "kind": "narrowest",
+    "front_row": 3328,
+    "side_row": 3331,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "front_width": 180,
+    "side_width": 181,
+    "width_offset_pct": 0.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bell widest",
+    "kind": "widest",
+    "front_row": 3539,
+    "side_row": 3546,
+    "offset_pct_of_length": 0.2,
+    "round": true,
+    "front_width": 372,
+    "side_width": 371,
+    "width_offset_pct": -0.3,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bell bottom",
+    "kind": "bottom",
+    "front_row": 3687,
+    "side_row": 3691,
+    "offset_pct_of_length": 0.11,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ },
+ "landmarks_approved_against_strict_front": {
+  "take": "front_t1",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet final picture - 2160x3840.png",
+  "length_px": 3533,
+  "ends_by_landmarks_py": {
+   "approved": [
+    152,
+    3684
+   ],
+   "front": [
+    152,
+    3687
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "barrel top",
+    "kind": "top",
+    "approved_row": 152,
+    "front_row": 152,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "approved_width": null,
+    "front_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "star, top point",
+    "kind": "by_eye",
+    "approved_row": 452,
+    "front_row": 443,
+    "offset_pct_of_length": -0.25,
+    "round": false,
+    "approved_width": null,
+    "front_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "star, middle",
+    "kind": "by_eye",
+    "approved_row": 700,
+    "front_row": 697,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "approved_width": null,
+    "front_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "barrel underside at the collar",
+    "kind": "by_eye",
+    "approved_row": 1284,
+    "front_row": 1284,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "approved_width": null,
+    "front_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the head, lowest ring widest",
+    "kind": "widest",
+    "approved_row": 1437,
+    "front_row": 1433,
+    "offset_pct_of_length": -0.11,
+    "round": true,
+    "approved_width": 196,
+    "front_width": 197,
+    "width_offset_pct": 0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar above the grip widest",
+    "kind": "widest",
+    "approved_row": 2610,
+    "front_row": 2610,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "approved_width": 234,
+    "front_width": 236,
+    "width_offset_pct": 0.9,
+    "inside_the_gate": true
+   },
+   {
+    "name": "groove above the collar's lower ring narrowest",
+    "kind": "narrowest",
+    "approved_row": 2649,
+    "front_row": 2650,
+    "offset_pct_of_length": 0.03,
+    "round": true,
+    "approved_width": 174,
+    "front_width": 177,
+    "width_offset_pct": 1.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar's lower ring above the grip widest",
+    "kind": "widest",
+    "approved_row": 2660,
+    "front_row": 2662,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "approved_width": 184,
+    "front_width": 185,
+    "width_offset_pct": 0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "grip widest",
+    "kind": "widest",
+    "approved_row": 2944,
+    "front_row": 2937,
+    "offset_pct_of_length": -0.2,
+    "round": true,
+    "approved_width": 224,
+    "front_width": 224,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the grip widest",
+    "kind": "widest",
+    "approved_row": 3282,
+    "front_row": 3284,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "approved_width": 238,
+    "front_width": 237,
+    "width_offset_pct": -0.4,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck above the bell narrowest",
+    "kind": "narrowest",
+    "approved_row": 3325,
+    "front_row": 3328,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "approved_width": 177,
+    "front_width": 180,
+    "width_offset_pct": 1.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bell widest",
+    "kind": "widest",
+    "approved_row": 3536,
+    "front_row": 3539,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "approved_width": 370,
+    "front_width": 372,
+    "width_offset_pct": 0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bell bottom",
+    "kind": "bottom",
+    "approved_row": 3684,
+    "front_row": 3687,
+    "offset_pct_of_length": 0.08,
+    "round": false,
+    "approved_width": null,
+    "front_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

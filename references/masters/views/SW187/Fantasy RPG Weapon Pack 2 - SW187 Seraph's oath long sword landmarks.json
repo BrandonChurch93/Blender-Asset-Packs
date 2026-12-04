@@ -1,0 +1,194 @@
+{
+ "code": "SW187",
+ "name": "Seraph's oath long sword",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 6 landmarks, largest row offset 0.11 % of the length, largest round-width offset +1.3 %",
+ "cautions": "Heart gem drawn as a round stone on both sides (made up); blade 88 to 90 px thick against 203 to 205 wide (the model's guess, too thick); a pink flare right of the heart was cut out by hand",
+ "side_view_take": "side_t1m",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   149,
+   3687
+  ],
+  "side": [
+   148,
+   3691
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 8.0,
+   "max_px": 454.0,
+   "min_px": -23.0,
+   "lines_over_8px": 65,
+   "lines": 3539
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 15.0,
+   "max_px": 71.0,
+   "min_px": -4.0,
+   "lines_over_8px": 145,
+   "lines": 3544
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1267160,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.5149,
+   "overlap_with_colour_rule_pct": 97.19
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 485445,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.262,
+   "overlap_with_colour_rule_pct": 95.91
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/SW187/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/SW187/out/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/SW187/work/side_t1m_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t1m",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword final picture - 2160x3840.png",
+  "length_px": 3540,
+  "ends_by_landmarks_py": {
+   "front": [
+    148,
+    3687
+   ],
+   "side": [
+    145,
+    3691
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "blade tip (top)",
+    "kind": "top",
+    "front_row": 148,
+    "side_row": 145,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ring 1 widest",
+    "kind": "widest_ext",
+    "front_row": 1780,
+    "side_row": 1782,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 750,
+    "side_width": 750,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ring 2 widest",
+    "kind": "widest_ext",
+    "front_row": 2042,
+    "side_row": 2042,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 592,
+    "side_width": 593,
+    "width_offset_pct": 0.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ring 3 widest",
+    "kind": "widest_ext",
+    "front_row": 2286,
+    "side_row": 2283,
+    "offset_pct_of_length": -0.08,
+    "round": true,
+    "front_width": 401,
+    "side_width": 400,
+    "width_offset_pct": -0.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the heart widest",
+    "kind": "widest",
+    "front_row": 2857,
+    "side_row": 2854,
+    "offset_pct_of_length": -0.08,
+    "round": true,
+    "front_width": 149,
+    "side_width": 148,
+    "width_offset_pct": -0.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower collar widest",
+    "kind": "widest",
+    "front_row": 3533,
+    "side_row": 3536,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "front_width": 149,
+    "side_width": 151,
+    "width_offset_pct": 1.3,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pearl widest",
+    "kind": "widest",
+    "front_row": 3615,
+    "side_row": 3618,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "front_width": 149,
+    "side_width": 149,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pearl bottom",
+    "kind": "bottom",
+    "front_row": 3687,
+    "side_row": 3691,
+    "offset_pct_of_length": 0.11,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

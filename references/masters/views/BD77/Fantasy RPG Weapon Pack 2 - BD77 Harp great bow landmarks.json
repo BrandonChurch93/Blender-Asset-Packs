@@ -1,0 +1,230 @@
+{
+ "code": "BD77",
+ "name": "Harp great bow",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "NOT PASSED: 1 of 9 landmarks fails, the lower grip band's bottom edge (front row 2385, side row 2332, -1.50 %): the grip runs slanting in the front and upright in the side take. The other eight pass (largest +0.28 %), round widths within 2.1 %. Best of 5 takes, kept and named as failed",
+ "cautions": "Use it for two things only: the stave's thickness (93 to 168 px, a guess) and the arrow head's thickness. Take every grip height from the front. All eight harp strings and their pins are missing; a brass loop on the bowstring, a brass rim and a U-shaped frame are made up; the arrow's feathers were not turned and its place means nothing",
+ "side_view_take": "side_t3",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   154,
+   3684
+  ],
+  "side": [
+   151,
+   3684
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 4.0,
+   "max_px": 697.0,
+   "min_px": -23.0,
+   "lines_over_8px": 13,
+   "lines": 3531
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 5.0,
+   "max_px": 448.0,
+   "min_px": -1.0,
+   "lines_over_8px": 11,
+   "lines": 3534
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1297491,
+   "mask_px_exactly_ground_pct": 0.0008,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.9915,
+   "overlap_with_colour_rule_pct": 94.15
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 593936,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.3304,
+   "overlap_with_colour_rule_pct": 95.38
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - BD77 Harp great bow final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/BD77/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/BD77/out/Fantasy RPG Weapon Pack 2 - BD77 Harp great bow side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/BD77/work/side_t3_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t3",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow final picture - 2160x3840.png",
+  "length_px": 3533,
+  "ends_by_landmarks_py": {
+   "front": [
+    152,
+    3684
+   ],
+   "side": [
+    149,
+    3686
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "upper volute top",
+    "kind": "top",
+    "front_row": 152,
+    "side_row": 149,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower volute bottom",
+    "kind": "bottom",
+    "front_row": 3684,
+    "side_row": 3686,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "arrow tip",
+    "kind": "top",
+    "front_row": 764,
+    "side_row": 761,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "arrow nock end",
+    "kind": "bottom",
+    "front_row": 3059,
+    "side_row": 3058,
+    "offset_pct_of_length": -0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "arrow head rings widest",
+    "kind": "widest_ext",
+    "front_row": 1222,
+    "side_row": 1232,
+    "offset_pct_of_length": 0.28,
+    "round": true,
+    "front_width": 55,
+    "side_width": 55,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "arrow steel band widest",
+    "kind": "widest_ext",
+    "front_row": 2424,
+    "side_row": 2425,
+    "offset_pct_of_length": 0.03,
+    "round": true,
+    "front_width": 48,
+    "side_width": 49,
+    "width_offset_pct": 2.1,
+    "inside_the_gate": true
+   },
+   {
+    "name": "arrow feathers widest",
+    "kind": "widest_ext",
+    "front_row": 2872,
+    "side_row": 2868,
+    "offset_pct_of_length": -0.11,
+    "round": false,
+    "front_width": 195,
+    "side_width": 198,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper loop lower end",
+    "kind": "by_eye",
+    "front_row": 727,
+    "side_row": 724,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "grip upper band top",
+    "kind": "by_eye",
+    "front_row": 1762,
+    "side_row": 1765,
+    "offset_pct_of_length": 0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "grip lower band bottom",
+    "kind": "by_eye",
+    "front_row": 2385,
+    "side_row": 2332,
+    "offset_pct_of_length": -1.5,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "lower loop top",
+    "kind": "by_eye",
+    "front_row": 3097,
+    "side_row": 3097,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

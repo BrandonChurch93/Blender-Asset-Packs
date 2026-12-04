@@ -125,3 +125,39 @@ Prompt `side3` (3052 characters):
 
 > Image 1 shows one fantasy weapon from the front: a scythe with a pink heart crystal in a rose-gold frame at its head, eight rose-gold wings, a floating halo of pink crystals, one curved pink crystal blade and two pink crystal crescents. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. The camera stands exactly at the weapon's right-hand side, 90 degrees round the vertical long axis from where image 1 was taken, and looks along the flat plane of the wings. What this view shows: a slim upright column whose widest part is the halo. The eight wings, the scythe blade and the two crystal crescents are flat plates that all lie in one plane, and the camera looks along that plane, so every one of them is seen only as a thin edge standing on the long axis, one behind the other. The spread wings are NOT seen: do not show any fan of feathers and do not show a wing reaching out to the left or to the right. The curved sickle shape of the blade is NOT seen and the curved shape of the crescents is NOT seen. From top to bottom: the thin upright edge of the raised wings; the halo, a level horizontal round hoop floating free round the long axis, with small crystals standing straight up from it and hanging straight down, seen as a level ring exactly as wide as in image 1 and at the same height in the picture, not tilted; the thin edges of the level wings and, in the middle, the heart crystal in its rose-gold frame seen from its narrow side; the thin edges of the hanging wings and the satin bow, seen from its side, on the front of the shaft; the thin edges of the two crescents beside the shaft; the round white shaft with its pink ribbon wrap and its two round collars, the petal cup and the round collar under it, all exactly as wide as in image 1; and the heart crystal at the bottom end seen from its narrow side. There is exactly one halo, one blade and one bow. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By bardic_worker, Friday Dec 4, 2026, 1:07 AM Mountain Time.
+Looked at: the side view PNG (2160x3840) at 100 % in 4 overlapping pieces, rows 566 to 3274, each beside the same rows of the approved front (front reduced to 44 %); the front's head (rows 840 to 1560) and collar tabs at 100 % and larger; side view rows 1130 to 1500 at 200 %, rows 1540 to 1640 and the tabs at 400 %, the strip's tip and the end heart at 180 to 300 %.
+
+### Marks
+- Side view only: the thin upright above the head (the wings seen edge-on, 34 to 41 px wide at rows 600 to 800, MEASURED) with the halo's level band across it (rows 945 to 993, about 440 to 500 px wide, MEASURED) reads as a cross, rows 586 to about 1250. In the front the same parts are a halo over spread wings and no cross shows. It is not a drawn mark; it comes from the view.
+- The rosettes on the collar tabs (rows about 2125 to 2175 and 2545 to 2595) are rings inside rings, as the notes say; I can read no letter in them or in the front's tabs.
+
+### Not named in the notes
+- A chain of links runs down the column in front of the head heart, rows about 1130 to 1500, cols about 1000 to 1050 (by eye at 200 %). The front has no chain anywhere. Part added.
+- Pearls: 2 on the left and 1 on the right of the column at rows about 1010 to 1100, and 2 more on the right at rows about 1230 to 1330 (by eye). The Faults name the crystal and the bow as showing on both sides, not the pearls.
+- The faceted bead under the head heart shows as one cone pointing right only, rows about 1570 to 1620, cols about 1055 to 1090 (by eye at 400 %). In the front it is a two-coned bead round the shaft.
+- Patches of exact ground shut inside (MEASURED): 1,139 px at rows 1770 to 1908, cols 1072 to 1088 and 457 px at rows 1785 to 1880, cols 947 to 956, between the bow's tails and the column; 79 and 57 px at rows 1000 to 1021 under the halo. They look like real air (by eye). 6 loose slivers of 1 to 2 px (MEASURED).
+
+### Notes that are wrong
+- none found (the strip's tip is at row about 2733 in the side view, front crescents end at rows 2742 and 2743, MEASURED; the notes say about 2730).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED, a real emblem by likeness: seen exactly from the side, the wings are one thin upright and the halo is a short band across it, with crystal points up and down, rows 586 to about 1250. Together they read as a cross, to some as a cross with a crown. The lead looked at the head at full size and reads it the same way. It is not a drawn mark; it comes from the view of a halo over spread wings, which is the approved design, and a build seen exactly from the side would show much the same. Brandon is told.
+- The halo is drawn level. In the approved front its ring is an oval about 127 px tall (rows about 898 to 1025, by eye on a crop), so it is tilted a little and a true side view shows a slightly slanted band. Take the halo's tilt from the front.
+- The chain of links in front of the head heart (rows about 1130 to 1500), the pearls on both sides of the column and the one-sided cone under the head heart are the picture model's additions or changes: stay, named by the second look. Build them from the front: no chain, a two-coned bead.
+
+<!-- second look: end -->

@@ -1,0 +1,254 @@
+{
+ "code": "TR284",
+ "name": "Spring trap great maul",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "NOT PASSED: 2 of 11 landmarks fail, the lever's top end (front row 492, side row 397, -2.69 %: the lever leans in the front and stands upright in the side take) and the hat's side button (about 479 / 430, -1.39 %, read by eye). The other nine pass (largest -0.40 %, hat's lower stud); five round parts within -2.9 %. Best of 5 takes, kept and named as failed",
+ "cautions": "Use it for the face in profile, the jaws, the place of the spring and the round parts. Do not take from it: the lever (height and lean from the front), the hat button, the dark round plate behind the spring cap (added, about 237 px against a 157 px coil), or the back of the head (purple cloth is a guess). The spring coil is not seen, only its cap; a chain is drawn between hat button and stud where the front shows a narrow strip; the grip chain reads as three loops; the mouth glow is weaker",
+ "side_view_take": "side_t1",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   152,
+   3685
+  ],
+  "side": [
+   150,
+   3686
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 7.0,
+   "max_px": 302.0,
+   "min_px": -13.0,
+   "lines_over_8px": 59,
+   "lines": 3534
+  },
+  "side": {
+   "median_px": 1.0,
+   "p99_px": 8.0,
+   "max_px": 160.0,
+   "min_px": -1.0,
+   "lines_over_8px": 61,
+   "lines": 3537
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1451722,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.4647,
+   "overlap_with_colour_rule_pct": 97.82
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1140490,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2928,
+   "overlap_with_colour_rule_pct": 98.06
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/TR284/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/TR284/out/Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/TR284/work/side_t1_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t1",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul final picture - 2160x3840.png",
+  "length_px": 3535,
+  "ends_by_landmarks_py": {
+   "front": [
+    151,
+    3685
+   ],
+   "side": [
+    150,
+    3688
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "crown points top",
+    "kind": "top",
+    "front_row": 151,
+    "side_row": 150,
+    "offset_pct_of_length": -0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "crown points widest",
+    "kind": "widest_ext",
+    "front_row": 206,
+    "side_row": 206,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 503,
+    "side_width": 501,
+    "width_offset_pct": -0.4,
+    "inside_the_gate": true
+   },
+   {
+    "name": "crown band lower edge on the hat",
+    "kind": "by_eye",
+    "front_row": 306,
+    "side_row": 307,
+    "offset_pct_of_length": 0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "hat's side button, middle",
+    "kind": "by_eye",
+    "front_row": 479,
+    "side_row": 430,
+    "offset_pct_of_length": -1.39,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "lever top end",
+    "kind": "by_eye",
+    "front_row": 492,
+    "side_row": 397,
+    "offset_pct_of_length": -2.69,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "hat's lower stud, middle",
+    "kind": "by_eye",
+    "front_row": 714,
+    "side_row": 700,
+    "offset_pct_of_length": -0.4,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "eye, middle of the spiral",
+    "kind": "by_eye",
+    "front_row": 874,
+    "side_row": 882,
+    "offset_pct_of_length": 0.23,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "spring axis at the jaw hinge",
+    "kind": "by_eye",
+    "front_row": 1332,
+    "side_row": 1330,
+    "offset_pct_of_length": -0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "gold collar above the grip widest",
+    "kind": "widest",
+    "front_row": 2684,
+    "side_row": 2684,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 170,
+    "side_width": 167,
+    "width_offset_pct": -1.8,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ring above the end bell's neck widest",
+    "kind": "widest",
+    "front_row": 3453,
+    "side_row": 3455,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 172,
+    "side_width": 170,
+    "width_offset_pct": -1.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck above the end bell narrowest",
+    "kind": "narrowest",
+    "front_row": 3496,
+    "side_row": 3500,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "front_width": 136,
+    "side_width": 132,
+    "width_offset_pct": -2.9,
+    "inside_the_gate": true
+   },
+   {
+    "name": "end bell widest",
+    "kind": "widest",
+    "front_row": 3576,
+    "side_row": 3578,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 226,
+    "side_width": 225,
+    "width_offset_pct": -0.4,
+    "inside_the_gate": true
+   },
+   {
+    "name": "end bell bottom",
+    "kind": "bottom",
+    "front_row": 3685,
+    "side_row": 3688,
+    "offset_pct_of_length": 0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

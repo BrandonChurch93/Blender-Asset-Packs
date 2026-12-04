@@ -151,3 +151,36 @@ Prompt `front2` (3188 characters):
 
 > Image 1 shows one fantasy weapon: a war hammer whose head is a wooden drum lying on its side, with a brass lion mask on each end of the drum, on a short pole. It is a 3D game model on a plain grey background. In image 1 the head is turned about a third towards the camera's left, so the left lion mask shows its whole face and the left end of the drum is seen as an oval. Do not edit image 1 and do not copy its view. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a completely NEW picture of the same weapon: its strict orthographic FRONT VIEW, as if the weapon had been turned about its pole until the drum lies exactly across the picture. In this front view the drum's long axis runs exactly left to right across the picture: one lion mask points exactly left, the other exactly right, each seen in pure profile only (one eye, the snout, the open mouth and the fangs from the side). Neither mask is turned towards the camera and neither round end of the drum is seen as a disc: each brass hoop is seen edge-on as a straight upright band. The drum's wooden side with the pearl leaf inlay, the two pearl bands and the laced red and gold cord fills the middle and is left-right symmetrical about the pole. The horn and the brass flames stand on top in the middle; the four tassels hang below the drum, two on each side of the pole. The pole, its brass collars, the two glowing bands, the wrapped grip and the pommel are unchanged and sit at the same heights as in image 1. In the new picture the drum is seen exactly from its side as a barrel shape: the two brass hoops are two straight upright bars of equal height at its left and right ends, not ovals, and no part of the flat face of either drum end is seen. The left lion mask is a profile silhouette facing left and its nose tip is the leftmost point of the weapon; the right lion mask is a profile silhouette facing right, as large as the left one, and its nose tip is the rightmost point. The head reaches as far to the left of the pole as to the right of it, and the pole meets the drum at the middle of the drum's length. The camera is square-on and level: no perspective, no tilt, no three-quarter angle, nothing turned towards the camera. The long axis is vertical in the middle of the picture and the weapon is centred on it. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 12:59 AM Mountain Time.
+Looked at: side view in 4 pieces at 100 %; strict front in 6 pieces (4 at 100 %, the two widest shown at 89 % by the viewer); approved front in 2 pieces at 50 %; findings.md.
+
+### Marks
+- None found that the notes do not name. Side view: no mark of any kind (by eye).
+- Strict front, small pearl shapes on the two hoops (three on each, about rows 1400, 1650, 1890, cols about 660 and 1515, by eye): each reads as a small tulip or lily bud, about 35 px. The approved front has them too. I do not read them as a known emblem; not sure. The notes call them "small pearl shapes" only. The big leaf inlay (close to a fleur-de-lis) is named in the notes.
+
+### Not named in the notes
+- Side view, horn band (rows about 590 to 650): one tier with a bead row and rivets. The strict front has two tiers there (the notes name the strict front's two tiers against the approved picture's one, but not that the side view differs from the strict front). By eye.
+- Ground: no speck, haze or hole found. MEASURED: no bit apart from the main shape larger than a few px; the outline at the two glow bands (rows 2885 and 3515) is not wider than the pole next to them in the side view, the strict front or the approved front.
+
+### Notes that are wrong
+- none found (checked: collar studs, 2 pearl panels and 2 studs on the pole, 2 glow bands, tassels as two pairs, second mask hidden).
+
+### Do-not-mirror list
+- Missing: the four tassel cords are twisted cords too; their twist must not be taken from the flipped picture (the list names the laced cord's twist and the tassels' places only). Small.
+
+Verdict: notes need the lines above (two small lines: horn band in the side view, tassel cords' twist). Nothing that misleads the build was found.
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED, not sure: the three small pearl shapes on each hoop (strict front rows about 1400, 1650, 1890; in the approved front too) read to the second look as a small tulip or lily bud. The lead looked at one at 6x: a pearl inlay cut as a bud or crescent, not an emblem.
+- The horn band has one tier in the side view and two in the strict front: stays, named; the approved picture rules. The tassel cords' twist is added to the do-not-mirror list in the notes above.
+
+<!-- second look: end -->

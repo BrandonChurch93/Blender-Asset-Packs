@@ -8,8 +8,10 @@ src=f'{V}/{code}/out'; dst=f'{R}/{code}'
 files=sorted(glob.glob(src+'/*'))
 assert files, 'nothing in '+src
 os.makedirs(dst, exist_ok=True)
+KIND=re.compile(r' (side view|top view|strict front view) - \d+x\d+\.png$| front, (side|top) and back views - \d+x\d+\.jpg$| (side|top) and back views - notes\.md$')
 for old in glob.glob(dst+'/*'):
-    if os.path.basename(old).startswith('Fantasy RPG Weapon Pack 2 - '+code+' ') and 'rendered resolution' not in old and 'outline mask' not in old:
+    # only the kinds this script writes: the outline numbers, curves and high-resolution files in the same folder stay
+    if os.path.basename(old).startswith('Fantasy RPG Weapon Pack 2 - '+code+' ') and KIND.search(os.path.basename(old)):
         os.remove(old)
 names=[]
 for f in files:
@@ -22,4 +24,5 @@ sp=f'{V}/lead/status.json'
 st=json.load(open(sp)) if os.path.exists(sp) else {}
 st[code]={'name':name,'gate':gate,'cautions':caut,'published':now,'files':names}
 json.dump(st,open(sp,'w'),indent=1)
-print(code,name,len(names),'files ->',dst); [print('  ',n) for n in names]
+sys.path.insert(0, V+'/lead'); import leadlib
+print(code,name,len(names),'files ->',dst, '| second look added to the notes:', leadlib.append_notes(code)); [print('  ',n) for n in names]

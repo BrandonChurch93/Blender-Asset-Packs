@@ -159,3 +159,37 @@ Prompt `side2` (3232 characters):
 
 > Image 1 shows one fantasy weapon from the front: a great mallet whose head is a barrel lying across the top of a long striped pole, with a gold mask set into the right-hand end of the barrel. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. Image 2 shows the same weapon turned a little, so that the right-hand end of the barrel can be seen; use image 2 only to learn what that end looks like: the gold ring with its cone studs, the dark hollow inside it and the gold grinning mask in the hollow. The camera has moved 90 degrees to the right round the vertical long axis and now looks straight along the barrel's long axis at its right-hand end. What this view shows: the barrel is seen exactly end-on, so the head is ONE circle and not a long barrel. Its outline is round, exactly as tall as the barrel is in image 1, exactly as wide as it is tall, with its top and its underside at the same heights as in image 1, centred on the pole. The circle is the right-hand striking face seen square-on: outermost the gold ring as a full round ring, with its cone studs standing out all round its rim like short spikes, evenly spaced; inside the ring the dark round hollow; in the hollow the gold grinning mask, upright, seen from straight in front, looking at the camera: two glowing orange eyes side by side, the nose in the middle pointing at the camera, the wide grin with its teeth below. It is the same mask as in image 2, the same plain grinning face, not restyled. The barrel's long side is behind the ring and is NOT seen: no star, no diamonds, no wide gold bands, no black barrel side in this view. Below the head the pole is exactly as in image 1, every part at the same height and as wide as in image 1: the gold collar under the head, the black pole with its slanted red stripes, the gold collar above the grip, the purple velvet grip with its seams, the gold collar under the grip, and the gold bell with its engraved band at the bottom. There is exactly one head, one ring, one mask, one pole. No playing-card joker, no letters, no other emblem. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By bardic_worker, Friday Dec 4, 2026, 1:03 AM Mountain Time.
+Looked at: the strict front PNG and the side view PNG (both 2160x3840), each in 6 overlapping pieces, rows 129 to 3840; side view shown to me at 98 % beside the strict front; strict front shown at 74 % beside the approved front, then its head again at a true 100 % in 3 pieces (rows 130 to 1380); the three bells at 200 to 300 %; ring edges and the left bell slot of the side view at 230 and 700 %.
+
+### Marks
+- none found. The star is a plain five-point star, in the approved front too. The band round the bell is scrolls and dots in all three pictures, a different drawing in each; I can read no letter in any of them.
+
+### Not named in the notes
+- Side view: at 9 and 3 o'clock a pale pointed fin stands out past the ring's edge behind the studs, rows about 700 to 800, cols about 484 to 500 and 1665 to 1680 (by eye at 230 %). The fronts show no part there to match it.
+- Side view: a blue-green speck of about 3 px inside the left bell slot, row about 3640, col about 1014 (by eye at 700 %).
+- Side view: the bell's bottom edge is rough, a dotted fringe at rows about 3680 to 3691 (by eye at 700 %); 13 loose slivers of up to 12 px off the main piece (MEASURED).
+- Strict front: the sheen on the dark barrel is close to the ground's colour. 37,561 px within 12 levels of the ground lie on the barrel at rows 250 to 460 (MEASURED); the largest joined patch is 9,420 px at rows 296 to 406, cols 889 to 1075. No exact ground is shut inside, so the cut-out is whole; a cut-out by colour would open holes there.
+
+### Notes that are wrong
+- none found (16 studs round the ring in the side view, 2 glowing eyes on the mask only, the nose tip past the right-hand ring in the strict front: as the notes say; stripes and grip seams slant the same way in all three pictures).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- The speck in the left bell slot and the rough fringe at the bell's bottom edge are being looked at on the raw take (trickster_a_worker). The pale fins at 9 and 3 o'clock stay, named: the fronts show no such part.
+- Strict front: the barrel's sheen is within 12 levels of the ground colour over 37,561 px. The cut-out is whole; anyone cutting this picture out by colour would open holes there. Use the masks.
+
+<!-- second look: end -->

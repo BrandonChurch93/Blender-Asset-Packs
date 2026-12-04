@@ -133,3 +133,34 @@ Prompt `side2` (2699 characters):
 
 > Image 1 shows one fantasy weapon from the front: a scimitar with a broad curved crystal blade, a rose-gold back set with a row of pearls, a small white wing and a curved hand guard. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. The camera has moved 90 degrees to the right around the weapon's vertical long axis and now looks at the weapon exactly from its right-hand side, straight at the rose-gold back of the blade: a true 90 degree side elevation. The weapon is now a slim, straight, upright column. The blade is a flat plate lying in the plane of image 1, so from here it is one thin, straight, vertical strip on the long axis, thinner than the grip, and its curve does not show: at the top the pointed crystal tip, below it the rose-gold back running straight down to the guard, with the pearls seen as one row of small round bumps along its left edge, at the same heights as in image 1. At the guard the small white wing points at the camera and is seen end-on in the middle, as a narrow stack of feathers; behind it the heart frame is seen edge-on as a narrow rose-gold block. Below the guard the round white grip wound with pink ribbon is seen in full, with nothing in front of it, exactly as wide as in image 1; the narrow rose-gold collar at its top is exactly as wide as the grip. The curved hand guard is on the far side of the grip, exactly behind it, fully covered by the grip and not seen. At the bottom the pink bow is seen from its end, narrow, and under it the heart crystal is seen edge-on, thin. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By bardic_worker, Friday Dec 4, 2026, 1:05 AM Mountain Time.
+Looked at: the side view PNG (2160x3840) at 100 % in 6 overlapping pieces, rows 132 to 3710, each beside the same rows of the approved front, also at 100 %; the crystal above the strip (rows 580 to 700) and the strip's edge with pearls (rows 1000 to 1120) at 500 %.
+
+### Marks
+- none found. Hearts, a wing, pearls and a bow; no writing, letters, numbers, runes or emblems in the side view or in the front.
+
+### Not named in the notes
+- 18 loose slivers off the main piece, all within a few px of the outline (MEASURED). The largest is a line 1 px wide and 27 px long at rows 620 to 647, cols 1099 to 1100, on the crystal's right edge; three more bits of 2 to 4 px lie on the same line at rows 613 to 654. Not seen by eye at 500 %: it reads as the crystal's own white edge.
+- Nothing else. No patch of exact ground is shut inside the weapon (MEASURED).
+
+### Notes that are wrong
+- none found (checked by eye: pearls past both edges from about row 800 to 2390, the thin white line of the crystal on each side of the strip, the square cap at rows 672 to 820, the dull brown stretch of the strip, the wing end-on, the gem on both sides of the heart block, no hand guard, the bow as two puffs with three strips, the pointed bottom crystal, two broad ribbon bands).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above (the slivers only; nothing else to add)
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- Nothing to do. The 18 slivers are pixels of the crystal's own white edge that the 12-level rule counts apart from the main piece; they are not loose parts.
+
+<!-- second look: end -->

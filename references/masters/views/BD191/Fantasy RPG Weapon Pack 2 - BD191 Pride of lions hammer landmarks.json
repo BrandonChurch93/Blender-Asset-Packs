@@ -1,0 +1,358 @@
+{
+ "code": "BD191",
+ "name": "Pride of lions hammer",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS, twice. Strict front against the approved picture: 7 pole and grip landmarks, largest row offset +0.34 % (collar under the glow), largest width offset -2.6 % (neck above the pommel). Side view against the strict front: 7 landmarks, largest row offset -0.23 % (lion's nose, read by eye), largest round-width offset +2.7 % (pole between the pearl panels). The approved picture is in its close-up's turned view, so the head of the side view is measured against the picture model's redrawing, not against the approved picture",
+ "cautions": "The approved picture rules wherever the strict front differs: four tassels at four places and four lengths (the strict front has two pairs at one length), the drum bulges (drawn nearly straight), two pearl studs on the collar (drawn as one and two halves), one riveted horn band (drawn with two tiers); the right mask roars open-mouthed like the left, which the approved picture does not show. Side view: brass paler and pinker (take colours from the approved picture), tassels kept at the front's spacing, pole inlay repeated all round, flames and mane as one narrow column: all guesses. How far the mask stands out of the drum end cannot be told",
+ "side_view_take": "side_t1",
+ "strict_front_take": "front_t2",
+ "weapon_ends_in_the_csv": {
+  "approved": [
+   151,
+   3685
+  ],
+  "front": [
+   150,
+   3688
+  ],
+  "side": [
+   147,
+   3692
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "approved": {
+   "median_px": 1.0,
+   "p99_px": 6.0,
+   "max_px": 405.0,
+   "min_px": -2.0,
+   "lines_over_8px": 42,
+   "lines": 3535
+  },
+  "front": {
+   "median_px": 2.0,
+   "p99_px": 10.0,
+   "max_px": 313.0,
+   "min_px": -2.0,
+   "lines_over_8px": 80,
+   "lines": 3539
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 7.0,
+   "max_px": 325.0,
+   "min_px": -3.0,
+   "lines_over_8px": 54,
+   "lines": 3546
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "approved",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2254808,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.4965,
+   "overlap_with_colour_rule_pct": 98.55
+  },
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2228882,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.556,
+   "overlap_with_colour_rule_pct": 98.45
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1379845,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.3443,
+   "overlap_with_colour_rule_pct": 98.27
+  }
+ ],
+ "files": {
+  "approved": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/BD191/final_alpha.png"
+  },
+  "front": {
+   "picture": "/home/user/workspace/mw/views/BD191/out/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer strict front view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/BD191/work/front_t2_mask.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/BD191/out/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/BD191/work/side_t1_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t1",
+  "measured_on": "front_t2.png",
+  "length_px": 3542,
+  "ends_by_landmarks_py": {
+   "front": [
+    149,
+    3690
+   ],
+   "side": [
+    146,
+    3694
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "horn tip (top)",
+    "kind": "top",
+    "front_row": 149,
+    "side_row": 146,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lion's nose, middle",
+    "kind": "by_eye",
+    "front_row": 1548,
+    "side_row": 1540,
+    "offset_pct_of_length": -0.23,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "underside of the drum hoop",
+    "kind": "by_eye",
+    "front_row": 2116,
+    "side_row": 2122,
+    "offset_pct_of_length": 0.17,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the drum narrowest",
+    "kind": "narrowest",
+    "front_row": 2202,
+    "side_row": 2196,
+    "offset_pct_of_length": -0.17,
+    "round": true,
+    "front_width": 151,
+    "side_width": 150,
+    "width_offset_pct": -0.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pole between the pearl panels narrowest",
+    "kind": "narrowest",
+    "front_row": 2389,
+    "side_row": 2390,
+    "offset_pct_of_length": 0.03,
+    "round": true,
+    "front_width": 111,
+    "side_width": 114,
+    "width_offset_pct": 2.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper glowing collar widest",
+    "kind": "widest",
+    "front_row": 2844,
+    "side_row": 2847,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "front_width": 176,
+    "side_width": 176,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower glowing collar widest",
+    "kind": "widest",
+    "front_row": 3479,
+    "side_row": 3481,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 172,
+    "side_width": 173,
+    "width_offset_pct": 0.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel widest",
+    "kind": "widest",
+    "front_row": 3613,
+    "side_row": 3618,
+    "offset_pct_of_length": 0.14,
+    "round": true,
+    "front_width": 214,
+    "side_width": 215,
+    "width_offset_pct": 0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel end (bottom)",
+    "kind": "bottom",
+    "front_row": 3690,
+    "side_row": 3694,
+    "offset_pct_of_length": 0.11,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ },
+ "landmarks_approved_against_strict_front": {
+  "take": "front_t2",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer final picture - 2160x3840.png",
+  "length_px": 3536,
+  "ends_by_landmarks_py": {
+   "approved": [
+    150,
+    3685
+   ],
+   "front": [
+    149,
+    3690
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "horn tip (top)",
+    "kind": "top",
+    "approved_row": 150,
+    "front_row": 149,
+    "offset_pct_of_length": -0.03,
+    "round": false,
+    "approved_width": null,
+    "front_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the drum widest",
+    "kind": "widest",
+    "approved_row": 2114,
+    "front_row": 2118,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "approved_width": 200,
+    "front_width": 199,
+    "width_offset_pct": -0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pole between the pearl panels narrowest",
+    "kind": "narrowest",
+    "approved_row": 2383,
+    "front_row": 2389,
+    "offset_pct_of_length": 0.17,
+    "round": true,
+    "approved_width": 112,
+    "front_width": 111,
+    "width_offset_pct": -0.9,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper glowing collar widest",
+    "kind": "widest",
+    "approved_row": 2834,
+    "front_row": 2844,
+    "offset_pct_of_length": 0.28,
+    "round": true,
+    "approved_width": 177,
+    "front_width": 176,
+    "width_offset_pct": -0.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the glow widest",
+    "kind": "widest",
+    "approved_row": 2895,
+    "front_row": 2907,
+    "offset_pct_of_length": 0.34,
+    "round": true,
+    "approved_width": 178,
+    "front_width": 174,
+    "width_offset_pct": -2.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower glowing collar widest",
+    "kind": "widest",
+    "approved_row": 3475,
+    "front_row": 3479,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "approved_width": 175,
+    "front_width": 172,
+    "width_offset_pct": -1.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck above the pommel narrowest",
+    "kind": "narrowest",
+    "approved_row": 3503,
+    "front_row": 3508,
+    "offset_pct_of_length": 0.14,
+    "round": true,
+    "approved_width": 156,
+    "front_width": 152,
+    "width_offset_pct": -2.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel widest",
+    "kind": "widest",
+    "approved_row": 3608,
+    "front_row": 3613,
+    "offset_pct_of_length": 0.14,
+    "round": true,
+    "approved_width": 215,
+    "front_width": 214,
+    "width_offset_pct": -0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel end (bottom)",
+    "kind": "bottom",
+    "approved_row": 3685,
+    "front_row": 3690,
+    "offset_pct_of_length": 0.14,
+    "round": false,
+    "approved_width": null,
+    "front_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

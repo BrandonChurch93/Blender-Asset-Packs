@@ -133,3 +133,34 @@ Prompt `side3` (2838 characters):
 
 > Image 1 shows one fantasy weapon from the front: a great sword whose guard is a brass treble clef wound round the blade and the grip. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. The camera stands exactly at the weapon's right-hand side, 90 degrees round the vertical long axis from where image 1 was taken, and looks straight at the thin edge of the blade. What this view shows: the weapon is a slim, upright column. From top to bottom: the blade seen exactly edge-on, one thin vertical strip of steel that runs to a point at the top and is never broad; the gold lines and note heads lie on its broad face and are not seen. Then the brass treble clef, which is one brass ribbon bent flat in the same plane as the blade: seen exactly edge-on it is a narrow upright brass band that begins at the same height as in image 1 and ends at the lower collar, with its strands lying close in front of and close behind the blade and the grip. It does not show the clef shape, it is not a disc or a plate, and no engraved face of it is turned towards the camera. Then the upper brass collar, the red grip with its spiral wrap, the lower brass collar, the short brass neck, the brass ball, the small ring seen edge-on as a thin upright bar, the twisted cord, the round bead, the red tassel head with its brass band and the tassel skirt: these are round and exactly as wide as in image 1. The short brass neck between the lower collar and the ball is a plain round stem a little more than a third as wide as the ball, as in image 1; the bead and the band of the tassel head are as wide as in image 1 too. There is exactly one sword, one clef, one ball and one tassel. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 1:04 AM Mountain Time.
+Looked at: side view in 4 pieces at 100 % (rows 121 to 3651) and its last rows; approved front in 2 pieces at 50 %; the engraved plate edges at 175 %, the grip of both at 200 %, the blade tip at 400 %; findings.md.
+
+### Marks
+- none found in the side view (by eye; the engraving on the two plate edges, cols about 1030 to 1075 and 1195 to 1239, is plain scroll and dots, no letter or sign). The treble clef and note heads of the front are real music signs and are named in the notes.
+
+### Not named in the notes
+- Blade tip: the steel edge has a small step in its outline on the left at about row 277, 60 px above where the brass-brown strips begin (row 340). The front's point is a smooth arch. Small; by eye at 400 %.
+- Ground: no speck, haze or wrong hole found. MEASURED: no bit apart from the main shape; the one exact-ground patch inside the outline (367 px at rows 2991 to 3012, cols 1118 to 1144) is the opening of the small ring under the ball, which is right.
+
+### Notes that are wrong
+- none found (checked: two plates with the sheath round the blade foot, strips along the blade from row 340, plain upper collar, bulb at the lower collar, tail strip beside the grip, ring face-on, bead as a cap, smooth tassel head, three gold cords, wrap on the grip slanting as in the front).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes complete (one small line above, if wanted).
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- The small step in the blade tip's outline near row 277 stays, named: the front's point is a smooth arch.
+
+<!-- second look: end -->

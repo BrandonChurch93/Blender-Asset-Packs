@@ -132,3 +132,39 @@ Prompt `side4` (3919 characters):
 
 > Image 1 shows one fantasy weapon from the front: a flail: a heart-shaped openwork cage with a crown on top and a pearl tassel below, joined by a chain of heart-shaped links to a straight handle. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. This weapon has loose hanging parts, so this view keeps the handle and the chain exactly as they are in image 1 and shows only the head from its side. The handle stays on the right, at the same place and height as in image 1, and looks as it does in image 1: the loop on top, the collars with round studs, the white upper part, the pink ribbon wrap and the pearl at the end. The chain of heart-shaped links stays where it is in image 1, from the loop of the handle up and over to the ring on the crown. The head hangs on the left at the same height as in image 1, but it has been turned exactly a quarter turn about its own vertical middle line, so the camera looks straight at the thin edge of the heart. In image 1 the heart is wide; in this picture the head is narrow. Its outline is one narrow upright almond shape, the same on its left as on its right, mirrored about its own vertical middle line: under the ring the round crown, as wide as in image 1; under the crown the cage, at its widest only about as wide as the crown, its smooth rose-gold bars and scrolls bowing out a little and running down to one point at the bottom. No heart outline and no half heart outline can be seen anywhere in the head. Inside the narrow cage the three pink heart crystals hang one below another on the middle line, seen from their thin side as narrow faceted stones. The pink crystal spikes all lie in the flat plane of the heart, which is seen edge-on, so not one spike points to the left or to the right: they are seen on the middle line of the cage, in front of its bars, pointing up, straight at the camera or down. Nothing of the head reaches further left or right than the crown does, except a slight bulge of the cage bars. Under the point of the cage the small cone, the large pearl, the leaf-shaped cap and the tassel of pearl strings with crystal drops are round and look as they do in image 1, as wide as in image 1. There is exactly one cage, one crown, one tassel, one chain and one handle. Keep the heights of image 1 exactly. The handle is exactly as long as in image 1 and not longer: its loop begins at the same height as in image 1 and the pearl at its end stops at the same height as in image 1, clearly higher than the tips of the tassel's crystal drops, by the same amount as in image 1. The tips of the crystal drops are the lowest point of the picture. The large pearl of the tassel, the leaf-shaped cap and the pearl strings sit at the same heights and are as long as in image 1. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 1:08 AM Mountain Time.
+Looked at: side view in 8 pieces at 100 % (rows 294 to 3543), three zooms at 3x and 4x (crown band, lower spike sockets, chain and wire coil); approved front in 2 pieces at 50 % and the same zooms; findings.md.
+
+### Marks
+- Side view only, crown band right of the spike (rows about 1250 to 1260, cols about 1005 to 1040): one small dark wavy line with two loops on a smooth patch. It reads as a tiny scroll; the nearest letter reading would be a joined "sa" or "ua". Not sure; I do not read it as a word. By eye at 3x. The notes say nothing can be read on the band.
+- Side view only, round the socket of the lowest spike (rows about 1920 to 2190, cols about 880 to 1070): the spike between the two out-curling scrolls, the beaded band at row 2130 and the two small curls under it give a lily-like group, near a fleur-de-lis seen point down. Not sure. It is part of the flank scrolls the notes already call invented and say not to copy.
+- Approved front, crown band (rows about 1245 to 1255): the tiny pale marks run from col about 860 to 945, wider than the notes' 908 to 946, and look like sham letters or digits; nothing readable. By eye at 3x.
+- No hate sign, number or rune found.
+
+### Not named in the notes
+- none found. MEASURED: no bit apart from the main shape; the exact-ground patches inside the outline are the heart links, the crown and the cage openings. Chain compared link by link with the front at rows 340 to 760: the same ten links, same rope marks on the joining rings.
+
+### Notes that are wrong
+- none found (spike rows, the two stones behind the centre bar, the opened handle loop and the tassel rows agree with the picture within about 20 rows).
+
+### Do-not-mirror list
+- Missing: the small wire coil between the cone and the large pearl (front rows about 2455 to 2505, cols about 950 to 1010) is a wound spiral; flipped it is wrong-handed. The side view draws it as a ring with loops, not a spiral.
+
+Verdict: notes need the lines above (the two side-view marks; the wire coil).
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED, side view only: a tiny dark wavy line with two loops on the crown band (rows about 1250 to 1260, cols about 1005 to 1040, 35 px). The lead looked at 7x: a scroll squiggle that could be taken for two joined letters ("sa", "ua"); not a word. Do not copy it; the band's engraving comes from the front.
+- NAMED, approved front: the tiny pale marks on the crown band (rows about 1245 to 1255, cols about 860 to 945) look like sham letters or digits; nothing readable (lead at 6x: the same). In the build the band gets plain scroll engraving unless Brandon says otherwise.
+- NAMED, side view only: the scrolls round the lowest spike's socket (rows about 1920 to 2190) come near a fleur-de-lis seen point down. They belong to the flank scrolls the notes already call invented: do not copy.
+- The wire coil is added to the do-not-mirror list in the notes above.
+
+<!-- second look: end -->

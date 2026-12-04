@@ -1,0 +1,194 @@
+{
+ "code": "BD201",
+ "name": "Lion's fanfare hand cannon",
+ "frame": [
+  3840,
+  2160
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "columns",
+ "gate": "NOT PASSED: 3 of 6 landmarks are off by more than 0.5 % of the length (piston 1 cap -0.90 %, piston 2 cap -0.62 %, ear +0.85 %; all read by eye, good to about 15 px); no round part could be gated. Best of 8 takes, kept and named as failed",
+ "cautions": "A top view, because the weapon lies in its picture. Use it only for the outline from above of grip, valve block, coil and lion's head; take every place along the length from the front. Piston caps (silver domes), windows on both sides, the clef (flat scroll pieces and a strip), pearl inlay on both sides and all engraving are made up; blade, trigger and guard are hidden",
+ "side_view_take": "top_t3",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   153,
+   3687
+  ],
+  "topview": [
+   150,
+   3689
+  ]
+ },
+ "note": "Landmark columns and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 10.0,
+   "max_px": 856.0,
+   "min_px": -18.0,
+   "lines_over_8px": 89,
+   "lines": 3535
+  },
+  "topview": {
+   "median_px": 2.0,
+   "p99_px": 11.0,
+   "max_px": 33.0,
+   "min_px": -3.0,
+   "lines_over_8px": 120,
+   "lines": 3540
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    3840,
+    2160
+   ],
+   "mask_px": 2202269,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.4386,
+   "overlap_with_colour_rule_pct": 96.4
+  },
+  {
+   "view": "topview",
+   "size": [
+    3840,
+    2160
+   ],
+   "mask_px": 1419677,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2486,
+   "overlap_with_colour_rule_pct": 98.13
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon final picture - 3840x2160.png",
+   "mask": "/home/user/workspace/mw/BD201/final_alpha.png"
+  },
+  "topview": {
+   "picture": "/home/user/workspace/mw/views/BD201/out/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon top view - 3840x2160.png",
+   "mask": "/home/user/workspace/mw/views/BD201/work/top_t3_mask.png"
+  }
+ },
+ "landmarks_front_against_topview": {
+  "take": "top_t3",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon final picture - 3840x2160.png",
+  "length_px": 3539,
+  "ends_by_landmarks_py": {
+   "front": [
+    151,
+    3689
+   ],
+   "topview": [
+    147,
+    3691
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "butt end (top)",
+    "kind": "top",
+    "front_column": 151,
+    "topview_column": 147,
+    "offset_pct_of_length": -0.11,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "piston 1 cap, centre",
+    "kind": "by_eye",
+    "front_column": 1216,
+    "topview_column": 1184,
+    "offset_pct_of_length": -0.9,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "piston 2 cap, centre",
+    "kind": "by_eye",
+    "front_column": 1388,
+    "topview_column": 1366,
+    "offset_pct_of_length": -0.62,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "piston 3 cap, centre",
+    "kind": "by_eye",
+    "front_column": 1560,
+    "topview_column": 1551,
+    "offset_pct_of_length": -0.25,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "small brass ball, centre",
+    "kind": "by_eye",
+    "front_column": 1687,
+    "topview_column": 1687,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "mane, front edge",
+    "kind": "by_eye",
+    "front_column": 2540,
+    "topview_column": 2530,
+    "offset_pct_of_length": -0.28,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ear, middle",
+    "kind": "by_eye",
+    "front_column": 3140,
+    "topview_column": 3170,
+    "offset_pct_of_length": 0.85,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "lion's nose end (bottom)",
+    "kind": "bottom",
+    "front_column": 3689,
+    "topview_column": 3691,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "topview_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

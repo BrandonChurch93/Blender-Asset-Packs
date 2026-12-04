@@ -1,0 +1,206 @@
+{
+ "code": "SW190",
+ "name": "Armillary staff",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 7 landmarks, largest row offset -0.40 % (level ring, read by eye, close to the line), largest round-width offset +3.8 % (crystal spire). Level ring 1002 px in the front, 1025 px in the side (+2.3 %, the worker's pixel measure)",
+ "cautions": "The upright ring is about 170 px too narrow to be one round ring with the front (do not take its width from the side); the level ring passes behind the outer ring's band where a build would pass in front; the two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known)",
+ "side_view_take": "side_t5",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   153,
+   3685
+  ],
+  "side": [
+   150,
+   3687
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 3.0,
+   "p99_px": 14.0,
+   "max_px": 412.0,
+   "min_px": 0.0,
+   "lines_over_8px": 144,
+   "lines": 3533
+  },
+  "side": {
+   "median_px": 4.0,
+   "p99_px": 9.0,
+   "max_px": 236.0,
+   "min_px": -1.0,
+   "lines_over_8px": 75,
+   "lines": 3538
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2129629,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 1.4939,
+   "overlap_with_colour_rule_pct": 95.85
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 624717,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.5131,
+   "overlap_with_colour_rule_pct": 94.07
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - SW190 Armillary staff final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/SW190/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/SW190/out/Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/SW190/work/side_t5_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t5",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff final picture - 2160x3840.png",
+  "length_px": 3535,
+  "ends_by_landmarks_py": {
+   "front": [
+    151,
+    3685
+   ],
+   "side": [
+    148,
+    3691
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "spire tip (top)",
+    "kind": "top",
+    "front_row": 151,
+    "side_row": 148,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "crystal spire widest",
+    "kind": "widest",
+    "front_row": 422,
+    "side_row": 416,
+    "offset_pct_of_length": -0.17,
+    "round": true,
+    "front_width": 182,
+    "side_width": 189,
+    "width_offset_pct": 3.8,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the spire widest",
+    "kind": "widest",
+    "front_row": 515,
+    "side_row": 514,
+    "offset_pct_of_length": -0.03,
+    "round": true,
+    "front_width": 151,
+    "side_width": 151,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "level ring, row of its two ends",
+    "kind": "by_eye",
+    "front_row": 1194,
+    "side_row": 1180,
+    "offset_pct_of_length": -0.4,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the rings widest",
+    "kind": "widest",
+    "front_row": 1804,
+    "side_row": 1806,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 154,
+    "side_width": 153,
+    "width_offset_pct": -0.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "ball collar widest",
+    "kind": "widest",
+    "front_row": 2584,
+    "side_row": 2586,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 161,
+    "side_width": 162,
+    "width_offset_pct": 0.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "crown collar ring widest",
+    "kind": "widest",
+    "front_row": 3299,
+    "side_row": 3304,
+    "offset_pct_of_length": 0.14,
+    "round": true,
+    "front_width": 161,
+    "side_width": 164,
+    "width_offset_pct": 1.9,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bottom crystal widest",
+    "kind": "widest",
+    "front_row": 3396,
+    "side_row": 3404,
+    "offset_pct_of_length": 0.23,
+    "round": true,
+    "front_width": 195,
+    "side_width": 198,
+    "width_offset_pct": 1.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "crystal point (bottom)",
+    "kind": "bottom",
+    "front_row": 3685,
+    "side_row": 3691,
+    "offset_pct_of_length": 0.17,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

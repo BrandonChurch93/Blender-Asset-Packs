@@ -145,3 +145,38 @@ Prompt `side5` (2552 characters):
 
 > Image 1 shows one fantasy weapon from the front: a sabre whose blade is a crescent moon with a grinning gold face. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. The camera has moved 90 degrees to the right around the weapon's vertical long axis and now looks at the weapon exactly from its right-hand side, straight at the moon's nose: a true 90 degree side elevation. Parts that are flat in image 1 are now seen edge-on and are thin. The crescent moon blade with its gold face is one flat plate lying in the plane of image 1, so from this side the whole blade is one thin, straight, vertical edge on the long axis, as high as in image 1. The whole weapon is one single connected object: one slim upright column, nowhere wider than the pommel, with every part touching it. On the middle line, from top to bottom: the blade's pointed upper tip; one short gold chain hanging down from it in front of the thin edge, carrying two small gold stars and, lowest, one big eight-pointed gold star that rests in front of the brow; the gold face seen from the front, narrow, the nose in the middle, one glowing eye on each side of it, the lit grin of rounded teeth below; the thin edge of the blade running down to the guard; the gold collar; the twisted black and gold grip; the lower collar; the pommel with its curled arms, its bells and its middle knob, as wide as in image 1. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By bardic_worker, Friday Dec 4, 2026, 12:58 AM Mountain Time.
+Looked at: the side view PNG (2160x3840) in 4 overlapping pieces, rows 131 to 3840, each beside the same rows of the approved front (pieces cut at 100 %, shown to me at 80 to 86 %; front reduced to 46 %); grip (rows 2560 to 3160), guard and small star again, front and side both at a true 100 %.
+
+### Marks
+- Side view, small star shape on the chain, rows about 630 to 680, cols about 1040 to 1090 (by eye): a lens shape across the middle of a diamond. It can read as an eye in a diamond; I am not sure. The front's small stars have no such shape.
+- Approved front only, guard, rows about 2380 to 2500: a pointed leaf between two curls. It is close to a fleur-de-lis (by eye, not sure). Not in the side view. The notes name it as a leaf ornament and say it is not read as an emblem.
+- No writing, letters, numbers or runes found.
+
+### Not named in the notes
+- 30 loose slivers of 1 to 16 px lie off the main piece along the outline, the largest 16 px at rows 2622 to 2638, col 953 (MEASURED, pixels more than 12 levels off the ground). Not seen by eye at 100 %.
+- No hole, bite or hard cut edge seen. No patch of exact ground shut inside the weapon (MEASURED, 40 px and up: 0).
+
+### Notes that are wrong
+- none found (stars, chain, face, steel point, steel stub, slotted middle bell, guard studs are as the notes say; the grip's stitched seams are in the front too).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above (the eye-like shape in the small star; the loose slivers)
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED, side view only, not sure: the small star on the chain (rows about 630 to 680, cols about 1040 to 1090, about 50 px) is drawn as a diamond with a lens shape across its middle. The lead looked at 4x: it can read as an eye in a diamond or triangle. Do not copy it: the front's small stars are plain faceted stars with no such shape.
+- NAMED, approved front, not sure: the pointed leaf between two curls on the guard (rows about 2380 to 2500) is close to a fleur-de-lis; the notes above name it as leaf ornament.
+- The 30 slivers are faint pixels along the outline that the 12-level rule counts apart from the main piece; not seen by eye; left.
+
+<!-- second look: end -->

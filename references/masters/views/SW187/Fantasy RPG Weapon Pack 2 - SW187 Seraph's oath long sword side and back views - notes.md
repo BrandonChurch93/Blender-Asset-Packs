@@ -126,3 +126,37 @@ Prompt `back2` (1750 characters):
 
 > Image 1 is the front view of one fantasy weapon: a 3D game model on a plain grey background, drawn without perspective. Make the orthographic BACK VIEW of this same weapon for a 3D modeller's turnaround sheet: the camera has moved 180 degrees around the weapon's vertical long axis and now looks at the weapon exactly from behind. No perspective, no tilt. The outline of the weapon is the exact left-right mirror image of its outline in image 1, at the same scale and the same height in the picture: what is on the left in image 1 is on the right now. The long axis stays vertical, the top stays up, every part sits at the same height as in image 1. The back carries the same design as the front, seen from behind; do not invent new ornament for the back. The blade, the wings, the rings, the heart crystal, the wrapped grip and the pearl are all there. The strings of small pearls and the small stars wind on round the grip. Spiral parts wind the same way as in image 1, because a screw thread looks the same from every side: the satin wrap on the grip and the strings of pearls slant the same way as in image 1, not mirrored. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 1:05 AM Mountain Time.
+Looked at: side view in 4 pieces at 100 % (rows 120 to 3650) and its last rows; approved front in 2 pieces at 50 %; a star of both at 250 %, the blade's right edge at 600 %; findings.md.
+
+### Marks
+- Small gold five-pointed stars hang on the grip, one point up: side view at about rows 2975 to 3025 (col about 1080) and 3370 to 3420 (col about 1050), with two more seen from their edge at about rows 2970 to 3040 and 3320 to 3370. The approved front has the same stars (about rows 3010 to 3050 and 3330 to 3370). A plain five-pointed star, not in a ring, no other sign with it; I read it as a plain star charm, not as an emblem. Named here because the notes do not name it. No writing, rune or number found.
+
+### Not named in the notes
+- Two blue specks on the blade's right edge: rows 310 to 315 and 322 to 326, cols 1115 to 1117, 29 px in all, colour about RGB 53,75,127 (MEASURED). The front has no blue pixel at all (MEASURED, same test). A colour fault of the take; do not build from it.
+- The grip is the front again: wrap, both pearl strings and the stars sit at the same places and slant the same way as in the front (by eye). So the side view does not show where the stars and pearls lie a quarter turn round the grip.
+- Ground: no haze, speck or wrong hole found beyond the above. MEASURED: no bit apart from the main shape; the exact-ground patches inside the outline are the openings of the three rings.
+
+### Notes that are wrong
+- "three rings edge-on as bars" (Takes) and "seen edge-on as bars" (Thickness): they are drawn as open ovals seen from a little above, as in the front, with the ground showing through each (MEASURED: exact-ground patches at rows 1763 to 1791, 2029 to 2051 and 2276 to 2287, left and right of the blade). That is right for level rings round the blade, but they are not bars. The tube thickness of a ring can be read where it stands free of the blade.
+
+### Do-not-mirror list
+- Missing: the star charms (which side of the grip each hangs on). Otherwise complete.
+
+Verdict: notes need the lines above (blue specks, grip is the front again, the rings' wording, stars).
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED: the small gold five-pointed star charms on the grip (front and side) read as plain stars, no ring, no other sign.
+- The two blue specks on the blade's right edge (rows 310 to 326, cols 1115 to 1117, 29 px) stay in the picture, named: a colour fault of the take. Do not build from them.
+- The wrong wording about the three rings and the missing star charms are put right in the notes above.
+
+<!-- second look: end -->

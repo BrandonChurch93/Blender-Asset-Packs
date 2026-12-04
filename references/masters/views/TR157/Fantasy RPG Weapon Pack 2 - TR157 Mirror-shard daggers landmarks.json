@@ -1,0 +1,314 @@
+{
+ "code": "TR157",
+ "name": "Mirror-shard daggers",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS, each dagger on its own: 9 landmarks a dagger, largest row offset -0.27 % (right dagger tip), largest round-width offset +2.0 %. Four of the nine rows per dagger are read by eye",
+ "cautions": "Each dagger is turned on its own axis and the masks face each other. The guard is made up (a faceted point on both sides, no scrolls); the wire is drawn as 5 arches without its slant; the bell was not turned; frame thickness (69 to 85 px) and mask depth (226 px) are guesses",
+ "side_view_take": "side_t1",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   246,
+   3591
+  ],
+  "side": [
+   243,
+   3593
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 7.0,
+   "max_px": 963.0,
+   "min_px": -1.0,
+   "lines_over_8px": 41,
+   "lines": 3346
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 5.0,
+   "max_px": 14.0,
+   "min_px": -1.0,
+   "lines_over_8px": 7,
+   "lines": 3351
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2540309,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.4103,
+   "overlap_with_colour_rule_pct": 95.41
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1075265,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.3479,
+   "overlap_with_colour_rule_pct": 97.63
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/TR157/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/TR157/out/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/TR157/work/side_t1_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t1",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers final picture - 2160x3840.png",
+  "length_px": 3349,
+  "ends_by_landmarks_py": {
+   "front": [
+    243,
+    3591
+   ],
+   "side": [
+    241,
+    3596
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "left dagger tip",
+    "kind": "top",
+    "front_row": 243,
+    "side_row": 241,
+    "offset_pct_of_length": -0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger mask top",
+    "kind": "by_eye",
+    "front_row": 1120,
+    "side_row": 1115,
+    "offset_pct_of_length": -0.15,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger eye, middle",
+    "kind": "by_eye",
+    "front_row": 1390,
+    "side_row": 1390,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger nose tip",
+    "kind": "by_eye",
+    "front_row": 1580,
+    "side_row": 1577,
+    "offset_pct_of_length": -0.09,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger chin bottom",
+    "kind": "by_eye",
+    "front_row": 2040,
+    "side_row": 2035,
+    "offset_pct_of_length": -0.15,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger guard widest",
+    "kind": "widest_ext",
+    "front_row": 2338,
+    "side_row": 2346,
+    "offset_pct_of_length": 0.24,
+    "round": false,
+    "front_width": 841,
+    "side_width": 206,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger neck above the bell narrowest",
+    "kind": "narrowest_ext",
+    "front_row": 3385,
+    "side_row": 3387,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 149,
+    "side_width": 152,
+    "width_offset_pct": 2.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger bell widest",
+    "kind": "widest_ext",
+    "front_row": 3468,
+    "side_row": 3471,
+    "offset_pct_of_length": 0.09,
+    "round": true,
+    "front_width": 257,
+    "side_width": 260,
+    "width_offset_pct": 1.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "left dagger pommel end",
+    "kind": "bottom",
+    "front_row": 3590,
+    "side_row": 3596,
+    "offset_pct_of_length": 0.18,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger tip",
+    "kind": "top",
+    "front_row": 250,
+    "side_row": 241,
+    "offset_pct_of_length": -0.27,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger mask top",
+    "kind": "by_eye",
+    "front_row": 1120,
+    "side_row": 1115,
+    "offset_pct_of_length": -0.15,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger eye, middle",
+    "kind": "by_eye",
+    "front_row": 1390,
+    "side_row": 1390,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger nose tip",
+    "kind": "by_eye",
+    "front_row": 1580,
+    "side_row": 1574,
+    "offset_pct_of_length": -0.18,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger chin bottom",
+    "kind": "by_eye",
+    "front_row": 2040,
+    "side_row": 2035,
+    "offset_pct_of_length": -0.15,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger guard widest",
+    "kind": "widest_ext",
+    "front_row": 2337,
+    "side_row": 2342,
+    "offset_pct_of_length": 0.15,
+    "round": false,
+    "front_width": 830,
+    "side_width": 208,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger neck above the bell narrowest",
+    "kind": "narrowest_ext",
+    "front_row": 3386,
+    "side_row": 3388,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 151,
+    "side_width": 153,
+    "width_offset_pct": 1.3,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger bell widest",
+    "kind": "widest_ext",
+    "front_row": 3468,
+    "side_row": 3470,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 257,
+    "side_width": 260,
+    "width_offset_pct": 1.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "right dagger pommel end",
+    "kind": "bottom",
+    "front_row": 3591,
+    "side_row": 3595,
+    "offset_pct_of_length": 0.12,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "code": "TR251",
+ "name": "Harvest moon sabre",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 9 landmarks, largest row offset +0.42 % (teeth line, read by eye), largest round-width offset 0.5 %",
+ "cautions": "A floating second star was cut out by hand (mend.py, named in the notes); the head-on face with two eyes, a steel point on top, a stub above the guard and a slotted pommel knob are made up; blade thickness and the cutting edge's section cannot be told",
+ "side_view_take": "side_t5m",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   154,
+   3684
+  ],
+  "side": [
+   152,
+   3685
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 2.0,
+   "p99_px": 9.0,
+   "max_px": 636.0,
+   "min_px": -77.0,
+   "lines_over_8px": 81,
+   "lines": 3531
+  },
+  "side": {
+   "median_px": 1.0,
+   "p99_px": 6.0,
+   "max_px": 154.0,
+   "min_px": -2.0,
+   "lines_over_8px": 20,
+   "lines": 3534
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2339119,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.5991,
+   "overlap_with_colour_rule_pct": 95.66
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 937428,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2061,
+   "overlap_with_colour_rule_pct": 98.28
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/TR251/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/TR251/out/Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/TR251/work/side_t5m_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t5m",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre final picture - 2160x3840.png",
+  "length_px": 3533,
+  "ends_by_landmarks_py": {
+   "front": [
+    152,
+    3684
+   ],
+   "side": [
+    151,
+    3686
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "blade top",
+    "kind": "top",
+    "front_row": 152,
+    "side_row": 151,
+    "offset_pct_of_length": -0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "big hanging star, widest points",
+    "kind": "by_eye",
+    "front_row": 935,
+    "side_row": 940,
+    "offset_pct_of_length": 0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "eyes, middle",
+    "kind": "by_eye",
+    "front_row": 1150,
+    "side_row": 1155,
+    "offset_pct_of_length": 0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "nose tip",
+    "kind": "by_eye",
+    "front_row": 1455,
+    "side_row": 1450,
+    "offset_pct_of_length": -0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "line between upper and lower front teeth",
+    "kind": "by_eye",
+    "front_row": 1700,
+    "side_row": 1715,
+    "offset_pct_of_length": 0.42,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the guard widest",
+    "kind": "widest",
+    "front_row": 2550,
+    "side_row": 2550,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 210,
+    "side_width": 211,
+    "width_offset_pct": 0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower collar widest",
+    "kind": "widest",
+    "front_row": 3323,
+    "side_row": 3327,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "front_width": 209,
+    "side_width": 208,
+    "width_offset_pct": -0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel ring widest",
+    "kind": "widest",
+    "front_row": 3363,
+    "side_row": 3368,
+    "offset_pct_of_length": 0.14,
+    "round": true,
+    "front_width": 250,
+    "side_width": 249,
+    "width_offset_pct": -0.4,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel neck narrowest",
+    "kind": "narrowest",
+    "front_row": 3388,
+    "side_row": 3396,
+    "offset_pct_of_length": 0.23,
+    "round": true,
+    "front_width": 224,
+    "side_width": 224,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel arms and bells widest",
+    "kind": "widest_ext",
+    "front_row": 3421,
+    "side_row": 3430,
+    "offset_pct_of_length": 0.25,
+    "round": false,
+    "front_width": 637,
+    "side_width": 634,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "pommel bottom",
+    "kind": "bottom",
+    "front_row": 3684,
+    "side_row": 3686,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "SW216",
+ "name": "Rose in bloom great axe",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "NOT PASSED: 2 of 5 landmarks fail, the crystal bud's widest row (380 / 418, +1.07 %: the bud is nearly as wide over all those rows, so the row is weakly fixed; its width agrees, 283 / 284) and the blade tips at the bottom (1805 / 1768, -1.05 %, read by eye: the edge is 37 px short). The other three pass (largest -0.20 %), round widths within -1.4 %. Best of 5 takes, mended by hand, kept and named as failed",
+ "cautions": "The picture model drew the two rose blade faces again beside the edge-on view in all five takes; they were cut out by hand, and holes in the dark steel of the edge (22,989 px that the cut-out had taken for ground) were filled from the same take: 14 hand-mend lines in the notes. Use it for the bud, haft, collars, grip and end crystal from the side and for the thickness of the head (163 to 230 px, the model's guess). The blade's edge shape (ridge, plates, point) is the model's; the heart is not seen and its depth is not known; the two leaves under the bud and one by the haft are not shown; the stem winds differently",
+ "side_view_take": "side_t3mf",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   153,
+   3685
+  ],
+  "side": [
+   150,
+   3687
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 6.0,
+   "max_px": 319.0,
+   "min_px": -2.0,
+   "lines_over_8px": 40,
+   "lines": 3533
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 6.0,
+   "max_px": 88.0,
+   "min_px": -3.0,
+   "lines_over_8px": 30,
+   "lines": 3538
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1945506,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.4713,
+   "overlap_with_colour_rule_pct": 98.48
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 543327,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.225,
+   "overlap_with_colour_rule_pct": 95.9
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/SW216/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/SW216/out/Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/SW216/work/side_t3mf_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t3mf",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe final picture - 2160x3840.png",
+  "length_px": 3535,
+  "ends_by_landmarks_py": {
+   "front": [
+    152,
+    3686
+   ],
+   "side": [
+    149,
+    3688
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "bud tip (top)",
+    "kind": "top",
+    "front_row": 152,
+    "side_row": 149,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "crystal bud widest",
+    "kind": "widest",
+    "front_row": 380,
+    "side_row": 418,
+    "offset_pct_of_length": 1.07,
+    "round": true,
+    "front_width": 283,
+    "side_width": 284,
+    "width_offset_pct": 0.4,
+    "inside_the_gate": false
+   },
+   {
+    "name": "blade tips, top",
+    "kind": "by_eye",
+    "front_row": 446,
+    "side_row": 448,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "blade tips, bottom",
+    "kind": "by_eye",
+    "front_row": 1805,
+    "side_row": 1768,
+    "offset_pct_of_length": -1.05,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "upper collar widest",
+    "kind": "widest",
+    "front_row": 2638,
+    "side_row": 2631,
+    "offset_pct_of_length": -0.2,
+    "round": true,
+    "front_width": 186,
+    "side_width": 188,
+    "width_offset_pct": 1.1,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower collar ring widest",
+    "kind": "widest",
+    "front_row": 3522,
+    "side_row": 3522,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 212,
+    "side_width": 209,
+    "width_offset_pct": -1.4,
+    "inside_the_gate": true
+   },
+   {
+    "name": "end crystal tip (bottom)",
+    "kind": "bottom",
+    "front_row": 3686,
+    "side_row": 3688,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "code": "TR287",
+ "name": "Carousel charger war axe",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 10 landmarks, largest row offset -0.17 % (grip top collar), largest round-width offset +4.0 % (neck above the end bell, 50/52 px)",
+ "cautions": "The axe blade is not shown (it points away behind the head), so its thickness cannot be told; a dark spike right of the forelock and the chest engraving (its cap close to a fleur-de-lis) are made up; the reins are drawn as two bell strings; the ribbons are a made-up left-right pair",
+ "side_view_take": "side_t4",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   153,
+   3683
+  ],
+  "side": [
+   149,
+   3684
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 7.0,
+   "max_px": 306.0,
+   "min_px": -7.0,
+   "lines_over_8px": 43,
+   "lines": 3531
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 8.0,
+   "max_px": 201.0,
+   "min_px": -1.0,
+   "lines_over_8px": 53,
+   "lines": 3536
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 2165963,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.5797,
+   "overlap_with_colour_rule_pct": 98.01
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1193816,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.3767,
+   "overlap_with_colour_rule_pct": 97.77
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/TR287/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/TR287/out/Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/TR287/work/side_t4_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t4",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe final picture - 2160x3840.png",
+  "length_px": 3535,
+  "ends_by_landmarks_py": {
+   "front": [
+    150,
+    3684
+   ],
+   "side": [
+    147,
+    3686
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "top ball top",
+    "kind": "top",
+    "front_row": 150,
+    "side_row": 147,
+    "offset_pct_of_length": -0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "top ball widest",
+    "kind": "widest",
+    "front_row": 224,
+    "side_row": 220,
+    "offset_pct_of_length": -0.11,
+    "round": true,
+    "front_width": 147,
+    "side_width": 147,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck between ball and collar narrowest",
+    "kind": "narrowest",
+    "front_row": 282,
+    "side_row": 284,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 98,
+    "side_width": 96,
+    "width_offset_pct": -2.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar under the ball widest",
+    "kind": "widest",
+    "front_row": 314,
+    "side_row": 310,
+    "offset_pct_of_length": -0.11,
+    "round": true,
+    "front_width": 125,
+    "side_width": 121,
+    "width_offset_pct": -3.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "eyes, middle of the glow",
+    "kind": "by_eye",
+    "front_row": 1228,
+    "side_row": 1230,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper front teeth, lower edge",
+    "kind": "by_eye",
+    "front_row": 1385,
+    "side_row": 1380,
+    "offset_pct_of_length": -0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck ring 2 widest",
+    "kind": "widest",
+    "front_row": 2152,
+    "side_row": 2150,
+    "offset_pct_of_length": -0.06,
+    "round": true,
+    "front_width": 632,
+    "side_width": 633,
+    "width_offset_pct": 0.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "groove between neck rings 2 and 3 narrowest",
+    "kind": "narrowest",
+    "front_row": 2194,
+    "side_row": 2194,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 588,
+    "side_width": 584,
+    "width_offset_pct": -0.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "grip top collar widest",
+    "kind": "widest",
+    "front_row": 2664,
+    "side_row": 2658,
+    "offset_pct_of_length": -0.17,
+    "round": true,
+    "front_width": 185,
+    "side_width": 184,
+    "width_offset_pct": -0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck above the end bell narrowest",
+    "kind": "narrowest",
+    "front_row": 3460,
+    "side_row": 3462,
+    "offset_pct_of_length": 0.06,
+    "round": true,
+    "front_width": 50,
+    "side_width": 52,
+    "width_offset_pct": 4.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "end bell widest",
+    "kind": "widest",
+    "front_row": 3570,
+    "side_row": 3574,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "front_width": 234,
+    "side_width": 230,
+    "width_offset_pct": -1.7,
+    "inside_the_gate": true
+   },
+   {
+    "name": "end bell bottom",
+    "kind": "bottom",
+    "front_row": 3684,
+    "side_row": 3686,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

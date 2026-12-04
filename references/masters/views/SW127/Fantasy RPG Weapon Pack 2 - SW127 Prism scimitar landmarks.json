@@ -1,0 +1,206 @@
+{
+ "code": "SW127",
+ "name": "Prism scimitar",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 7 landmarks, largest row offset -0.31 % (sleeve under the heart), largest round-width offset +3.6 % (sleeve under the heart, 139 / 144 px). Five of the seven rows are read by eye, good to about 15 px",
+ "cautions": "Use it for depths only. Pearls are drawn on both edges of the rose-gold strip (the front has one row of 28 on the front face); the pink heart gem shows past both sides; the hand guard is not shown at all (its thickness is not known); the bow is drawn small and facing the viewer; the bottom crystal ends in a point where the front's heart has two round lobes; the ribbon's crossing is lost. Blade thickness (about 96 px at the thickest) is the model's guess and drawn thicker than the metal back; cutting edge, bevel, facets and cracks are not shown",
+ "side_view_take": "side_t5",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   154,
+   3685
+  ],
+  "side": [
+   153,
+   3688
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 1.0,
+   "p99_px": 5.0,
+   "max_px": 342.0,
+   "min_px": -3.0,
+   "lines_over_8px": 21,
+   "lines": 3532
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 6.0,
+   "max_px": 47.0,
+   "min_px": 0.0,
+   "lines_over_8px": 11,
+   "lines": 3536
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1405861,
+   "mask_px_exactly_ground_pct": 0.0001,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2576,
+   "overlap_with_colour_rule_pct": 98.74
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 406121,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2193,
+   "overlap_with_colour_rule_pct": 95.91
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar final picture with recut blade A - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/SW127/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/SW127/out/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/SW127/work/side_t5_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t5",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar final picture with recut blade A - 2160x3840.png",
+  "length_px": 3533,
+  "ends_by_landmarks_py": {
+   "front": [
+    153,
+    3685
+   ],
+   "side": [
+    152,
+    3690
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "blade tip",
+    "kind": "top",
+    "front_row": 153,
+    "side_row": 152,
+    "offset_pct_of_length": -0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "top end of the rose-gold back",
+    "kind": "by_eye",
+    "front_row": 678,
+    "side_row": 672,
+    "offset_pct_of_length": -0.17,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "tip of the wing",
+    "kind": "by_eye",
+    "front_row": 2205,
+    "side_row": 2205,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lowest pearl, middle",
+    "kind": "by_eye",
+    "front_row": 2376,
+    "side_row": 2382,
+    "offset_pct_of_length": 0.17,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bottom of the heart frame at the guard",
+    "kind": "by_eye",
+    "front_row": 2705,
+    "side_row": 2715,
+    "offset_pct_of_length": 0.28,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper collar (sleeve under the heart) widest",
+    "kind": "widest",
+    "front_row": 2744,
+    "side_row": 2733,
+    "offset_pct_of_length": -0.31,
+    "round": true,
+    "front_width": 139,
+    "side_width": 144,
+    "width_offset_pct": 3.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "grip above the lower collar narrowest",
+    "kind": "narrowest",
+    "front_row": 3261,
+    "side_row": 3254,
+    "offset_pct_of_length": -0.2,
+    "round": true,
+    "front_width": 135,
+    "side_width": 138,
+    "width_offset_pct": 2.2,
+    "inside_the_gate": true
+   },
+   {
+    "name": "top edge of the lower collar",
+    "kind": "by_eye",
+    "front_row": 3280,
+    "side_row": 3287,
+    "offset_pct_of_length": 0.2,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "bottom of the heart crystal",
+    "kind": "bottom",
+    "front_row": 3685,
+    "side_row": 3690,
+    "offset_pct_of_length": 0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

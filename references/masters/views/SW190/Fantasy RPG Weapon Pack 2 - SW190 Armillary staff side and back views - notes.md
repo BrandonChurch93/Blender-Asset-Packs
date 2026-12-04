@@ -133,3 +133,40 @@ Prompt `side4` (2873 characters):
 
 > Image 1 shows one fantasy weapon from the front: a staff with an armillary head: three rose-gold rings, one inside the other, round a gold five-point star that holds a pink heart crystal; a pink crystal spire on top, two white feathered wings under the rings, two pink satin ribbons, two strings of pearls and a pink crystal point at the bottom. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. The camera has moved 90 degrees to the right around the weapon's vertical long axis and now looks at the weapon exactly from its right-hand side: a true 90 degree side elevation. Parts that are flat in image 1 are now seen edge-on and are thin. The large outer ring with its eight heart crystals is a flat hoop that faces the camera in image 1, so it is now one thin upright band on the axis, exactly as tall as in image 1, and not a circle. Inside it, all three are still there: the level ring, a horizontal hoop exactly as wide as in image 1; the tall upright ring, an upright oval as tall as in image 1; and the gold star with the centre heart crystal, a flat plate now seen edge-on as a thin gold bar on the axis. The two wings are flat plates in the same plane as the outer ring: from the side they are not seen as wings at all, only as one narrow, solid, sharp white edge lying against the shaft under the rings; nothing white reaches out to the left or to the right, and nothing is blurred or half transparent. The two ribbons and the pearl strings hang down close along the shaft. The crystal spire, the shaft, its three collars and the crystal point at the bottom are round and keep exactly the width they have in image 1. There is exactly one shaft, one star and one centre heart crystal. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 1:06 AM Mountain Time.
+Looked at: side view in 4 pieces at 100 % (rows 123 to 3653) and its last rows; the head again at 40 % as a whole; approved front in 2 pieces at 50 %; findings.md.
+
+### Marks
+- Side view, the head as a whole reads as a ringed cross on a staff (a Christian sign: Celtic cross, processional cross): the outer ring edge-on is an upright bar (rows about 540 to 1650, on the axis), the level ring is a level bar (rows 1158 to 1209, cols 567 to 1591), the upright ring an oval round the crossing (rows 707 to 1648, cols 818 to 1345). By eye. It comes from the outline of three rings seen from the side, not from a drawn mark, and a true side view of the built staff would show it too. The approved front does not show it. One short-armed form of the ringed cross is also used as a hate sign; this has long arms and an oval and I read it as the religious form. Told to the lead at once. Not named in the notes.
+- Approved front only: a gold five-pointed star, point up, inside round rings (some read a star in a ring as a pentacle), and three tiny gold stars on the rings. In the side view the star is edge-on and not readable, as the notes say.
+- No writing, number or rune found. The scrollwork on the upright ring (rows about 770 to 870 and 1530 to 1620) is beaded S-scrolls, plain.
+
+### Not named in the notes
+- Crown collar above the bottom crystal: one crown point on the right bends outward like a curled leaf (rows about 3090 to 3190, cols about 1130 to 1160). In the front all crown points stand upright against the shaft. By eye.
+- Ground: no speck, haze or wrong hole found. MEASURED: no bit apart from the main shape; the four exact-ground patches inside the outline are the openings between the rings (rows 808 to 1156 and 1210 to 1546).
+
+### Notes that are wrong
+- none found (checked: level ring behind the outer band, gold points at its ends, pink beads at the crossings, hearts standing out of both faces, one straight pearl string, one ribbon over the crown collar and crystal, wings as one white edge, star as a bar).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above (the ringed-cross reading of the head; the bent crown point).
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED, a real emblem by likeness: seen exactly from the side, the head of this drawing reads as a ringed cross on a long staff (a Christian sign: Celtic cross, processional cross). The lead looked at the head at full size and reads it the same way. It is not a drawn mark; it is the outline of three rings. It is not in the approved front.
+- For care: the ADL lists one form of the ringed cross as a hate sign, the short square "sun cross" inside a circle, and says of the long church form that it is "primarily used by non-extremists" (https://www.adl.org/resources/hate-symbol/celtic-cross). This outline has the long shaft and an oval ring: the church form. Brandon is told.
+- The level bar is not true to the front. In the approved front the level ring is an oval about 1,002 px wide and about 660 px tall (rows about 857 to 1517, by eye on a crop), that is a round ring tilted about 41 degrees, near edge low. Rows are shared by front and side, so a true side view shows that ring as a slanted bar over the same rows, not as a level bar 51 px tall. The ring's tilt in a build comes from the front, not from this side view. One more round on this side view is ordered (sweetheart_b_worker, at most 3 picture calls); until it is in, this drawing stays, named.
+- NAMED, approved front: a gold five-pointed star, point up, inside the round rings, with a heart crystal on it and three small gold stars on the rings. A star inside a ring can be read as a pentacle; this one is a solid star, not a line figure. Not readable in the side view.
+- Bent crown point on the bottom collar (rows about 3090 to 3190): stays, named by the second look; take the crown from the front.
+
+<!-- second look: end -->

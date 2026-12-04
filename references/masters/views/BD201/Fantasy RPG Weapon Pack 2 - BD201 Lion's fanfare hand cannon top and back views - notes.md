@@ -150,3 +150,37 @@ Prompt `top5` (4236 characters):
 
 > Image 1 is a reference for one fantasy weapon, a brass hand cannon with a lion's head at the muzzle, shown from its side on a plain grey background. Do not edit image 1 and do not copy its view. Draw one completely new picture that shows one thing only: the same weapon seen exactly from above, in an orthographic top view (plan view), as if the weapon of image 1 had been rolled a quarter turn about its long axis so that its top side now faces the camera. The new picture is not a sheet of several views and not a comparison: it holds a single drawing of the weapon, the top view, and the side view of image 1 is gone from it. The single weapon lies across the middle of the picture's height; above it and below it there is only empty grey. No perspective, no tilt, no three-quarter angle: a true plan view. The long axis stays horizontal in the middle of the picture; the end that is on the left in image 1 stays on the left, the end on the right stays on the right. The whole weapon is in frame at the same scale as image 1: its left end is at the same place across the picture as in image 1, its right end at the same place, and every part sits at the same place along the length as in image 1. Seen from above the weapon is a straight, slim shape, the same on both sides of its long axis. Parts that hang below the weapon in image 1 are underneath now and are hidden or seen end-on. Parts that stand up on top of the weapon in image 1 are seen from above, end-on. Round parts keep exactly the width they have in image 1. What is seen from above, from left to right: the dark wooden grip with its brass butt cap, seen from its top edge as a slim straight shape as thick as a pistol grip; the pearl inlays and the engraved lock plate lie on the grip's side faces and are seen edge-on only. The ring and the red tassel hang below the butt and are hidden under it. The treble clef is a flat brass plate that stands upright on top in the plane of image 1: from above it is one thin brass edge lying along the long axis, not a clef shape. The three valve pistons stand upright on top in one row along the long axis: from above each is seen end-on as a round knurled brass cap on the round top of its cylinder, three round caps in a row; their two glowing windows face sideways. Then the small brass ball, seen as a small round. The barrel is round and keeps exactly the width it has in image 1; the thick brass tube coiled five times round it is seen as five slanted bands crossing the barrel, with four engraved panels between them. The lion's head at the right end is round and as wide as it is high in image 1: from above it shows the top of the head, both ears, the brow and the nose pointing right, and the mane flowing back to the left on both sides; the open mouth, the fangs and the glow inside are underneath. The steel blade under the barrel is a thin flat plate in the plane of image 1: it is hidden under the barrel, at most a thin steel edge on the long axis, never seen broad. The trigger and the trigger guard hang below and are hidden. Places along the length, measured from the left end of the weapon as in image 1: the three piston caps are at 30, 35 and 40 percent of the length and evenly spaced, the small brass ball at 43 percent, the five turns of the coil cross the middle line at 47, 52, 57, 63 and 68 percent, and the lion's mane begins at 69 percent. The barrel is a straight tube of one width from the pistons to the mane; it is not seen along its length. There is exactly one weapon in the picture and it is drawn once: one grip, one row of three pistons, one barrel, one lion's head. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 1:01 AM Mountain Time.
+Looked at: top view in 3 pieces at 100 % (cols 127 to 3547) and its last 250 cols; approved front in 2 pieces at 50 %; butt, small ball and tassel ends at 160 to 300 %; findings.md.
+
+### Marks
+- No writing, number or rune found in the top view (by eye). The treble clef, a real music sign, is in the front only and is named in the notes.
+- Brass finial on the pearl inlay at the butt: in the front (rows about 940 to 1130, cols about 230 to 400) it is a pointed leaf with two curls, close in kind to a fleur-de-lis or a spade. The top view draws a like shape on both sides of the butt (rows about 935 to 960 and 1225 to 1265, cols about 270 to 380), where it reads as a small bar with a cross-piece and curled ends. I do not read either as a real emblem; not sure. The view's notes do not name it.
+
+### Not named in the notes
+- Small ball at the start of the coil, changed and doubled: the front has one brass ball on top of the barrel (about col 1670, row 405). The top view has a pearl-white round stud on the middle line (rows about 1040 to 1100, cols about 1655 to 1715) and also a brass dome on the far edge (rows about 885 to 925, cols about 1660 to 1740). By eye. The notes gate "small ball (0.00 %)" but do not say it is drawn twice and in another material.
+- Tassel ends: five red tips at rows about 1270 to 1300, cols about 275 to 375 (by eye; the notes say "place not measured").
+- Ground: no speck, haze or hole found. MEASURED: no exact-ground patch inside the outline; one 57 px bit at rows 1237 to 1241, cols 383 to 407 is the pale edge of the pearl inlay, grey like the ground, not a loose part.
+
+### Notes that are wrong
+- none found (checked: 5 coil turns and 4 panels, three silver domes in knurled rings, windows on both sides of valves 1 and 2, knobs beside valve 3, scroll pieces and middle strip on the grip, inlay with a panel on both sides, no blade, trigger or guard).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above (the doubled small ball; the butt finial as a mark to name).
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED, not sure: the brass finial on the pearl inlay at the butt (front rows about 940 to 1130, cols about 230 to 400) is a pointed leaf with two curls, in kind close to a fleur-de-lis or a spade. The lead looked at 2.6x: scroll ornament, not an emblem. The top view draws a like shape on both sides of the butt.
+- The small ball is drawn twice and in another material in the top view (a pearl-white stud on the middle line and a brass dome on the far edge). Stays, named: the front has one brass ball; build one.
+
+<!-- second look: end -->

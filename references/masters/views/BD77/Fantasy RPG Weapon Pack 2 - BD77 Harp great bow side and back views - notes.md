@@ -142,3 +142,37 @@ Prompt `side6` (4322 characters):
 
 > Image 1 shows one fantasy weapon from the front: a great bow shaped like a harp: a curved bow stave of pale curly maple with a brass volute at each tip, a brown leather grip between two brass bands, brass scrollwork on its shoulder, eight gold harp strings and one twisted bowstring; beside it one arrow stands upright. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. The bow is flat: its stave, all its strings and its scrollwork lie in one plane, the plane of image 1. The camera has moved 90 degrees to the right round the vertical axis, now stands in that plane on the bowstring's side, and looks straight at the bow's thin edge. So in this picture the bow is NOT a harp shape and NOT a curve: it is one narrow, straight, upright strip, the same on its left as on its right, exactly as tall as the bow in image 1 and many times narrower than the bow is wide in image 1. The strip stands upright exactly where the bowstring stands in image 1, right of the middle of the picture and close to the arrow; all the ground to the left of the strip, where the bow's curved body was in image 1, is now empty plain grey. Do not show the curved face of the bow, the open space between stave and strings, or the strings fanned out. What the strip shows from top to bottom: the upper brass volute seen edge-on, a rounded end of brass and wood no wider than the stave is thick; below it the smooth edge of the pale curly maple stave running straight down; at the same heights as in image 1 the upper brass band, the brown leather grip and the lower brass band, each going right across the strip; the grip zone is long: the upper edge of the upper brass band sits at the height of that band's highest corner in image 1, and the lower edge of the lower brass band sits at the height of that band's lowest, left-hand corner in image 1; then maple again down to the lower volute, seen edge-on like the upper one. The twisted bowstring is nearest to the camera: one thin straight rope down the middle line of the strip, from the leather loop on the brass hook below the upper volute to the leather loop on the brass hook above the lower volute, at the same heights as in image 1. The eight gold harp strings lie exactly behind the bowstring in the same plane, so they fall into one single thin gold line on the middle line, between the same heights as in image 1; they are not spread out. The arrow is a separate thing: it does not move: it stays exactly where it is in image 1, same place, same height, upright, close to the right of the strip with a narrow gap of plain ground between them, and is seen from its side as well: its flat steel head is seen edge-on as a thin blade, its round shaft is as wide as in image 1, and the steel band, the gold feathers and the brass nock sit at the same heights as in image 1. Keep the heights of image 1 exactly: the top of the upper volute is the highest point and the bottom of the lower volute is the lowest point, at the same heights as in image 1. There is exactly one bow, seen as one single strip, one bowstring and one arrow; there is no second strip and no second view of the bow anywhere in the picture. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 1:02 AM Mountain Time.
+Looked at: side view in 4 pieces at 100 % (rows 124 to 3654) and its last rows; approved front in 2 pieces at 50 %; the added loop at 250 % and the arrow head at 500 %; findings.md.
+
+### Marks
+- none found, in the side view or the front (plain leaf scrolls and spirals only; by eye)
+
+### Not named in the notes
+- Arrow head, added: a small round dark hole or stud in the edge-on blade at rows about 928 to 942, cols about 1953 to 1965 (by eye at 500 %). The front's head has no hole; it has one notch in each edge at about row 925, so the side view has drawn the notches as a hole.
+- Stave colour: between the brass rims (rows about 1260 to 1780) and below the grip (rows about 2330 to 3000) the wood is a pale, smooth peach with almost none of the front's curly-maple ripple. Take wood and colour from the front. By eye.
+- Ground: no speck, haze or hole found. MEASURED: the only part apart from the bow is the arrow; no exact-ground patch inside the outline.
+
+### Notes that are wrong
+- "one small brass loop round the bowstring at about row 2460": I see it at rows about 2505 to 2545, middle about 2525 (by eye on a ruled crop), cols about 1458 to 1490.
+- Otherwise none found (checked: no harp strings or pins, level grip bands, brass rims and U frame, saddles under both loops, shoulder block, feathers not turned, arrow heights).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above (hole in the arrow head, stave colour, the loop's row).
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- The round hole or stud in the arrow head (rows 928 to 942, cols 1953 to 1965) and the pale stave without the maple ripple stay, named: take both from the front. The loop's row is put right in the notes above.
+- The three other takes were placed again with the new sideways shift and gated (trickster_a_worker, 1:01 to 1:08 AM, no picture call): none is better than the kept take (failed landmarks: kept take 1 of 9, the others 3, 3 and 2), so it stays.
+
+<!-- second look: end -->

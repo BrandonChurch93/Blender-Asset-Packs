@@ -1,0 +1,206 @@
+{
+ "code": "SW218",
+ "name": "Triple heart flail",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 7 landmarks, largest row offset -0.19 %, largest round-width offset +2.3 % (tassel large pearl)",
+ "cautions": "Only the head is turned a quarter turn; handle and chain are the front again. Cage depth is a guess (541 px); an upright bar and side scrolls in the cage are invented; count the heart crystals from the front",
+ "side_view_take": "side_t3s",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   326,
+   3513
+  ],
+  "side": [
+   322,
+   3516
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 2.0,
+   "p99_px": 14.0,
+   "max_px": 969.0,
+   "min_px": -3.0,
+   "lines_over_8px": 110,
+   "lines": 3188
+  },
+  "side": {
+   "median_px": 3.0,
+   "p99_px": 12.0,
+   "max_px": 978.0,
+   "min_px": 0.0,
+   "lines_over_8px": 122,
+   "lines": 3195
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1419331,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 1.1904,
+   "overlap_with_colour_rule_pct": 94.53
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1042440,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 1.0926,
+   "overlap_with_colour_rule_pct": 92.88
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/SW218/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/SW218/out/Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/SW218/work/side_t3s_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t3s",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail final picture - 2160x3840.png",
+  "length_px": 3193,
+  "ends_by_landmarks_py": {
+   "front": [
+    322,
+    3514
+   ],
+   "side": [
+    319,
+    3518
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "chain top (highest link)",
+    "kind": "top",
+    "front_row": 322,
+    "side_row": 319,
+    "offset_pct_of_length": -0.09,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "crown widest",
+    "kind": "widest_ext",
+    "front_row": 1133,
+    "side_row": 1127,
+    "offset_pct_of_length": -0.19,
+    "round": true,
+    "front_width": 367,
+    "side_width": 367,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "link under the cage's cone narrowest",
+    "kind": "narrowest_ext",
+    "front_row": 2464,
+    "side_row": 2464,
+    "offset_pct_of_length": 0.0,
+    "round": false,
+    "front_width": 23,
+    "side_width": 19,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "tassel large pearl widest",
+    "kind": "widest_ext",
+    "front_row": 2578,
+    "side_row": 2579,
+    "offset_pct_of_length": 0.03,
+    "round": true,
+    "front_width": 129,
+    "side_width": 132,
+    "width_offset_pct": 2.3,
+    "inside_the_gate": true
+   },
+   {
+    "name": "handle top collar upper rim widest",
+    "kind": "widest_ext",
+    "front_row": 1871,
+    "side_row": 1872,
+    "offset_pct_of_length": 0.03,
+    "round": false,
+    "front_width": 176,
+    "side_width": 176,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "handle middle collar widest",
+    "kind": "widest_ext",
+    "front_row": 2701,
+    "side_row": 2703,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": 176,
+    "side_width": 181,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "handle end pearl widest",
+    "kind": "widest_ext",
+    "front_row": 3363,
+    "side_row": 3367,
+    "offset_pct_of_length": 0.13,
+    "round": false,
+    "front_width": 185,
+    "side_width": 183,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "handle end pearl bottom",
+    "kind": "bottom",
+    "front_row": 3456,
+    "side_row": 3458,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "tassel drop tip (bottom)",
+    "kind": "bottom",
+    "front_row": 3514,
+    "side_row": 3518,
+    "offset_pct_of_length": 0.13,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "code": "SW184",
+ "name": "Archangel scythe",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "PASS: 6 landmarks, largest row offset +0.30 %, largest round-width offset -5.0 % (neck above the end heart, on the line)",
+ "cautions": "Bow drawn on both sides of the shaft (take it from the front); heart crystal bulges out of both faces; wings 41 to 52 px and blade about 50 px thick are the model's guess; which face is the front cannot be told",
+ "side_view_take": "side_t4",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   589,
+   3252
+  ],
+  "side": [
+   587,
+   3254
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 2.0,
+   "p99_px": 16.0,
+   "max_px": 1370.0,
+   "min_px": -4.0,
+   "lines_over_8px": 96,
+   "lines": 2664
+  },
+  "side": {
+   "median_px": 2.0,
+   "p99_px": 8.0,
+   "max_px": 217.0,
+   "min_px": -1.0,
+   "lines_over_8px": 45,
+   "lines": 2668
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1541778,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.6565,
+   "overlap_with_colour_rule_pct": 97.19
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 365898,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.2331,
+   "overlap_with_colour_rule_pct": 95.18
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe final picture - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/SW184/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/SW184/out/Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/SW184/work/side_t4_mask.png"
+  }
+ },
+ "landmarks_front_against_side": {
+  "take": "side_t4",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe final picture - 2160x3840.png",
+  "length_px": 2666,
+  "ends_by_landmarks_py": {
+   "front": [
+    587,
+    3252
+   ],
+   "side": [
+    586,
+    3254
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "wing tip (top)",
+    "kind": "top",
+    "front_row": 587,
+    "side_row": 586,
+    "offset_pct_of_length": -0.04,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "halo with its crystals widest",
+    "kind": "widest_ext",
+    "front_row": 862,
+    "side_row": 856,
+    "offset_pct_of_length": -0.23,
+    "round": true,
+    "front_width": 528,
+    "side_width": 528,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "halo ring middle",
+    "kind": "by_eye",
+    "front_row": 962,
+    "side_row": 969,
+    "offset_pct_of_length": 0.26,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper collar widest",
+    "kind": "widest",
+    "front_row": 2108,
+    "side_row": 2108,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 124,
+    "side_width": 124,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower collar widest",
+    "kind": "widest",
+    "front_row": 2625,
+    "side_row": 2628,
+    "offset_pct_of_length": 0.11,
+    "round": true,
+    "front_width": 126,
+    "side_width": 125,
+    "width_offset_pct": -0.8,
+    "inside_the_gate": true
+   },
+   {
+    "name": "collar above the end heart widest",
+    "kind": "widest",
+    "front_row": 3010,
+    "side_row": 3012,
+    "offset_pct_of_length": 0.08,
+    "round": true,
+    "front_width": 120,
+    "side_width": 121,
+    "width_offset_pct": 0.8,
+    "inside_the_gate": true
+   },
+   {
+    "name": "neck above the end heart narrowest",
+    "kind": "narrowest",
+    "front_row": 3044,
+    "side_row": 3052,
+    "offset_pct_of_length": 0.3,
+    "round": true,
+    "front_width": 80,
+    "side_width": 76,
+    "width_offset_pct": -5.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "end heart bottom",
+    "kind": "bottom",
+    "front_row": 3252,
+    "side_row": 3254,
+    "offset_pct_of_length": 0.08,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}

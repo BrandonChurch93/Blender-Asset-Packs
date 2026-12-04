@@ -136,3 +136,36 @@ Prompt `side2` (3163 characters):
 
 > Image 1 shows one fantasy weapon from the front: a matched pair of two daggers with cracked mirror blades, standing side by side; the pair of two daggers is the one weapon. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. Image 1 shows the two daggers side by side, points up, each seen from the front. In the new picture both daggers stay exactly where they are in image 1: the left dagger in the left half of the picture, the right dagger in the right half, the same wide gap of plain grey between them, the same heights, the same size. The middle of the picture is the empty grey gap between the two daggers. Each dagger has been turned 90 degrees on its own vertical long axis (the line through the middle of its grip and its bell), both turned the same way, so that each one is now seen exactly from its side: a true 90 degree side elevation of each dagger. Neither dagger hides or touches the other. What each dagger shows from its side: the mirror blade in its gold frame is a flat plate, so it is nothing but one thin, straight, vertical strip of gold frame edge standing on the middle line of the grip, much thinner than the grip, running from the guard straight up to the sharp tip, with the tip at the same height as in image 1. The blade's broad face is turned away to the left and is not in the picture. The gold half mask is a raised relief on the front face of the blade only: it is now seen in profile as a low gold bump standing out to the left of the thin strip, at the same height as in image 1, with the brow, the nose and the grinning lips as its outline; nothing stands out on the right of the strip. The guard is a flat bar, now seen end-on and narrow, with the five-point star standing out a little to the left. The purple velvet grip wound with gold wire is round and exactly as wide as in image 1. The round gold bell at the bottom is exactly as wide as in image 1. There are exactly two daggers, each a slim upright column, each with exactly one mask bump. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By bardic_worker, Friday Dec 4, 2026, 1:01 AM Mountain Time.
+Looked at: the side view PNG (2160x3840) in 5 overlapping pieces, rows 221 to 3616, both daggers, each beside the same rows of the approved front (pieces cut at 100 %, shown to me at 88 %; front reduced to 20 %); the left mask (rows 1130 to 1530) at a true 100 % beside the front at 100 %; rows 2090 to 2210 of the left dagger at 500 %.
+
+### Marks
+- none found. The guard's star is the front's plain five-point star, seen end-on as a point. No writing, letters, numbers or runes.
+
+### Not named in the notes
+- Left dagger, a slit of ground inside the weapon: 260 px of exact ground at rows 2118 to 2184, cols 581 to 587 (MEASURED), between the strip and a thin brown fin beside it, just above the guard. A few pale specks sit at its top end, rows about 2105 to 2125 (by eye at 500 %). The right dagger has no such slit at the same place (by eye). Whether it is meant as a gap or is a hole from the cut-out: UNKNOWN.
+- A thin dark fin runs beside each strip on the mask's side, rows about 1800 to 2190 and again about 700 to 900 (by eye). The front has no part there that I can match it to; it may be the frame's shoulder seen from the side.
+- 34 loose slivers of 1 to 11 px off the two daggers along the outlines, the largest 11 px at rows 1599 to 1610, col 1640 (MEASURED). Not seen by eye.
+
+### Notes that are wrong
+- none found (5 wire bands on each grip, 1 mask with 1 eye each, step in the strips, bell slots are as the notes say; the dark brow on the mask is in the front too).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above (the slit in the left dagger)
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- The slit of ground in the left dagger above the guard (rows 2118 to 2184, cols 581 to 587) is being judged on the raw take (trickster_a_worker): a hole of the cut-out is filled from the take, a gap the picture model drew is left and said so above.
+- The thin dark fin beside each strip stays, named, cause not known: the front shows no such part.
+
+<!-- second look: end -->

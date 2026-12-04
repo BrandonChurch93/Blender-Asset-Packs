@@ -130,3 +130,34 @@ Prompt `side3` (4121 characters):
 
 > Image 1 shows one fantasy weapon from the front: a flail: a large brass bell that hangs under a wooden yoke with two lying brass lions, a spiked brass ball hanging inside the bell as its clapper, a rope with two tassels at the yoke's left end, and a brass chain from the top of the yoke to a leaning wooden haft. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. This weapon has loose hanging parts, so this view keeps the haft and the chain exactly as they are in image 1 and shows only the head from its side. The haft stays on the right, at the same place, with the same lean and at the same height as in image 1, and looks as it does in image 1: the brass cap with its eye on top, the polished wood, the brass ring, the leather wrap and the brass end cap. The chain stays where it is in image 1, from the eye on the haft's cap up and over in the same arc to the ring on top of the yoke. The head hangs on the left at the same height as in image 1, but it has been turned exactly a quarter turn about the bell's own vertical middle line, so the camera looks straight at the right-hand end of the yoke. What the head shows from there, from top to bottom: the wooden yoke is a straight beam, and from here it is seen exactly end-on. Only its end face shows: a small upright block, about as wide as it is tall, covered by the square brass end cap with its ring. It is much narrower than the bell. Do not show the long wooden face of the beam. The two lions lie along the beam one behind the other, so from here they fall into one: on top of the yoke exactly one lion is seen, head-on, its face looking at the camera, its body foreshortened behind its head. The far lion is exactly behind it and no part of it can be seen. The ground to the left and to the right of the yoke is plain flat grey with nothing in it: no faint, pale or see-through copy of a lion, of the beam or of any other part. Under the yoke the brass hanger loops, then the bell. The bell is round, so it has exactly the same outline, the same width and the same heights as in image 1: the shoulder with its leaf band, the ring of lion masks, the smooth waist with the raised band of five lines and small notes going on round the bell, the scroll band above the rim, and the wide rim with the warm gold inside. Under the rim the spiked ball hangs on its ring on the middle line, round and as wide as in image 1, with its short gold spikes. The rope with the two tassels hangs from the far end of the yoke, behind the bell and the spiked ball, and is hidden by them: do not show the rope or the tassels beside the bell. Keep the heights of image 1 exactly. The haft is exactly as long as in image 1: its end cap is the lowest point of the picture and stops at the same height as in image 1, and the lowest spike of the ball ends at the same height as in image 1, clearly higher than the haft's end. There is exactly one bell, one yoke, one spiked ball, one chain and one haft. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_b_worker, Dec 4, 2026, 1:00 AM Mountain Time.
+Looked at: side view in 6 pieces (5 at 100 %, the bell's upper half shown at 96 % by the viewer); approved front in 2 pieces at 50 %; the lion-mask band of both at 200 %; findings.md.
+
+### Marks
+- none found beyond what the notes name (note shapes on five lines, no clef; plain lions). The small triangles between the lion masks (rows about 1560 to 1640) are leaf scrolls in both pictures, looked at at 200 %; they do not read as a knot or a sign. The scroll band above the rim has a small flower in its middle (rows about 2190 to 2250, cols about 930 to 1050); plain ornament, the front has one too. By eye.
+
+### Not named in the notes
+- Start of the chain (rows about 500 to 600, cols about 960 to 1030): in the side view the first link ends against the back of the lion's mane, so the chain reads as hanging from the lion's head. In the front it starts at a ring on top of the yoke between the two lions (ring at rows about 680 to 760). The notes say the ring is hidden, not that the chain is drawn onto the lion. By eye.
+- Ground: no speck, haze or hole found (MEASURED: no bit apart from the main shape).
+
+### Notes that are wrong
+- none found (checked: one lion sitting with both paws on the plate, square end plate with ring and staple, two hanger lugs, 3 whole and 2 half lion masks, 8 or 9 note shapes, twelve spikes, no rope or tassels, haft and chain as in the front).
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the one line above (start of the chain); otherwise complete.
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- The first chain link ends on the lion's mane in the side view (rows about 500 to 600); the front starts the chain at a ring on the yoke. Stays, named: take the chain's start from the front.
+
+<!-- second look: end -->

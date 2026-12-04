@@ -135,3 +135,37 @@ Prompt `side4` (3275 characters):
 
 > Image 1 shows one fantasy weapon from the front: a sabre with a broad blade and a gold jester mask as its guard. It is a 3D game model on a plain grey background, drawn without perspective. Use image 1 only to learn the weapon's design, materials, colours, sizes and heights. Draw a NEW picture of the same weapon: its orthographic SIDE VIEW for a 3D modeller's turnaround sheet. The camera has moved 90 degrees to the left around the weapon's vertical long axis and now looks at the weapon exactly from its left-hand side, straight at the blade's back edge with the bells: a true 90 degree side elevation. Parts that are flat in image 1 are now seen edge-on and are thin. The whole broad blade of image 1 is one flat plate lying in the plane of image 1, so from this side it is nothing but one thin, straight, vertical strip of dark steel on the long axis, thinner than the grip, running from the mask's cap straight up to the pointed tip at the top, as high as in image 1. Its broad face is turned away from the camera and is not in the picture. The nine small gold bells hang on their rings in one vertical row on the middle line, in front of that thin strip, one below the other, at the same heights as in image 1. Below the blade sits the gold jester mask. The mask is on the front of the weapon only: in image 1 it looks at the camera, and now the camera stands beside its left ear, so the one face is seen exactly in profile and points to the right edge of the picture. The brow, the long nose, the grinning mouth with its fangs and the chin stick out to the right of the long axis; one eye and one ear side are seen; to the left of the long axis there is only the plain rounded back of the cap, with no face on it. This view is not left-right symmetrical. The cap sits on top of the mask with its small bell at the front, on the right, and the cap's two drooping horns with their bells lie one behind the other, so only one horn with one bell is seen, hanging down in the middle. There is exactly one mask with exactly one face, one nose and one mouth. Below it the twisted purple and black grip, as wide as in image 1, the gold collar, and the gold pommel of image 1 with its curled arms and their bells. The whole weapon is one single connected object, sharp and solid from top to bottom, on plain grey. No perspective, no tilt, no three-quarter angle. The long axis is vertical in the middle of the picture. The whole weapon is in frame at the same scale as image 1: its top end at the same height in the picture as in image 1, its bottom end at the same height, each part at the same height as in image 1; round parts as wide as in image 1. Same design, same parts, same count of parts, same materials, same colours and the same soft studio light as image 1; nothing added, nothing left out, nothing restyled. A finished 3D game model in a high-end real-time engine render, pin-sharp; not a drawing, no ink outlines. Background: one plain, flat, even mid-grey exactly like image 1, no gradient, no floor, no shadow. Effects are switched off: no sparkles, flares, haze, light rays or particles; only the parts that glow in image 1 glow. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By bardic_worker, Friday Dec 4, 2026, 1:04 AM Mountain Time.
+Looked at: the side view PNG (2160x3840) at 100 % in 6 overlapping pieces, rows 129 to 3708, each beside the same rows of the approved front (front reduced to 75 %); the cap (rows 1880 to 2500) of both at 100 % side by side; the base of the top spike (rows 280 to 420) at 500 %.
+
+### Marks
+- Side view: none found. The scrollwork on the cap's side panel and on the pommel is S-curls and spirals; I can read no letter or emblem in it.
+- Front only, not in the side view: under the cap bell, rows about 2240 to 2310, cols about 1060 to 1100, three small leaves point down from one stem. It reads close to a small fleur-de-lis upside down. I am not sure; it may be plain leaf ornament.
+
+### Not named in the notes
+- Top spike, rows about 300 to 350: a dark notch is cut into each side of the steel, and the grey of the spike's left face is close to the ground's colour there (8 loose pieces of 6 to 38 px at rows 303 to 345, cols 1058 to 1075, MEASURED; they lie inside the spike, by eye at 500 %). Not a hole: no exact ground is shut inside there.
+- 18 more loose slivers of a few px along the outline (MEASURED). Not seen by eye.
+- The one patch of exact ground shut inside (9,555 px, rows 2011 to 2183, cols 1229 to 1318, MEASURED) is the air inside the hook of the cap's peak, which the notes name.
+
+### Notes that are wrong
+- none found (9 bells on the spine, 1 on the peak, 1 on the near horn, 1 on the near pommel arm: counted, as the notes say; collar, rounded back and grip slant are as described).
+
+### Do-not-mirror list
+- Missing: the nicks and scratches on the steel blade and its cutting edge (front, rows about 350 to 1950, by eye). They are wear marks like those on the diamond panel, which the list names.
+
+Verdict: notes need the lines above
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+
+- NAMED, approved front, not sure: three small leaves pointing down from one stem under the cap bell (rows about 2240 to 2310, cols about 1060 to 1100) come close to a small fleur-de-lis upside down. The lead looked at 5x: leaf ornament between two curls.
+- The notches and near-ground grey on the top spike are the spike's own drawing, not holes. The nicks and scratches are added to the do-not-mirror list in the notes above.
+
+<!-- second look: end -->
