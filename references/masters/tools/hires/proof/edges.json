@@ -1,0 +1,614 @@
+[
+ {
+  "code": "SW184",
+  "name": "Archangel scythe",
+  "place": 1,
+  "what": "heart crystal and its metal rim",
+  "box": [
+   1425,
+   1900,
+   1695,
+   2300
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 0,
+  "darkest_enlarged": 67.3,
+  "darkest_hires": 60.3,
+  "brightest_enlarged": 252.3,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW184",
+  "name": "Archangel scythe",
+  "place": 2,
+  "what": "blade's edge against the grey ground",
+  "box": [
+   3125,
+   2800,
+   3395,
+   3200
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 1,
+  "darkest_enlarged": 65.0,
+  "darkest_hires": 39.0,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW190",
+  "name": "Armillary staff",
+  "place": 1,
+  "what": "ring's scroll engraving and a heart stone",
+  "box": [
+   1135,
+   1040,
+   1405,
+   1440
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 0,
+  "darkest_enlarged": 70.0,
+  "darkest_hires": 54.3,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW190",
+  "name": "Armillary staff",
+  "place": 2,
+  "what": "ribbon and its edge against the grey ground",
+  "box": [
+   995,
+   4220,
+   1265,
+   4620
+  ],
+  "darker_than_40_enlarged": 20,
+  "darker_than_40_hires": 55,
+  "darkest_enlarged": 29.3,
+  "darkest_hires": 27.0,
+  "brightest_enlarged": 254.7,
+  "brightest_hires": 254.3
+ },
+ {
+  "code": "SW218",
+  "name": "Triple heart flail",
+  "place": 1,
+  "what": "crown's arches and beaded band",
+  "box": [
+   1565,
+   1720,
+   1835,
+   2120
+  ],
+  "darker_than_40_enlarged": 9,
+  "darker_than_40_hires": 29,
+  "darkest_enlarged": 37.0,
+  "darkest_hires": 31.3,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW218",
+  "name": "Triple heart flail",
+  "place": 2,
+  "what": "pearl end of the handle against the grey ground",
+  "box": [
+   3175,
+   5320,
+   3445,
+   5720
+  ],
+  "darker_than_40_enlarged": 271,
+  "darker_than_40_hires": 417,
+  "darkest_enlarged": 17.0,
+  "darkest_hires": 15.7,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW127",
+  "name": "Prism scimitar",
+  "place": 1,
+  "what": "heart stone's facets and its setting",
+  "box": [
+   1585,
+   4060,
+   1855,
+   4460
+  ],
+  "darker_than_40_enlarged": 44,
+  "darker_than_40_hires": 125,
+  "darkest_enlarged": 26.3,
+  "darkest_hires": 8.0,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW127",
+  "name": "Prism scimitar",
+  "place": 2,
+  "what": "crystal blade's edge and facets",
+  "box": [
+   1155,
+   2000,
+   1425,
+   2400
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 0,
+  "darkest_enlarged": 96.0,
+  "darkest_hires": 82.0,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW187",
+  "name": "Seraph's oath long sword",
+  "place": 1,
+  "what": "heart stone and its setting",
+  "box": [
+   1625,
+   4280,
+   1895,
+   4680
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 0,
+  "darkest_enlarged": 73.7,
+  "darkest_hires": 65.0,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW187",
+  "name": "Seraph's oath long sword",
+  "place": 2,
+  "what": "blade point and its edges",
+  "box": [
+   1625,
+   320,
+   1895,
+   720
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 1,
+  "darkest_enlarged": 46.7,
+  "darkest_hires": 36.3,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW216",
+  "name": "Rose in bloom great axe",
+  "place": 1,
+  "what": "rose crystal petals and their metal veins",
+  "box": [
+   1025,
+   1600,
+   1295,
+   2000
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 0,
+  "darkest_enlarged": 66.0,
+  "darkest_hires": 62.0,
+  "brightest_enlarged": 254.3,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "SW216",
+  "name": "Rose in bloom great axe",
+  "place": 2,
+  "what": "blade rim against the grey ground",
+  "box": [
+   285,
+   2150,
+   555,
+   2550
+  ],
+  "darker_than_40_enlarged": 654,
+  "darker_than_40_hires": 703,
+  "darkest_enlarged": 9.3,
+  "darkest_hires": 5.0,
+  "brightest_enlarged": 254.7,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "BD191",
+  "name": "Pride of lions hammer",
+  "place": 1,
+  "what": "lion's eye and fur",
+  "box": [
+   765,
+   2250,
+   1035,
+   2650
+  ],
+  "darker_than_40_enlarged": 4196,
+  "darker_than_40_hires": 4327,
+  "darkest_enlarged": 15.3,
+  "darkest_hires": 14.7,
+  "brightest_enlarged": 251.7,
+  "brightest_hires": 252.0
+ },
+ {
+  "code": "BD191",
+  "name": "Pride of lions hammer",
+  "place": 2,
+  "what": "horn against the grey ground",
+  "box": [
+   1715,
+   360,
+   1985,
+   760
+  ],
+  "darker_than_40_enlarged": 27,
+  "darker_than_40_hires": 76,
+  "darkest_enlarged": 35.3,
+  "darkest_hires": 26.7,
+  "brightest_enlarged": 229.0,
+  "brightest_hires": 231.0
+ },
+ {
+  "code": "BD197",
+  "name": "Cathedral bell flail",
+  "place": 1,
+  "what": "lion head on the bell",
+  "box": [
+   1515,
+   2250,
+   1785,
+   2650
+  ],
+  "darker_than_40_enlarged": 12217,
+  "darker_than_40_hires": 13357,
+  "darkest_enlarged": 0.0,
+  "darkest_hires": 0.0,
+  "brightest_enlarged": 246.0,
+  "brightest_hires": 248.3
+ },
+ {
+  "code": "BD197",
+  "name": "Cathedral bell flail",
+  "place": 2,
+  "what": "bell's shoulder and its edge against the grey ground",
+  "box": [
+   2195,
+   2850,
+   2465,
+   3250
+  ],
+  "darker_than_40_enlarged": 600,
+  "darker_than_40_hires": 743,
+  "darkest_enlarged": 17.3,
+  "darkest_hires": 15.7,
+  "brightest_enlarged": 249.3,
+  "brightest_hires": 251.0
+ },
+ {
+  "code": "BD201",
+  "name": "Lion's fanfare hand cannon",
+  "place": 1,
+  "what": "engraved barrel under the coils",
+  "box": [
+   3165,
+   850,
+   3435,
+   1250
+  ],
+  "darker_than_40_enlarged": 7215,
+  "darker_than_40_hires": 7987,
+  "darkest_enlarged": 19.0,
+  "darkest_hires": 18.3,
+  "brightest_enlarged": 253.7,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "BD201",
+  "name": "Lion's fanfare hand cannon",
+  "place": 2,
+  "what": "blade's lower edge against the grey ground",
+  "box": [
+   3765,
+   1630,
+   4035,
+   2030
+  ],
+  "darker_than_40_enlarged": 90,
+  "darker_than_40_hires": 247,
+  "darkest_enlarged": 33.0,
+  "darkest_hires": 24.0,
+  "brightest_enlarged": 159.3,
+  "brightest_hires": 182.0
+ },
+ {
+  "code": "BD77",
+  "name": "Harp great bow",
+  "place": 1,
+  "what": "carved scroll on the harp's neck",
+  "box": [
+   1015,
+   1750,
+   1285,
+   2150
+  ],
+  "darker_than_40_enlarged": 154,
+  "darker_than_40_hires": 323,
+  "darkest_enlarged": 29.3,
+  "darkest_hires": 23.0,
+  "brightest_enlarged": 244.0,
+  "brightest_hires": 247.0
+ },
+ {
+  "code": "BD77",
+  "name": "Harp great bow",
+  "place": 2,
+  "what": "arrowhead's steel and its edge against the grey ground",
+  "box": [
+   2865,
+   1300,
+   3135,
+   1700
+  ],
+  "darker_than_40_enlarged": 374,
+  "darker_than_40_hires": 524,
+  "darkest_enlarged": 16.7,
+  "darkest_hires": 0.0,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "BD140",
+  "name": "Treble-clef great sword",
+  "place": 1,
+  "what": "clef guard, leather grip and their edges",
+  "box": [
+   1865,
+   3400,
+   2135,
+   3800
+  ],
+  "darker_than_40_enlarged": 5998,
+  "darker_than_40_hires": 6692,
+  "darkest_enlarged": 3.3,
+  "darkest_hires": 0.3,
+  "brightest_enlarged": 251.3,
+  "brightest_hires": 253.0
+ },
+ {
+  "code": "BD140",
+  "name": "Treble-clef great sword",
+  "place": 2,
+  "what": "blade point and its edges",
+  "box": [
+   1765,
+   400,
+   2035,
+   800
+  ],
+  "darker_than_40_enlarged": 1162,
+  "darker_than_40_hires": 1448,
+  "darkest_enlarged": 7.3,
+  "darkest_hires": 4.7,
+  "brightest_enlarged": 248.3,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "TR251",
+  "name": "Harvest moon sabre",
+  "place": 1,
+  "what": "gold scrollwork on the crescent",
+  "box": [
+   1045,
+   950,
+   1315,
+   1350
+  ],
+  "darker_than_40_enlarged": 638,
+  "darker_than_40_hires": 816,
+  "darkest_enlarged": 27.7,
+  "darkest_hires": 25.7,
+  "brightest_enlarged": 247.0,
+  "brightest_hires": 252.7
+ },
+ {
+  "code": "TR251",
+  "name": "Harvest moon sabre",
+  "place": 2,
+  "what": "dark steel with star cut-outs",
+  "box": [
+   425,
+   2100,
+   695,
+   2500
+  ],
+  "darker_than_40_enlarged": 1580,
+  "darker_than_40_hires": 1947,
+  "darkest_enlarged": 22.0,
+  "darkest_hires": 15.3,
+  "brightest_enlarged": 253.7,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "TR287",
+  "name": "Carousel charger war axe",
+  "place": 1,
+  "what": "horse's eye and bridle",
+  "box": [
+   2365,
+   1900,
+   2635,
+   2300
+  ],
+  "darker_than_40_enlarged": 0,
+  "darker_than_40_hires": 0,
+  "darkest_enlarged": 43.0,
+  "darkest_hires": 40.7,
+  "brightest_enlarged": 254.0,
+  "brightest_hires": 254.3
+ },
+ {
+  "code": "TR287",
+  "name": "Carousel charger war axe",
+  "place": 2,
+  "what": "axe blade's edge against the grey ground",
+  "box": [
+   195,
+   2600,
+   465,
+   3000
+  ],
+  "darker_than_40_enlarged": 484,
+  "darker_than_40_hires": 581,
+  "darkest_enlarged": 10.0,
+  "darkest_hires": 3.0,
+  "brightest_enlarged": 226.7,
+  "brightest_hires": 252.0
+ },
+ {
+  "code": "TR284",
+  "name": "Spring trap great maul",
+  "place": 1,
+  "what": "mask's spiral eye and brow",
+  "box": [
+   1365,
+   1300,
+   1635,
+   1700
+  ],
+  "darker_than_40_enlarged": 6420,
+  "darker_than_40_hires": 6637,
+  "darkest_enlarged": 19.7,
+  "darkest_hires": 4.0,
+  "brightest_enlarged": 250.7,
+  "brightest_hires": 254.0
+ },
+ {
+  "code": "TR284",
+  "name": "Spring trap great maul",
+  "place": 2,
+  "what": "striped shaft and its edge",
+  "box": [
+   1645,
+   3500,
+   1915,
+   3900
+  ],
+  "darker_than_40_enlarged": 758,
+  "darker_than_40_hires": 1385,
+  "darkest_enlarged": 36.3,
+  "darkest_hires": 22.7,
+  "brightest_enlarged": 179.7,
+  "brightest_hires": 193.7
+ },
+ {
+  "code": "TR157",
+  "name": "Mirror-shard daggers",
+  "place": 1,
+  "what": "mask's glowing eye and brow",
+  "box": [
+   815,
+   2100,
+   1085,
+   2500
+  ],
+  "darker_than_40_enlarged": 37,
+  "darker_than_40_hires": 61,
+  "darkest_enlarged": 37.0,
+  "darkest_hires": 33.7,
+  "brightest_enlarged": 247.7,
+  "brightest_hires": 251.0
+ },
+ {
+  "code": "TR157",
+  "name": "Mirror-shard daggers",
+  "place": 2,
+  "what": "gold rim against the grey ground, mirror blade",
+  "box": [
+   565,
+   1200,
+   835,
+   1600
+  ],
+  "darker_than_40_enlarged": 608,
+  "darker_than_40_hires": 685,
+  "darkest_enlarged": 5.3,
+  "darkest_hires": 0.0,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "TR94",
+  "name": "Strongman's great mallet",
+  "place": 1,
+  "what": "jester face: nose, cheek and teeth",
+  "box": [
+   2945,
+   1050,
+   3215,
+   1450
+  ],
+  "darker_than_40_enlarged": 204,
+  "darker_than_40_hires": 231,
+  "darkest_enlarged": 34.7,
+  "darkest_hires": 30.7,
+  "brightest_enlarged": 255.0,
+  "brightest_hires": 255.0
+ },
+ {
+  "code": "TR94",
+  "name": "Strongman's great mallet",
+  "place": 2,
+  "what": "gold rim, a stud and the dark barrel",
+  "box": [
+   175,
+   1050,
+   445,
+   1450
+  ],
+  "darker_than_40_enlarged": 16112,
+  "darker_than_40_hires": 16353,
+  "darkest_enlarged": 3.0,
+  "darkest_hires": 2.7,
+  "brightest_enlarged": 252.7,
+  "brightest_hires": 253.0
+ },
+ {
+  "code": "TR54",
+  "name": "Masked sabre",
+  "place": 1,
+  "what": "mask's brow and nose",
+  "box": [
+   1615,
+   3800,
+   1885,
+   4200
+  ],
+  "darker_than_40_enlarged": 10072,
+  "darker_than_40_hires": 10199,
+  "darkest_enlarged": 6.7,
+  "darkest_hires": 6.0,
+  "brightest_enlarged": 248.3,
+  "brightest_hires": 249.0
+ },
+ {
+  "code": "TR54",
+  "name": "Masked sabre",
+  "place": 2,
+  "what": "blade's edge against the grey ground",
+  "box": [
+   2465,
+   1500,
+   2735,
+   1900
+  ],
+  "darker_than_40_enlarged": 374,
+  "darker_than_40_hires": 529,
+  "darkest_enlarged": 25.7,
+  "darkest_hires": 23.3,
+  "brightest_enlarged": 246.3,
+  "brightest_hires": 255.0
+ }
+]

@@ -1,0 +1,330 @@
+{
+ "code": "TR284",
+ "name": "Spring trap great maul",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1189,
+   0.1186,
+   0.1189
+  ],
+  "p999": [
+   0.92,
+   0.76,
+   0.84
+  ],
+  "max": [
+   7.52,
+   6.8,
+   8.08
+  ],
+  "mean_worst": 0.1189,
+  "p999_worst": 0.92,
+  "max_worst": 8.08,
+  "weapon_px": 1503934,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.9999,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 39,
+  "added_at_half_level_px": 106,
+  "mask_vs_approved_alpha_max": 0.24,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00534
+ },
+ "gain": {
+  "laplacian_ratio": 2.032,
+  "gradient_ratio": 1.286,
+  "laplacian_ratio_where_detail": 2.075,
+  "laplacian_ratio_where_enlarged_only": 1.728,
+  "gradient_ratio_where_detail": 1.279,
+  "control_laplacian_ratio": 1.674,
+  "laplacian_ratio_over_control": 1.214,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 1.575,
+   "control": 2.154,
+   "rendered": 2.636
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9898,
+  "share_over_half": 0.9916
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [],
+ "enlarged_only_share": 0.0084,
+ "narrow_passes": 4,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 33999,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 1093,
+  "closed_mask_px_raised_from_0_to_1": 26675,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 0.833,
+    "p999": 10.0,
+    "max": 20
+   },
+   "plain_enlargement": {
+    "mean": 0.673,
+    "p999": 8.0,
+    "max": 17
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 1.334,
+    "p999": 17.0,
+    "max": 36
+   },
+   "plain_enlargement": {
+    "mean": 0.462,
+    "p999": 5.0,
+    "max": 12
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00243,
+  "share_under_by_more_than_12": 0.00115,
+  "share_over_by_more_than_24": 0.00027,
+  "share_under_by_more_than_24": 4e-05,
+  "largest_over": 72,
+  "largest_under": 44,
+  "clipped_share": 0.00744,
+  "clipped_share_approved": 0.00248
+ },
+ "sections": [
+  {
+   "section": "s1 TR284_s1_t1.png",
+   "box_frame": [
+    384,
+    96,
+    1821,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.784521460533142,
+   "refit": false
+  },
+  {
+   "section": "s2 TR284_s2_t1.png",
+   "box_frame": [
+    342,
+    954,
+    1782,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.007432460784912,
+   "refit": true,
+   "refit_shift": [
+    -0.004071521107107401,
+    -0.0015182076022028923
+   ],
+   "e_median_refit": 0.9798893332481384
+  },
+  {
+   "section": "s3 TR284_s3_t1.png",
+   "box_frame": [
+    348,
+    1809,
+    1785,
+    2889
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.0873866081237793,
+   "refit": false
+  },
+  {
+   "section": "s4 TR284_s4_t1.png",
+   "box_frame": [
+    360,
+    2667,
+    1800,
+    3747
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.3369460105895996,
+   "refit": false
+  }
+ ],
+ "seconds": 29.6,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   586,
+   0
+  ],
+  "specks_before_after": [
+   73,
+   5
+  ],
+  "frame_px_added_at_half_level": 3044,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.997908
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1142,
+    1304,
+    1642,
+    1784
+   ],
+   "frame_box": [
+    685,
+    782,
+    985,
+    1070
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    2030,
+    1336,
+    2530,
+    1816
+   ],
+   "frame_box": [
+    1218,
+    801,
+    1518,
+    1089
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1390,
+    4224,
+    1890,
+    4704
+   ],
+   "frame_box": [
+    834,
+    2534,
+    1134,
+    2822
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    1582,
+    4840,
+    2082,
+    5320
+   ],
+   "frame_box": [
+    949,
+    2904,
+    1249,
+    3192
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    822,
+    2096,
+    1322,
+    2576
+   ],
+   "frame_box": [
+    493,
+    1257,
+    793,
+    1545
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    2214,
+    2096,
+    2714,
+    2576
+   ],
+   "frame_box": [
+    1328,
+    1257,
+    1628,
+    1545
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 7004546,
+  "mask_bytes": 405485,
+  "sheet_bytes": 608911
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

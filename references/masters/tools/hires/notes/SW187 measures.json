@@ -1,0 +1,340 @@
+{
+ "code": "SW187",
+ "name": "Seraph's oath long sword",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.118,
+   0.1169,
+   0.1168
+  ],
+  "p999": [
+   0.72,
+   0.44,
+   0.44
+  ],
+  "max": [
+   5.92,
+   3.76,
+   3.84
+  ],
+  "mean_worst": 0.118,
+  "p999_worst": 0.72,
+  "max_worst": 5.92,
+  "weapon_px": 1333354,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.999834,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 57,
+  "added_at_half_level_px": 154,
+  "mask_vs_approved_alpha_max": 0.2442,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00521
+ },
+ "gain": {
+  "laplacian_ratio": 2.111,
+  "gradient_ratio": 1.268,
+  "laplacian_ratio_where_detail": 2.118,
+  "laplacian_ratio_where_enlarged_only": 1.831,
+  "gradient_ratio_where_detail": 1.266,
+  "control_laplacian_ratio": 1.629,
+  "laplacian_ratio_over_control": 1.296,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 1.584,
+   "control": 2.143,
+   "rendered": 2.875
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9944,
+  "share_over_half": 0.9959
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [],
+ "enlarged_only_share": 0.0041,
+ "narrow_passes": 4,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 38985,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 1596,
+  "closed_mask_px_raised_from_0_to_1": 32841,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 1.036,
+    "p999": 9.0,
+    "max": 18
+   },
+   "plain_enlargement": {
+    "mean": 0.869,
+    "p999": 10.0,
+    "max": 18
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 1.611,
+    "p999": 17.0,
+    "max": 37
+   },
+   "plain_enlargement": {
+    "mean": 0.608,
+    "p999": 6.0,
+    "max": 12
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00375,
+  "share_under_by_more_than_12": 0.00281,
+  "share_over_by_more_than_24": 0.00062,
+  "share_under_by_more_than_24": 0.00028,
+  "largest_over": 57,
+  "largest_under": 53,
+  "clipped_share": 0.00958,
+  "clipped_share_approved": 0.00525
+ },
+ "sections": [
+  {
+   "section": "s1 SW187_s1_t1.png",
+   "box_frame": [
+    366,
+    96,
+    1806,
+    1176
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.4062985181808472,
+   "refit": false
+  },
+  {
+   "section": "s2 SW187_s2_t1.png",
+   "box_frame": [
+    360,
+    954,
+    1800,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.0357893705368042,
+   "refit": false
+  },
+  {
+   "section": "s3 SW187_s3_t3.png",
+   "box_frame": [
+    288,
+    1809,
+    1728,
+    2889
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.805416107177734,
+   "refit": false
+  },
+  {
+   "section": "s4 SW187_s4_t1.png",
+   "box_frame": [
+    432,
+    1809,
+    1872,
+    2889
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.5082523822784424,
+   "refit": false
+  },
+  {
+   "section": "s5 SW187_s5_t1.png",
+   "box_frame": [
+    360,
+    2667,
+    1800,
+    3744
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.9226763248443604,
+   "refit": false
+  }
+ ],
+ "seconds": 40.4,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   898,
+   0
+  ],
+  "specks_before_after": [
+   88,
+   6
+  ],
+  "frame_px_added_at_half_level": 3652,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.997126
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1246,
+    4264,
+    1746,
+    4744
+   ],
+   "frame_box": [
+    747,
+    2558,
+    1047,
+    2846
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1486,
+    2856,
+    1986,
+    3336
+   ],
+   "frame_box": [
+    891,
+    1713,
+    1191,
+    2001
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1486,
+    1296,
+    1986,
+    1776
+   ],
+   "frame_box": [
+    891,
+    777,
+    1191,
+    1065
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    822,
+    3704,
+    1322,
+    4184
+   ],
+   "frame_box": [
+    493,
+    2222,
+    793,
+    2510
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    1630,
+    808,
+    2130,
+    1288
+   ],
+   "frame_box": [
+    978,
+    484,
+    1278,
+    772
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    1774,
+    4216,
+    2274,
+    4696
+   ],
+   "frame_box": [
+    1064,
+    2529,
+    1364,
+    2817
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 6456517,
+  "mask_bytes": 438966,
+  "sheet_bytes": 652612
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

@@ -1,0 +1,603 @@
+{
+ "code": "BD195B",
+ "name": "Eclipse staff",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1429,
+   0.141,
+   0.1423
+  ],
+  "p999": [
+   2.08,
+   2.0,
+   1.96
+  ],
+  "max": [
+   17.12,
+   18.2,
+   17.8
+  ],
+  "mean_worst": 0.1429,
+  "p999_worst": 2.08,
+  "max_worst": 18.2,
+  "weapon_px": 1800083,
+  "px_over_largest_limit": 13,
+  "places_over_largest_limit": [
+   {
+    "box": [
+     774,
+     1191,
+     784,
+     1208
+    ],
+    "px": 4,
+    "largest": 18.2,
+    "on_outline": false
+   },
+   {
+    "box": [
+     726,
+     970,
+     736,
+     979
+    ],
+    "px": 2,
+    "largest": 16.5,
+    "on_outline": false
+   },
+   {
+    "box": [
+     696,
+     1012,
+     705,
+     1022
+    ],
+    "px": 2,
+    "largest": 15.1,
+    "on_outline": false
+   },
+   {
+    "box": [
+     1107,
+     3297,
+     1117,
+     3306
+    ],
+    "px": 2,
+    "largest": 14.0,
+    "on_outline": false
+   },
+   {
+    "box": [
+     696,
+     1066,
+     705,
+     1075
+    ],
+    "px": 1,
+    "largest": 12.5,
+    "on_outline": false
+   },
+   {
+    "box": [
+     813,
+     598,
+     822,
+     607
+    ],
+    "px": 1,
+    "largest": 12.2,
+    "on_outline": false
+   },
+   {
+    "box": [
+     1076,
+     2613,
+     1085,
+     2622
+    ],
+    "px": 1,
+    "largest": 12.1,
+    "on_outline": false
+   }
+  ]
+ },
+ "outline": {
+  "iou": 0.999856,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 49,
+  "added_at_half_level_px": 197,
+  "mask_vs_approved_alpha_max": 0.2242,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00674
+ },
+ "gain": {
+  "laplacian_ratio": 2.404,
+  "gradient_ratio": 1.394,
+  "laplacian_ratio_where_detail": 2.714,
+  "laplacian_ratio_where_enlarged_only": 2.202,
+  "gradient_ratio_where_detail": 1.332,
+  "control_laplacian_ratio": 1.989,
+  "laplacian_ratio_over_control": 1.208,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 2.45,
+   "control": 3.64,
+   "rendered": 4.396
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.931,
+  "share_over_half": 0.9345
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": false,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": false
+ },
+ "enlarged_only_areas": [
+  {
+   "box": [
+    1420,
+    1493,
+    1620,
+    1650
+   ],
+   "area_px": 5830,
+   "fine_detail_rms_inside": 9.42,
+   "fine_detail_rms_round_it": 6.38,
+   "hints": [
+    "takes over it: s3 BD195_s3_t3.png (the six sections) (disagreement median 10.7); s4 BD195_s4_t3.png (the six sections) (disagreement median 4.0)"
+   ]
+  },
+  {
+   "box": [
+    551,
+    1509,
+    731,
+    1648
+   ],
+   "area_px": 5171,
+   "fine_detail_rms_inside": 10.48,
+   "fine_detail_rms_round_it": 7.39,
+   "hints": [
+    "takes over it: s3 BD195_s3_t3.png (the six sections) (disagreement median 3.9); s4 BD195_s4_t3.png (the six sections) (disagreement median 8.5)"
+   ]
+  },
+  {
+   "box": [
+    1036,
+    1838,
+    1140,
+    1900
+   ],
+   "area_px": 4245,
+   "fine_detail_rms_inside": 7.94,
+   "fine_detail_rms_round_it": 6.96,
+   "hints": [
+    "takes over it: s3 BD195_s3_t3.png (the six sections) (disagreement median 53.5); s4 BD195_s4_t3.png (the six sections) (disagreement median 11.0); s5 BD195_s5_t2.png (the six sections) (disagreement median 56.7)"
+   ]
+  },
+  {
+   "box": [
+    806,
+    724,
+    1001,
+    817
+   ],
+   "area_px": 3904,
+   "fine_detail_rms_inside": 7.31,
+   "fine_detail_rms_round_it": 5.26,
+   "hints": [
+    "takes over it: s1 BD195_s1_t2.png (the six sections) (disagreement median 1.7); s2 BD195_s2_t2.png (the six sections) (disagreement median 5.7)"
+   ]
+  },
+  {
+   "box": [
+    1044,
+    1977,
+    1140,
+    2043
+   ],
+   "area_px": 3829,
+   "fine_detail_rms_inside": 7.64,
+   "fine_detail_rms_round_it": 6.31,
+   "hints": [
+    "takes over it: s3 BD195_s3_t3.png (the six sections) (disagreement median 53.2); s4 BD195_s4_t3.png (the six sections) (disagreement median 49.4); s5 BD195_s5_t2.png (the six sections) (disagreement median 10.5)"
+   ]
+  },
+  {
+   "box": [
+    496,
+    714,
+    699,
+    831
+   ],
+   "area_px": 2292,
+   "fine_detail_rms_inside": 6.29,
+   "fine_detail_rms_round_it": 6.43,
+   "hints": [
+    "takes over it: s1 BD195_s1_t2.png (the six sections) (disagreement median 1.4); s2 BD195_s2_t2.png (the six sections) (disagreement median 6.4)"
+   ]
+  },
+  {
+   "box": [
+    1058,
+    1936,
+    1136,
+    1984
+   ],
+   "area_px": 2095,
+   "fine_detail_rms_inside": 8.13,
+   "fine_detail_rms_round_it": 7.85,
+   "hints": [
+    "takes over it: s3 BD195_s3_t3.png (the six sections) (disagreement median 52.5); s4 BD195_s4_t3.png (the six sections) (disagreement median 46.0); s5 BD195_s5_t2.png (the six sections) (disagreement median 11.1)"
+   ]
+  },
+  {
+   "box": [
+    711,
+    928,
+    866,
+    1053
+   ],
+   "area_px": 2090,
+   "fine_detail_rms_inside": 7.84,
+   "fine_detail_rms_round_it": 6.56,
+   "hints": [
+    "takes over it: s1 BD195_s1_t2.png (the six sections) (disagreement median 2.2); s2 BD195_s2_t2.png (the six sections) (disagreement median 7.3); s3 BD195_s3_t3.png (the six sections) (disagreement median 8.6); s4 BD195_s4_t3.png (the six sections) (disagreement median 9.3)"
+   ]
+  },
+  {
+   "box": [
+    1056,
+    502,
+    1107,
+    604
+   ],
+   "area_px": 2004,
+   "fine_detail_rms_inside": 9.02,
+   "fine_detail_rms_round_it": 4.25,
+   "hints": [
+    "takes over it: s1 BD195_s1_t2.png (the six sections) (disagreement median 4.9); s2 BD195_s2_t2.png (the six sections) (disagreement median 23.7)"
+   ]
+  },
+  {
+   "box": [
+    1214,
+    714,
+    1379,
+    777
+   ],
+   "area_px": 2001,
+   "fine_detail_rms_inside": 5.0,
+   "fine_detail_rms_round_it": 4.41,
+   "hints": [
+    "takes over it: s1 BD195_s1_t2.png (the six sections) (disagreement median 9.8); s2 BD195_s2_t2.png (the six sections) (disagreement median 2.3)"
+   ]
+  },
+  {
+   "box": [
+    674,
+    1059,
+    813,
+    1161
+   ],
+   "area_px": 1751,
+   "fine_detail_rms_inside": 9.48,
+   "fine_detail_rms_round_it": 6.95,
+   "hints": [
+    "takes over it: s1 BD195_s1_t2.png (the six sections) (disagreement median 3.0); s2 BD195_s2_t2.png (the six sections) (disagreement median 8.7); s3 BD195_s3_t3.png (the six sections) (disagreement median 6.7); s4 BD195_s4_t3.png (the six sections) (disagreement median 8.4)"
+   ]
+  }
+ ],
+ "enlarged_only_share": 0.0655,
+ "narrow_passes": 24,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 63681,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 3081,
+  "closed_mask_px_raised_from_0_to_1": 46840,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 1.082,
+    "p999": 13.0,
+    "max": 26
+   },
+   "plain_enlargement": {
+    "mean": 1.015,
+    "p999": 15.0,
+    "max": 29
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 1.764,
+    "p999": 22.0,
+    "max": 43
+   },
+   "plain_enlargement": {
+    "mean": 0.756,
+    "p999": 10.0,
+    "max": 25
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00735,
+  "share_under_by_more_than_12": 0.00468,
+  "share_over_by_more_than_24": 0.00189,
+  "share_under_by_more_than_24": 0.0006,
+  "largest_over": 95,
+  "largest_under": 84,
+  "clipped_share": 0.02833,
+  "clipped_share_approved": 0.01487
+ },
+ "sections": [
+  {
+   "section": "s1 BD195_s1_t2.png (the six sections)",
+   "box_frame": [
+    108,
+    93,
+    1545,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.3075685501098633,
+   "refit": false
+  },
+  {
+   "section": "s2 BD195_s2_t2.png (the six sections)",
+   "box_frame": [
+    615,
+    93,
+    2052,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 3.9629485607147217,
+   "refit": false
+  },
+  {
+   "section": "s3 BD195_s3_t3.png (the six sections)",
+   "box_frame": [
+    108,
+    951,
+    1545,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 3.9293832778930664,
+   "refit": false
+  },
+  {
+   "section": "s4 BD195_s4_t3.png (the six sections)",
+   "box_frame": [
+    615,
+    951,
+    2052,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 3.3625173568725586,
+   "refit": false
+  },
+  {
+   "section": "s5 BD195_s5_t2.png (the six sections)",
+   "box_frame": [
+    360,
+    1809,
+    1800,
+    2886
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.3664870262145996,
+   "refit": false
+  },
+  {
+   "section": "s6 BD195_s6_t2.png (the six sections)",
+   "box_frame": [
+    360,
+    2667,
+    1797,
+    3744
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.7250726222991943,
+   "refit": false
+  },
+  {
+   "section": "alt_t2.png with its tone steps (shaft take with the invented marks)",
+   "box_frame": [
+    855,
+    2151,
+    1305,
+    2748
+   ],
+   "scale": [
+    1.0,
+    1.0
+   ],
+   "e_median": 2.9086108207702637,
+   "refit": false
+  }
+ ],
+ "seconds": 53.2,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask closed for tracing (shaft with invented marks) - 3600x6400.png",
+  "pinholes_before_after": [
+   884,
+   0
+  ],
+  "specks_before_after": [
+   46,
+   0
+  ],
+  "frame_px_added_at_half_level": 4064,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.997624
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1486,
+    1984,
+    1986,
+    2464
+   ],
+   "frame_box": [
+    891,
+    1190,
+    1191,
+    1478
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1190,
+    2816,
+    1690,
+    3296
+   ],
+   "frame_box": [
+    714,
+    1689,
+    1014,
+    1977
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    854,
+    1512,
+    1354,
+    1992
+   ],
+   "frame_box": [
+    512,
+    907,
+    812,
+    1195
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    1790,
+    2760,
+    2290,
+    3240
+   ],
+   "frame_box": [
+    1074,
+    1656,
+    1374,
+    1944
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    2286,
+    2448,
+    2786,
+    2928
+   ],
+   "frame_box": [
+    1371,
+    1468,
+    1671,
+    1756
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    1838,
+    872,
+    2338,
+    1352
+   ],
+   "frame_box": [
+    1102,
+    523,
+    1402,
+    811
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft with invented marks) - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask (shaft with invented marks) - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff rendered resolution beside the final picture enlarged (shaft with invented marks), full-size details - 2060x1648.jpg",
+  "picture_bytes": 8480628,
+  "mask_bytes": 617510,
+  "sheet_bytes": 731395
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

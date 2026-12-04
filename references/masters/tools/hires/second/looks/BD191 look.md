@@ -1,0 +1,61 @@
+VERDICT: CLEAN, THINGS NAMED
+
+BD191 Pride of lions hammer, front view 3600x6400, second look by sweetheart_a_worker (did not make it). Written 01:49 AM Mountain Time, December 4, 2026.
+Tiles: 34 made by look.py (8 more skipped by it: no weapon in them). Looked at: 34 of 34 at 100 %, plus mask/overview.jpg, mask/spot_1 to spot_4 (8 places at 100 %), 7 zooms at 300 % in extra/ (woodpatch, tusk, area1 to area4, handleleft), 2 more pairs at 100 % (extra/pair_bottom.jpg, extra/pair_handleleft.jpg) and 1 mask zoom (extra/mz_handleslit.jpg). One file made and not looked at: extra/mz_tuskmask.jpg. No tile reduced, none skipped.
+
+## What I found, by letter
+
+a. Joins between sections: none. Looked along the section borders (x 460, 565, 755, 835, 955, 2640, 2855, 2960, 3150, 3235; y 1585, 1955, 3015, 3385, 4445, 4810): no step, line or change across them. By eye.
+
+b. Doubled edges, halo, ringing, fringe:
+  1. [1694, 3760, 1702, 4690] the left edge of the dark handle: a thin pale line on the ground side of the edge, the whole length of the handle. It IS in the approved picture: approved at its own size, frame rows 2380, 2441, 2500, 2560, column 1018: 138, 143, 146, 141 in red against ground 110 (MEASURED). The hi-res draws it thinner and brighter. Over 930 rows, brightest pixel within 7 px outside the dark edge (mean of r, g, b; ground 110.7): hi-res median 149.0, 90th 168.4, largest 184.7; approved enlarged median 135.0, 90th 144.0, largest 181.7; hi-res minus approved per row: median 13.7, 90th 26.0, largest 29.7; rows with a peak over 150: 442 hi-res, 6 approved enlarged. MEASURED (extra/edgeline.py). The right edge of the handle, same test: hi-res median 130.0, approved enlarged 126.0, no row over 150 in either. At 100 % it reads in both panes as one thin pale line beside the handle, clearer in the hi-res; no second line, no colour (extra/pair_handleleft.jpg at 100 %, extra/zoom_handleleft.jpg at 300 %). Not widened: it is 1 to 2 px. I name it and do not call it a fault: the line comes from the approved picture; the hi-res step made it brighter, by the numbers above. For the lead to weigh.
+  2. Soft rim outside the mask's half-cover edge, whole weapon: picture more than 12 off ground and more than 3 px outside the edge: 7,528 px hi-res against 8,194 px approved enlarged (closed mask); 7,381 against 8,111 (outline mask). Not widened. The brighter part of it, more than 30 levels off ground: 722 px hi-res against 239 px approved enlarged (closed mask), 710 against 243 (outline mask). These 722 px lie in 99 places, the largest 48 px ([2670, 4298, 2710, 4435], right tassel's right edge), none farther than 5.6 px from the edge (MEASURED, BD197/extra/far30.py). At 100 % no place of them reads as a halo. Handle rows y 3760 to 4690: left side median 1 px, 90th 3, largest 5 px, 346 of 930 rows over 2 px; right side (tassel in the box) median 0, 90th 2, largest 7, 93 rows over 2 px. Grip rows y 4960 to 5700: median 0 and 1, largest 3 px. MEASURED (BD197/extra/rim.py, outline mask).
+  3. Pale soft rim round both tassels and the small tusks ([2905, 2866, 3101, 3176], extra/zoom_tusk.jpg): same in the approved. By eye.
+  4. [1668, 4770, 1700, 4850] and [1930, 4770, 1965, 4850], and the same at the lower ring about y 5860: the orange glow ring spills a pale haze on the ground at both ends. Same in the approved. By eye.
+
+c. In one picture and not the other: nothing. Horn, flames, both lion heads with teeth and tusks, drum with pearl bands and inlay, all cords and knots, studs, three tassels, collar with pearls, handle with two pearl inlays and studs, both glow rings, grip wrap, pommel: same count and shape in all 34 pairs. By eye. Named for the record, in BOTH pictures:
+  1. [1660, 6080, 2000, 6147] the bottom edge of the pommel is ragged and stepped, with pale bits along it (extra/pair_bottom.jpg). Same in the approved. The mask has 9 small loose pieces there (largest 95 px, [1746, 6133, 1777, 6144]), all on weapon colour.
+
+d. Marks that now read as real writing or emblem: none. The pearl inlay leaves and the scroll work read the same in both.
+
+e. Noise, banding, blocky patches, soft patches:
+  1. [2410, 2540, 2560, 2740] on the wood of the drum under the cord knot: a patch of fine weave pattern with straight seams (one level line at about y 2580, one upright at about x 2500). It is in the approved picture, softer; the hi-res shows the weave a little clearer (extra/zoom_woodpatch.jpg, extra/zoom_area3.jpg, 300 % pairs). At 100 % it reads as wood texture in both. From the approved picture. By eye.
+  2. The 4 enlarged-only areas (hi-res [2602, 4195, 2669, 4389] right tassel strands, [2092, 4017, 2179, 4217] middle tassel strands, [2420, 2630, 2595, 2730] cord over wood and pearl leaf, [2349, 2219, 2564, 2315] cord knot beside the pearl band): none reads softer than what is round it at 100 % or at 300 % (extra/zoom_area1.jpg to zoom_area4.jpg). By eye.
+  3. No banding, no blocks, no noise patch seen in the gold, the wood or the grey ground.
+
+f. Overshoot: does not read as a fault at 100 %. Densest places over 24 levels are the tassel strands ([2612, 4141, 2673, 4319] 282 px, [2083, 3990, 2161, 4229] 224 px): the strands are thinner and brighter than in the approved enlarged, no ringing beside them (extra/zoom_area1.jpg, zoom_area2.jpg). The one place where it shows outside the weapon is b.1.
+
+## Step 3, masks
+
+- Holes that show ground in the picture: the picture has no closed ground region of 25 px or more (the gaps between the flames are open to the outside). Picture holes of 25 px or more not open in the mask: 0 and 0. MEASURED by look.py.
+- Islands of mask on bare ground: 0 (outline mask), 0 (closed mask). Exact ground more than 3 px inside the edge: 6 px in both, no place of 5 px or more. MEASURED by look.py.
+- Loose pieces at half cover: outline mask 572 (538 of 1 to 4 px, 30 of 5 to 24 px, 4 of 25 px or more), closed mask 249 (230, 17, 2). All on weapon-coloured pixels. MEASURED by look.py.
+- Longer than 100 px, all on the handle's left edge, outline mask only:
+  1. Strip [1697, 3936, 1698, 4204], 268 px long (and [1697, 4228, 1698, 4322], 94 px long): the pale line of b.1 is covered (row 4070: 180) and a slit of 2 px lies between it and the handle (61, 23). It is in the approved alpha: mw/BD191/final_alpha.png, frame row 2441, columns 1017 to 1021: 5, 126, 35, 221, 255; rows 2380, 2500, 2560 the same shape (104/34, 107/21, 100/12). In the approved alpha the outer strip is mostly just under half cover (rows with strip and slit at half cover in frame rows 2250 to 2820: 30, longest run 14); in the hi-res mask it is over half cover for 268 px. MEASURED. Closed mask there: slit of 83 px [1698, 4028, 1700, 4111] and shorter ones (71, 66 px).
+  2. Slit [1702, 4372, 1703, 4570], 198 px long, 2 px INSIDE the handle's edge: outline mask row 4470, x 1700 to 1703: 255, 245, 85, 244. The approved alpha has a dip there that stays above half cover: frame rows 2640, 2682, 2720, column 1021: 154, 147, 139, between 255 and 255. So at half cover this slit is new in the hi-res outline mask. The closed mask is whole there (253). MEASURED. Named; the picture is not touched by it.
+- Other mask holes of 25 px or more where the picture is not ground (outline mask): [2061, 3881, 2075, 3898] 39 px, [1703, 3856, 1705, 3891] 36 px, [2333, 1441, 2343, 1453] 26 px. Closed mask: only the 83 px slit above.
+- Mask edge off the picture's edge by more than 2 px: only the soft rim, see b.2 (largest 7 px, not widened against the approved).
+- Closed ground regions, MEASURED by look.py:
+
+| | all | 25 px or more | 400 px or more |
+|---|---|---|---|
+| picture, exact ground colour | 132 | 0 | 0 |
+| outline mask, below half cover | 1053 | 4 | 0 |
+| outline mask, at 0 | 80 | 0 | 0 |
+| closed mask, below half cover | 447 | 1 | 0 |
+| closed mask, at 0 | 95 | 2 | 0 |
+
+  Where they differ: no large region anywhere. The 4 of the outline mask and the 1 of the closed mask below half cover are the slits listed above. The 2 of the closed mask at 0 of 25 px or more: not looked up, UNKNOWN where.
+
+## Step 4, numbers (all MEASURED by look.py, numbers.json)
+
+- Size 3600x6400, 5/3 of the approved: yes. Both masks 3600x6400.
+- Four corners: 110,110,112 each.
+- Mask 0 but picture not 110,110,112: 0 px (outline mask), 0 px (closed mask).
+- Picture reduced with cv2 INTER_AREA against approved, over 2,304,172 weapon pixels, worst channel: mean 0.1225 (limit 0.30), 99.9th 1.48 (limit 2.5), largest 9.04 (limit 12), pixels over 12: 0. All inside the limits. Largest at hi-res [2247, 1094].
+- Overshoot beyond the approved 3x3 range, share of weapon pixels: more than 12 brighter 0.367 %, darker 0.254 %; more than 24 brighter 0.023 %, darker 0.014 %; largest +67 and -44. Approved plainly enlarged, same test: 0.011 %, 0.009 %, 0, 0, largest +30 and -24.
+
+## UNKNOWN
+
+- Where the 2 closed-mask regions at 0 of 25 px or more are.
+- I compared against the approved picture enlarged with Lanczos by look.py; the approved at its own size was read only at the handle's left edge (b.1).

@@ -1,0 +1,568 @@
+{
+ "code": "BD197",
+ "name": "Cathedral bell flail",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1295,
+   0.1233,
+   0.1253
+  ],
+  "p999": [
+   1.88,
+   0.687,
+   1.16
+  ],
+  "max": [
+   10.48,
+   7.88,
+   10.04
+  ],
+  "mean_worst": 0.1295,
+  "p999_worst": 1.88,
+  "max_worst": 10.48,
+  "weapon_px": 2372828,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.999909,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 66,
+  "added_at_half_level_px": 143,
+  "mask_vs_approved_alpha_max": 0.2701,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00476
+ },
+ "gain": {
+  "laplacian_ratio": 2.189,
+  "gradient_ratio": 1.327,
+  "laplacian_ratio_where_detail": 2.39,
+  "laplacian_ratio_where_enlarged_only": 1.823,
+  "gradient_ratio_where_detail": 1.311,
+  "control_laplacian_ratio": 1.792,
+  "laplacian_ratio_over_control": 1.222,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 2.572,
+   "control": 3.611,
+   "rendered": 4.48
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9259,
+  "share_over_half": 0.9345
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [
+  {
+   "box": [
+    817,
+    730,
+    895,
+    942
+   ],
+   "area_px": 5698,
+   "fine_detail_rms_inside": 8.58,
+   "fine_detail_rms_round_it": 5.25,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 34.2); s2 BD197_s2_t1.png (disagreement median 7.9)"
+   ]
+  },
+  {
+   "box": [
+    222,
+    1115,
+    331,
+    1224
+   ],
+   "area_px": 5426,
+   "fine_detail_rms_inside": 7.52,
+   "fine_detail_rms_round_it": 6.05,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 60.5); s3 BD197_s3_t1.png (disagreement median 9.1)"
+   ]
+  },
+  {
+   "box": [
+    1061,
+    751,
+    1136,
+    933
+   ],
+   "area_px": 5417,
+   "fine_detail_rms_inside": 8.9,
+   "fine_detail_rms_round_it": 5.48,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 42.9); s2 BD197_s2_t1.png (disagreement median 8.7)"
+   ]
+  },
+  {
+   "box": [
+    588,
+    1380,
+    665,
+    1530
+   ],
+   "area_px": 4292,
+   "fine_detail_rms_inside": 8.57,
+   "fine_detail_rms_round_it": 6.67,
+   "hints": [
+    "takes over it: s3 BD197_s3_t1.png (disagreement median 7.9); s4 BD197_s4_t1.png (disagreement median 50.7)"
+   ]
+  },
+  {
+   "box": [
+    1202,
+    623,
+    1318,
+    696
+   ],
+   "area_px": 4153,
+   "fine_detail_rms_inside": 9.07,
+   "fine_detail_rms_round_it": 8.89,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 51.2); s2 BD197_s2_t1.png (disagreement median 9.7)"
+   ]
+  },
+  {
+   "box": [
+    1295,
+    751,
+    1363,
+    854
+   ],
+   "area_px": 2605,
+   "fine_detail_rms_inside": 9.96,
+   "fine_detail_rms_round_it": 7.29,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 46.1); s2 BD197_s2_t1.png (disagreement median 8.7)"
+   ]
+  },
+  {
+   "box": [
+    1027,
+    957,
+    1083,
+    1048
+   ],
+   "area_px": 2545,
+   "fine_detail_rms_inside": 10.72,
+   "fine_detail_rms_round_it": 4.72,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 75.8); s2 BD197_s2_t1.png (disagreement median 9.6); s3 BD197_s3_t1.png (disagreement median 81.1); s4 BD197_s4_t1.png (disagreement median 88.9)"
+   ]
+  },
+  {
+   "box": [
+    630,
+    1525,
+    680,
+    1610
+   ],
+   "area_px": 2092,
+   "fine_detail_rms_inside": 9.52,
+   "fine_detail_rms_round_it": 6.15,
+   "hints": [
+    "takes over it: s3 BD197_s3_t1.png (disagreement median 9.2); s4 BD197_s4_t1.png (disagreement median 70.9)"
+   ]
+  },
+  {
+   "box": [
+    1298,
+    625,
+    1356,
+    703
+   ],
+   "area_px": 2030,
+   "fine_detail_rms_inside": 8.62,
+   "fine_detail_rms_round_it": 8.31,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 64.5); s2 BD197_s2_t1.png (disagreement median 9.7)"
+   ]
+  },
+  {
+   "box": [
+    163,
+    2166,
+    213,
+    2235
+   ],
+   "area_px": 1837,
+   "fine_detail_rms_inside": 10.7,
+   "fine_detail_rms_round_it": 8.77,
+   "hints": [
+    "takes over it: s5 BD197_s5_t1.png (disagreement median 9.8)"
+   ]
+  },
+  {
+   "box": [
+    1322,
+    1458,
+    1352,
+    1583
+   ],
+   "area_px": 1820,
+   "fine_detail_rms_inside": 9.71,
+   "fine_detail_rms_round_it": 6.26,
+   "hints": [
+    "takes over it: s3 BD197_s3_t1.png (disagreement median 9.2); s4 BD197_s4_t1.png (disagreement median 55.0)"
+   ]
+  },
+  {
+   "box": [
+    1183,
+    710,
+    1243,
+    777
+   ],
+   "area_px": 1774,
+   "fine_detail_rms_inside": 11.01,
+   "fine_detail_rms_round_it": 8.47,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 61.6); s2 BD197_s2_t1.png (disagreement median 8.9)"
+   ]
+  },
+  {
+   "box": [
+    1572,
+    915,
+    1584,
+    1096
+   ],
+   "area_px": 1701,
+   "fine_detail_rms_inside": 8.9,
+   "fine_detail_rms_round_it": 3.58,
+   "hints": [
+    "takes over it: s1 BD197_s1_t1.png (disagreement median 16.9); s2 BD197_s2_t1.png (disagreement median 12.2); s3 BD197_s3_t1.png (disagreement median 17.7); s4 BD197_s4_t1.png (disagreement median 15.7)"
+   ]
+  }
+ ],
+ "enlarged_only_share": 0.0655,
+ "narrow_passes": 4,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 45851,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 1307,
+  "closed_mask_px_raised_from_0_to_1": 36193,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 1.382,
+    "p999": 10.0,
+    "max": 18
+   },
+   "plain_enlargement": {
+    "mean": 1.229,
+    "p999": 11.0,
+    "max": 24
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 2.19,
+    "p999": 18.0,
+    "max": 37
+   },
+   "plain_enlargement": {
+    "mean": 0.858,
+    "p999": 7.0,
+    "max": 15
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00868,
+  "share_under_by_more_than_12": 0.00367,
+  "share_over_by_more_than_24": 0.00124,
+  "share_under_by_more_than_24": 0.00025,
+  "largest_over": 74,
+  "largest_under": 48,
+  "clipped_share": 0.00984,
+  "clipped_share_approved": 0.00209
+ },
+ "sections": [
+  {
+   "section": "s1 BD197_s1_t1.png",
+   "box_frame": [
+    159,
+    225,
+    1599,
+    1302
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 10.062070846557617,
+   "refit": false
+  },
+  {
+   "section": "s2 BD197_s2_t1.png",
+   "box_frame": [
+    477,
+    225,
+    1914,
+    1302
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.751253128051758,
+   "refit": false
+  },
+  {
+   "section": "s3 BD197_s3_t1.png",
+   "box_frame": [
+    141,
+    996,
+    1578,
+    2073
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.33743143081665,
+   "refit": false
+  },
+  {
+   "section": "s4 BD197_s4_t1.png",
+   "box_frame": [
+    477,
+    996,
+    1914,
+    2073
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 10.445347785949707,
+   "refit": false
+  },
+  {
+   "section": "s5 BD197_s5_t1.png",
+   "box_frame": [
+    27,
+    1767,
+    1464,
+    2844
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 7.444533348083496,
+   "refit": false
+  },
+  {
+   "section": "s6 BD197_s6_t1.png",
+   "box_frame": [
+    570,
+    1767,
+    2007,
+    2844
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.9009947776794434,
+   "refit": false
+  },
+  {
+   "section": "s7 BD197_s7_t1.png",
+   "box_frame": [
+    27,
+    2538,
+    1464,
+    3615
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 14.744597434997559,
+   "refit": false
+  },
+  {
+   "section": "s8 BD197_s8_t1.png",
+   "box_frame": [
+    696,
+    2538,
+    2133,
+    3615
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.015842914581299,
+   "refit": false
+  }
+ ],
+ "seconds": 38.0,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   579,
+   0
+  ],
+  "specks_before_after": [
+   226,
+   1
+  ],
+  "frame_px_added_at_half_level": 5023,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.997811
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1198,
+    3264,
+    1698,
+    3744
+   ],
+   "frame_box": [
+    718,
+    1958,
+    1018,
+    2246
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1294,
+    1520,
+    1794,
+    2000
+   ],
+   "frame_box": [
+    776,
+    912,
+    1076,
+    1200
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1782,
+    2856,
+    2282,
+    3336
+   ],
+   "frame_box": [
+    1069,
+    1713,
+    1369,
+    2001
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    878,
+    1024,
+    1378,
+    1504
+   ],
+   "frame_box": [
+    526,
+    614,
+    826,
+    902
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    254,
+    3472,
+    754,
+    3952
+   ],
+   "frame_box": [
+    152,
+    2083,
+    452,
+    2371
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    1358,
+    2064,
+    1858,
+    2544
+   ],
+   "frame_box": [
+    814,
+    1238,
+    1114,
+    1526
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 12487387,
+  "mask_bytes": 510957,
+  "sheet_bytes": 964483
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

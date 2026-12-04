@@ -1,0 +1,3108 @@
+{
+ "BD195A": {
+  "code": "BD195A",
+  "limit": 12.0,
+  "failing_px": 12,
+  "largest_now": 18.2,
+  "kinds": {
+   "neither: the block can be met, the passes did not get there": 3,
+   "range": 9
+  },
+  "largest_best_possible_as_built": 16.33,
+  "largest_best_possible_weapon_px_only": 16.33,
+  "on_outline_px": 0,
+  "unclipped_passes_largest_after_24": 1.5,
+  "unclipped_passes_largest_after_400": 1.5,
+  "unclipped_passes_lowest_highest": [
+   -24.8,
+   285.3
+  ],
+  "pixels": [
+   {
+    "frame_xy": [
+     817,
+     602
+    ],
+    "now": 12.16,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     3,
+     2,
+     4
+    ],
+    "approved_3x3_green": [
+     [
+      12,
+      39,
+      202
+     ],
+     [
+      20,
+      2,
+      190
+     ],
+     [
+      22,
+      3,
+      120
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.0,
+     "no_range": 0.0,
+     "no_ground": 11.0,
+     "weapon_px_only": 11.0
+    },
+    "exact_needs": {
+     "lowest": -15.0,
+     "highest": 270.0
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.01,
+      "highest": 266.91
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.01,
+      "highest": 266.91
+     }
+    },
+    "passes_clipped_400": 12.19
+   },
+   {
+    "frame_xy": [
+     730,
+     974
+    ],
+    "now": 16.48,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     16,
+     12,
+     13
+    ],
+    "approved_3x3_green": [
+     [
+      15,
+      6,
+      157
+     ],
+     [
+      16,
+      12,
+      222
+     ],
+     [
+      30,
+      20,
+      100
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 15.0,
+     "no_range": 0.0,
+     "no_ground": 15.0,
+     "weapon_px_only": 15.0
+    },
+    "exact_needs": {
+     "lowest": -20.5,
+     "highest": 275.5
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     }
+    },
+    "passes_clipped_400": 16.69
+   },
+   {
+    "frame_xy": [
+     731,
+     974
+    ],
+    "now": 12.04,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     223,
+     222,
+     222
+    ],
+    "approved_3x3_green": [
+     [
+      6,
+      157,
+      173
+     ],
+     [
+      12,
+      222,
+      106
+     ],
+     [
+      20,
+      100,
+      32
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 15.0,
+     "no_range": 0.0,
+     "no_ground": 15.0,
+     "weapon_px_only": 15.0
+    },
+    "exact_needs": {
+     "lowest": -20.5,
+     "highest": 275.5
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     }
+    },
+    "passes_clipped_400": 11.63
+   },
+   {
+    "frame_xy": [
+     700,
+     1016
+    ],
+    "now": 15.08,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     253,
+     255,
+     255
+    ],
+    "approved_3x3_green": [
+     [
+      109,
+      251,
+      110
+     ],
+     [
+      164,
+      255,
+      61
+     ],
+     [
+      203,
+      235,
+      28
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 13.67,
+     "no_range": 0.0,
+     "no_ground": 13.67,
+     "weapon_px_only": 13.67
+    },
+    "exact_needs": {
+     "lowest": -18.6,
+     "highest": 273.6
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -16.41,
+      "highest": 278.94
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -16.41,
+      "highest": 278.94
+     }
+    },
+    "passes_clipped_400": 15.19
+   },
+   {
+    "frame_xy": [
+     700,
+     1017
+    ],
+    "now": 12.6,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     234,
+     235,
+     236
+    ],
+    "approved_3x3_green": [
+     [
+      164,
+      255,
+      61
+     ],
+     [
+      203,
+      235,
+      28
+     ],
+     [
+      230,
+      185,
+      15
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.33,
+     "no_range": 0.0,
+     "no_ground": 11.33,
+     "weapon_px_only": 11.33
+    },
+    "exact_needs": {
+     "lowest": -15.5,
+     "highest": 270.5
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.59,
+      "highest": 275.3
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.59,
+      "highest": 275.3
+     }
+    },
+    "passes_clipped_400": 12.56
+   },
+   {
+    "frame_xy": [
+     700,
+     1070
+    ],
+    "now": 12.48,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     15,
+     14,
+     16
+    ],
+    "approved_3x3_green": [
+     [
+      11,
+      73,
+      232
+     ],
+     [
+      16,
+      14,
+      215
+     ],
+     [
+      23,
+      2,
+      131
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.33,
+     "no_range": 0.0,
+     "no_ground": 11.33,
+     "weapon_px_only": 11.33
+    },
+    "exact_needs": {
+     "lowest": -15.5,
+     "highest": 270.5
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.68,
+      "highest": 267.17
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.68,
+      "highest": 267.17
+     }
+    },
+    "passes_clipped_400": 12.56
+   },
+   {
+    "frame_xy": [
+     778,
+     1195
+    ],
+    "now": 13.64,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     18,
+     19,
+     21
+    ],
+    "approved_3x3_green": [
+     [
+      16,
+      47,
+      236
+     ],
+     [
+      18,
+      19,
+      227
+     ],
+     [
+      17,
+      10,
+      164
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.33,
+     "no_range": 0.0,
+     "no_ground": 12.33,
+     "weapon_px_only": 12.33
+    },
+    "exact_needs": {
+     "lowest": -16.8,
+     "highest": 271.8
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.08,
+      "highest": 270.86
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.08,
+      "highest": 270.86
+     }
+    },
+    "passes_clipped_400": 13.69
+   },
+   {
+    "frame_xy": [
+     778,
+     1202
+    ],
+    "now": 16.32,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     241,
+     240,
+     241
+    ],
+    "approved_3x3_green": [
+     [
+      87,
+      182,
+      17
+     ],
+     [
+      130,
+      240,
+      28
+     ],
+     [
+      154,
+      253,
+      49
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 14.67,
+     "no_range": 0.0,
+     "no_ground": 14.67,
+     "weapon_px_only": 14.67
+    },
+    "exact_needs": {
+     "lowest": -20.0,
+     "highest": 275.0
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.74,
+      "highest": 283.08
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.74,
+      "highest": 283.08
+     }
+    },
+    "passes_clipped_400": 16.31
+   },
+   {
+    "frame_xy": [
+     778,
+     1203
+    ],
+    "now": 18.2,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     253,
+     253,
+     253
+    ],
+    "approved_3x3_green": [
+     [
+      130,
+      240,
+      28
+     ],
+     [
+      154,
+      253,
+      49
+     ],
+     [
+      88,
+      186,
+      39
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 16.33,
+     "no_range": 0.0,
+     "no_ground": 16.33,
+     "weapon_px_only": 16.33
+    },
+    "exact_needs": {
+     "lowest": -22.3,
+     "highest": 277.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     }
+    },
+    "passes_clipped_400": 18.19
+   },
+   {
+    "frame_xy": [
+     779,
+     1203
+    ],
+    "now": 12.6,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     52,
+     49,
+     50
+    ],
+    "approved_3x3_green": [
+     [
+      240,
+      28,
+      20
+     ],
+     [
+      253,
+      49,
+      24
+     ],
+     [
+      186,
+      39,
+      30
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 16.33,
+     "no_range": 0.0,
+     "no_ground": 16.33,
+     "weapon_px_only": 16.33
+    },
+    "exact_needs": {
+     "lowest": -22.3,
+     "highest": 277.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     }
+    },
+    "passes_clipped_400": 12.62
+   },
+   {
+    "frame_xy": [
+     1111,
+     3301
+    ],
+    "now": 13.32,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     245,
+     236,
+     218
+    ],
+    "approved_3x3_green": [
+     [
+      173,
+      41,
+      55
+     ],
+     [
+      231,
+      236,
+      236
+     ],
+     [
+      175,
+      204,
+      179
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.67,
+     "no_range": 0.0,
+     "no_ground": 12.67,
+     "weapon_px_only": 12.67
+    },
+    "exact_needs": {
+     "lowest": -17.3,
+     "highest": 272.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.06,
+      "highest": 275.82
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.07,
+      "highest": 275.82
+     }
+    },
+    "passes_clipped_400": 12.19
+   },
+   {
+    "frame_xy": [
+     1112,
+     3301
+    ],
+    "now": 13.96,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     253,
+     236,
+     213
+    ],
+    "approved_3x3_green": [
+     [
+      41,
+      55,
+      73
+     ],
+     [
+      236,
+      236,
+      242
+     ],
+     [
+      204,
+      179,
+      166
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.67,
+     "no_range": 0.0,
+     "no_ground": 12.67,
+     "weapon_px_only": 12.67
+    },
+    "exact_needs": {
+     "lowest": -17.3,
+     "highest": 272.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.46,
+      "lowest": -13.06,
+      "highest": 275.82
+     },
+     "400": {
+      "largest_at_pixel": 1.46,
+      "lowest": -13.07,
+      "highest": 275.82
+     }
+    },
+    "passes_clipped_400": 14.06
+   }
+  ]
+ },
+ "BD195B": {
+  "code": "BD195B",
+  "limit": 12.0,
+  "failing_px": 13,
+  "largest_now": 18.2,
+  "kinds": {
+   "neither: the block can be met, the passes did not get there": 4,
+   "range": 9
+  },
+  "largest_best_possible_as_built": 16.33,
+  "largest_best_possible_weapon_px_only": 16.33,
+  "on_outline_px": 0,
+  "unclipped_passes_largest_after_24": 1.5,
+  "unclipped_passes_largest_after_400": 1.5,
+  "unclipped_passes_lowest_highest": [
+   -24.8,
+   285.3
+  ],
+  "pixels": [
+   {
+    "frame_xy": [
+     817,
+     602
+    ],
+    "now": 12.16,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     3,
+     2,
+     4
+    ],
+    "approved_3x3_green": [
+     [
+      12,
+      39,
+      202
+     ],
+     [
+      20,
+      2,
+      190
+     ],
+     [
+      22,
+      3,
+      120
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.0,
+     "no_range": 0.0,
+     "no_ground": 11.0,
+     "weapon_px_only": 11.0
+    },
+    "exact_needs": {
+     "lowest": -15.0,
+     "highest": 270.0
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.01,
+      "highest": 266.91
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.01,
+      "highest": 266.91
+     }
+    },
+    "passes_clipped_400": 12.19
+   },
+   {
+    "frame_xy": [
+     730,
+     974
+    ],
+    "now": 16.48,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     16,
+     12,
+     13
+    ],
+    "approved_3x3_green": [
+     [
+      15,
+      6,
+      157
+     ],
+     [
+      16,
+      12,
+      222
+     ],
+     [
+      30,
+      20,
+      100
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 15.0,
+     "no_range": 0.0,
+     "no_ground": 15.0,
+     "weapon_px_only": 15.0
+    },
+    "exact_needs": {
+     "lowest": -20.5,
+     "highest": 275.5
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     }
+    },
+    "passes_clipped_400": 16.69
+   },
+   {
+    "frame_xy": [
+     731,
+     974
+    ],
+    "now": 12.04,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     223,
+     222,
+     222
+    ],
+    "approved_3x3_green": [
+     [
+      6,
+      157,
+      173
+     ],
+     [
+      12,
+      222,
+      106
+     ],
+     [
+      20,
+      100,
+      32
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 15.0,
+     "no_range": 0.0,
+     "no_ground": 15.0,
+     "weapon_px_only": 15.0
+    },
+    "exact_needs": {
+     "lowest": -20.5,
+     "highest": 275.5
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.79,
+      "highest": 271.64
+     }
+    },
+    "passes_clipped_400": 11.63
+   },
+   {
+    "frame_xy": [
+     700,
+     1016
+    ],
+    "now": 15.08,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     253,
+     255,
+     255
+    ],
+    "approved_3x3_green": [
+     [
+      109,
+      251,
+      110
+     ],
+     [
+      164,
+      255,
+      61
+     ],
+     [
+      203,
+      235,
+      28
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 13.67,
+     "no_range": 0.0,
+     "no_ground": 13.67,
+     "weapon_px_only": 13.67
+    },
+    "exact_needs": {
+     "lowest": -18.6,
+     "highest": 273.6
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -16.41,
+      "highest": 278.94
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -16.41,
+      "highest": 278.94
+     }
+    },
+    "passes_clipped_400": 15.19
+   },
+   {
+    "frame_xy": [
+     700,
+     1017
+    ],
+    "now": 12.6,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     234,
+     235,
+     236
+    ],
+    "approved_3x3_green": [
+     [
+      164,
+      255,
+      61
+     ],
+     [
+      203,
+      235,
+      28
+     ],
+     [
+      230,
+      185,
+      15
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.33,
+     "no_range": 0.0,
+     "no_ground": 11.33,
+     "weapon_px_only": 11.33
+    },
+    "exact_needs": {
+     "lowest": -15.5,
+     "highest": 270.5
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.59,
+      "highest": 275.3
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.59,
+      "highest": 275.3
+     }
+    },
+    "passes_clipped_400": 12.56
+   },
+   {
+    "frame_xy": [
+     700,
+     1070
+    ],
+    "now": 12.48,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     15,
+     14,
+     16
+    ],
+    "approved_3x3_green": [
+     [
+      11,
+      73,
+      232
+     ],
+     [
+      16,
+      14,
+      215
+     ],
+     [
+      23,
+      2,
+      131
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.33,
+     "no_range": 0.0,
+     "no_ground": 11.33,
+     "weapon_px_only": 11.33
+    },
+    "exact_needs": {
+     "lowest": -15.5,
+     "highest": 270.5
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.68,
+      "highest": 267.17
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -18.68,
+      "highest": 267.17
+     }
+    },
+    "passes_clipped_400": 12.56
+   },
+   {
+    "frame_xy": [
+     778,
+     1195
+    ],
+    "now": 13.64,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     18,
+     19,
+     21
+    ],
+    "approved_3x3_green": [
+     [
+      16,
+      47,
+      236
+     ],
+     [
+      18,
+      19,
+      227
+     ],
+     [
+      17,
+      10,
+      164
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.33,
+     "no_range": 0.0,
+     "no_ground": 12.33,
+     "weapon_px_only": 12.33
+    },
+    "exact_needs": {
+     "lowest": -16.8,
+     "highest": 271.8
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.08,
+      "highest": 270.86
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -24.08,
+      "highest": 270.86
+     }
+    },
+    "passes_clipped_400": 13.69
+   },
+   {
+    "frame_xy": [
+     778,
+     1202
+    ],
+    "now": 16.32,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     241,
+     240,
+     241
+    ],
+    "approved_3x3_green": [
+     [
+      87,
+      182,
+      17
+     ],
+     [
+      130,
+      240,
+      28
+     ],
+     [
+      154,
+      253,
+      49
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 14.67,
+     "no_range": 0.0,
+     "no_ground": 14.67,
+     "weapon_px_only": 14.67
+    },
+    "exact_needs": {
+     "lowest": -20.0,
+     "highest": 275.0
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.74,
+      "highest": 283.08
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.74,
+      "highest": 283.08
+     }
+    },
+    "passes_clipped_400": 16.31
+   },
+   {
+    "frame_xy": [
+     778,
+     1203
+    ],
+    "now": 18.2,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     253,
+     253,
+     253
+    ],
+    "approved_3x3_green": [
+     [
+      130,
+      240,
+      28
+     ],
+     [
+      154,
+      253,
+      49
+     ],
+     [
+      88,
+      186,
+      39
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 16.33,
+     "no_range": 0.0,
+     "no_ground": 16.33,
+     "weapon_px_only": 16.33
+    },
+    "exact_needs": {
+     "lowest": -22.3,
+     "highest": 277.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     }
+    },
+    "passes_clipped_400": 18.19
+   },
+   {
+    "frame_xy": [
+     779,
+     1203
+    ],
+    "now": 12.6,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     52,
+     49,
+     50
+    ],
+    "approved_3x3_green": [
+     [
+      240,
+      28,
+      20
+     ],
+     [
+      253,
+      49,
+      24
+     ],
+     [
+      186,
+      39,
+      30
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 16.33,
+     "no_range": 0.0,
+     "no_ground": 16.33,
+     "weapon_px_only": 16.33
+    },
+    "exact_needs": {
+     "lowest": -22.3,
+     "highest": 277.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -19.65,
+      "highest": 285.31
+     }
+    },
+    "passes_clipped_400": 12.62
+   },
+   {
+    "frame_xy": [
+     1080,
+     2617
+    ],
+    "now": 12.12,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     255,
+     255,
+     230
+    ],
+    "approved_3x3_green": [
+     [
+      79,
+      69,
+      67
+     ],
+     [
+      255,
+      255,
+      232
+     ],
+     [
+      224,
+      227,
+      235
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.0,
+     "no_range": 0.0,
+     "no_ground": 11.0,
+     "weapon_px_only": 11.0
+    },
+    "exact_needs": {
+     "lowest": -15.0,
+     "highest": 270.0
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -12.29,
+      "highest": 273.71
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -12.29,
+      "highest": 273.71
+     }
+    },
+    "passes_clipped_400": 12.19
+   },
+   {
+    "frame_xy": [
+     1111,
+     3301
+    ],
+    "now": 13.32,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     245,
+     236,
+     218
+    ],
+    "approved_3x3_green": [
+     [
+      173,
+      41,
+      55
+     ],
+     [
+      231,
+      236,
+      236
+     ],
+     [
+      175,
+      204,
+      179
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.67,
+     "no_range": 0.0,
+     "no_ground": 12.67,
+     "weapon_px_only": 12.67
+    },
+    "exact_needs": {
+     "lowest": -17.3,
+     "highest": 272.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.06,
+      "highest": 275.82
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -13.07,
+      "highest": 275.82
+     }
+    },
+    "passes_clipped_400": 12.19
+   },
+   {
+    "frame_xy": [
+     1112,
+     3301
+    ],
+    "now": 13.96,
+    "alpha": 255,
+    "on_outline": false,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     253,
+     236,
+     213
+    ],
+    "approved_3x3_green": [
+     [
+      41,
+      55,
+      73
+     ],
+     [
+      236,
+      236,
+      242
+     ],
+     [
+      204,
+      179,
+      166
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.67,
+     "no_range": 0.0,
+     "no_ground": 12.67,
+     "weapon_px_only": 12.67
+    },
+    "exact_needs": {
+     "lowest": -17.3,
+     "highest": 272.3
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.46,
+      "lowest": -13.06,
+      "highest": 275.82
+     },
+     "400": {
+      "largest_at_pixel": 1.46,
+      "lowest": -13.07,
+      "highest": 275.82
+     }
+    },
+    "passes_clipped_400": 14.06
+   }
+  ]
+ },
+ "SW127": {
+  "code": "SW127",
+  "limit": 12.0,
+  "failing_px": 7,
+  "largest_now": 17.92,
+  "kinds": {
+   "range": 2,
+   "neither: the block can be met, the passes did not get there": 4,
+   "range and mask rule together": 1
+  },
+  "largest_best_possible_as_built": 15.0,
+  "largest_best_possible_weapon_px_only": 15.0,
+  "on_outline_px": 7,
+  "unclipped_passes_largest_after_24": 1.73,
+  "unclipped_passes_largest_after_400": 1.5,
+  "unclipped_passes_lowest_highest": [
+   -57.1,
+   281.7
+  ],
+  "pixels": [
+   {
+    "frame_xy": [
+     1365,
+     676
+    ],
+    "now": 16.48,
+    "alpha": 255,
+    "on_outline": true,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     251,
+     252,
+     254
+    ],
+    "approved_3x3_green": [
+     [
+      252,
+      252,
+      105
+     ],
+     [
+      252,
+      252,
+      51
+     ],
+     [
+      252,
+      51,
+      51
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      20
+     ],
+     [
+      255,
+      255,
+      254
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 3,
+    "best_possible": {
+     "as_built": 15.0,
+     "no_range": 0.0,
+     "no_ground": 15.0,
+     "weapon_px_only": 15.0
+    },
+    "exact_needs": {
+     "lowest": -20.5,
+     "highest": 275.5
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.36,
+      "highest": 281.67
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.36,
+      "highest": 281.67
+     }
+    },
+    "passes_clipped_400": 16.52
+   },
+   {
+    "frame_xy": [
+     1365,
+     677
+    ],
+    "now": 12.04,
+    "alpha": 255,
+    "on_outline": true,
+    "ground_px_in_block": 0,
+    "frame_px_of_block_outside_weapon": 0,
+    "approved_value": [
+     93,
+     51,
+     59
+    ],
+    "approved_3x3_green": [
+     [
+      252,
+      252,
+      51
+     ],
+     [
+      252,
+      51,
+      51
+     ],
+     [
+      207,
+      51,
+      51
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      255,
+      255,
+      254
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 3,
+    "best_possible": {
+     "as_built": 15.0,
+     "no_range": 0.0,
+     "no_ground": 15.0,
+     "weapon_px_only": 15.0
+    },
+    "exact_needs": {
+     "lowest": -20.5,
+     "highest": 275.5
+    },
+    "kind": "range",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.36,
+      "highest": 281.67
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -17.36,
+      "highest": 281.67
+     }
+    },
+    "passes_clipped_400": 11.96
+   },
+   {
+    "frame_xy": [
+     1033,
+     3664
+    ],
+    "now": 13.32,
+    "alpha": 172,
+    "on_outline": true,
+    "ground_px_in_block": 3,
+    "frame_px_of_block_outside_weapon": 4,
+    "approved_value": [
+     22,
+     17,
+     20
+    ],
+    "approved_3x3_green": [
+     [
+      226,
+      153,
+      30
+     ],
+     [
+      124,
+      17,
+      110
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      217,
+      82,
+      148
+     ],
+     [
+      28,
+      172,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 9.03,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -30.1,
+     "highest": 285.1
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.62,
+      "lowest": -43.36,
+      "highest": 275.49
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -44.32,
+      "highest": 275.79
+     }
+    },
+    "passes_clipped_400": 11.66
+   },
+   {
+    "frame_xy": [
+     1156,
+     3673
+    ],
+    "now": 16.28,
+    "alpha": 183,
+    "on_outline": true,
+    "ground_px_in_block": 7,
+    "frame_px_of_block_outside_weapon": 5,
+    "approved_value": [
+     28,
+     11,
+     17
+    ],
+    "approved_3x3_green": [
+     [
+      70,
+      45,
+      110
+     ],
+     [
+      14,
+      11,
+      110
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      59,
+      113,
+      0
+     ],
+     [
+      173,
+      183,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.71,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -44.7,
+     "highest": 260.8
+    },
+    "kind": "range and mask rule together",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.73,
+      "lowest": -50.91,
+      "highest": 146.4
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -55.15,
+      "highest": 146.08
+     }
+    },
+    "passes_clipped_400": 15.69
+   },
+   {
+    "frame_xy": [
+     955,
+     3676
+    ],
+    "now": 17.92,
+    "alpha": 178,
+    "on_outline": true,
+    "ground_px_in_block": 5,
+    "frame_px_of_block_outside_weapon": 5,
+    "approved_value": [
+     22,
+     5,
+     14
+    ],
+    "approved_3x3_green": [
+     [
+      110,
+      81,
+      110
+     ],
+     [
+      110,
+      5,
+      27
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      0,
+      40,
+      31
+     ],
+     [
+      0,
+      178,
+      132
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.33,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -33.8,
+     "highest": 288.8
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.65,
+      "lowest": -54.59,
+      "highest": 185.46
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -55.66,
+      "highest": 185.46
+     }
+    },
+    "passes_clipped_400": 13.5
+   },
+   {
+    "frame_xy": [
+     970,
+     3682
+    ],
+    "now": 12.16,
+    "alpha": 242,
+    "on_outline": true,
+    "ground_px_in_block": 6,
+    "frame_px_of_block_outside_weapon": 4,
+    "approved_value": [
+     37,
+     17,
+     25
+    ],
+    "approved_3x3_green": [
+     [
+      29,
+      41,
+      72
+     ],
+     [
+      110,
+      17,
+      8
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      191,
+      149,
+      72
+     ],
+     [
+      0,
+      242,
+      255
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 8.78,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -26.4,
+     "highest": 268.0
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.65,
+      "lowest": -36.44,
+      "highest": 173.0
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -39.26,
+      "highest": 173.0
+     }
+    },
+    "passes_clipped_400": 11.14
+   },
+   {
+    "frame_xy": [
+     1003,
+     3682
+    ],
+    "now": 17.16,
+    "alpha": 254,
+    "on_outline": true,
+    "ground_px_in_block": 6,
+    "frame_px_of_block_outside_weapon": 4,
+    "approved_value": [
+     33,
+     7,
+     21
+    ],
+    "approved_3x3_green": [
+     [
+      75,
+      48,
+      39
+     ],
+     [
+      10,
+      7,
+      110
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      76,
+      115,
+      146
+     ],
+     [
+      217,
+      254,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 11.78,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -35.5,
+     "highest": 274.9
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.71,
+      "lowest": -53.36,
+      "highest": 187.0
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -57.06,
+      "highest": 187.0
+     }
+    },
+    "passes_clipped_400": 15.11
+   }
+  ]
+ },
+ "BD77": {
+  "code": "BD77",
+  "limit": 12.0,
+  "failing_px": 3,
+  "largest_now": 23.48,
+  "kinds": {
+   "range and mask rule together": 2,
+   "neither: the block can be met, the passes did not get there": 1
+  },
+  "largest_best_possible_as_built": 17.28,
+  "largest_best_possible_weapon_px_only": 0.0,
+  "on_outline_px": 3,
+  "unclipped_passes_largest_after_24": 1.82,
+  "unclipped_passes_largest_after_400": 1.5,
+  "unclipped_passes_lowest_highest": [
+   -82.5,
+   171.5
+  ],
+  "pixels": [
+   {
+    "frame_xy": [
+     1540,
+     3655
+    ],
+    "now": 23.48,
+    "alpha": 255,
+    "on_outline": true,
+    "ground_px_in_block": 5,
+    "frame_px_of_block_outside_weapon": 3,
+    "approved_value": [
+     11,
+     9,
+     4
+    ],
+    "approved_3x3_green": [
+     [
+      19,
+      16,
+      10
+     ],
+     [
+      17,
+      9,
+      110
+     ],
+     [
+      8,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      227,
+      235,
+      252
+     ],
+     [
+      234,
+      255,
+      0
+     ],
+     [
+      255,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 17.28,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -46.6,
+     "highest": 255.0
+    },
+    "kind": "range and mask rule together",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.82,
+      "lowest": -76.27,
+      "highest": 155.4
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -82.46,
+      "highest": 152.14
+     }
+    },
+    "passes_clipped_400": 23.2
+   },
+   {
+    "frame_xy": [
+     1537,
+     3658
+    ],
+    "now": 18.96,
+    "alpha": 245,
+    "on_outline": true,
+    "ground_px_in_block": 6,
+    "frame_px_of_block_outside_weapon": 4,
+    "approved_value": [
+     14,
+     13,
+     9
+    ],
+    "approved_3x3_green": [
+     [
+      15,
+      11,
+      11
+     ],
+     [
+      10,
+      13,
+      110
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      234,
+      248,
+      248
+     ],
+     [
+      249,
+      245,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 14.52,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -43.7,
+     "highest": 255.0
+    },
+    "kind": "range and mask rule together",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.79,
+      "lowest": -60.02,
+      "highest": 172.02
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -66.2,
+      "highest": 171.49
+     }
+    },
+    "passes_clipped_400": 18.73
+   },
+   {
+    "frame_xy": [
+     1528,
+     3664
+    ],
+    "now": 13.08,
+    "alpha": 243,
+    "on_outline": true,
+    "ground_px_in_block": 3,
+    "frame_px_of_block_outside_weapon": 2,
+    "approved_value": [
+     13,
+     8,
+     4
+    ],
+    "approved_3x3_green": [
+     [
+      18,
+      13,
+      6
+     ],
+     [
+      12,
+      8,
+      22
+     ],
+     [
+      32,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      217,
+      230,
+      247
+     ],
+     [
+      234,
+      243,
+      211
+     ],
+     [
+      189,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 10.35,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -18.3,
+     "highest": 255.0
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.54,
+      "lowest": -29.8,
+      "highest": 134.05
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -30.04,
+      "highest": 134.05
+     }
+    },
+    "passes_clipped_400": 12.23
+   }
+  ]
+ },
+ "TR94": {
+  "code": "TR94",
+  "limit": 12.0,
+  "failing_px": 5,
+  "largest_now": 17.36,
+  "kinds": {
+   "range and mask rule together": 4,
+   "neither: the block can be met, the passes did not get there": 1
+  },
+  "largest_best_possible_as_built": 14.93,
+  "largest_best_possible_weapon_px_only": 0.0,
+  "on_outline_px": 5,
+  "unclipped_passes_largest_after_24": 2.44,
+  "unclipped_passes_largest_after_400": 1.5,
+  "unclipped_passes_lowest_highest": [
+   -81.8,
+   195.0
+  ],
+  "pixels": [
+   {
+    "frame_xy": [
+     955,
+     3618
+    ],
+    "now": 12.08,
+    "alpha": 232,
+    "on_outline": true,
+    "ground_px_in_block": 12,
+    "frame_px_of_block_outside_weapon": 6,
+    "approved_value": [
+     33,
+     24,
+     20
+    ],
+    "approved_3x3_green": [
+     [
+      110,
+      24,
+      57
+     ],
+     [
+      110,
+      24,
+      28
+     ],
+     [
+      110,
+      110,
+      16
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      0,
+      233,
+      144
+     ],
+     [
+      0,
+      232,
+      223
+     ],
+     [
+      0,
+      0,
+      255
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 12.41,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -54.4,
+     "highest": 255.0
+    },
+    "kind": "range and mask rule together",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 2.44,
+      "lowest": -55.51,
+      "highest": 174.64
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -73.87,
+      "highest": 183.47
+     }
+    },
+    "passes_clipped_400": 10.23
+   },
+   {
+    "frame_xy": [
+     958,
+     3622
+    ],
+    "now": 12.6,
+    "alpha": 239,
+    "on_outline": true,
+    "ground_px_in_block": 3,
+    "frame_px_of_block_outside_weapon": 3,
+    "approved_value": [
+     30,
+     23,
+     16
+    ],
+    "approved_3x3_green": [
+     [
+      22,
+      32,
+      67
+     ],
+     [
+      110,
+      23,
+      44
+     ],
+     [
+      110,
+      110,
+      18
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      240,
+      212,
+      116
+     ],
+     [
+      0,
+      239,
+      179
+     ],
+     [
+      0,
+      0,
+      250
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 7.34,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -18.2,
+     "highest": 273.2
+    },
+    "kind": "neither: the block can be met, the passes did not get there",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.59,
+      "lowest": -37.73,
+      "highest": 184.09
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -38.4,
+      "highest": 184.39
+     }
+    },
+    "passes_clipped_400": 9.52
+   },
+   {
+    "frame_xy": [
+     1112,
+     3682
+    ],
+    "now": 14.88,
+    "alpha": 253,
+    "on_outline": true,
+    "ground_px_in_block": 1,
+    "frame_px_of_block_outside_weapon": 1,
+    "approved_value": [
+     1,
+     2,
+     0
+    ],
+    "approved_3x3_green": [
+     [
+      58,
+      52,
+      49
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      2,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      122,
+      138,
+      144
+     ],
+     [
+      254,
+      253,
+      255
+     ],
+     [
+      253,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 14.34,
+     "no_range": 0.0,
+     "no_ground": 4.04,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -21.3,
+     "highest": 255.0
+    },
+    "kind": "range and mask rule together",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 0.55,
+      "lowest": -34.74,
+      "highest": 146.57
+     },
+     "400": {
+      "largest_at_pixel": 0.51,
+      "lowest": -38.85,
+      "highest": 152.7
+     }
+    },
+    "passes_clipped_400": 15.25
+   },
+   {
+    "frame_xy": [
+     1113,
+     3682
+    ],
+    "now": 17.36,
+    "alpha": 255,
+    "on_outline": true,
+    "ground_px_in_block": 12,
+    "frame_px_of_block_outside_weapon": 6,
+    "approved_value": [
+     0,
+     0,
+     0
+    ],
+    "approved_3x3_green": [
+     [
+      52,
+      49,
+      43
+     ],
+     [
+      2,
+      0,
+      110
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      138,
+      144,
+      157
+     ],
+     [
+      253,
+      255,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 14.93,
+     "no_range": 0.0,
+     "no_ground": 0.0,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -49.2,
+     "highest": 271.8
+    },
+    "kind": "range and mask rule together",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 2.32,
+      "lowest": -65.39,
+      "highest": 176.65
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -81.83,
+      "highest": 194.99
+     }
+    },
+    "passes_clipped_400": 16.61
+   },
+   {
+    "frame_xy": [
+     1111,
+     3683
+    ],
+    "now": 15.48,
+    "alpha": 253,
+    "on_outline": true,
+    "ground_px_in_block": 1,
+    "frame_px_of_block_outside_weapon": 1,
+    "approved_value": [
+     0,
+     2,
+     0
+    ],
+    "approved_3x3_green": [
+     [
+      2,
+      1,
+      2
+     ],
+     [
+      3,
+      2,
+      110
+     ],
+     [
+      110,
+      110,
+      110
+     ]
+    ],
+    "alpha_3x3": [
+     [
+      250,
+      254,
+      253
+     ],
+     [
+      253,
+      253,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "faint_edge_px_in_block": 0,
+    "best_possible": {
+     "as_built": 14.34,
+     "no_range": 0.0,
+     "no_ground": 4.04,
+     "weapon_px_only": 0.0
+    },
+    "exact_needs": {
+     "lowest": -21.3,
+     "highest": 255.0
+    },
+    "kind": "range and mask rule together",
+    "passes_unclipped": {
+     "24": {
+      "largest_at_pixel": 1.52,
+      "lowest": -34.74,
+      "highest": 146.57
+     },
+     "400": {
+      "largest_at_pixel": 1.5,
+      "lowest": -38.85,
+      "highest": 152.7
+     }
+    },
+    "passes_clipped_400": 15.25
+   }
+  ]
+ }
+}

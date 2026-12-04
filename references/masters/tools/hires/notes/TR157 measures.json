@@ -1,0 +1,370 @@
+{
+ "code": "TR157",
+ "name": "Mirror-shard daggers",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1169,
+   0.1171,
+   0.1175
+  ],
+  "p999": [
+   0.64,
+   0.6,
+   0.56
+  ],
+  "max": [
+   9.84,
+   10.84,
+   9.84
+  ],
+  "mean_worst": 0.1175,
+  "p999_worst": 0.64,
+  "max_worst": 10.84,
+  "weapon_px": 2580445,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.999971,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 21,
+  "added_at_half_level_px": 52,
+  "mask_vs_approved_alpha_max": 0.2408,
+  "mask_vs_approved_alpha_mean_on_edge": 0.0038
+ },
+ "gain": {
+  "laplacian_ratio": 1.989,
+  "gradient_ratio": 1.195,
+  "laplacian_ratio_where_detail": 1.997,
+  "laplacian_ratio_where_enlarged_only": 1.921,
+  "gradient_ratio_where_detail": 1.19,
+  "control_laplacian_ratio": 1.597,
+  "laplacian_ratio_over_control": 1.246,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 1.109,
+   "control": 1.488,
+   "rendered": 1.813
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9954,
+  "share_over_half": 0.9966
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [],
+ "enlarged_only_share": 0.0034,
+ "narrow_passes": 7,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 19789,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 820,
+  "closed_mask_px_raised_from_0_to_1": 16763,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 0.609,
+    "p999": 8.0,
+    "max": 16
+   },
+   "plain_enlargement": {
+    "mean": 0.368,
+    "p999": 6.0,
+    "max": 23
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 0.911,
+    "p999": 12.0,
+    "max": 30
+   },
+   "plain_enlargement": {
+    "mean": 0.26,
+    "p999": 4.0,
+    "max": 13
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00034,
+  "share_under_by_more_than_12": 0.00034,
+  "share_over_by_more_than_24": 1e-05,
+  "share_under_by_more_than_24": 4e-05,
+  "largest_over": 44,
+  "largest_under": 60,
+  "clipped_share": 0.0079,
+  "clipped_share_approved": 0.00487
+ },
+ "sections": [
+  {
+   "section": "s1 TR157_s1_t1.png",
+   "box_frame": [
+    246,
+    186,
+    1683,
+    1266
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.2500393390655518,
+   "refit": false
+  },
+  {
+   "section": "s2 TR157_s2_t2.png",
+   "box_frame": [
+    480,
+    186,
+    1920,
+    1266
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.1814382076263428,
+   "refit": false
+  },
+  {
+   "section": "s3 TR157_s3_t1.png",
+   "box_frame": [
+    168,
+    984,
+    1605,
+    2061
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.071352958679199,
+   "refit": false
+  },
+  {
+   "section": "s4 TR157_s4_t1.png",
+   "box_frame": [
+    555,
+    984,
+    1992,
+    2061
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.147430419921875,
+   "refit": false
+  },
+  {
+   "section": "s5 TR157_s5_t1.png",
+   "box_frame": [
+    27,
+    1779,
+    1464,
+    2856
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.088691473007202,
+   "refit": false
+  },
+  {
+   "section": "s6 TR157_s6_t1.png",
+   "box_frame": [
+    696,
+    1779,
+    2133,
+    2856
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.957887887954712,
+   "refit": false
+  },
+  {
+   "section": "s7 TR157_s7_t1.png",
+   "box_frame": [
+    360,
+    2574,
+    1797,
+    3651
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.4098020792007446,
+   "refit": false
+  }
+ ],
+ "seconds": 39.7,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   214,
+   0
+  ],
+  "specks_before_after": [
+   40,
+   1
+  ],
+  "frame_px_added_at_half_level": 1250,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.999508
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    2254,
+    1384,
+    2754,
+    1864
+   ],
+   "frame_box": [
+    1352,
+    830,
+    1652,
+    1118
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    886,
+    2952,
+    1386,
+    3432
+   ],
+   "frame_box": [
+    531,
+    1771,
+    831,
+    2059
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    2166,
+    2896,
+    2666,
+    3376
+   ],
+   "frame_box": [
+    1299,
+    1737,
+    1599,
+    2025
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    2382,
+    840,
+    2882,
+    1320
+   ],
+   "frame_box": [
+    1429,
+    504,
+    1729,
+    792
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    190,
+    3480,
+    690,
+    3960
+   ],
+   "frame_box": [
+    114,
+    2088,
+    414,
+    2376
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    2422,
+    4192,
+    2922,
+    4672
+   ],
+   "frame_box": [
+    1453,
+    2515,
+    1753,
+    2803
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 10605896,
+  "mask_bytes": 298386,
+  "sheet_bytes": 554834
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

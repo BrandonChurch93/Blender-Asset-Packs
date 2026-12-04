@@ -1,0 +1,468 @@
+{
+ "code": "TR287",
+ "name": "Carousel charger war axe",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1275,
+   0.1226,
+   0.1215
+  ],
+  "p999": [
+   1.88,
+   1.0,
+   0.72
+  ],
+  "max": [
+   10.64,
+   9.0,
+   9.8
+  ],
+  "mean_worst": 0.1275,
+  "p999_worst": 1.88,
+  "max_worst": 10.64,
+  "weapon_px": 2228672,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.999892,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 81,
+  "added_at_half_level_px": 152,
+  "mask_vs_approved_alpha_max": 0.2143,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00566
+ },
+ "gain": {
+  "laplacian_ratio": 2.452,
+  "gradient_ratio": 1.384,
+  "laplacian_ratio_where_detail": 2.603,
+  "laplacian_ratio_where_enlarged_only": 2.048,
+  "gradient_ratio_where_detail": 1.366,
+  "control_laplacian_ratio": 1.912,
+  "laplacian_ratio_over_control": 1.283,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 1.877,
+   "control": 2.716,
+   "rendered": 3.474
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9651,
+  "share_over_half": 0.9692
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [
+  {
+   "box": [
+    592,
+    1760,
+    804,
+    1872
+   ],
+   "area_px": 6631,
+   "fine_detail_rms_inside": 7.12,
+   "fine_detail_rms_round_it": 5.69,
+   "hints": [
+    "takes over it: s2 TR287_s2_t1.png (disagreement median 7.5); s3 TR287_s3_t1.png (disagreement median 26.3); s4 TR287_s4_t2.png (disagreement median 10.8); s5 TR287_s5_t2.png (disagreement median 13.2)"
+   ]
+  },
+  {
+   "box": [
+    623,
+    1566,
+    767,
+    1660
+   ],
+   "area_px": 5576,
+   "fine_detail_rms_inside": 7.93,
+   "fine_detail_rms_round_it": 4.92,
+   "hints": [
+    "takes over it: s2 TR287_s2_t1.png (disagreement median 7.5); s3 TR287_s3_t1.png (disagreement median 38.8)"
+   ]
+  },
+  {
+   "box": [
+    404,
+    1536,
+    582,
+    1673
+   ],
+   "area_px": 5558,
+   "fine_detail_rms_inside": 6.45,
+   "fine_detail_rms_round_it": 5.15,
+   "hints": [
+    "takes over it: s2 TR287_s2_t1.png (disagreement median 3.0)"
+   ]
+  },
+  {
+   "box": [
+    585,
+    1893,
+    731,
+    2002
+   ],
+   "area_px": 4053,
+   "fine_detail_rms_inside": 7.9,
+   "fine_detail_rms_round_it": 5.51,
+   "hints": [
+    "takes over it: s2 TR287_s2_t1.png (disagreement median 15.7); s3 TR287_s3_t1.png (disagreement median 29.5); s4 TR287_s4_t2.png (disagreement median 4.0); s5 TR287_s5_t2.png (disagreement median 13.6)"
+   ]
+  },
+  {
+   "box": [
+    400,
+    1921,
+    508,
+    1998
+   ],
+   "area_px": 3050,
+   "fine_detail_rms_inside": 8.45,
+   "fine_detail_rms_round_it": 6.27,
+   "hints": [
+    "takes over it: s2 TR287_s2_t1.png (disagreement median 42.1); s4 TR287_s4_t2.png (disagreement median 7.9); s5 TR287_s5_t2.png (disagreement median 38.6)"
+   ]
+  },
+  {
+   "box": [
+    1203,
+    2890,
+    1233,
+    3010
+   ],
+   "area_px": 2246,
+   "fine_detail_rms_inside": 5.62,
+   "fine_detail_rms_round_it": 5.37,
+   "hints": [
+    "takes over it: s6 TR287_s6_t3.png (disagreement median 9.7, section failed its measure)"
+   ]
+  },
+  {
+   "box": [
+    431,
+    2175,
+    490,
+    2251
+   ],
+   "area_px": 1971,
+   "fine_detail_rms_inside": 7.18,
+   "fine_detail_rms_round_it": 3.41,
+   "hints": [
+    "takes over it: s4 TR287_s4_t2.png (disagreement median 8.7); s5 TR287_s5_t2.png (disagreement median 38.7)"
+   ]
+  },
+  {
+   "box": [
+    334,
+    1954,
+    396,
+    2003
+   ],
+   "area_px": 1664,
+   "fine_detail_rms_inside": 8.45,
+   "fine_detail_rms_round_it": 6.56,
+   "hints": [
+    "takes over it: s2 TR287_s2_t1.png (disagreement median 40.7); s4 TR287_s4_t2.png (disagreement median 10.1); s5 TR287_s5_t2.png (disagreement median 38.1)"
+   ]
+  }
+ ],
+ "enlarged_only_share": 0.0308,
+ "narrow_passes": 5,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 41269,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 1232,
+  "closed_mask_px_raised_from_0_to_1": 33632,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 0.955,
+    "p999": 10.0,
+    "max": 19
+   },
+   "plain_enlargement": {
+    "mean": 0.855,
+    "p999": 10.0,
+    "max": 26
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 1.58,
+    "p999": 18.0,
+    "max": 34
+   },
+   "plain_enlargement": {
+    "mean": 0.603,
+    "p999": 7.0,
+    "max": 19
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00429,
+  "share_under_by_more_than_12": 0.00281,
+  "share_over_by_more_than_24": 0.00066,
+  "share_under_by_more_than_24": 0.00018,
+  "largest_over": 69,
+  "largest_under": 64,
+  "clipped_share": 0.0101,
+  "clipped_share_approved": 0.00473
+ },
+ "sections": [
+  {
+   "section": "s1 TR287_s1_t1.png",
+   "box_frame": [
+    312,
+    93,
+    1749,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.8780369758605957,
+   "refit": false
+  },
+  {
+   "section": "s2 TR287_s2_t1.png",
+   "box_frame": [
+    96,
+    951,
+    1533,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 5.372917175292969,
+   "refit": false
+  },
+  {
+   "section": "s3 TR287_s3_t1.png",
+   "box_frame": [
+    627,
+    951,
+    2064,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.193314552307129,
+   "refit": false
+  },
+  {
+   "section": "s4 TR287_s4_t2.png",
+   "box_frame": [
+    96,
+    1809,
+    1533,
+    2886
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 7.693450450897217,
+   "refit": false
+  },
+  {
+   "section": "s5 TR287_s5_t2.png",
+   "box_frame": [
+    297,
+    1809,
+    1734,
+    2886
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 3.1670303344726562,
+   "refit": false
+  },
+  {
+   "section": "s6 TR287_s6_t3.png",
+   "box_frame": [
+    441,
+    2667,
+    1878,
+    3744
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.706527233123779,
+   "refit": false
+  }
+ ],
+ "seconds": 35.8,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   1034,
+   0
+  ],
+  "specks_before_after": [
+   100,
+   9
+  ],
+  "frame_px_added_at_half_level": 4256,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.998039
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    966,
+    2840,
+    1466,
+    3320
+   ],
+   "frame_box": [
+    579,
+    1704,
+    879,
+    1992
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1846,
+    2840,
+    2346,
+    3320
+   ],
+   "frame_box": [
+    1107,
+    1704,
+    1407,
+    1992
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    2182,
+    1480,
+    2682,
+    1960
+   ],
+   "frame_box": [
+    1309,
+    888,
+    1609,
+    1176
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    462,
+    3104,
+    962,
+    3584
+   ],
+   "frame_box": [
+    277,
+    1862,
+    577,
+    2150
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    1710,
+    5184,
+    2210,
+    5664
+   ],
+   "frame_box": [
+    1026,
+    3110,
+    1326,
+    3398
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    1950,
+    3416,
+    2450,
+    3896
+   ],
+   "frame_box": [
+    1170,
+    2049,
+    1470,
+    2337
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 10913712,
+  "mask_bytes": 468720,
+  "sheet_bytes": 800997
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

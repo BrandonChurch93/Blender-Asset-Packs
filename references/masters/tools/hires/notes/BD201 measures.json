@@ -1,0 +1,418 @@
+{
+ "code": "BD201",
+ "name": "Lion's fanfare hand cannon",
+ "size": [
+  6400,
+  3600
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1201,
+   0.1181,
+   0.1189
+  ],
+  "p999": [
+   1.04,
+   0.52,
+   0.52
+  ],
+  "max": [
+   8.04,
+   5.76,
+   5.4
+  ],
+  "mean_worst": 0.1201,
+  "p999_worst": 1.04,
+  "max_worst": 8.04,
+  "weapon_px": 2250696,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.999906,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 92,
+  "added_at_half_level_px": 115,
+  "mask_vs_approved_alpha_max": 0.2536,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00615
+ },
+ "gain": {
+  "laplacian_ratio": 1.944,
+  "gradient_ratio": 1.288,
+  "laplacian_ratio_where_detail": 1.982,
+  "laplacian_ratio_where_enlarged_only": 1.685,
+  "gradient_ratio_where_detail": 1.281,
+  "control_laplacian_ratio": 1.633,
+  "laplacian_ratio_over_control": 1.191,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 2.05,
+   "control": 2.762,
+   "rendered": 3.315
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9768,
+  "share_over_half": 0.98
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [
+  {
+   "box": [
+    1653,
+    384,
+    1719,
+    447
+   ],
+   "area_px": 3253,
+   "fine_detail_rms_inside": 2.07,
+   "fine_detail_rms_round_it": 2.94,
+   "hints": [
+    "takes over it: s3 BD201_s3_t3.png (disagreement median 19.1, section failed its measure)"
+   ]
+  },
+  {
+   "box": [
+    1198,
+    231,
+    1234,
+    314
+   ],
+   "area_px": 2670,
+   "fine_detail_rms_inside": 6.49,
+   "fine_detail_rms_round_it": 6.77,
+   "hints": [
+    "takes over it: s3 BD201_s3_t3.png (disagreement median 20.9, section failed its measure)",
+    "in a keep_base place of the join (the close-up's own pixels stay)"
+   ]
+  },
+  {
+   "box": [
+    1541,
+    237,
+    1577,
+    320
+   ],
+   "area_px": 2557,
+   "fine_detail_rms_inside": 8.18,
+   "fine_detail_rms_round_it": 7.2,
+   "hints": [
+    "takes over it: s3 BD201_s3_t3.png (disagreement median 21.8, section failed its measure)",
+    "in a keep_base place of the join (the close-up's own pixels stay)"
+   ]
+  },
+  {
+   "box": [
+    246,
+    1957,
+    319,
+    2029
+   ],
+   "area_px": 2263,
+   "fine_detail_rms_inside": 7.9,
+   "fine_detail_rms_round_it": 6.54,
+   "hints": [
+    "takes over it: s2 BD201_s2_t1.png (disagreement median 9.0)"
+   ]
+  },
+  {
+   "box": [
+    1949,
+    536,
+    2017,
+    597
+   ],
+   "area_px": 1681,
+   "fine_detail_rms_inside": 8.24,
+   "fine_detail_rms_round_it": 5.67,
+   "hints": [
+    "takes over it: s3 BD201_s3_t3.png (disagreement median 62.0, section failed its measure); s4 BD201_s4_t3.png (disagreement median 9.2)"
+   ]
+  }
+ ],
+ "enlarged_only_share": 0.02,
+ "narrow_passes": 4,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 36613,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 1005,
+  "closed_mask_px_raised_from_0_to_1": 29203,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 1.111,
+    "p999": 10.0,
+    "max": 18
+   },
+   "plain_enlargement": {
+    "mean": 0.812,
+    "p999": 9.0,
+    "max": 25
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 1.734,
+    "p999": 17.0,
+    "max": 31
+   },
+   "plain_enlargement": {
+    "mean": 0.524,
+    "p999": 6.0,
+    "max": 18
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00376,
+  "share_under_by_more_than_12": 0.00219,
+  "share_over_by_more_than_24": 0.00036,
+  "share_under_by_more_than_24": 0.00011,
+  "largest_over": 54,
+  "largest_under": 61,
+  "clipped_share": 0.01066,
+  "clipped_share_approved": 0.00656
+ },
+ "sections": [
+  {
+   "section": "s1 BD201_s1_t1.png",
+   "box_frame": [
+    63,
+    96,
+    1503,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.4660780429840088,
+   "refit": false
+  },
+  {
+   "section": "s2 BD201_s2_t1.png",
+   "box_frame": [
+    657,
+    96,
+    2094,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 6.090498924255371,
+   "refit": false
+  },
+  {
+   "section": "s3 BD201_s3_t3.png",
+   "box_frame": [
+    0,
+    954,
+    1440,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.379105567932129,
+   "refit": false
+  },
+  {
+   "section": "s4 BD201_s4_t3.png",
+   "box_frame": [
+    3,
+    1809,
+    1440,
+    2889
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.4318058490753174,
+   "refit": false
+  },
+  {
+   "section": "s5 BD201_s5_t1.png",
+   "box_frame": [
+    0,
+    2667,
+    1440,
+    3747
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.290168285369873,
+   "refit": true,
+   "refit_shift": [
+    0.010732796043157578,
+    -0.004546196665614843
+   ],
+   "e_median_refit": 1.2441264390945435
+  }
+ ],
+ "seconds": 59.1,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view outline mask closed for tracing - 6400x3600.png",
+  "pinholes_before_after": [
+   838,
+   0
+  ],
+  "specks_before_after": [
+   79,
+   1
+  ],
+  "frame_px_added_at_half_level": 3316,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.998497
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    4096,
+    614,
+    4596,
+    1094
+   ],
+   "frame_box": [
+    2457,
+    368,
+    2757,
+    656
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    4264,
+    1126,
+    4764,
+    1606
+   ],
+   "frame_box": [
+    2558,
+    675,
+    2858,
+    963
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1432,
+    702,
+    1932,
+    1182
+   ],
+   "frame_box": [
+    859,
+    421,
+    1159,
+    709
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    4608,
+    462,
+    5108,
+    942
+   ],
+   "frame_box": [
+    2764,
+    277,
+    3064,
+    565
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    5088,
+    342,
+    5588,
+    822
+   ],
+   "frame_box": [
+    3052,
+    205,
+    3352,
+    493
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    256,
+    1534,
+    756,
+    2014
+   ],
+   "frame_box": [
+    153,
+    920,
+    453,
+    1208
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view at rendered resolution - 6400x3600.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view outline mask - 6400x3600.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 10752934,
+  "mask_bytes": 347069,
+  "sheet_bytes": 896162
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

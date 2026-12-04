@@ -1,0 +1,83 @@
+{
+ "pilot_plate_fine_detail_rms": [
+  20.12,
+  21.29,
+  15.65,
+  15.55,
+  15.9,
+  17.89
+ ],
+ "dense_threshold": 15.55,
+ "weapons": {
+  "SW187": {
+   "plates_whole_weapon": 19,
+   "plates_dense_only": 19
+  },
+  "SW127": {
+   "plates_whole_weapon": 11,
+   "plates_dense_only": 8
+  },
+  "BD201": {
+   "plates_whole_weapon": 17,
+   "plates_dense_only": 13
+  },
+  "TR157": {
+   "plates_whole_weapon": 19,
+   "plates_dense_only": 7
+  },
+  "SW184": {
+   "plates_whole_weapon": 16,
+   "plates_dense_only": 12
+  },
+  "SW190": {
+   "plates_whole_weapon": 24,
+   "plates_dense_only": 24
+  },
+  "SW218": {
+   "plates_whole_weapon": 20,
+   "plates_dense_only": 20
+  },
+  "SW216": {
+   "plates_whole_weapon": 18,
+   "plates_dense_only": 18
+  },
+  "BD191": {
+   "plates_whole_weapon": 19,
+   "plates_dense_only": 15
+  },
+  "BD197": {
+   "plates_whole_weapon": 18,
+   "plates_dense_only": 14
+  },
+  "BD77": {
+   "plates_whole_weapon": 21,
+   "plates_dense_only": 19
+  },
+  "BD140": {
+   "plates_whole_weapon": 11,
+   "plates_dense_only": 9
+  },
+  "TR251": {
+   "plates_whole_weapon": 18,
+   "plates_dense_only": 10
+  },
+  "TR287": {
+   "plates_whole_weapon": 17,
+   "plates_dense_only": 10
+  },
+  "TR284": {
+   "plates_whole_weapon": 16,
+   "plates_dense_only": 11
+  },
+  "TR94": {
+   "plates_whole_weapon": 14,
+   "plates_dense_only": 2
+  },
+  "TR54": {
+   "plates_whole_weapon": 16,
+   "plates_dense_only": 13
+  }
+ },
+ "total_whole": 294,
+ "total_dense": 224
+}

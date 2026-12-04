@@ -1,0 +1,408 @@
+{
+ "code": "TR94",
+ "name": "Strongman's great mallet",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1174,
+   0.117,
+   0.1177
+  ],
+  "p999": [
+   0.96,
+   0.56,
+   0.6
+  ],
+  "max": [
+   16.96,
+   17.0,
+   17.36
+  ],
+  "mean_worst": 0.1177,
+  "p999_worst": 0.96,
+  "max_worst": 17.36,
+  "weapon_px": 2425857,
+  "px_over_largest_limit": 5,
+  "places_over_largest_limit": [
+   {
+    "box": [
+     1107,
+     3678,
+     1118,
+     3688
+    ],
+    "px": 3,
+    "largest": 17.4,
+    "on_outline": true
+   },
+   {
+    "box": [
+     951,
+     3614,
+     963,
+     3627
+    ],
+    "px": 2,
+    "largest": 12.6,
+    "on_outline": true
+   }
+  ]
+ },
+ "outline": {
+  "iou": 0.99997,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 17,
+  "added_at_half_level_px": 54,
+  "mask_vs_approved_alpha_max": 0.248,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00535
+ },
+ "gain": {
+  "laplacian_ratio": 2.396,
+  "gradient_ratio": 1.25,
+  "laplacian_ratio_where_detail": 2.413,
+  "laplacian_ratio_where_enlarged_only": 1.768,
+  "gradient_ratio_where_detail": 1.25,
+  "control_laplacian_ratio": 1.738,
+  "laplacian_ratio_over_control": 1.379,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 1.095,
+   "control": 1.52,
+   "rendered": 2.026
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9953,
+  "share_over_half": 0.9963
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": false,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": false
+ },
+ "enlarged_only_areas": [
+  {
+   "box": [
+    1480,
+    681,
+    1553,
+    736
+   ],
+   "area_px": 3102,
+   "fine_detail_rms_inside": 2.21,
+   "fine_detail_rms_round_it": 3.05,
+   "hints": [
+    "takes over it: s1 TR94_s1_t1.png (disagreement median 25.1); s2 TR94_s2_t1.png (disagreement median 21.9)"
+   ]
+  }
+ ],
+ "enlarged_only_share": 0.0037,
+ "narrow_passes": 24,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 14875,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 557,
+  "closed_mask_px_raised_from_0_to_1": 12962,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 0.588,
+    "p999": 7.0,
+    "max": 20
+   },
+   "plain_enlargement": {
+    "mean": 0.417,
+    "p999": 6.0,
+    "max": 24
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 0.932,
+    "p999": 12.0,
+    "max": 27
+   },
+   "plain_enlargement": {
+    "mean": 0.308,
+    "p999": 4.0,
+    "max": 17
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00049,
+  "share_under_by_more_than_12": 0.00067,
+  "share_over_by_more_than_24": 2e-05,
+  "share_under_by_more_than_24": 5e-05,
+  "largest_over": 42,
+  "largest_under": 53,
+  "clipped_share": 0.02468,
+  "clipped_share_approved": 0.02005
+ },
+ "sections": [
+  {
+   "section": "s1 TR94_s1_t1.png",
+   "box_frame": [
+    60,
+    93,
+    1497,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.2282994985580444,
+   "refit": false
+  },
+  {
+   "section": "s2 TR94_s2_t1.png",
+   "box_frame": [
+    663,
+    93,
+    2100,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 3.060192108154297,
+   "refit": false
+  },
+  {
+   "section": "s3 TR94_s3_t1.png",
+   "box_frame": [
+    87,
+    951,
+    1527,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.572165846824646,
+   "refit": false
+  },
+  {
+   "section": "s4 TR94_s4_t2.png",
+   "box_frame": [
+    639,
+    951,
+    2079,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.801400661468506,
+   "refit": false
+  },
+  {
+   "section": "s5 TR94_s5_t1.png",
+   "box_frame": [
+    372,
+    1809,
+    1809,
+    2886
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.919590950012207,
+   "refit": false
+  },
+  {
+   "section": "s6 TR94_s6_t1.png",
+   "box_frame": [
+    372,
+    2667,
+    1812,
+    3744
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.1957489252090454,
+   "refit": false
+  },
+  {
+   "section": "s7 TR94_s7_t3.png",
+   "box_frame": [
+    771,
+    2370,
+    1410,
+    2850
+   ],
+   "scale": [
+    1.00031,
+    1.0
+   ],
+   "e_median": 2.7606234550476074,
+   "refit": false
+  }
+ ],
+ "seconds": 51.8,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   291,
+   0
+  ],
+  "specks_before_after": [
+   47,
+   9
+  ],
+  "frame_px_added_at_half_level": 1087,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.999547
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1702,
+    1712,
+    2202,
+    2192
+   ],
+   "frame_box": [
+    1021,
+    1027,
+    1321,
+    1315
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1486,
+    4200,
+    1986,
+    4680
+   ],
+   "frame_box": [
+    891,
+    2520,
+    1191,
+    2808
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    2750,
+    1424,
+    3250,
+    1904
+   ],
+   "frame_box": [
+    1650,
+    854,
+    1950,
+    1142
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    982,
+    752,
+    1482,
+    1232
+   ],
+   "frame_box": [
+    589,
+    451,
+    889,
+    739
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    1198,
+    1696,
+    1698,
+    2176
+   ],
+   "frame_box": [
+    718,
+    1017,
+    1018,
+    1305
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    1566,
+    5464,
+    2066,
+    5944
+   ],
+   "frame_box": [
+    939,
+    3278,
+    1239,
+    3566
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 9919249,
+  "mask_bytes": 215985,
+  "sheet_bytes": 596681
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

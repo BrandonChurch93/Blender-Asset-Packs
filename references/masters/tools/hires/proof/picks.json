@@ -1,0 +1,325 @@
+{
+ "crop": [
+  270,
+  400
+ ],
+ "comment": "x, y = middle of the place in pixels of the high-resolution picture (3600x6400; BD201 6400x3600). Two places per weapon: first one with fine work, second an edge against the grey ground or a broad smooth surface. Change freely and run proof.py again.",
+ "sets": {
+  "Sweetheart": [
+   {
+    "n": "S1",
+    "code": "SW184",
+    "name": "Archangel scythe",
+    "places": [
+     {
+      "x": 1560,
+      "y": 2100,
+      "what": "heart crystal and its metal rim"
+     },
+     {
+      "x": 3260,
+      "y": 3000,
+      "what": "blade's edge against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "S2",
+    "code": "SW190",
+    "name": "Armillary staff",
+    "places": [
+     {
+      "x": 1270,
+      "y": 1240,
+      "what": "ring's scroll engraving and a heart stone"
+     },
+     {
+      "x": 1130,
+      "y": 4420,
+      "what": "ribbon and its edge against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "S3",
+    "code": "SW218",
+    "name": "Triple heart flail",
+    "places": [
+     {
+      "x": 1700,
+      "y": 1920,
+      "what": "crown's arches and beaded band"
+     },
+     {
+      "x": 3310,
+      "y": 5520,
+      "what": "pearl end of the handle against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "S4",
+    "code": "SW127",
+    "name": "Prism scimitar",
+    "places": [
+     {
+      "x": 1720,
+      "y": 4260,
+      "what": "heart stone's facets and its setting"
+     },
+     {
+      "x": 1290,
+      "y": 2200,
+      "what": "crystal blade's edge and facets"
+     }
+    ]
+   },
+   {
+    "n": "S6",
+    "code": "SW187",
+    "name": "Seraph's oath long sword",
+    "places": [
+     {
+      "x": 1760,
+      "y": 4480,
+      "what": "heart stone and its setting"
+     },
+     {
+      "x": 1760,
+      "y": 520,
+      "what": "blade point and its edges"
+     }
+    ]
+   },
+   {
+    "n": "S7",
+    "code": "SW216",
+    "name": "Rose in bloom great axe",
+    "places": [
+     {
+      "x": 1160,
+      "y": 1800,
+      "what": "rose crystal petals and their metal veins"
+     },
+     {
+      "x": 420,
+      "y": 2350,
+      "what": "blade rim against the grey ground"
+     }
+    ]
+   }
+  ],
+  "Bardic": [
+   {
+    "n": "B1",
+    "code": "BD195",
+    "name": "Eclipse staff",
+    "dir": "BD195B",
+    "note": "not approved: waiting for Brandon's pick of the shaft marks",
+    "places": [
+     {
+      "x": 1250,
+      "y": 1650,
+      "what": "engraved lines on the dark disc"
+     },
+     {
+      "x": 1800,
+      "y": 3950,
+      "what": "shaft with the invented marks, edges against the grey ground"
+     }
+    ],
+    "base": "/home/user/workspace/wap2/references/masters/full/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
+    "base_label": "picture not yet approved, enlarged"
+   },
+   {
+    "n": "B2",
+    "code": "BD191",
+    "name": "Pride of lions hammer",
+    "places": [
+     {
+      "x": 900,
+      "y": 2450,
+      "what": "lion's eye and fur"
+     },
+     {
+      "x": 1850,
+      "y": 560,
+      "what": "horn against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "B3",
+    "code": "BD197",
+    "name": "Cathedral bell flail",
+    "places": [
+     {
+      "x": 1650,
+      "y": 2450,
+      "what": "lion head on the bell"
+     },
+     {
+      "x": 2330,
+      "y": 3050,
+      "what": "bell's shoulder and its edge against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "B4",
+    "code": "BD201",
+    "name": "Lion's fanfare hand cannon",
+    "places": [
+     {
+      "x": 3300,
+      "y": 1050,
+      "what": "engraved barrel under the coils"
+     },
+     {
+      "x": 3900,
+      "y": 1830,
+      "what": "blade's lower edge against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "B5",
+    "code": "BD77",
+    "name": "Harp great bow",
+    "places": [
+     {
+      "x": 1150,
+      "y": 1950,
+      "what": "carved scroll on the harp's neck"
+     },
+     {
+      "x": 3000,
+      "y": 1500,
+      "what": "arrowhead's steel and its edge against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "B6",
+    "code": "BD140",
+    "name": "Treble-clef great sword",
+    "places": [
+     {
+      "x": 2000,
+      "y": 3600,
+      "what": "clef guard, leather grip and their edges"
+     },
+     {
+      "x": 1900,
+      "y": 600,
+      "what": "blade point and its edges"
+     }
+    ]
+   }
+  ],
+  "Trickster": [
+   {
+    "n": "T1",
+    "code": "TR251",
+    "name": "Harvest moon sabre",
+    "places": [
+     {
+      "x": 1180,
+      "y": 1150,
+      "what": "gold scrollwork on the crescent"
+     },
+     {
+      "x": 560,
+      "y": 2300,
+      "what": "dark steel with star cut-outs"
+     }
+    ]
+   },
+   {
+    "n": "T2",
+    "code": "TR287",
+    "name": "Carousel charger war axe",
+    "places": [
+     {
+      "x": 2500,
+      "y": 2100,
+      "what": "horse's eye and bridle"
+     },
+     {
+      "x": 330,
+      "y": 2800,
+      "what": "axe blade's edge against the grey ground"
+     }
+    ]
+   },
+   {
+    "n": "T3",
+    "code": "TR284",
+    "name": "Spring trap great maul",
+    "places": [
+     {
+      "x": 1500,
+      "y": 1500,
+      "what": "mask's spiral eye and brow"
+     },
+     {
+      "x": 1780,
+      "y": 3700,
+      "what": "striped shaft and its edge"
+     }
+    ]
+   },
+   {
+    "n": "T4",
+    "code": "TR157",
+    "name": "Mirror-shard daggers",
+    "places": [
+     {
+      "x": 950,
+      "y": 2300,
+      "what": "mask's glowing eye and brow"
+     },
+     {
+      "x": 700,
+      "y": 1400,
+      "what": "gold rim against the grey ground, mirror blade"
+     }
+    ]
+   },
+   {
+    "n": "T5",
+    "code": "TR94",
+    "name": "Strongman's great mallet",
+    "places": [
+     {
+      "x": 3080,
+      "y": 1250,
+      "what": "jester face: nose, cheek and teeth"
+     },
+     {
+      "x": 310,
+      "y": 1250,
+      "what": "gold rim, a stud and the dark barrel"
+     }
+    ]
+   },
+   {
+    "n": "T6",
+    "code": "TR54",
+    "name": "Masked sabre",
+    "places": [
+     {
+      "x": 1750,
+      "y": 4000,
+      "what": "mask's brow and nose"
+     },
+     {
+      "x": 2600,
+      "y": 1700,
+      "what": "blade's edge against the grey ground"
+     }
+    ]
+   }
+  ]
+ }
+}

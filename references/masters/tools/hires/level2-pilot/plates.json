@@ -1,0 +1,102 @@
+{
+ "SW187": {
+  "what": "the guard with the heart gem",
+  "prompt": "Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. The heart-shaped crystal in the guard glows from inside: its middle is a bright white-pink light, exactly as bright as in image 1. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.",
+  "model": "nano_banana_pro",
+  "level1_picture": "/home/user/workspace/mw/hires/SW187/out/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view at rendered resolution - 3600x6400.png",
+  "plates": [
+   {
+    "n": 1,
+    "x": 621,
+    "y": 2379,
+    "w": 801,
+    "h": 597,
+    "file": "/home/user/workspace/mw/hires/level2-pilot/plates/SW187_p1_in.png",
+    "in_size": [
+     1335,
+     995
+    ],
+    "aspect": "4:3",
+    "out": "/home/user/workspace/mw/hires/level2-pilot/plates/SW187_p1_t1"
+   },
+   {
+    "n": 2,
+    "x": 1200,
+    "y": 2259,
+    "w": 801,
+    "h": 597,
+    "file": "/home/user/workspace/mw/hires/level2-pilot/plates/SW187_p2_in.png",
+    "in_size": [
+     1335,
+     995
+    ],
+    "aspect": "4:3",
+    "out": "/home/user/workspace/mw/hires/level2-pilot/plates/SW187_p2_t1"
+   }
+  ]
+ },
+ "TR287": {
+  "what": "the horse's head",
+  "prompt": "Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. The handle grip at the bottom is a plain round bar wrapped in wide slanting bands of bright purple cloth and near-black cloth with a fine woven grain and no stitching; it keeps exactly the width, the position and the band layout it has in image 1. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.",
+  "model": "nano_banana_pro",
+  "level1_picture": "/home/user/workspace/mw/hires/TR287/out/Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view at rendered resolution - 3600x6400.png",
+  "plates": [
+   {
+    "n": 1,
+    "x": 720,
+    "y": 1074,
+    "w": 801,
+    "h": 597,
+    "file": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p1_in.png",
+    "in_size": [
+     1335,
+     995
+    ],
+    "aspect": "4:3",
+    "out": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p1_t1"
+   },
+   {
+    "n": 2,
+    "x": 1359,
+    "y": 1074,
+    "w": 801,
+    "h": 597,
+    "file": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p2_in.png",
+    "in_size": [
+     1335,
+     995
+    ],
+    "aspect": "4:3",
+    "out": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p2_t1"
+   },
+   {
+    "n": 3,
+    "x": 720,
+    "y": 1551,
+    "w": 801,
+    "h": 597,
+    "file": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p3_in.png",
+    "in_size": [
+     1335,
+     995
+    ],
+    "aspect": "4:3",
+    "out": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p3_t1"
+   },
+   {
+    "n": 4,
+    "x": 1359,
+    "y": 1551,
+    "w": 801,
+    "h": 597,
+    "file": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p4_in.png",
+    "in_size": [
+     1335,
+     995
+    ],
+    "aspect": "4:3",
+    "out": "/home/user/workspace/mw/hires/level2-pilot/plates/TR287_p4_t1"
+   }
+  ]
+ }
+}

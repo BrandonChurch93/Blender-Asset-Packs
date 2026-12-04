@@ -1,0 +1,355 @@
+{
+ "code": "SW190",
+ "name": "Armillary staff",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1315,
+   0.1229,
+   0.1231
+  ],
+  "p999": [
+   2.04,
+   0.84,
+   0.84
+  ],
+  "max": [
+   8.8,
+   7.6,
+   7.72
+  ],
+  "mean_worst": 0.1315,
+  "p999_worst": 2.04,
+  "max_worst": 8.8,
+  "weapon_px": 2264040,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.999876,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 80,
+  "added_at_half_level_px": 184,
+  "mask_vs_approved_alpha_max": 0.1895,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00585
+ },
+ "gain": {
+  "laplacian_ratio": 2.114,
+  "gradient_ratio": 1.386,
+  "laplacian_ratio_where_detail": 2.164,
+  "laplacian_ratio_where_enlarged_only": 1.818,
+  "gradient_ratio_where_detail": 1.38,
+  "control_laplacian_ratio": 1.738,
+  "laplacian_ratio_over_control": 1.216,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 2.96,
+   "control": 4.11,
+   "rendered": 5.071
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9556,
+  "share_over_half": 0.9643
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [],
+ "enlarged_only_share": 0.0357,
+ "narrow_passes": 4,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 74332,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 2061,
+  "closed_mask_px_raised_from_0_to_1": 58478,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 1.711,
+    "p999": 11.0,
+    "max": 17
+   },
+   "plain_enlargement": {
+    "mean": 1.461,
+    "p999": 10.0,
+    "max": 21
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 2.829,
+    "p999": 20.0,
+    "max": 32
+   },
+   "plain_enlargement": {
+    "mean": 0.936,
+    "p999": 7.0,
+    "max": 16
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00696,
+  "share_under_by_more_than_12": 0.00985,
+  "share_over_by_more_than_24": 0.00042,
+  "share_under_by_more_than_24": 0.00079,
+  "largest_over": 54,
+  "largest_under": 52,
+  "clipped_share": 0.01693,
+  "clipped_share_approved": 0.0082
+ },
+ "sections": [
+  {
+   "section": "s1 SW190_s1_t1.png",
+   "box_frame": [
+    360,
+    93,
+    1800,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.6269779205322266,
+   "refit": false
+  },
+  {
+   "section": "s2 SW190_s2_t1.png",
+   "box_frame": [
+    228,
+    951,
+    1668,
+    2028
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 9.005999565124512,
+   "refit": false
+  },
+  {
+   "section": "s3 SW190_s3_t2.png",
+   "box_frame": [
+    492,
+    951,
+    1929,
+    2028
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 5.2134552001953125,
+   "refit": false
+  },
+  {
+   "section": "s4 SW190_s4_t1.png",
+   "box_frame": [
+    288,
+    1806,
+    1728,
+    2886
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.89164924621582,
+   "refit": false
+  },
+  {
+   "section": "s5 SW190_s5_t2.png",
+   "box_frame": [
+    432,
+    1806,
+    1872,
+    2886
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.492422580718994,
+   "refit": false
+  },
+  {
+   "section": "s6 SW190_s6_t3.png",
+   "box_frame": [
+    363,
+    2664,
+    1800,
+    3741
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 3.838137149810791,
+   "refit": false
+  }
+ ],
+ "seconds": 58.4,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   964,
+   0
+  ],
+  "specks_before_after": [
+   492,
+   16
+  ],
+  "frame_px_added_at_half_level": 7519,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.996482
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1078,
+    2744,
+    1578,
+    3224
+   ],
+   "frame_box": [
+    646,
+    1646,
+    946,
+    1934
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    646,
+    1400,
+    1146,
+    1880
+   ],
+   "frame_box": [
+    387,
+    840,
+    687,
+    1128
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1710,
+    3072,
+    2210,
+    3552
+   ],
+   "frame_box": [
+    1026,
+    1843,
+    1326,
+    2131
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    1542,
+    912,
+    2042,
+    1392
+   ],
+   "frame_box": [
+    925,
+    547,
+    1225,
+    835
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    1878,
+    3552,
+    2378,
+    4032
+   ],
+   "frame_box": [
+    1126,
+    2131,
+    1426,
+    2419
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    2326,
+    1376,
+    2826,
+    1856
+   ],
+   "frame_box": [
+    1395,
+    825,
+    1695,
+    1113
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 12911768,
+  "mask_bytes": 739672,
+  "sheet_bytes": 849533
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

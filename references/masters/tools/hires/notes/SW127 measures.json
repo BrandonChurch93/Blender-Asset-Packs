@@ -1,0 +1,452 @@
+{
+ "code": "SW127",
+ "name": "Prism scimitar",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1227,
+   0.1205,
+   0.1215
+  ],
+  "p999": [
+   1.64,
+   1.6,
+   1.6
+  ],
+  "max": [
+   11.4,
+   17.92,
+   15.0
+  ],
+  "mean_worst": 0.1227,
+  "p999_worst": 1.64,
+  "max_worst": 17.92,
+  "weapon_px": 1436971,
+  "px_over_largest_limit": 7,
+  "places_over_largest_limit": [
+   {
+    "box": [
+     951,
+     3672,
+     960,
+     3681
+    ],
+    "px": 1,
+    "largest": 17.9,
+    "on_outline": true
+   },
+   {
+    "box": [
+     999,
+     3678,
+     1008,
+     3687
+    ],
+    "px": 1,
+    "largest": 17.2,
+    "on_outline": true
+   },
+   {
+    "box": [
+     1361,
+     672,
+     1370,
+     682
+    ],
+    "px": 2,
+    "largest": 16.5,
+    "on_outline": true
+   },
+   {
+    "box": [
+     1152,
+     3669,
+     1161,
+     3678
+    ],
+    "px": 1,
+    "largest": 16.3,
+    "on_outline": true
+   },
+   {
+    "box": [
+     1029,
+     3660,
+     1038,
+     3669
+    ],
+    "px": 1,
+    "largest": 13.3,
+    "on_outline": true
+   },
+   {
+    "box": [
+     966,
+     3678,
+     975,
+     3687
+    ],
+    "px": 1,
+    "largest": 12.2,
+    "on_outline": true
+   }
+  ]
+ },
+ "outline": {
+  "iou": 0.999929,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 57,
+  "added_at_half_level_px": 43,
+  "mask_vs_approved_alpha_max": 0.291,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00477
+ },
+ "gain": {
+  "laplacian_ratio": 2.552,
+  "gradient_ratio": 1.257,
+  "laplacian_ratio_where_detail": 2.717,
+  "laplacian_ratio_where_enlarged_only": 1.962,
+  "gradient_ratio_where_detail": 1.254,
+  "control_laplacian_ratio": 1.795,
+  "laplacian_ratio_over_control": 1.422,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 1.287,
+   "control": 1.822,
+   "rendered": 2.578
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.974,
+  "share_over_half": 0.9759
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": false,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": false
+ },
+ "enlarged_only_areas": [
+  {
+   "box": [
+    1024,
+    1199,
+    1117,
+    1682
+   ],
+   "area_px": 3968,
+   "fine_detail_rms_inside": 5.34,
+   "fine_detail_rms_round_it": 3.3,
+   "hints": [
+    "takes over it: SW127 s2 SW127_s2_t5.png (hilt and picture as delivered) (disagreement median 4.4); SW127A s2 SW127A_s2_t2.png (recut blade A) (disagreement median 6.8); SW127A s3 SW127A_s3_t2.png (recut blade A) (disagreement median 10.7)"
+   ]
+  }
+ ],
+ "enlarged_only_share": 0.0241,
+ "narrow_passes": 24,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 20266,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 526,
+  "closed_mask_px_raised_from_0_to_1": 16404,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 0.663,
+    "p999": 8.0,
+    "max": 20
+   },
+   "plain_enlargement": {
+    "mean": 0.528,
+    "p999": 9.0,
+    "max": 38
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 1.011,
+    "p999": 13.0,
+    "max": 36
+   },
+   "plain_enlargement": {
+    "mean": 0.397,
+    "p999": 7.0,
+    "max": 31
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00139,
+  "share_under_by_more_than_12": 0.00121,
+  "share_over_by_more_than_24": 8e-05,
+  "share_under_by_more_than_24": 0.00011,
+  "largest_over": 50,
+  "largest_under": 90,
+  "clipped_share": 0.03266,
+  "clipped_share_approved": 0.02188
+ },
+ "sections": [
+  {
+   "section": "SW127 s1 SW127_s1_t6.png (hilt and picture as delivered)",
+   "box_frame": [
+    354,
+    93,
+    1794,
+    1173
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.152986526489258,
+   "refit": false
+  },
+  {
+   "section": "SW127 s2 SW127_s2_t5.png (hilt and picture as delivered)",
+   "box_frame": [
+    318,
+    951,
+    1758,
+    2031
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 4.064589977264404,
+   "refit": false
+  },
+  {
+   "section": "SW127 s3 SW127_s3_t3.png (hilt and picture as delivered)",
+   "box_frame": [
+    360,
+    1809,
+    1800,
+    2886
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 2.4079253673553467,
+   "refit": false
+  },
+  {
+   "section": "SW127 s4 SW127_s4_t5.png (hilt and picture as delivered)",
+   "box_frame": [
+    279,
+    2667,
+    1716,
+    3744
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.2880631685256958,
+   "refit": false
+  },
+  {
+   "section": "SW127A s1 SW127A_s1_t2.png (recut blade A)",
+   "box_frame": [
+    648,
+    93,
+    1458,
+    1170
+   ],
+   "scale": [
+    1.0,
+    1.0
+   ],
+   "e_median": 1.3882461786270142,
+   "refit": false
+  },
+  {
+   "section": "SW127A s2 SW127A_s2_t2.png (recut blade A)",
+   "box_frame": [
+    606,
+    798,
+    1413,
+    1875
+   ],
+   "scale": [
+    1.0,
+    1.0
+   ],
+   "e_median": 1.7760932445526123,
+   "refit": false
+  },
+  {
+   "section": "SW127A s3 SW127A_s3_t2.png (recut blade A)",
+   "box_frame": [
+    483,
+    1500,
+    1293,
+    2580
+   ],
+   "scale": [
+    1.0,
+    1.0
+   ],
+   "e_median": 2.3791792392730713,
+   "refit": false
+  }
+ ],
+ "seconds": 54.1,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   137,
+   0
+  ],
+  "specks_before_after": [
+   122,
+   3
+  ],
+  "frame_px_added_at_half_level": 2172,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.998457
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1742,
+    1440,
+    2242,
+    1920
+   ],
+   "frame_box": [
+    1045,
+    864,
+    1345,
+    1152
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1406,
+    2808,
+    1906,
+    3288
+   ],
+   "frame_box": [
+    843,
+    1684,
+    1143,
+    1972
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1470,
+    2304,
+    1970,
+    2784
+   ],
+   "frame_box": [
+    882,
+    1382,
+    1182,
+    1670
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    1494,
+    4000,
+    1994,
+    4480
+   ],
+   "frame_box": [
+    896,
+    2400,
+    1196,
+    2688
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    1534,
+    5648,
+    2034,
+    6128
+   ],
+   "frame_box": [
+    920,
+    3388,
+    1220,
+    3676
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    1422,
+    3288,
+    1922,
+    3768
+   ],
+   "frame_box": [
+    853,
+    1972,
+    1153,
+    2260
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 5993084,
+  "mask_bytes": 238020,
+  "sheet_bytes": 663457
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}

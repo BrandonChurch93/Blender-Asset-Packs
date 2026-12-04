@@ -1,0 +1,400 @@
+{
+ "code": "SW218",
+ "name": "Triple heart flail",
+ "size": [
+  3600,
+  6400
+ ],
+ "corner": [
+  110,
+  110,
+  112
+ ],
+ "ground_exact": true,
+ "reduced_vs_approved": {
+  "mean_abs": [
+   0.1278,
+   0.1237,
+   0.1234
+  ],
+  "p999": [
+   1.88,
+   1.4,
+   1.28
+  ],
+  "max": [
+   7.88,
+   9.12,
+   8.36
+  ],
+  "mean_worst": 0.1278,
+  "p999_worst": 1.88,
+  "max_worst": 9.12,
+  "weapon_px": 1553625,
+  "px_over_largest_limit": 0,
+  "places_over_largest_limit": []
+ },
+ "outline": {
+  "iou": 0.999777,
+  "farthest_outside_frame_px": 0.84,
+  "bitten_px": 0,
+  "lost_to_ground_px": 0,
+  "half_level_flips_px": 90,
+  "added_at_half_level_px": 227,
+  "mask_vs_approved_alpha_max": 0.3165,
+  "mask_vs_approved_alpha_mean_on_edge": 0.00547
+ },
+ "gain": {
+  "laplacian_ratio": 1.984,
+  "gradient_ratio": 1.275,
+  "laplacian_ratio_where_detail": 2.051,
+  "laplacian_ratio_where_enlarged_only": 1.752,
+  "gradient_ratio_where_detail": 1.263,
+  "control_laplacian_ratio": 1.689,
+  "laplacian_ratio_over_control": 1.175,
+  "beyond_approved_resolution_rms": {
+   "enlarged": 2.456,
+   "control": 3.37,
+   "rendered": 3.987
+  }
+ },
+ "detail_share": {
+  "mean_weight": 0.9547,
+  "share_over_half": 0.9629
+ },
+ "lock": {
+  "limits": {
+   "mean": 0.3,
+   "p999": 2.5,
+   "max": 12.0,
+   "iou": 0.999,
+   "outside": 1.0
+  },
+  "size_ok": true,
+  "corner_ok": true,
+  "mean_ok": true,
+  "p999_ok": true,
+  "max_ok": true,
+  "iou_ok": true,
+  "outside_ok": true,
+  "not_bitten_ok": true,
+  "pass": true
+ },
+ "enlarged_only_areas": [
+  {
+   "box": [
+    938,
+    1153,
+    1005,
+    1201
+   ],
+   "area_px": 1703,
+   "fine_detail_rms_inside": 9.76,
+   "fine_detail_rms_round_it": 7.33,
+   "hints": [
+    "takes over it: s1 SW218_s1_t2.png (disagreement median 9.5); s2 SW218_s2_t2.png (disagreement median 72.5); s3 SW218_s3_t1.png (disagreement median 78.8); s4 SW218_s4_t1.png (disagreement median 74.6)"
+   ]
+  }
+ ],
+ "enlarged_only_share": 0.0371,
+ "narrow_passes": 4,
+ "mask_rule": {
+  "rule": "mask 0 means the picture is exactly 110,110,112",
+  "mask_px_raised_from_0_to_1": 76927,
+  "mask_0_but_not_ground_px": 0,
+  "mask_over_0_and_exactly_ground_px": 2144,
+  "closed_mask_px_raised_from_0_to_1": 64389,
+  "closed_mask_0_but_not_ground_px": 0
+ },
+ "other_filters": {
+  "bicubic": {
+   "this_picture": {
+    "mean": 1.533,
+    "p999": 11.0,
+    "max": 17
+   },
+   "plain_enlargement": {
+    "mean": 1.063,
+    "p999": 10.0,
+    "max": 22
+   }
+  },
+  "lanczos": {
+   "this_picture": {
+    "mean": 2.335,
+    "p999": 19.0,
+    "max": 33
+   },
+   "plain_enlargement": {
+    "mean": 0.699,
+    "p999": 6.0,
+    "max": 15
+   }
+  }
+ },
+ "overshoot": {
+  "share_over_by_more_than_12": 0.00448,
+  "share_under_by_more_than_12": 0.00466,
+  "share_over_by_more_than_24": 0.00043,
+  "share_under_by_more_than_24": 0.0004,
+  "largest_over": 59,
+  "largest_under": 73,
+  "clipped_share": 0.03772,
+  "clipped_share_approved": 0.02219
+ },
+ "sections": [
+  {
+   "section": "s1 SW218_s1_t2.png",
+   "box_frame": [
+    222,
+    267,
+    1659,
+    1344
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 8.614020347595215,
+   "refit": false
+  },
+  {
+   "section": "s2 SW218_s2_t2.png",
+   "box_frame": [
+    696,
+    267,
+    2133,
+    1344
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 13.12614631652832,
+   "refit": false
+  },
+  {
+   "section": "s3 SW218_s3_t1.png",
+   "box_frame": [
+    27,
+    1008,
+    1464,
+    2088
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 5.098658084869385,
+   "refit": false
+  },
+  {
+   "section": "s4 SW218_s4_t1.png",
+   "box_frame": [
+    696,
+    1008,
+    2133,
+    2088
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 6.207594394683838,
+   "refit": false
+  },
+  {
+   "section": "s5 SW218_s5_t3.png",
+   "box_frame": [
+    207,
+    1752,
+    1644,
+    2829
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 3.6506800651550293,
+   "refit": false
+  },
+  {
+   "section": "s6 SW218_s6_t1.png",
+   "box_frame": [
+    684,
+    1752,
+    2121,
+    2829
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 7.093626976013184,
+   "refit": false
+  },
+  {
+   "section": "s7 SW218_s7_t1.png",
+   "box_frame": [
+    711,
+    2493,
+    2151,
+    3573
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 1.3040337562561035,
+   "refit": false
+  },
+  {
+   "section": "s8 SW218_s8_t3.png",
+   "box_frame": [
+    711,
+    2493,
+    2151,
+    3573
+   ],
+   "scale": [
+    1.0,
+    0.99556
+   ],
+   "e_median": 7.041421890258789,
+   "refit": false
+  }
+ ],
+ "seconds": 59.8,
+ "closed_mask": {
+  "file": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view outline mask closed for tracing - 3600x6400.png",
+  "pinholes_before_after": [
+   1510,
+   0
+  ],
+  "specks_before_after": [
+   184,
+   3
+  ],
+  "frame_px_added_at_half_level": 5239,
+  "frame_px_removed": 0,
+  "iou_with_approved_outline": 0.996322
+ },
+ "crops": [
+  {
+   "n": 1,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1478,
+    1832,
+    1978,
+    2312
+   ],
+   "frame_box": [
+    886,
+    1099,
+    1186,
+    1387
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    1886,
+    2680,
+    2386,
+    3160
+   ],
+   "frame_box": [
+    1131,
+    1608,
+    1431,
+    1896
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "at a join between two sections",
+   "hires_box": [
+    814,
+    2744,
+    1314,
+    3224
+   ],
+   "frame_box": [
+    488,
+    1646,
+    788,
+    1934
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "densest detail",
+   "hires_box": [
+    1390,
+    5296,
+    1890,
+    5776
+   ],
+   "frame_box": [
+    834,
+    3177,
+    1134,
+    3465
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "densest detail",
+   "hires_box": [
+    766,
+    2128,
+    1266,
+    2608
+   ],
+   "frame_box": [
+    459,
+    1276,
+    759,
+    1564
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "densest detail",
+   "hires_box": [
+    1974,
+    2144,
+    2474,
+    2624
+   ],
+   "frame_box": [
+    1184,
+    1286,
+    1484,
+    1574
+   ]
+  }
+ ],
+ "files": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view at rendered resolution - 3600x6400.png",
+  "mask": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view outline mask - 3600x6400.png",
+  "sheet": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail rendered resolution beside the approved picture enlarged, full-size details - 2060x1648.jpg",
+  "picture_bytes": 8400501,
+  "mask_bytes": 726006,
+  "sheet_bytes": 808399
+ },
+ "method": {
+  "scale": "5/3",
+  "agree_band_sigma_frame_px": 3.0,
+  "tolerance": [
+   6.0,
+   12.0
+  ],
+  "border_frame_px": 10,
+  "back_projection_iterations": 4,
+  "narrow_passes": 4,
+  "narrow_threshold": 1.5
+ }
+}
