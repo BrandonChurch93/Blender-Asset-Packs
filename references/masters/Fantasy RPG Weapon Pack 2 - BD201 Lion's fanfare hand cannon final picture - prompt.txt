@@ -1,6 +1,6 @@
 Fantasy RPG Weapon Pack 2 - B4 BD201 Lion's fanfare hand cannon - prompt for the final picture
 
-Written December 3, 2026, 4:48 PM Mountain Time by masters.py.
+Written December 3, 2026, 5:58 PM Mountain Time by masters.py.
 
 Picture model: nano_banana_pro (the model the close-ups were made with).
 Source: /home/user/workspace/mw/BD201/source.png
@@ -11,17 +11,22 @@ Prompt, the same for every section (image 1 is the section cut from the base):
 
 Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. The two tall windows in the brass valves glow with a plain, soft, even yellow-orange light, as in image 1: no flames, no liquid and no glass tube inside them. The broad steel blade under the barrel is smooth, clean steel with soft cloudy reflections, as in image 1: no scratches, stains, pitting or wear. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
 
-The weapon's own sentence in that prompt ("The two tall windows in the brass valves glow with a plain, soft, even yellow-orange light, as in image 1: no flames, no liquid and no glass tube inside them. The broad steel blade under the barrel is smooth, clean steel with soft cloudy reflections, as in image 1: no scratches, stains, pitting or wear.") was added at 4:20 PM Mountain Time, after the same misreading came back in two takes. These takes were rendered before it, with the prompt without that sentence: BD201_s1_t1.png, BD201_s2_t1.png, BD201_s3_t1.png, BD201_s3_t2.png, BD201_s4_t1.png, BD201_s4_t2.png, BD201_s5_t1.png.
+The weapon's own sentence in that prompt: "The two tall windows in the brass valves glow with a plain, soft, even yellow-orange light, as in image 1: no flames, no liquid and no glass tube inside them. The broad steel blade under the barrel is smooth, clean steel with soft cloudy reflections, as in image 1: no scratches, stains, pitting or wear."
+
+Until 4:20 PM Mountain Time the prompt had no own sentence for this weapon. It was changed after a misreading came back in the takes. Takes rendered with that wording: BD201_s1_t1.png, BD201_s2_t1.png, BD201_s3_t1.png, BD201_s3_t2.png, BD201_s4_t1.png, BD201_s4_t2.png, BD201_s5_t1.png.
 
 Prompt of the one local edit that lets the tassel hang free:
 
 Image 1 is a close crop from a 3D render on a plain grey background: the butt end of a hand cannon's grip. It shows the curved ebony grip with its mother-of-pearl inlay, the engraved brass butt cap at the grip's lower end, a small brass ring hanging under the butt cap, and a red and gold tassel tied to that ring; part of the brass trigger guard is at the top right. In image 1 the tassel sticks out sideways to the right, as if it were lying on a floor. Render the same picture with one change: the tassel hangs straight down from its ring, free in the air, pulled straight by its own weight. From the ring downward, in one vertical line under the ring: the short knot of red cord, the small brass bead, the dark red ribbed head of the tassel with its broad gold band, and below the band the skirt of dark red cords mixed with twisted gold cords, hanging vertically, side by side, close together, ending at about the same level, well above the bottom edge of the picture. Nothing lies on a floor; there is no floor. Where the tassel used to be there is only the plain grey background. Keep the grip, the mother-of-pearl inlay, the brass butt cap, the ring and the trigger guard exactly as in image 1, in the same place and at the same size. Keep the tassel's own design, length, thickness, materials and colours. Rendering: a finished 3D game model with physically based materials; not a drawing, no ink outlines. Background: the plain, flat, even mid-grey of image 1, unchanged, with no gradient, no floor and no shadow. No sparkles or other effects. No text, letters, logos or watermarks.
 
+Cut-out settings set by hand for this weapon after the check of all 19 cut-outs (points in close-up pixels; see matte.py):
+  keep_boxes: 2 set
+
 Sections used (the truest take of each; MEASURED against the base):
   section 1: row 1, column 1, at x 94 y 63; BD201_s1_t1.png, 1 take(s) rendered; fit 0.998, colour drift 4.5, changed 0.00%
   section 2: row 1, column 2, at x 94 y 656; BD201_s2_t1.png, 1 take(s) rendered; fit 0.997, colour drift 4.2, changed 0.00%
-  section 3: row 2, column 1, at x 952 y 0; BD201_s3_t3.png, 3 take(s) rendered; fit 0.994, colour drift 6.6, changed 0.20%; base pixels kept where it changed
+  section 3: row 2, column 1, at x 952 y 0; BD201_s3_t3.png, 3 take(s) rendered; fit 0.994, colour drift 6.7, changed 0.20%; base pixels kept where it changed
   section 4: row 3, column 1, at x 1809 y 2; BD201_s4_t3.png, 3 take(s) rendered; fit 0.998, colour drift 4.7, changed 0.00%
   section 5: row 4, column 1, at x 2667 y 0; BD201_s5_t1.png, 1 take(s) rendered; fit 0.998, colour drift 4.2, changed 0.00%
 
-Joined picture (MEASURED): outline match with the close-up 99.5%, sharpness 1.38 times the enlarged close-up, ground exactly flat: True.
+Joined picture (MEASURED): outline match with the close-up 99.6%, sharpness 1.37 times the enlarged close-up, ground exactly flat: True.
