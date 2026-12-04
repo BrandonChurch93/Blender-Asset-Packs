@@ -4,6 +4,14 @@ Status on December 3, 2026, 3:09 PM Mountain Time: first-look sheets made and sa
 
 These are decorative fantasy game props for a 3D asset pack. Round 9 is first-look concept ideas only.
 
+## Outcome
+
+Recorded December 3, 2026, 8:42 PM Mountain Time: none of the ten was picked. Brandon's words to the 3d Asset Manager chat, December 3, 2026, 7:51 PM Mountain Time, as relayed by the manager:
+
+> By the way, after looking at the new sets, I don't love them either. I just like they're too narrow. It's like here's this one specific thing that we're hyper focusing on instead of just making a cool all-around set.
+
+Pack 3 still needs two sets. Round 10 follows in `../round-10/`.
+
 ## Where the request comes from
 
 Brandon's words to the 3d Asset Manager chat, December 3, 2026, 12:21 PM Mountain Time, read back in that chat's record:
