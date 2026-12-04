@@ -14,6 +14,7 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 3. The scratches on the black and ivory diamond panel come in groups of two or three strokes. Reading: wear marks, kept stroke for stroke; they are not writing.
 4. The underside of the pommel is ragged in the enlarged close-up, where the floor shadow was cut away. Reading: a smooth rounded underside; the final picture shows it so.
 5. The soft floor shadow came off with the ground.
+6. Round the fangs, between the grey ground of the slot and the bright fang, lies a soft dull-orange fringe (it is the rim that note 2 calls pale). Reading: it is what is left of the close-up's warm glow in the slot; the rest of that glow came off with the ground. The enlarged close-up has the same fringe, so it stays. Along the whole outline of the slot from y 640 to y 1899: 2 to 6 px wide, 3.5 px in the middle (enlarged close-up 4.0), wider on the lowest fangs (4.7 px in the middle below y 1585); colour about 138,114,99, brightness 117 against the ground's 110 (MEASURED). At 8 times size its outer edge is ragged and in places a darker brown line 1 to 2 px wide runs at the fang's own edge. Not visible at 1 times size; at 2 times it shows as a thin dull edge round the fangs; plain at 4 times (MEASURED by eye, beside the close-up).
 
 ## Same as the close-up
 
