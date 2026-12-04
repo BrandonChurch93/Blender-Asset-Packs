@@ -4,6 +4,8 @@ These are decorative fantasy game props for a 3D asset pack. Round 10 is first-l
 
 Status on December 3, 2026, 11:35 PM Mountain Time: ten sheets made, one take each, labelled and pushed. Waiting for Brandon to pick two by code. Storybook stays locked as the first set of Pack 3.
 
+Update, December 3, 2026, 11:51 PM Mountain Time: Brandon passed all ten over. His words to the 3d Asset Manager chat: "Once again you kind of did what I didn't like and that was hyper focus on a specific theme. That's not what I want." Pack 3 moves to armor sets on mannequins; see `../round-11/IDEAS.md`. The reading below, "a world with a cast", was the manager's and was wrong.
+
 ## Where this round was made, and why
 
 The round was ordered from the RPG Weapon Packs (Generations) chat on December 3 at 7:59 PM. That chat pushed the header kept at the foot of this file and then stopped at 8:49 PM; its fifteen ideas were never written.

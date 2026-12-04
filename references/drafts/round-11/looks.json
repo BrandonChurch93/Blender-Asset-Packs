@@ -1,0 +1,78 @@
+{
+ "round": 11,
+ "band_note": "Round 11 first look",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "clean_format": "jpg",
+ "looks": [
+  {
+   "code": "PL1",
+   "name": "Look 1 Paladin",
+   "caption": "Paladin: a holy knight's heavy plate in white, gold and royal blue. Weapon: great war hammer, held. Left: front. Right: back."
+  },
+  {
+   "code": "DK1",
+   "name": "Look 2 Dread Knight",
+   "caption": "Dread Knight: a dark champion's spiked gothic plate in black and crimson. Weapon: great sword, on the back. Left: front. Right: back."
+  },
+  {
+   "code": "RG1",
+   "name": "Look 3 Ranger",
+   "caption": "Ranger: a woodland scout's hooded leather and bronze scale in forest green. Weapon: recurve great bow with quiver, on the back. Left: front. Right: back."
+  },
+  {
+   "code": "AM1",
+   "name": "Look 4 Archmage",
+   "caption": "Archmage: a grand wizard's armored robes in sapphire, indigo and gold. Weapon: crystal staff, held. Left: front. Right: back."
+  },
+  {
+   "code": "AS1",
+   "name": "Look 5 Assassin",
+   "caption": "Assassin: a night stalker's fitted leather and gunmetal in black, charcoal and violet. Weapon: pair of curved daggers, held. Left: front. Right: back."
+  },
+  {
+   "code": "BK1",
+   "name": "Look 6 Berserker",
+   "caption": "Berserker: a northern war chief's fur, iron and horn. Weapon: double-bladed great axe, on the back. Left: front. Right: back."
+  },
+  {
+   "code": "VK1",
+   "name": "Look 7 Valkyrie",
+   "caption": "Valkyrie: a sky warrior's feathered silver plate in silver, gold and sky blue. Weapon: winged spear, held. Left: front. Right: back."
+  },
+  {
+   "code": "SM1",
+   "name": "Look 8 Samurai",
+   "caption": "Samurai: a warlord's lacquered armor in crimson, black and gold. Weapon: katana in its scabbard, at the hip. Left: front. Right: back."
+  },
+  {
+   "code": "DG1",
+   "name": "Look 9 Dragon Knight",
+   "caption": "Dragon Knight: a dragon slayer's scale plate in emerald, dark bronze and gold. Weapon: wing-blade halberd, held. Left: front. Right: back."
+  },
+  {
+   "code": "DU1",
+   "name": "Look 10 Duelist",
+   "caption": "Duelist: a court fencer's half-plate in rose gold, ivory and blush pink. Weapon: rapier, held. Left: front. Right: back."
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 11 ten armor sets.jpg",
+   "subtitle": "Round 11 first looks: ten armor sets on mannequins, one weapon each.",
+   "codes": [
+    "PL1",
+    "DK1",
+    "RG1",
+    "AM1",
+    "AS1",
+    "BK1",
+    "VK1",
+    "SM1",
+    "DG1",
+    "DU1"
+   ],
+   "cols": 3
+  }
+ ]
+}
