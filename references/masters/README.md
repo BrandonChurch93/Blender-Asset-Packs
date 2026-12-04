@@ -14,7 +14,7 @@ December 3, 2026, 6:15 PM Mountain Time.
 
 - Published, not approved: all 19 final pictures, each with its full-size PNG in `full/`, a reduced JPG, its prompt record and its notes.
 - Also published: a second version of B1 BD195 Eclipse staff with four invented marks on the shaft, beside the picked one, and a small picture of the two shafts side by side. Brandon chooses.
-- Last mends, published: S4 SW127 Prism scimitar (its tip keeps the close-up's crisp facets), S1 SW184 Archangel scythe (a glow line outside the blade's back edge is gone), B4 BD201 Lion's fanfare hand cannon (valve stems whole) and B5 BD77 Harp great bow (arrow head whole). Nine notes files got one more line each for small faults found in the last look. Every fault still in a picture is named in that picture's notes under "Faults left" or in its numbered readings.
+- Last mends, published: S4 SW127 Prism scimitar (its tip keeps the close-up's crisp facets), S1 SW184 Archangel scythe (a glow line outside the blade's back edge is gone), B4 BD201 Lion's fanfare hand cannon (valve stems whole) and B5 BD77 Harp great bow (arrow head whole). Six notes files got one more line each for small faults found in the last look, with the picture unchanged (B3 BD197, S2 SW190, S5 SW87, T2 TR287, T5 TR94, T6 TR54). Every fault still in a picture is named in that picture's notes under "Faults left" or in its numbered readings.
 - Now: the three sets go to Brandon in the Building chat, Sweetheart, Bardic, Trickster. He picks six per set and approves pictures. Nothing moves to `references/approved/` before his word.
 - What the run changed against the plan (takes, sections, cut-outs, the join, the known limit): `PLAN.md`, "What the run changed".
 
