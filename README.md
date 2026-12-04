@@ -1,4 +1,15 @@
-# Fantasy RPG Weapon Pack 2
+# Blender Asset Packs
+
+The main repo for Brandon Church's line of 3D asset packs built in Blender. It holds the register of packs, the idea rounds for every pack and each pack's Stage 1 final pictures. Each pack is built in its own private build repo. Renamed December 3, 2026 from `Weapon-Asset-Pack2-Blender-`; the old address redirects.
+
+- Register of packs: [REGISTER.md](REGISTER.md)
+- Brief for the Pack 2 Building chat: [BUILDING-CHAT-BRIEF.md](BUILDING-CHAT-BRIEF.md)
+- Idea rounds: `references/drafts/` (its README lists the codes)
+- Pack 2 final pictures: `references/masters/`
+
+Below is the working record of Fantasy RPG Weapon Pack 2's planning and of the idea rounds since, kept by the chat "RPG Weapon Packs (Generations)".
+
+## Fantasy RPG Weapon Pack 2: planning record
 
 The second fantasy weapon pack: three new sets of game-ready weapons, each with a completely different look, built in Blender.
 It follows Fantasy Weapon Pack 1 (repo `Weapon-Asset-Pack1-Blender`) and re-uses its way of working.
