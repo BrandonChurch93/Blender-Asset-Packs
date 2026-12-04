@@ -1,6 +1,6 @@
 Fantasy RPG Weapon Pack 2 - S4 SW127 Prism scimitar - prompt for the final picture
 
-Written December 3, 2026, 5:16 PM Mountain Time by masters.py.
+Written December 3, 2026, 6:10 PM Mountain Time by masters.py.
 
 Picture model: nano_banana_pro (the model the close-ups were made with).
 Source: references/drafts/round-5/clean/SW127 - Prism scimitar close-up sheet.jpg
@@ -29,9 +29,9 @@ Cut-out settings set by hand for this weapon after the check of all 19 cut-outs 
   air_boxes: 1 set; air_seeds: 1 set; keep_boxes: 1 set
 
 Sections used (the truest take of each; MEASURED against the base):
-  section 1: row 1, column 1, at x 354 y 93; SW127_s1_t6.png, 8 take(s) rendered; fit 0.974, colour drift 19.3, changed 2.85%; base pixels kept where it changed
+  section 1: row 1, column 1, at x 354 y 93; SW127_s1_t6.png, 8 take(s) rendered; fit 0.974, colour drift 19.3, changed 0.94%; base pixels kept where it changed
   section 2: row 2, column 1, at x 318 y 951; SW127_s2_t5.png, 5 take(s) rendered; fit 0.991, colour drift 6.3, changed 0.00%
   section 3: row 3, column 1, at x 360 y 1808; SW127_s3_t3.png, 3 take(s) rendered; fit 0.995, colour drift 4.1, changed 0.00%
   section 4: row 4, column 1, at x 278 y 2666; SW127_s4_t5.png, 5 take(s) rendered; fit 0.998, colour drift 5.3, changed 0.00%
 
-Joined picture (MEASURED): outline match with the close-up 99.3%, sharpness 1.04 times the enlarged close-up, ground exactly flat: True.
+Joined picture (MEASURED): outline match with the close-up 99.3%, sharpness 1.06 times the enlarged close-up, ground exactly flat: True.
