@@ -269,3 +269,43 @@ Prompt `guide4` (3211 characters):
 
 > Image 1 is a rough guide to one fantasy staff seen exactly from its right-hand side, without perspective, on a plain grey background. The guide was made by squeezing a picture: it shows the right place, the right height and the right size of every part, but the surface of its upper half is smeared and striped and must not be copied as it looks. Draw the whole staff again, cleanly, as a finished 3D game model in a high-end real-time engine render, pin-sharp, in exactly the same place, at the same size and with every part at the same height as in image 1. The top tip and the bottom tip stay exactly where they are in image 1. Not a drawing, no ink outlines. What the staff is. Its head is a flat round sun disc with flat pointed rays all round it, all in one plane, like a coin with spikes, and the camera looks exactly at its edge. So the head is one thin upright shape on the long axis: a thin lens-shaped disc of dark blued steel with a polished brass rim, seen from its edge; above it the top ray, a thin dark steel blade ending in a sharp point; below it the bottom ray, a thin blade pointing down; the other rays lie in the same plane one behind the other and show only as short thin points along the rim. The disc with its brass rim is long: it begins exactly at the height where the squeezed disc begins in image 1 and ends exactly at the height where the squeezed disc ends in image 1, so its upper end is at 16 percent and its lower end at 38.5 percent of the picture's height, measured from the top; do not make it shorter. No round disc face is seen, no moon, no window, and no rays spread out to the left or right. Under the head sits a short block of blued steel with a brass ring above and below it. On the face of the block that looks at the camera sits a small brass end-plate with engraved scrollwork. Below it, in front of the cord wrap, the brass collar and the upper part of the red-brown shaft, hangs one narrow column of slim round tubular chimes on small hooks, on the staff's middle line: a brass tube in front and dark blued-steel tubes just behind it, the longest ending at the height where the stripes on the shaft end in image 1. The staff is nowhere wider than it is in image 1: nothing reaches out to the left or to the right of it, no arm, no bracket and no tube beside the shaft. Then, from top to bottom, each exactly as wide and as high as in image 1: a wrap of brown leather cord; a polished brass collar shaped like a bell; a round shaft of dark red-brown polished wood that is completely plain, with no marks, no inlay, no letters, no runes and no symbols on it; a bulb-shaped collar of blued steel between two pairs of thin brass rings; a round shaft of near-black wood; a flared socket of blued steel with brass rings; and a leaf-shaped spike of blued steel with a middle ridge, ending in a sharp point. Soft, even studio light. Background: one plain, flat, even mid-grey exactly like image 1 (RGB 110,110,112), no gradient, no floor, no shadow. Nothing glows. Effects are switched off: no sparkles, flares, haze, light rays or particles. No text, letters, numbers, logos, labels, arrows, guide lines or watermarks. One weapon, one view, nothing else in the picture.
 
+<!-- second look: begin. Added by the lead; everything above is the view maker's own notes. -->
+
+## Second look
+
+A worker who did not make this view looked at it at full size beside the approved front, changed nothing, and wrote the file below. It is given word for word. Where it and the notes above disagree, look at the picture.
+
+By trickster_a_worker, Friday Dec 4, 2026, 2:15 AM Mountain Time. The front is version B (invented marks), NOT APPROVED; the side view (take side_t9) is NOT PASSED.
+Looked at: the side view PNG (2160x3840) in 9 overlapping pieces, rows 131 to 3709, each at 100 % and at 200 % beside the same rows of the front at 100 % (cols 830 to 1330); 6 places again at 500 and 800 %; the sheet at full size; the notes. Files: `pieces.py`, `p1` to `p9`, `x_collar_mark.png`, `x_edges.png` in this folder.
+
+### Marks
+- Side view, lower brass band of the lower dark collar, rows about 3297 to 3311, cols about 1097 to 1121: a pale mark of three small squares in a row over two short legs, about 24 x 14 px. At 100 % it looks like a tiny stamp or two or three small characters. I cannot read a letter, number or rune in it at 800 % (by eye). The front has a plain pale glint with one dark speck at the same place, no squares. Only in the view. Not in the notes.
+- Nothing else in the side view reads as writing, a rune, an emblem or a sign: the shaft band is plain wood; the slots of the brass strip are long pointed slots; the rivet heads on the side plates are small ovals; the spike shows two plain rings, neither with a tail (by eye at 200 %).
+- On the front, not in the side view (it is what the sheet's front and back columns show): of version B's four marks, the third (a dot over three arcs that grow wider downwards) reads as the wireless-signal sign upside down, and the fourth (a ring with a dot in it) is close to the ring-with-dot sign used for the sun. More in `mw/hires/second/BD195B/look.md`. The Q-like rivet ring is named already.
+
+### Not named in the notes
+- The gap in the head's right side is a closed slot, not an open fade: a brass edge line 6 to 9 px wide stays standing right of it (cols 1124 to 1131), so 6,257 px of exact ground are shut inside the weapon, rows 705 to 1142, cols 1104 to 1123 (MEASURED). A tracer of the outline gets a slot in the head there. A white speck of about 3 x 5 px sits at its top, row about 724, col about 1127 (by eye at 800 %).
+- Lower dark collar, right edge, rows about 3210 to 3280, cols about 1130 to 1147: a line of about ten small dark dots down the edge, like a row of holes; 133 px there are within 12 levels of the ground (MEASURED). The front's edge is smooth there.
+- Cord wrap, rows about 1850 to 2040: drawn as about ten even coils of braided rope; the front shows one cord wound criss-cross (by eye).
+- Top blade: the tip is two slivers side by side, the right one starting about 30 px lower (rows about 151 to 185, by eye at 500 %). 24 loose slivers of at most 7 px each lie off the main piece (MEASURED), ten of them a faint 1 px line on both sides of the top blade, rows 224 to 252, cols 1073 and 1087, 12 to 13 levels off the ground; not seen by eye.
+- Haze: none. 0 px off the exact ground farther than 8 px from the weapon (MEASURED, my own count).
+
+### Notes that are wrong
+- none found. Checked by looking: the three rods (the two brass ones end near row 2370, the dark one at 2426), no arm, no crescent, the fading side plate, the twisted lines under the disc from about row 1490 to 1680, the spike as in the front.
+
+### Do-not-mirror list
+- complete
+
+Verdict: notes need the lines above
+
+## What the lead did with it
+
+Written by the lead, December 4, 2026, 2:23 AM Mountain Time.
+
+- The tiny pale mark on the lower brass band of the lower dark collar (side view only, rows about 3297 to 3311, cols about 1097 to 1121): named. The lead looked at it at 8 times size beside the front: three small pale squares in a row over two short legs, about 24 x 14 px. No letter, number or rune can be read in it. The front has a plain glint there. Do not copy it.
+- The gap in the head's right side: the line above this second look says the side plate "fades out". The second look is right, it is a closed slot. MEASURED by the lead: 6,255 px of exact ground in one patch, rows 705 to 1141, cols 1104 to 1123, shut in by a brass edge line on its right; the side view's outline curve holds it as a hole (`piece_001`, x 1101 to 1128, y 700 to 1158). It is the picture model's drawing, not a slot in the weapon. Do not build it.
+- The row of dark dots down the lower collar's right edge (rows about 3210 to 3280), the cord wrap drawn as even coils, the doubled tip of the top blade and the 24 loose slivers of at most 7 px: named, nothing changed. Take each of these parts from the front.
+- The front's own marks (version B's four invented marks, the rivet ring that can read as a capital Q) are named in the final picture's notes, `references/masters/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - notes.md`; the second look's reading of the third and fourth mark was added there.
+- The picture was not changed after the second look.
+
+<!-- second look: end -->

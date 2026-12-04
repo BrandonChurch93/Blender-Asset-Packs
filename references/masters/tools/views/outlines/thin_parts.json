@@ -3490,5 +3490,193 @@
    ]
   }
  },
- "slivers": {}
+ "slivers": {},
+ "BD195": {
+  "front view (not approved)": {
+   "pieces": 4,
+   "holes": 20,
+   "pieces_under_2000_px": [
+    [
+     32.0,
+     [
+      1300,
+      2013,
+      1301,
+      2104
+     ]
+    ],
+    [
+     19.3,
+     [
+      1585,
+      1679,
+      1586,
+      1732
+     ]
+    ],
+    [
+     22.8,
+     [
+      1508,
+      1803,
+      1509,
+      1841
+     ]
+    ]
+   ],
+   "mask_is": "soft (161914 pixels of part cover)",
+   "groups_if_corner_contacts_joined_at_half_cover": 6,
+   "groups_at_one_eighth_cover": 2,
+   "curve_ends_short_of_one_eighth_cover_px_left_top_right_bottom": [
+    1.4,
+    0.68,
+    0.81,
+    3.1
+   ],
+   "pixels_inside_the_curve": 1707978,
+   "thin_kept_pixels_in_parts_under_2_px_wide": 20738,
+   "cover_left_outside_pixels": 3554,
+   "cover_left_outside_groups": 515,
+   "largest_groups_left_outside": [
+    [
+     297,
+     [
+      1628,
+      1686,
+      1631,
+      1874
+     ]
+    ],
+    [
+     272,
+     [
+      1371,
+      1912,
+      1373,
+      2160
+     ]
+    ],
+    [
+     269,
+     [
+      1684,
+      1622,
+      1687,
+      1836
+     ]
+    ],
+    [
+     226,
+     [
+      1394,
+      1910,
+      1395,
+      2136
+     ]
+    ],
+    [
+     226,
+     [
+      1227,
+      2025,
+      1228,
+      2251
+     ]
+    ],
+    [
+     215,
+     [
+      1568,
+      1722,
+      1571,
+      1885
+     ]
+    ]
+   ]
+  },
+  "side view": {
+   "pieces": 2,
+   "holes": 6,
+   "pieces_under_2000_px": [
+    [
+     18.5,
+     [
+      1089,
+      1652,
+      1091,
+      1663
+     ]
+    ]
+   ],
+   "mask_is": "hard (0 pixels of part cover)",
+   "groups_if_corner_contacts_joined_at_half_cover": 1,
+   "groups_at_one_eighth_cover": 1,
+   "curve_ends_short_of_one_eighth_cover_px_left_top_right_bottom": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pixels_inside_the_curve": 307258,
+   "thin_kept_pixels_in_parts_under_2_px_wide": 4725,
+   "cover_left_outside_pixels": 83,
+   "cover_left_outside_groups": 30,
+   "largest_groups_left_outside": [
+    [
+     8,
+     [
+      1088,
+      1569,
+      1089,
+      1577
+     ]
+    ],
+    [
+     5,
+     [
+      1152,
+      3245,
+      1155,
+      3248
+     ]
+    ],
+    [
+     5,
+     [
+      1111,
+      3583,
+      1113,
+      3586
+     ]
+    ],
+    [
+     5,
+     [
+      1089,
+      1532,
+      1090,
+      1537
+     ]
+    ],
+    [
+     5,
+     [
+      1088,
+      1548,
+      1089,
+      1553
+     ]
+    ],
+    [
+     4,
+     [
+      1154,
+      3251,
+      1156,
+      3253
+     ]
+    ]
+   ]
+  }
+ }
 }

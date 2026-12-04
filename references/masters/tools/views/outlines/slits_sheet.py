@@ -69,13 +69,26 @@ def main():
                     cv2.polylines(t, [sc(h)], True, MAG, 1, cv2.LINE_AA, 4); pair.append(t)
                 return np.hstack([pair[0], np.full((pair[0].shape[0], 3, 3), 255, np.uint8), pair[1]])
 
+            # the ring walked in steps of 1 px or less, to cut a slanted long hole into stretches that each hold only their own part of it
+            nx = np.roll(h, -1, axis=0); W = np.vstack([np.linspace(a_, b_, max(2, int(np.ceil(np.hypot(*(b_ - a_)))) + 1)) for a_, b_ in zip(h, nx)])
+
+            def across(lo, hi, along, c0, c1):
+                w_ = W[(W[:, along] >= lo - 1) & (W[:, along] <= hi + 1)][:, 1 - along]
+                return (c0, c1) if not len(w_) else (int(max(c0, np.floor(w_.min()) - mar)), int(min(c1, np.ceil(w_.max()) + mar)))
+
             if max(bx - ax, by - ay) <= 100: body = render(ax, ay, bx, by)
             elif by - ay >= bx - ax:
-                k = int(np.ceil((by - ay) / 100.0)); st = int(np.ceil((by - ay) / float(k))); segs = [render(ax, ay + i * st, bx, min(by, ay + (i + 1) * st)) for i in range(k)]
-                hh_ = max(s.shape[0] for s in segs); segs = [np.vstack([s, np.full((hh_ - s.shape[0], s.shape[1], 3), 60, np.uint8)]) for s in segs]
-                body = np.hstack([x for s in segs for x in (s, np.full((hh_, 8, 3), 60, np.uint8))][:-1])
+                k = int(np.ceil((by - ay) / 100.0)); st = int(np.ceil((by - ay) / float(k)))
+                segs = [(lambda lo, hi: render(*(lambda c: (c[0], lo, c[1], hi))(across(lo, hi, 1, ax, bx))))(ay + i * st, min(by, ay + (i + 1) * st)) for i in range(k)]
+                if sum(s.shape[1] + 8 for s in segs) > 1050:               # too wide side by side: one under the other
+                    ww_ = max(s.shape[1] for s in segs); segs = [np.hstack([s, np.full((s.shape[0], ww_ - s.shape[1], 3), 60, np.uint8)]) for s in segs]
+                    body = np.vstack([x for s in segs for x in (s, np.full((8, ww_, 3), 60, np.uint8))][:-1])
+                else:
+                    hh_ = max(s.shape[0] for s in segs); segs = [np.vstack([s, np.full((hh_ - s.shape[0], s.shape[1], 3), 60, np.uint8)]) for s in segs]
+                    body = np.hstack([x for s in segs for x in (s, np.full((hh_, 8, 3), 60, np.uint8))][:-1])
             else:
-                k = int(np.ceil((bx - ax) / 100.0)); st = int(np.ceil((bx - ax) / float(k))); segs = [render(ax + i * st, ay, min(bx, ax + (i + 1) * st), by) for i in range(k)]
+                k = int(np.ceil((bx - ax) / 100.0)); st = int(np.ceil((bx - ax) / float(k)))
+                segs = [(lambda lo, hi: render(*(lambda c: (lo, c[0], hi, c[1]))(across(lo, hi, 0, ay, by))))(ax + i * st, min(bx, ax + (i + 1) * st)) for i in range(k)]
                 ww_ = max(s.shape[1] for s in segs); segs = [np.hstack([s, np.full((s.shape[0], ww_ - s.shape[1], 3), 60, np.uint8)]) for s in segs]
                 body = np.vstack([x for s in segs for x in (s, np.full((8, ww_, 3), 60, np.uint8))][:-1])
             kept = q.get('slit') is False
