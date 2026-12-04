@@ -10,6 +10,9 @@
               --min-area 12           pieces and holes under this area (frame pixels) are dropped and counted
               --fill none|grey        fill of the SVG paths (default none)
               --no-slivers            leave the slivers out of the SVG (the JSON keeps them, flagged "sliver": true)
+              --keep-slits            write the thin slit holes into the SVG too. By default the SVG is the half-cover line WITHOUT
+                                      its thin slit holes (1 to 2 px lines of empty mask just inside the edge); the JSON always keeps
+                                      every hole in place and flags the slits in "holes_slit" and check.thin_slit_holes_list
 
 A weapon whose front is NOT APPROVED (profiles.py says so in its landmarks.json, key "front_not_approved", from
 mw/views/fronts_not_approved.json): the front's files are named "front view (not approved)" instead of "front view", its JSON holds
@@ -28,16 +31,17 @@ WS = '/home/user/workspace/'; V = WS + 'mw/views/'; PROF = V + 'profiles/out/'; 
 RULE = ('Coordinates are pixels of the frame, origin at the top left corner of the picture, x to the right, y down. '
         'x = 0.0 is the LEFT EDGE of the first pixel, not its centre: the pixel in column c covers x from c to c + 1 and its centre is at c + 0.5. The same for y and rows.')
 VIEWWORD = {'front': 'front view', 'side': 'side view', 'topview': 'top view', 'approved': 'approved picture', 'strict': 'strict front view'}
-GREEN = (60, 255, 0); ORANGE = (0, 140, 255)   # BGR
+GREEN = (60, 255, 0); ORANGE = (0, 140, 255); MAGENTA = (255, 0, 255)   # BGR
 
 
 def args():
-    a = sys.argv[1:]; o = dict(front_masks=None, out=HERE + 'out/', tol=0.25, min_area=12.0, fill='none', slivers=True); codes = []
+    a = sys.argv[1:]; o = dict(front_masks=None, out=HERE + 'out/', tol=0.25, min_area=12.0, fill='none', slivers=True, slits=False); codes = []
     i = 0
     while i < len(a):
         if a[i] in ('--front-masks', '--out', '--tol', '--min-area', '--fill'):
             k = a[i][2:].replace('-', '_'); o[k] = a[i + 1] if k in ('front_masks', 'out', 'fill') else float(a[i + 1]); i += 2
         elif a[i] == '--no-slivers': o['slivers'] = False; i += 1
+        elif a[i] == '--keep-slits': o['slits'] = True; i += 1
         elif a[i] in ('-h', '--help'): print(__doc__); raise SystemExit(0)
         elif a[i].startswith('-'): raise SystemExit('unknown option ' + a[i])
         else: codes.append(a[i]); i += 1
@@ -256,8 +260,9 @@ def do_view(code, name, key, word, d, frame, lying, o, axis, na=None):
     for n, p in enumerate(ordered):
         p['piece'] = n + 1
         if 'measures' in p: small_list.append(dict(id=p['id'], sliver=p['sliver'], **p['measures']))
-    # thin slits of ground that are closed all round and so count as holes (only counted; holes are not changed)
+    # thin slits of empty mask that are closed all round and so count as holes: flagged, kept in place in the JSON, left out of the SVG unless --keep-slits
     slits = []
+    for p in pieces: p['holes_slit'] = [False] * len(p['holes'])
     for p in pieces:
         if p['area_px'] < SMALL_PX: continue
         for j, h in enumerate(p['holes']):
@@ -265,28 +270,44 @@ def do_view(code, name, key, word, d, frame, lying, o, axis, na=None):
             if ah >= SMALL_PX: continue
             others = [p['outer']] + [g for k, g in enumerate(p['holes']) if k != j]
             m = small_piece_measures(h, ah, others)
-            if is_sliver(m): slits.append(dict(of=p['id'], hole=j + 1, bounding_box=[round(float(v), 1) for v in (h[:, 0].min(), h[:, 1].min(), h[:, 0].max(), h[:, 1].max())], **m))
+            if is_sliver(m): p['holes_slit'][j] = True; slits.append(dict(of=p['id'], hole=j + 1, slit=True, bounding_box=[round(float(v), 1) for v in (h[:, 0].min(), h[:, 1].min(), h[:, 0].max(), h[:, 1].max())], **m))
     check.update(slivers=len(slv), slivers_of_200_px_or_more=sum(1 for p in slv if p['area_px'] >= SMALL_PX), small_pieces_not_slivers=sum(1 for p in real if p['area_px'] < SMALL_PX), slivers_written_to_svg=bool(o['slivers']), slivers_inside_a_hole_of_a_larger_piece=in_hole,
                  sliver_rule=dict(small_under_area_px=SMALL_PX, or_small_under_px_across=THIN_PX, thin_width_under_px=THIN_PX, near_within_px=NEAR_PX, near_along_more_than_share_of_length=NEAR_SHARE,
                                   words='a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length'),
                  small_pieces=small_list, thin_slit_holes=len(slits), thin_slit_holes_list=slits)
+    # ---- what the SVG holds: the pieces written, without the slit holes unless --keep-slits ----
+    written = ordered if o['slivers'] else real
+    kept_holes = lambda p: [h for h, sl in zip(p['holes'], p['holes_slit']) if o['slits'] or not sl]
+    out_n = 0 if o['slits'] else sum(1 for p in written for sl in p['holes_slit'] if sl)
+    out_area = 0.0 if o['slits'] else sum(abs(area_of(h)) for p in written for h, sl in zip(p['holes'], p['holes_slit']) if sl)
+    cs = c1 if (o['slivers'] and not out_n) else compare([r for p in written for r in [p['outer']] + kept_holes(p)], mask, level, Wf, Hf, 1)
+    check.update(slit_rule=dict(hole_area_under_px=SMALL_PX, thin_width_under_px=THIN_PX, near_within_px=NEAR_PX, near_along_more_than_share_of_length=NEAR_SHARE,
+                                words='a hole is a thin slit when its area is under hole_area_under_px AND its width (area divided by the long side of the smallest turned rectangle around it) is under thin_width_under_px AND it lies within near_within_px of another ring of its own piece (the outer line or a larger hole) along more than near_along_more_than_share_of_length of its length. Only holes of pieces of hole_area_under_px or more are measured. A gap with thick weapon on both sides is never a slit by this rule.'),
+                 thin_slit_holes_area_px=round(float(sum(q['area_px'] for q in slits)), 1), slit_holes_written_to_svg=bool(o['slits']),
+                 svg_as_written=dict(pieces=len(written), holes=sum(len(kept_holes(p)) for p in written), slit_holes_left_out=out_n, slit_holes_left_out_area_px=round(float(out_area), 1),
+                                     polygon_area_px=round(float(sum(p['area_px'] for p in written) + out_area), 1), filled_back_at_mask_size=cs,
+                                     words='filled_back_at_mask_size above compares ALL rings of the JSON (slit holes and slivers in) with the mask; this one compares the rings the SVG holds. The pixels that differ more are the pixels of the slit holes left out (and of slivers, if they were left out).'))
     stub = o['out'] + code + '/Fantasy RPG Weapon Pack 2 - %s %s %s ' % (code, name, word)
     fmt = lambda P: ' '.join(('M' if j == 0 else 'L') + ' %.3f %.3f' % (x, y) for j, (x, y) in enumerate(P)) + ' Z'
     fill = 'none' if o['fill'] == 'none' else '#808080'
     with open(stub + 'outline for Blender.svg', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="%d" height="%d" viewBox="0 0 %d %d">\n' % (Wf, Hf, Wf, Hf))
-        f.write('<!-- %s %s, %s: outline at half cover of the cut-out mask, frame pixels, x = 0 at the left edge of the first pixel%s -->\n' % (code, name.replace('--', '-'), word, ('. ' + na['label'].replace('--', '-')) if na else ''))
-        for p in (ordered if o['slivers'] else real):                     # real pieces first (largest first), then the slivers
-            f.write('<path id="%s" fill="%s" fill-rule="evenodd" stroke="#00a000" stroke-width="1" d="%s"/>\n' % (p['id'], fill, '\n'.join([fmt(p['outer'])] + [fmt(h) for h in p['holes']])))
+        f.write('<!-- %s %s, %s: outline at half cover of the cut-out mask %s, frame pixels, x = 0 at the left edge of the first pixel%s -->\n' % (code, name.replace('--', '-'), word,
+                ('WITH its %d thin slit holes (option keep-slits)' % len(slits)) if o['slits'] else ('WITHOUT its %d thin slit holes (1 to 2 px lines of empty mask just inside the edge; they stay in the polygons JSON, flagged in holes_slit; to write them here run outlines.py with the option keep-slits, two dashes before it)' % out_n) if out_n else '(this view has no thin slit holes)',
+                ('. ' + na['label'].replace('--', '-')) if na else ''))
+        for p in written:                                                 # real pieces first (largest first), then the slivers
+            f.write('<path id="%s" fill="%s" fill-rule="evenodd" stroke="#00a000" stroke-width="1" d="%s"/>\n' % (p['id'], fill, '\n'.join([fmt(p['outer'])] + [fmt(h) for h in kept_holes(p)])))
         f.write('</svg>\n')
     L = lambda P: [[round(float(x), 3), round(float(y), 3)] for x, y in P]
     J = dict(code=code, name=name, view=word, frame=[Wf, Hf], units='frame pixels', rule=RULE,
              what='Outline of the weapon at half cover of the cut-out mask. Every piece: one outer ring and its holes (negative spaces). Rings are closed; the first point is not repeated at the end. '
-                  'Pieces with "sliver": true are thin strips along the edge of a larger piece, not parts of the weapon (rule and numbers in check.sliver_rule and check.small_pieces); they come last. "id" is the name of the path in the SVG.',
+                  'Pieces with "sliver": true are thin strips along the edge of a larger piece, not parts of the weapon (rule and numbers in check.sliver_rule and check.small_pieces); they come last. "id" is the name of the path in the SVG. '
+                  '"holes_slit" has one true or false per hole, in the order of "holes": true = a thin slit hole (rule in check.slit_rule, numbers in check.thin_slit_holes_list). No hole is removed from this file; '
+                  'the SVG leaves the slit holes out unless outlines.py ran with --keep-slits (check.slit_holes_written_to_svg, check.svg_as_written).',
              picture=d['picture'], check=check)
     if axis is not None: J['axis'] = axis
     if na: J['front_not_approved'] = True; J['front_not_approved_label'] = na['label']; J['front_not_approved_why'] = na['why']
-    J['pieces'] = [dict(piece=p['piece'], id=p['id'], sliver=p['sliver'], area_px=p['area_px'], bounding_box=p['bounding_box'], nodes=p['nodes'], outer=L(p['outer']), holes=[L(h) for h in p['holes']]) for p in ordered]
+    J['pieces'] = [dict(piece=p['piece'], id=p['id'], sliver=p['sliver'], area_px=p['area_px'], bounding_box=p['bounding_box'], nodes=p['nodes'], outer=L(p['outer']), holes=[L(h) for h in p['holes']], holes_slit=p['holes_slit']) for p in ordered]
     json.dump(J, open(stub + 'outline polygons.json', 'w'), separators=(',', ':'))
     check['seconds'] = round(time.time() - t0, 1)
     return ordered, check
@@ -302,9 +323,9 @@ def check_picture(code, name, views, frame, lying, o):
         q = lambda P: np.round(P * s * 16).astype(np.int32).reshape(-1, 1, 2)
         for p in pieces:
             cv2.polylines(t, [q(p['outer'])], True, GREEN, 1, cv2.LINE_AA, 4)
-            for hh in p['holes']: cv2.polylines(t, [q(hh)], True, ORANGE, 1, cv2.LINE_AA, 4)
+            for hh, sl in zip(p['holes'], p['holes_slit']): cv2.polylines(t, [q(hh)], True, MAGENTA if sl else ORANGE, 1, cv2.LINE_AA, 4)
         bar = np.full((head, w, 3), 24, np.uint8)
-        cv2.putText(bar, '%s %s: %d pieces (green), %d holes (orange)' % (code, word, len(pieces), sum(len(p['holes']) for p in pieces)), (8, 23), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (235, 235, 235), 1, cv2.LINE_AA)
+        cv2.putText(bar, '%s %s: %d pieces (green), %d holes (orange)%s' % (code, word, len(pieces), sum(len(p['holes']) for p in pieces), (lambda n: (', %d of them thin slits (magenta), %s' % (n, 'in the SVG' if o['slits'] else 'not in the SVG')) if n else '')(sum(sum(p['holes_slit']) for p in pieces))), (8, 23), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (235, 235, 235), 1, cv2.LINE_AA)
         if '(not approved)' in word and o.get('na'):
             cv2.putText(t, o['na']['label'], (8, 26), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (40, 150, 255), 2, cv2.LINE_AA)
         tiles.append(np.vstack([bar, t]))
@@ -349,10 +370,10 @@ def main():
                 pieces, check = do_view(code, name, key, word, d, frame, lying, o, axis_of(code, key, three, lying, frame), na if key == first else None)
                 views.append((key, word, d, pieces)); rec['views'][word] = check
                 c1, ck = check['filled_back_at_mask_size'], check['filled_back_enlarged']
-                print('   %-17s mask %dx%d | pieces %d (under 200 px: %d, slivers: %d), holes %d | dropped %d pieces %.0f px, %d holes %.0f px | nodes %d -> %d | largest distance %.3f px | traced line filled back: %d px differ | at mask size: %d px differ (%d of them dropped specks; %.4f %% of the mask), IoU %.5f | %s | %.0f s'
-                      % (word, check['mask_size'][0], check['mask_size'][1], check['pieces'], check['pieces_under_200_px'], check['slivers'], check['holes'], check['dropped_under_min_area']['pieces'], check['dropped_under_min_area']['pieces_area_px'],
+                print('   %-17s mask %dx%d | pieces %d (under 200 px: %d, slivers: %d), holes %d (thin slits: %d, %s the SVG) | dropped %d pieces %.0f px, %d holes %.0f px | nodes %d -> %d | largest distance %.3f px | traced line filled back: %d px differ | at mask size: %d px differ (%d of them dropped specks; %.4f %% of the mask), IoU %.5f | the SVG as written: %d px differ | %s | %.0f s'
+                      % (word, check['mask_size'][0], check['mask_size'][1], check['pieces'], check['pieces_under_200_px'], check['slivers'], check['holes'], check['thin_slit_holes'], 'in' if o['slits'] else 'not in', check['dropped_under_min_area']['pieces'], check['dropped_under_min_area']['pieces_area_px'],
                          check['dropped_under_min_area']['holes'], check['dropped_under_min_area']['holes_area_px'], check['nodes_traced'], check['nodes_after_simplifying'], check['largest_distance_curve_to_traced_line_px'], check['traced_line_filled_back_pixels_that_differ'],
-                         c1['pixels_that_differ'], check['pixels_changed_by_dropping_specks'], c1['share_of_mask_pixels_pct'], c1['intersection_over_union'],
+                         c1['pixels_that_differ'], check['pixels_changed_by_dropping_specks'], c1['share_of_mask_pixels_pct'], c1['intersection_over_union'], check['svg_as_written']['filled_back_at_mask_size']['pixels_that_differ'],
                          ('at %dx: %.4f %% differ, IoU %.5f' % (ck['times'], ck['share_of_mask_pixels_pct'], ck['intersection_over_union'])) if ck else 'no enlarged check (mask too large)', check['seconds']))
             p, s = check_picture(code, name, views, frame, lying, o); rec['check_picture'] = os.path.basename(p); rec['check_picture_scale'] = round(s, 4)
             print('   wrote %d SVG, %d JSON, %s' % (len(views), len(views), os.path.basename(p)))
@@ -363,14 +384,15 @@ def main():
         except Exception as e:
             print('   STOPPED: %s' % e); numbers[code] = dict(stopped=str(e))
         json.dump(numbers, open(npath, 'w'), indent=1); del views
-    rows = ['| weapon | view | pieces | of them under 200 px | of them slivers | holes | dropped: pieces (px) | dropped: holes (px) | nodes traced | nodes kept | largest distance, px | differ at mask size, px | of them specks | % of mask | IoU | differ enlarged, % of mask | IoU enlarged |', '|' + '---|' * 17]
+    rows = ['| weapon | view | pieces | of them under 200 px | of them slivers | holes | of them thin slits | slits left out of the SVG (px) | dropped: pieces (px) | dropped: holes (px) | nodes traced | nodes kept | largest distance, px | differ at mask size, px | of them specks | % of mask | IoU | the SVG as written differs, px | differ enlarged, % of mask | IoU enlarged |', '|' + '---|' * 20]
     for code in sorted(numbers):
         r = numbers[code]
-        if 'views' not in r: rows.append('| %s | %s |' % (code, 'WAITING' if r.get('waiting') else 'STOPPED: ' + r.get('stopped', '')) + ' |' * 15); continue
+        if 'views' not in r: rows.append('| %s | %s |' % (code, 'WAITING' if r.get('waiting') else 'STOPPED: ' + r.get('stopped', '')) + ' |' * 18); continue
         for word, c in r['views'].items():
             d = c['dropped_under_min_area']; c1 = c['filled_back_at_mask_size']; ck = c['filled_back_enlarged']
-            rows.append('| %s | %s | %d | %d | %d | %d | %d (%.0f) | %d (%.0f) | %d | %d | %.3f | %d | %d | %.4f | %.5f | %s | %s |' % (code, word, c['pieces'], c['pieces_under_200_px'], c['slivers'], c['holes'], d['pieces'], d['pieces_area_px'], d['holes'], d['holes_area_px'],
-                        c['nodes_traced'], c['nodes_after_simplifying'], c['largest_distance_curve_to_traced_line_px'], c1['pixels_that_differ'], c['pixels_changed_by_dropping_specks'], c1['share_of_mask_pixels_pct'], c1['intersection_over_union'],
+            sw = c.get('svg_as_written') or dict(slit_holes_left_out=0, slit_holes_left_out_area_px=0.0, filled_back_at_mask_size=c1)
+            rows.append('| %s | %s | %d | %d | %d | %d | %d | %d (%.0f) | %d (%.0f) | %d (%.0f) | %d | %d | %.3f | %d | %d | %.4f | %.5f | %d | %s | %s |' % (code, word, c['pieces'], c['pieces_under_200_px'], c['slivers'], c['holes'], c.get('thin_slit_holes', 0), sw['slit_holes_left_out'], sw['slit_holes_left_out_area_px'], d['pieces'], d['pieces_area_px'], d['holes'], d['holes_area_px'],
+                        c['nodes_traced'], c['nodes_after_simplifying'], c['largest_distance_curve_to_traced_line_px'], c1['pixels_that_differ'], c['pixels_changed_by_dropping_specks'], c1['share_of_mask_pixels_pct'], c1['intersection_over_union'], sw['filled_back_at_mask_size']['pixels_that_differ'],
                         ('%.4f (%dx)' % (ck['share_of_mask_pixels_pct'], ck['times'])) if ck else '-', ('%.5f' % ck['intersection_over_union']) if ck else '-'))
     open(o['out'] + 'table.md', 'w').write('\n'.join(rows) + '\n')
 

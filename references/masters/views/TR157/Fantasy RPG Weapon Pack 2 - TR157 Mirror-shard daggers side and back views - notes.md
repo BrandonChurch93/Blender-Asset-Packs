@@ -1,6 +1,6 @@
 # TR157 Mirror-shard daggers - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:16 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 2:09 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -66,7 +66,7 @@ Weapon length 3349 px (rows 243 to 3591 in the front). MEASURED. The take is sca
 | right dagger bell widest | from the outline | 3468 | 3470 | +0.06 | 257 / 260 | +1.2 % | ok |
 | right dagger pommel end | end, set by placing | 3591 | 3595 | +0.12 | - | - | ok |
 
-Gate (every landmark within 0.5 % of the length, round parts within 5 % of the front's width): **PASS**. Largest offset +0.24 % (left dagger guard widest). MEASURED.
+Gate (every landmark within 0.5 % of the length, round parts within 5 % of the front's width): **PASS**. Largest offset -0.27 % (right dagger tip). MEASURED.
 
 Canvas and ground (MEASURED): Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png, 2160x3840, RGB. Farther than 8 px from the weapon's outline 0 pixels are off 110,110,112 (the ground is exact there). Next to the outline there is a soft blended edge: 58117 px not exactly the ground colour, reaching 6.4 px outside the half-way outline. The take is enlarged by the scale factor above, so the picture is softer than the front.
 

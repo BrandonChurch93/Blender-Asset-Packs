@@ -70,15 +70,20 @@ def verdict(gate):
 def gather(entry, status, log):
     """one weapon: list of panels (label, picture array or None), the caption lines, and how it is laid out"""
     num, code = entry[0], entry[1]
+    na = None                                            # a front that is not approved yet (the lead's list), shown under that label
     if len(entry) > 2:                                   # a slot that waits for a decision
-        return dict(code=code, line1='%s %s %s' % (num, code, entry[2]), line2a='', line2b=entry[3], col=AMBER, kind='empty', note=entry[3])
-    ff = front_file(code)
-    name = re.search(r' %s (.+?) final picture' % code, os.path.basename(ff)).group(1) if ff else '?'
+        nap = V + 'fronts_not_approved.json'
+        lst = json.load(open(nap)) if os.path.exists(nap) else {}
+        if code in status and code in lst and not front_file(code): na = lst[code]['picture']
+        else: return dict(code=code, line1='%s %s %s' % (num, code, entry[2]), line2a='', line2b=entry[3], col=AMBER, kind='empty', note=entry[3])
+    ff = na or front_file(code)
+    name = entry[2] if na else (re.search(r' %s (.+?) final picture' % code, os.path.basename(ff)).group(1) if ff else '?')
     st = status.get(code); done = st is not None
     words, col = verdict(st.get('gate') if done else None)
+    if na: words, col = 'NOT APPROVED: shaft A or B to pick. Side view did not pass', AMBER
     lying = code in LYING
     wanted = (['strict front'] if code in STRICT else []) + (['top'] if lying else ['side'])
-    panels = [('approved' if code in STRICT else 'front', load(ff) if ff else None)]
+    panels = [('front, version B' if na else ('approved' if code in STRICT else 'front'), load(ff) if ff else None)]
     for k in wanted:
         vf = view_file(code, k)
         if vf and not done: log.append('%s: a %s view file exists but the weapon is not in status.json yet: shown as "in work"' % (code, k))
@@ -96,7 +101,7 @@ def gather(entry, status, log):
     else:
         r0 = max(0, min(b[0] for b in bx) - MARGIN); r1 = min(have[0].shape[0], max(b[1] for b in bx) + MARGIN + 1)
         crops = [(lab, a[r0:r1, max(0, box(a)[2] - MARGIN):box(a)[3] + MARGIN + 1] if a is not None else None) for lab, a in panels]
-    return dict(code=code, line1='%s %s %s' % (num, code, name), line2a=l2, line2b=words, col=col, kind='lying' if lying else 'upright', crops=crops)
+    return dict(code=code, line1='%s %s %s' % (num, code, name), line2a=l2, line2b=words, col=col, kind='lying' if lying else 'upright', crops=crops, na=bool(na))
 
 
 def tw(text, font):
@@ -196,6 +201,7 @@ def make(set_name):
     d.rectangle([0, 0, W, p['title_h'] - 1], fill=DARK)
     t1 = 'Fantasy RPG Weapon Pack 2 - %s: approved front and side view of each weapon' % set_name
     t2 = "Side views are build aids from the picture model, placed on the front's rows. Not final pictures."
+    if any(w.get('na') for w in ws): t2 += " The Eclipse staff's front is NOT approved yet: shown is version B, made ahead of Brandon's pick."
     ft = p['ft']
     while tw(t1, ft) > W - 2 * p['fs']: ft = FB(ft.size - 1)
     fsm = p['fsm']
