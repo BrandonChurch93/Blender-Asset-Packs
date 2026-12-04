@@ -1,6 +1,6 @@
 Fantasy RPG Weapon Pack 2 - S6 SW187 Seraph's oath long sword - prompt for the final picture
 
-Written December 3, 2026, 4:45 PM Mountain Time by masters.py.
+Written December 3, 2026, 5:16 PM Mountain Time by masters.py.
 
 Picture model: nano_banana_pro (the model the close-ups were made with).
 Source: /home/user/workspace/mw/SW187/source.png
@@ -11,7 +11,9 @@ Prompt, the same for every section (image 1 is the section cut from the base):
 
 Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. The heart-shaped crystal in the guard glows from inside: its middle is a bright white-pink light, exactly as bright as in image 1. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
 
-The weapon's own sentence in that prompt ("The heart-shaped crystal in the guard glows from inside: its middle is a bright white-pink light, exactly as bright as in image 1.") was added at 4:38 PM Mountain Time, after the same misreading came back in two takes. These takes were rendered before it, with the prompt without that sentence: SW187_s1_t1.png, SW187_s2_t1.png, SW187_s3_t1.png, SW187_s3_t2.png, SW187_s4_t1.png, SW187_s5_t1.png.
+The weapon's own sentence in that prompt: "The heart-shaped crystal in the guard glows from inside: its middle is a bright white-pink light, exactly as bright as in image 1."
+
+Until 4:38 PM Mountain Time the prompt had no own sentence for this weapon. It was changed after a misreading came back in the takes. Takes rendered with that wording: SW187_s1_t1.png, SW187_s2_t1.png, SW187_s3_t1.png, SW187_s3_t2.png, SW187_s4_t1.png, SW187_s5_t1.png.
 
 Prompt used to prepare the source before the base (see PLAN.md):
 

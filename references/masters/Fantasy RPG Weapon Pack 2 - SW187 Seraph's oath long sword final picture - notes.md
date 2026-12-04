@@ -15,6 +15,8 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 4. The bright middle of the heart crystal. In the close-up it carries a star of light whose rays reach into the air. Reading: the bright white-pink middle is the crystal's own glow and stays; the rays in the air were an effect and came off with the ground. Two takes of section 3 misread this the other way and made the heart a plain dark gem; one sentence was added to the prompt for the third take (see below).
 5. The fine white speckle inside the pink crystal core. Reading: the texture of the crystal itself, kept as in the close-up. It is not a sparkle in the air.
 6. The feathers. Each upper wing has an outer row of long feathers and an inner row of short ones that overlap near the heart. The outer row can be counted; the inner row cannot be counted surely, so it was compared feather by feather instead.
+7. Three faint pink streaks on the rose-gold rim under the heart crystal: lower left near x 965 to 1035, y 2760 to 2815; lower right near x 1160 to 1225, y 2730 to 2775, with a small red dot near x 1190, y 2742; and one short streak from the tip of the heart down to the collar near x 1120 to 1140, y 2815 to 2845 (MEASURED by eye). Reading (the lead's judgement after looking at 2 and 4 times size beside the base, STATED): the gem's own light lying on the polished metal. They are on the weapon, none is in the air, so they stay. They are in the close-up and in `base.png`.
+8. A soft white patch about 20 px wide on the crystal core at the upper left of the lowest window, near x 1047 to 1065, y 2000 to 2020 (MEASURED by eye). It has no star arms. Reading (the lead's judgement, STATED): a highlight inside the crystal, the same in the close-up, so it stays.
 
 ## Same as the close-up
 
@@ -27,8 +29,6 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 
 ## Left from the cut-out, not from the sections
 
-- Faint streaks of the heart's star of light still lie across the rose-gold rim of the heart, below the crystal. Lower left near x 965 to 1035, y 2760 to 2815; lower right near x 1160 to 1225, y 2730 to 2775, with a small red dot near x 1190, y 2742; and one short streak from the tip of the heart down to the collar near x 1120 to 1140, y 2815 to 2845 (MEASURED by eye). They lie on the weapon only; there is none in the air. They are in the close-up and in `base.png` already; the local edit took the glints off the blade only.
-- A soft white patch about 20 px wide lies on the crystal core at the upper left of the lowest window, near x 1047 to 1065, y 2000 to 2020 (MEASURED by eye). It has no star arms. It is where one glint sat in the close-up and is in the prepared picture and in `base.png` already.
 - A short dark dash of the old floor shadow under the pearl, in `base.png` near x 1076 to 1108, y 3688, is not in the final picture.
 
 ## Marks that read as real writing, runes or emblems
