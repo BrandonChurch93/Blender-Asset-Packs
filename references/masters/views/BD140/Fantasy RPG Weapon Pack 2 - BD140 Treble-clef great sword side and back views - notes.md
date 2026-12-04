@@ -162,5 +162,6 @@ Verdict: notes complete (one small line above, if wanted).
 Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
 
 - The small step in the blade tip's outline near row 277 stays, named: the front's point is a smooth arch.
+- Added 1:35 AM, MEASURED by the lead (`mask_narrow.py`): at the twisted rod above the pommel (rows 3061 to 3106, cols 1117 to 1147) the side view's cut-out mask holds 11 px a row (middle value) and the picture shows 7 px more: the rod's soft edge on both sides is outside the mask (the lead looked at 6 times size). The side columns of the outline numbers and the outline curve are that much too narrow there: read the rod's width from the picture or from the front. Nothing was changed.
 
 <!-- second look: end -->

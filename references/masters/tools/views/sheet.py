@@ -30,9 +30,9 @@ if strict:   # the accepted strict front take is an out file too
 if chk['not_ground_farther_than_8px']: print('GROUND CHECK FAILS: pixels off the ground colour farther than 8 px from the weapon; look for a flare or a speck')
 F = lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', n); FB = lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', n)
 ink, pale, yel, dark = (235, 235, 235), (190, 190, 190), (255, 235, 60), (24, 24, 26)
-cols = ([('APPROVED picture (its close-up\'s view, not square-on)', vcommon.front(code, approved=True)[0])] if cfg.get('front') == 'strict' else []) + [('STRICT FRONT - picture-model take' if cfg.get('front') == 'strict' else 'FRONT (approved picture)', frgb),
+cols = ([('APPROVED picture (its close-up\'s view, not square-on)', vcommon.front(code, approved=True)[0])] if cfg.get('front') == 'strict' else []) + [('STRICT FRONT - picture-model take' if cfg.get('front') == 'strict' else ('FRONT (approved picture)' if vcommon.front_note(code) is None else 'FRONT (NOT approved; made ahead of Brandon\'s pick)'), frgb),
         (cfg.get('side_title') or '%s (camera 90 degrees %s) - picture-model take' % (view.upper(), 'up' if lying else 'to the ' + cfg.get('direction', 'right')), side),
-        ('BACK: the %s mirrored %sby script. Not a picture of the back.' % ('strict front' if cfg.get('front') == 'strict' else 'approved front', 'top to bottom ' if lying else ''), frgb[:, ::-1])]
+        ('BACK: the %s mirrored %sby script. Not a picture of the back.' % ('strict front' if cfg.get('front') == 'strict' else vcommon.front_word(code), 'top to bottom ' if lying else ''), frgb[:, ::-1])]
 title = '%s %s - front, %s and back views' % (code, vcommon.name_of(code), view)
 sub = 'Build aid, not a final picture. Guide lines sit at the %s landmark %s. %s: see the notes for what must not be mirrored.' % ('STRICT FRONT\'s' if cfg.get('front') == 'strict' else 'FRONT\'s', 'columns' if lying else 'rows', 'The back row is the front flipped top to bottom so the guide columns still line up; turn it half a turn for the back as seen with the weapon the right way up' if lying else 'The back column is the front flipped')
 z = 0.5

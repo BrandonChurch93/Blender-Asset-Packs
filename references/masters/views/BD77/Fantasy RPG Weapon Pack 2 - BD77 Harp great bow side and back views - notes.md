@@ -177,5 +177,6 @@ Written by the lead, December 4, 2026, 1:13 AM Mountain Time.
 
 - The round hole or stud in the arrow head (rows 928 to 942, cols 1953 to 1965) and the pale stave without the maple ripple stay, named: take both from the front. The loop's row is put right in the notes above.
 - The three other takes were placed again with the new sideways shift and gated (trickster_a_worker, 1:01 to 1:08 AM, no picture call): none is better than the kept take (failed landmarks: kept take 1 of 9, the others 3, 3 and 2), so it stays.
+- Added 1:35 AM, MEASURED by the lead (`mask_narrow.py`): at the arrow head the side view's cut-out mask is much narrower than the picture. Rows 792 to 826 (cols 1949 to 1964): the mask holds 4 px a row (middle value) and the picture shows 7 px more; rows 920 to 972 (cols 1942 to 1971): 10 px and 6 px more. The head is drawn with a soft dark rim and the mask's edge sits inside it. The side columns of the outline numbers and the outline curve are that much too narrow there: read the arrow head's width from the picture. Nothing was changed.
 
 <!-- second look: end -->

@@ -17,7 +17,7 @@ import numpy as np, cv2
 sys.path.insert(0, '/home/user/workspace/wap2/references/masters/tools'); sys.path.insert(0, '/home/user/workspace/mw/views/tools')
 import matte
 G = np.array([110, 110, 112], np.uint8); W, H = 2160, 3840
-A = '/home/user/workspace/wap2/references/approved/'
+# the front picture comes from vcommon.front (vcommon.front_source): approved/, or fronts_not_approved.json for a code that is not in approved/
 V = '/home/user/workspace/mw/views/'
 
 def front(code, approved=False):

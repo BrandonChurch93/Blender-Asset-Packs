@@ -11,9 +11,9 @@
   112
  ],
  "length_runs_along": "rows",
- "gate": "PASS: 7 landmarks, largest row offset -0.40 % (level ring, read by eye, close to the line), largest round-width offset +3.8 % (crystal spire). Level ring 1002 px in the front, 1025 px in the side (+2.3 %, the worker's pixel measure)",
- "cautions": "The upright ring is about 170 px too narrow to be one round ring with the front (do not take its width from the side); the level ring passes behind the outer ring's band where a build would pass in front; the two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known)",
- "side_view_take": "side_t5",
+ "gate": "PASS: 11 landmarks, largest row offset -0.37 % (level ring top, far rim), largest round-width offset +4.3 % (crown collar ring, 161 px in the front, 168 px in the side; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)",
+ "cautions": "The middle ring is drawn as a slanted bar over the right rows but 925 px across where a round ring tilted 42.4 degrees gives 744, and as a rod with capped ends where it is a ring seen edge-on; the upright ring's oval is 804 px wide where the front gives 729. Take the rings' sizes and tilts from the front. Third redraw: stronger pinks, dark drawn outlines, coarser scrollwork, a faint pink glow on the oval's band near its bottom. The two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known)",
+ "side_view_take": "side_t8",
  "strict_front_take": null,
  "weapon_ends_in_the_csv": {
   "front": [
@@ -22,7 +22,7 @@
   ],
   "side": [
    150,
-   3687
+   3686
   ]
  },
  "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
@@ -37,11 +37,11 @@
   },
   "side": {
    "median_px": 4.0,
-   "p99_px": 9.0,
-   "max_px": 236.0,
-   "min_px": -1.0,
-   "lines_over_8px": 75,
-   "lines": 3538
+   "p99_px": 12.0,
+   "max_px": 166.0,
+   "min_px": 0.0,
+   "lines_over_8px": 177,
+   "lines": 3537
   }
  },
  "mask_checks": [
@@ -62,10 +62,10 @@
     2160,
     3840
    ],
-   "mask_px": 624717,
+   "mask_px": 653193,
    "mask_px_exactly_ground_pct": 0.0,
-   "non_mask_px_more_than_12_levels_off_ground_pct": 0.5131,
-   "overlap_with_colour_rule_pct": 94.07
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.5904,
+   "overlap_with_colour_rule_pct": 93.54
   }
  ],
  "files": {
@@ -75,11 +75,11 @@
   },
   "side": {
    "picture": "/home/user/workspace/mw/views/SW190/out/Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side view - 2160x3840.png",
-   "mask": "/home/user/workspace/mw/views/SW190/work/side_t5_mask.png"
+   "mask": "/home/user/workspace/mw/views/SW190/work/side_t8_mask.png"
   }
  },
  "landmarks_front_against_side": {
-  "take": "side_t5",
+  "take": "side_t8",
   "measured_on": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff final picture - 2160x3840.png",
   "length_px": 3535,
   "ends_by_landmarks_py": {
@@ -88,8 +88,8 @@
     3685
    ],
    "side": [
-    148,
-    3691
+    147,
+    3689
    ]
   },
   "landmarks": [
@@ -97,8 +97,8 @@
     "name": "spire tip (top)",
     "kind": "top",
     "front_row": 151,
-    "side_row": 148,
-    "offset_pct_of_length": -0.08,
+    "side_row": 147,
+    "offset_pct_of_length": -0.11,
     "round": false,
     "front_width": null,
     "side_width": null,
@@ -109,12 +109,12 @@
     "name": "crystal spire widest",
     "kind": "widest",
     "front_row": 422,
-    "side_row": 416,
-    "offset_pct_of_length": -0.17,
+    "side_row": 415,
+    "offset_pct_of_length": -0.2,
     "round": true,
     "front_width": 182,
-    "side_width": 189,
-    "width_offset_pct": 3.8,
+    "side_width": 188,
+    "width_offset_pct": 3.3,
     "inside_the_gate": true
    },
    {
@@ -125,16 +125,40 @@
     "offset_pct_of_length": -0.03,
     "round": true,
     "front_width": 151,
-    "side_width": 151,
-    "width_offset_pct": 0.0,
+    "side_width": 155,
+    "width_offset_pct": 2.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "level ring top (far rim)",
+    "kind": "by_eye",
+    "front_row": 847,
+    "side_row": 834,
+    "offset_pct_of_length": -0.37,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
     "inside_the_gate": true
    },
    {
     "name": "level ring, row of its two ends",
     "kind": "by_eye",
     "front_row": 1194,
-    "side_row": 1180,
-    "offset_pct_of_length": -0.4,
+    "side_row": 1184,
+    "offset_pct_of_length": -0.28,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "level ring bottom (near rim)",
+    "kind": "by_eye",
+    "front_row": 1525,
+    "side_row": 1529,
+    "offset_pct_of_length": 0.11,
     "round": false,
     "front_width": null,
     "side_width": null,
@@ -145,8 +169,8 @@
     "name": "collar under the rings widest",
     "kind": "widest",
     "front_row": 1804,
-    "side_row": 1806,
-    "offset_pct_of_length": 0.06,
+    "side_row": 1804,
+    "offset_pct_of_length": 0.0,
     "round": true,
     "front_width": 154,
     "side_width": 153,
@@ -169,12 +193,12 @@
     "name": "crown collar ring widest",
     "kind": "widest",
     "front_row": 3299,
-    "side_row": 3304,
-    "offset_pct_of_length": 0.14,
+    "side_row": 3303,
+    "offset_pct_of_length": 0.11,
     "round": true,
     "front_width": 161,
-    "side_width": 164,
-    "width_offset_pct": 1.9,
+    "side_width": 168,
+    "width_offset_pct": 4.3,
     "inside_the_gate": true
    },
    {
@@ -185,16 +209,16 @@
     "offset_pct_of_length": 0.23,
     "round": true,
     "front_width": 195,
-    "side_width": 198,
-    "width_offset_pct": 1.5,
+    "side_width": 200,
+    "width_offset_pct": 2.6,
     "inside_the_gate": true
    },
    {
     "name": "crystal point (bottom)",
     "kind": "bottom",
     "front_row": 3685,
-    "side_row": 3691,
-    "offset_pct_of_length": 0.17,
+    "side_row": 3689,
+    "offset_pct_of_length": 0.11,
     "round": false,
     "front_width": null,
     "side_width": null,

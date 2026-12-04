@@ -16,13 +16,13 @@ now = subprocess.check_output('TZ=America/Boise date "+%A %b %-d, %Y, %-I:%M %p"
 sheet = [os.path.basename(f) for f in glob.glob(V + code + '/out/' + base + ' front, * and back views - *.jpg')]
 o = ['# %s %s - %s and back views - notes' % (code, vcommon.name_of(code), view), '',
      'Stage 1, step 11: %s view as a build aid, and the back as the front mirrored by script. Written %s Mountain Time.' % (view, now),
-     'A build aid, not a final picture. Nothing published, committed or pushed.', '',
+     'A build aid, not a final picture. Nothing published, committed or pushed.', ''] + ([vcommon.front_note(code), ''] if vcommon.front_note(code) else []) + [
      'Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.', '',
      '## Files', '', '- `%s` (take `%s`)' % (chk['file'], cfg['side'])] + ['- `%s`' % s for s in sheet] + (['- `%s strict front view - 2160x3840.png` (take `%s`), the strict front the side view is placed on' % (base, cfg['strict_front'])] if cfg.get('front') == 'strict' else []) + [
-     '- No back picture: the back %s of the sheet is the %s flipped %s by script.' % ('row' if lying else 'column', 'strict front' if cfg.get('front') == 'strict' else 'approved front', 'top to bottom (turn it half a turn for the weapon the right way up)' if lying else 'left to right'),
+     '- No back picture: the back %s of the sheet is the %s flipped %s by script.' % ('row' if lying else 'column', 'strict front' if cfg.get('front') == 'strict' else vcommon.front_word(code), 'top to bottom (turn it half a turn for the weapon the right way up)' if lying else 'left to right'),
      '- Front the %s view is placed on: `%s`' % (view, L['front_file']), '- Takes: `%s/takes/`. Placed pictures, masks, records: `%s/work/`.' % (code, code), '',
      '## Method', '',
-     '1. Reference image: the approved front reduced to %s JPG (`make_refs.py`)%s.' % ('2048x1152' if lying else '1152x2048', '; for the side call the accepted strict front, `ref_strict_front.jpg`' if cfg.get('front') == 'strict' else '') + ' 2. One call per take: nano_banana_pro, aspect %s, that one reference, prompt unchanged from `prompts/%s.json`. '
+     '1. Reference image: the %s reduced to %s JPG (`make_refs.py`)%s.' % (vcommon.front_word(code), '2048x1152' if lying else '1152x2048', '; for the side call the accepted strict front, `ref_strict_front.jpg`' if cfg.get('front') == 'strict' else '') + ' 2. One call per take: nano_banana_pro, aspect %s, that one reference, prompt unchanged from `prompts/%s.json`. '
      '3. `place.py`: cut-out with the pack\'s matte tool, one scale factor so the take\'s two ends land on the front\'s two ends, set on the front\'s axis, ground 110,110,112. '
      '4. `landmarks.py`: landmark %ss from the outline, front against %s. 5. `sheet.py`: out PNG, ground check, sheet.' % ('16:9' if lying else '9:16', code, rc, view), '']
 recs = sorted(f for f in glob.glob(V + code + '/work/*_t*.json'))

@@ -2,7 +2,7 @@
 x is given in the FRONT picture; the mirrored front and the back views are cropped at the mirrored columns... no: all are cropped at the same box, the mirrored front is shown so that a back view can be compared with it."""
 import sys, glob
 from PIL import Image, ImageOps
-A = '/home/user/workspace/wap2/references/approved/'; V = '/home/user/workspace/mw/views/'
+V = '/home/user/workspace/mw/views/'   # the front picture comes from vcommon.front (vcommon.front_source)
 code = sys.argv[1]; x, y, w, h = map(int, sys.argv[2:6]); z = float(sys.argv[6]); names = sys.argv[7:]
 import sys as _s; _s.path.insert(0, '/home/user/workspace/mw/views/tools'); import vcommon; f = Image.fromarray(vcommon.front(code)[0])
 ims = [f.crop((2160 - x - w, y, 2160 - x, y + h)), ImageOps.mirror(f).crop((x, y, x + w, y + h))] + [Image.open(V + code + '/work/' + n + '.png').convert('RGB').crop((x, y, x + w, y + h)) for n in names]

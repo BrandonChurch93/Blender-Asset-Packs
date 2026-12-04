@@ -1,6 +1,6 @@
 {
  "name": "Armillary staff",
- "side": "side_t5",
+ "side": "side_t8",
  "direction": "right",
  "landmarks": [
   {
@@ -26,10 +26,22 @@
    "round": true
   },
   {
+   "name": "level ring top (far rim)",
+   "kind": "by_eye",
+   "front_row": 847,
+   "side_row": 834
+  },
+  {
    "name": "level ring, row of its two ends",
    "kind": "by_eye",
    "front_row": 1194,
-   "side_row": 1180
+   "side_row": 1184
+  },
+  {
+   "name": "level ring bottom (near rim)",
+   "kind": "by_eye",
+   "front_row": 1525,
+   "side_row": 1529
   },
   {
    "name": "collar under the rings widest",

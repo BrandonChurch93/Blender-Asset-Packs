@@ -89,9 +89,9 @@
  },
  "SW190": {
   "name": "Armillary staff",
-  "gate": "PASS: 7 landmarks, largest row offset -0.40 % (level ring, read by eye, close to the line), largest round-width offset +3.8 % (crystal spire). Level ring 1002 px in the front, 1025 px in the side (+2.3 %, the worker's pixel measure)",
-  "cautions": "The upright ring is about 170 px too narrow to be one round ring with the front (do not take its width from the side); the level ring passes behind the outer ring's band where a build would pass in front; the two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known)",
-  "published": "December 4, 12:34 AM",
+  "gate": "PASS: 11 landmarks, largest row offset -0.37 % (level ring top, far rim), largest round-width offset +4.3 % (crown collar ring, 161 px in the front, 168 px in the side; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)",
+  "cautions": "The middle ring is drawn as a slanted bar over the right rows but 925 px across where a round ring tilted 42.4 degrees gives 744, and as a rod with capped ends where it is a ring seen edge-on; the upright ring's oval is 804 px wide where the front gives 729. Take the rings' sizes and tilts from the front. Third redraw: stronger pinks, dark drawn outlines, coarser scrollwork, a faint pink glow on the oval's band near its bottom. The two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known)",
+  "published": "December 4, 1:31 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side and back views - notes.md",
@@ -100,9 +100,9 @@
  },
  "TR157": {
   "name": "Mirror-shard daggers",
-  "gate": "PASS, each dagger on its own: 9 landmarks a dagger, largest row offset -0.27 % (right dagger tip), largest round-width offset +2.0 %. Four of the nine rows per dagger are read by eye",
+  "gate": "PASS, each dagger on its own: 9 landmarks a dagger, largest row offset -0.27 % (right dagger tip), largest round-width offset +2.0 %. Four of the nine rows per dagger are read by eye. Unchanged by the fill of 1:21 AM",
   "cautions": "Each dagger is turned on its own axis and the masks face each other. The guard is made up (a faceted point on both sides, no scrolls); the wire is drawn as 5 arches without its slant; the bell was not turned; frame thickness (69 to 85 px) and mask depth (226 px) are guesses",
-  "published": "December 4, 12:40 AM",
+  "published": "December 4, 1:31 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side and back views - notes.md",
@@ -133,9 +133,9 @@
  },
  "TR284": {
   "name": "Spring trap great maul",
-  "gate": "NOT PASSED: 2 of 11 landmarks fail, the lever's top end (front row 492, side row 397, -2.69 %: the lever leans in the front and stands upright in the side take) and the hat's side button (about 479 / 430, -1.39 %, read by eye). The other nine pass (largest -0.40 %, hat's lower stud); five round parts within -2.9 %. Best of 5 takes, kept and named as failed",
+  "gate": "NOT PASSED: 2 of 11 landmarks fail, the lever's top end (front row 492, side row 397, -2.69 %: the lever leans in the front and stands upright in the side take) and the hat's side button (about 479 / 430, -1.39 %, read by eye). The other nine pass (largest -0.40 %, hat's lower stud); five round parts within -2.9 %. Best of 5 takes, kept and named as failed. Unchanged by the fill of 1:21 AM (same table line for line)",
   "cautions": "Use it for the face in profile, the jaws, the place of the spring and the round parts. Do not take from it: the lever (height and lean from the front), the hat button, the dark round plate behind the spring cap (added, about 237 px against a 157 px coil), or the back of the head (purple cloth is a guess). The spring coil is not seen, only its cap; a chain is drawn between hat button and stud where the front shows a narrow strip; the grip chain reads as three loops; the mouth glow is weaker",
-  "published": "December 4, 12:44 AM",
+  "published": "December 4, 1:31 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side and back views - notes.md",
@@ -169,7 +169,7 @@
   "name": "Strongman's great mallet",
   "gate": "PASS, twice. Strict front against the approved picture: 11 landmarks, largest row offset -0.25 % (star's top point, read by eye), widths within +1.7 %. Side view against the strict front: 10 landmarks, largest row offset +0.45 % (grip's widest stretch, close to the line), round widths within +2.0 %. One landmark was split in two during the check (its window held two notches and the script picked a different one in each picture; both new ones pass, the old window is in the findings). Head ring 1197 px across the stud tips in the side view against 1143 px tall in the strict front (+4.7 %, a hand measure, just inside the line)",
   "cautions": "The approved picture is in its close-up's turned view; the strict front and the side view are the picture model's redrawing, and the approved picture rules where they differ. Barrel length in the strict front (1631 px) is the model's choice; the mask's nose tip stands about 53 px past the right ring; the side view shows 16 studs on a narrow dull band outside the ring face (a trace of perspective) and the mask from straight in front; the bell shows slots to both sides. The far striking face and a star on the back are not known",
-  "published": "December 4, 12:55 AM",
+  "published": "December 4, 1:31 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front, side and back views - 4750x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side and back views - notes.md",

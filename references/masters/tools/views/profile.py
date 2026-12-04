@@ -2,7 +2,7 @@
   python3 profile.py CODE VIEW_NAME [step]     (VIEW_NAME like side_t1)"""
 import sys, glob, json, numpy as np, cv2
 sys.path.insert(0, '/home/user/workspace/mw/views/tools')
-A = '/home/user/workspace/wap2/references/approved/'; V = '/home/user/workspace/mw/views/'
+V = '/home/user/workspace/mw/views/'   # the front picture comes from vcommon.front (vcommon.front_source)
 G = np.array([110, 110, 112])
 def front_mask(code):
     import vcommon; rgb, m, _ = vcommon.front(code); return m, rgb

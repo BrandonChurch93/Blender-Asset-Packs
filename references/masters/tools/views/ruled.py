@@ -3,7 +3,7 @@ a line every 100 rows with its row number, a tick every 20 rows.
   python3 ruled.py CODE VIEW_NAME [pieces]   -> work/ruled_<VIEW_NAME>_<n>.jpg"""
 import sys, glob, numpy as np
 from PIL import Image, ImageDraw, ImageFont
-A = '/home/user/workspace/wap2/references/approved/'; V = '/home/user/workspace/mw/views/'
+V = '/home/user/workspace/mw/views/'   # the front picture comes from vcommon.front (vcommon.front_source)
 code, name = sys.argv[1:3]; pieces = int(sys.argv[3]) if len(sys.argv) > 3 else 3
 import sys as _s; _s.path.insert(0, '/home/user/workspace/mw/views/tools'); import vcommon; f = Image.fromarray(vcommon.front(code)[0])
 v = Image.open(V + code + '/work/' + name + '.png').convert('RGB')

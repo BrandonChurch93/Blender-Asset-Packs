@@ -1,13 +1,13 @@
 # TR284 Spring trap great maul - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:43 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:21 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
 
 ## Files
 
-- `Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view - 2160x3840.png` (take `side_t1`)
+- `Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view - 2160x3840.png` (take `side_t1f`)
 - `Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front, side and back views - 3670x2076.jpg`
 - No back picture: the back column of the sheet is the approved front flipped left to right by script.
 - Front the side view is placed on: `/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul final picture - 2160x3840.png`
@@ -22,16 +22,20 @@ Placed takes (MEASURED):
 | placed take | from | scale | weapon rows | across |
 |---|---|---|---|---|
 | side_t1 | TR284_side_t1.png | 1.3965 | 150-3686 | 656-1494 |
+| side_t1f | TR284_side_t1.png | 1.3965 | 150-3686 | 656-1494 |
 | side_t2 | TR284_side_t2.png | 1.4026 | 150-3687 | 687-1501 |
 | side_t3 | TR284_side_t3.png | 1.4026 | 150-3685 | 657-1613 |
 | side_t4 | TR284_side_t4.png | 1.3971 | 150-3686 | 655-1611 |
 | side_t5 | TR284_side_t5.png | 1.3971 | 150-3686 | 656-1511 |
 
+Hand mends of `side_t1f` (MEASURED; done after placing, the take itself is unchanged):
+- fill, box cols 1286-1312, rows 874-948: 1192 px that the cut-out had taken from the weapon put back from the take TR284_side_t1.png itself (same scale and place as the placing step, Lanczos; nothing painted): 235 px that were exact ground and 957 px of cut edge; set to weapon in the mask. 139 px in the box were left as they are because the take shows its own ground there (within 12 levels of RGB 115,110,114). 0 px changed outside the filled pixels. back of the head, between the cream head and the lever: the cut-out had bitten a ragged piece out of the cream head; the take shows the head whole there with a clean edge to the wedge of air (looked at the take at 4x). The wedge of air itself is left.
+
 ## Takes
 
 | take | prompt key | kept | why |
 |---|---|---|---|
-| side_t1 | `side2` | yes, as the best of five; **the gate FAILS on two small parts** | a true side view: face in profile, one spring end-on, lever at the back. The lever's top end and the hat's side button sit too high (see Faults) |
+| side_t1 | `side2` | yes, as `side_t1f` (the same take with one bite of the cut-out put back from the take, see Faults), as the best of five; **the gate FAILS on two small parts** | a true side view: face in profile, one spring end-on, lever at the back. The lever's top end and the hat's side button sit too high (see Faults) |
 | side_t2 | `side3` (side2 plus the lever's and the button's height in words) | no | lever top still too high (row 414 against 492, MEASURED); the lever redrawn as a plain straight bar with a hinge |
 | side_t3 | `side4` (side3 plus "the lever leans, so it looks shorter") | no | two levers |
 | side_t4 | `edit_t1` (side_t1 given back as the reference, two corrections asked) | no | lever top row 513 against 492 (MEASURED, +0.59 %, just over the line) and the lever now shows its broad face; on the hat the lower stud grew to a large ball (rows about 635 to 775 by eye) and a chain was added under it down to about row 890 |
@@ -61,7 +65,7 @@ Weapon length 3535 px (rows 151 to 3685 in the front). MEASURED. The take is sca
 
 Gate (every landmark within 0.5 % of the length, round parts within 5 % of the front's width): **FAIL**. Largest offset -2.69 % (lever top end). MEASURED.
 
-Canvas and ground (MEASURED): Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view - 2160x3840.png, 2160x3840, RGB. Farther than 8 px from the weapon's outline 0 pixels are off 110,110,112 (the ground is exact there). Next to the outline there is a soft blended edge: 50260 px not exactly the ground colour, reaching 6.4 px outside the half-way outline. The take is enlarged by the scale factor above, so the picture is softer than the front.
+Canvas and ground (MEASURED): Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view - 2160x3840.png, 2160x3840, RGB. Farther than 8 px from the weapon's outline 0 pixels are off 110,110,112 (the ground is exact there). Next to the outline there is a soft blended edge: 49745 px not exactly the ground colour, reaching 6.4 px outside the half-way outline. The take is enlarged by the scale factor above, so the picture is softer than the front.
 
 ## Thickness (side view)
 
@@ -86,7 +90,7 @@ MEASURED (px in the 2160x3840 picture), front width / side width, unless marked 
 - The grip's chain reads as three separate loops in the side view; in the front it is one chain wound down the grip.
 - Mouth glow is weaker than in the front. No flare, haze or sparkle seen at full size.
 - Emblems: the jester mask is the front's own mask seen in profile; the front's notes already name it as close to a playing-card joker. Nothing new added. The lever's scroll is seen edge-on; no letter. Real writing or runes: none seen at full size.
-- Cut-out: 0 ground px off; nothing bitten or shut found at the sizes looked at.
+- Cut-out: 0 ground px off. **One bite, found by the second look (bardic_worker, 1:00 AM Dec 4), now filled.** At the back of the head, between the cream head and the lever (rows about 880 to 945, cols about 1293 to 1312), the cut-out had bitten a ragged piece out of the cream head beside the wedge of air there. The take, looked at at 4x, shows the head whole with a clean edge to the wedge. `fill.py` put the take's own pixels back in the box cols 1286-1312, rows 874-948: 1,192 px (235 px that were exact ground and 957 px of ragged cut edge); 139 px in the box were left because the take shows its ground there; 0 px changed outside the filled pixels (MEASURED by the tool). Nothing painted. The wedge of air between head and lever is real air in the take and is left: 1,045 px of exact ground at rows 856 to 949, cols 1301 to 1339 after the fill, 1,280 before (MEASURED). The gate table is the same line for line after the fill. Nothing else bitten or shut found at the sizes looked at.
 
 ## Do not mirror
 
@@ -177,9 +181,9 @@ Verdict: notes need the lines above
 
 ## What the lead did with it
 
-Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+Written by the lead, December 4, 2026, 1:32 AM Mountain Time.
 
-- The ragged cut edge at the back of the head (rows about 880 to 945) is being looked at on the raw take and mended from it if the take shows the head whole there (trickster_a_worker); the result is recorded under "Hand mends" above when it is in.
+- The ragged cut edge at the back of the head was a bite of the cut-out, not the picture model's gap: the take shows the cream head whole there with a clean edge. It was put back from the take's own pixels at 1:21 AM (trickster_a_worker, `fill.py`, box cols 1286 to 1312, rows 874 to 948: 1,192 px put back, 139 px left because the take shows ground, 0 px changed outside; nothing painted). The wedge of real air between head and lever stays open. The lead looked at before and after at 5 times size. The gate is the same line for line as before the fill.
 - The wide pole band with a seam (rows about 2225 to 2370) and the crescent chain hanging from the mask's chin stay, named: stripes and hanging places come from the front.
 
 <!-- second look: end -->

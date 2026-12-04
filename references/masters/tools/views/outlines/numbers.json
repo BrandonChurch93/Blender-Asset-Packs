@@ -1,0 +1,2241 @@
+{
+ "SW216": {
+  "name": "Rose in bloom great axe",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/SW216/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 334,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 474,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 65,
+     "pieces_area_px": 38.5,
+     "holes": 264,
+     "holes_area_px": 99.1,
+     "largest_px": 5.67
+    },
+    "min_area_px": 12.0,
+    "pieces": 1,
+    "pieces_under_200_px": 0,
+    "holes": 4,
+    "nodes_traced": 25656,
+    "nodes_after_simplifying": 4689,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1600,
+     "share_of_mask_pixels_pct": 0.0822,
+     "share_of_all_pixels_pct": 0.01929,
+     "intersection_over_union": 0.999178,
+     "mask_pixels": 1945506,
+     "filled_pixels": 1945862
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 24124,
+     "share_of_mask_pixels_pct": 0.0775,
+     "share_of_all_pixels_pct": 0.01818,
+     "intersection_over_union": 0.999226,
+     "mask_pixels": 31145211,
+     "filled_pixels": 31144331
+    },
+    "polygon_area_px": 1946528.0,
+    "seconds": 1.1
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/SW216/work/side_t3mf_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 102,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 209,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 52,
+     "pieces_area_px": 76.0,
+     "holes": 41,
+     "holes_area_px": 86.5,
+     "largest_px": 10.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 4,
+    "pieces_under_200_px": 3,
+    "holes": 5,
+    "nodes_traced": 12184,
+    "nodes_after_simplifying": 3964,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 209,
+     "share_of_mask_pixels_pct": 0.0385,
+     "share_of_all_pixels_pct": 0.00252,
+     "intersection_over_union": 0.999615,
+     "mask_pixels": 543327,
+     "filled_pixels": 543332
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 8758,
+     "share_of_mask_pixels_pct": 0.1007,
+     "share_of_all_pixels_pct": 0.0066,
+     "intersection_over_union": 0.998993,
+     "mask_pixels": 8693312,
+     "filled_pixels": 8693116
+    },
+    "polygon_area_px": 543332.5,
+    "seconds": 1.1
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "BD140": {
+  "name": "Treble-clef great sword",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/BD140/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 706,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1454,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 253,
+     "pieces_area_px": 168.7,
+     "holes": 425,
+     "holes_area_px": 418.9,
+     "largest_px": 11.28
+    },
+    "min_area_px": 12.0,
+    "pieces": 6,
+    "pieces_under_200_px": 5,
+    "holes": 22,
+    "nodes_traced": 20250,
+    "nodes_after_simplifying": 4088,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2158,
+     "share_of_mask_pixels_pct": 0.2451,
+     "share_of_all_pixels_pct": 0.02602,
+     "intersection_over_union": 0.997553,
+     "mask_pixels": 880429,
+     "filled_pixels": 881011
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 26144,
+     "share_of_mask_pixels_pct": 0.1854,
+     "share_of_all_pixels_pct": 0.0197,
+     "intersection_over_union": 0.998148,
+     "mask_pixels": 14100784,
+     "filled_pixels": 14103794
+    },
+    "polygon_area_px": 881454.4,
+    "seconds": 1.2
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/BD140/work/side_t2_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 172,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 381,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 73,
+     "pieces_area_px": 155.5,
+     "holes": 80,
+     "holes_area_px": 149.0,
+     "largest_px": 10.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 6,
+    "pieces_under_200_px": 5,
+    "holes": 13,
+    "nodes_traced": 12196,
+    "nodes_after_simplifying": 2967,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 381,
+     "share_of_mask_pixels_pct": 0.1092,
+     "share_of_all_pixels_pct": 0.00459,
+     "intersection_over_union": 0.998909,
+     "mask_pixels": 348992,
+     "filled_pixels": 348989
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 9522,
+     "share_of_mask_pixels_pct": 0.1705,
+     "share_of_all_pixels_pct": 0.00718,
+     "intersection_over_union": 0.998296,
+     "mask_pixels": 5584070,
+     "filled_pixels": 5583932
+    },
+    "polygon_area_px": 348992.5,
+    "seconds": 1.1
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "BD191": {
+  "name": "Pride of lions hammer",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "approved picture": {
+    "mask_file": "/home/user/workspace/mw/BD191/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 388,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 591,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 132,
+     "pieces_area_px": 57.5,
+     "holes": 255,
+     "holes_area_px": 80.2,
+     "largest_px": 7.86
+    },
+    "min_area_px": 12.0,
+    "pieces": 1,
+    "pieces_under_200_px": 0,
+    "holes": 0,
+    "nodes_traced": 24818,
+    "nodes_after_simplifying": 4554,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1615,
+     "share_of_mask_pixels_pct": 0.0716,
+     "share_of_all_pixels_pct": 0.01947,
+     "intersection_over_union": 0.999284,
+     "mask_pixels": 2254808,
+     "filled_pixels": 2255105
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 24218,
+     "share_of_mask_pixels_pct": 0.0671,
+     "share_of_all_pixels_pct": 0.01825,
+     "intersection_over_union": 0.999329,
+     "mask_pixels": 36089790,
+     "filled_pixels": 36088918
+    },
+    "polygon_area_px": 2255586.4,
+    "seconds": 1.2
+   },
+   "strict front view": {
+    "mask_file": "/home/user/workspace/mw/views/BD191/work/front_t2_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 454,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1018,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 173,
+     "pieces_area_px": 272.5,
+     "holes": 263,
+     "holes_area_px": 527.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 1,
+    "pieces_under_200_px": 0,
+    "holes": 17,
+    "nodes_traced": 26828,
+    "nodes_after_simplifying": 8828,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1018,
+     "share_of_mask_pixels_pct": 0.0457,
+     "share_of_all_pixels_pct": 0.01227,
+     "intersection_over_union": 0.999543,
+     "mask_pixels": 2228882,
+     "filled_pixels": 2229182
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 29818,
+     "share_of_mask_pixels_pct": 0.0836,
+     "share_of_all_pixels_pct": 0.02247,
+     "intersection_over_union": 0.999164,
+     "mask_pixels": 35663440,
+     "filled_pixels": 35667094
+    },
+    "polygon_area_px": 2229190.0,
+    "seconds": 1.4
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/BD191/work/side_t1_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 239,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 575,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 32,
+     "pieces_area_px": 49.0,
+     "holes": 189,
+     "holes_area_px": 415.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 1,
+    "pieces_under_200_px": 0,
+    "holes": 17,
+    "nodes_traced": 17854,
+    "nodes_after_simplifying": 5528,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 575,
+     "share_of_mask_pixels_pct": 0.0417,
+     "share_of_all_pixels_pct": 0.00693,
+     "intersection_over_union": 0.999583,
+     "mask_pixels": 1379845,
+     "filled_pixels": 1380290
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 16478,
+     "share_of_mask_pixels_pct": 0.0746,
+     "share_of_all_pixels_pct": 0.01242,
+     "intersection_over_union": 0.999254,
+     "mask_pixels": 22078432,
+     "filled_pixels": 22084640
+    },
+    "polygon_area_px": 1380298.0,
+    "seconds": 1.4
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer outline curves drawn on the pictures - 3318x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "BD197": {
+  "name": "Cathedral bell flail",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/BD197/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 929,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1913,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 484,
+     "pieces_area_px": 427.7,
+     "holes": 421,
+     "holes_area_px": 392.9,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 7,
+    "pieces_under_200_px": 6,
+    "holes": 17,
+    "nodes_traced": 37474,
+    "nodes_after_simplifying": 9426,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3329,
+     "share_of_mask_pixels_pct": 0.1454,
+     "share_of_all_pixels_pct": 0.04014,
+     "intersection_over_union": 0.998547,
+     "mask_pixels": 2289933,
+     "filled_pixels": 2290072
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 46092,
+     "share_of_mask_pixels_pct": 0.1257,
+     "share_of_all_pixels_pct": 0.03473,
+     "intersection_over_union": 0.998744,
+     "mask_pixels": 36667177,
+     "filled_pixels": 36663357
+    },
+    "polygon_area_px": 2291477.9,
+    "seconds": 1.6
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/BD197/work/side_t2_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 441,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1071,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 182,
+     "pieces_area_px": 334.0,
+     "holes": 239,
+     "holes_area_px": 526.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 2,
+    "holes": 17,
+    "nodes_traced": 26000,
+    "nodes_after_simplifying": 9518,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1071,
+     "share_of_mask_pixels_pct": 0.0636,
+     "share_of_all_pixels_pct": 0.01291,
+     "intersection_over_union": 0.999364,
+     "mask_pixels": 1684509,
+     "filled_pixels": 1684730
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 29802,
+     "share_of_mask_pixels_pct": 0.1106,
+     "share_of_all_pixels_pct": 0.02246,
+     "intersection_over_union": 0.998895,
+     "mask_pixels": 26952788,
+     "filled_pixels": 26955750
+    },
+    "polygon_area_px": 1684737.0,
+    "seconds": 1.7
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "BD201": {
+  "name": "Lion's fanfare hand cannon",
+  "frame": [
+   3840,
+   2160
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/BD201/final_alpha.png",
+    "mask_size": [
+     3840,
+     2160
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 909,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1434,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 334,
+     "pieces_area_px": 92.1,
+     "holes": 560,
+     "holes_area_px": 389.8,
+     "largest_px": 11.32
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 13,
+    "nodes_traced": 26044,
+    "nodes_after_simplifying": 6026,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      3840,
+      2160
+     ],
+     "pixels_that_differ": 2477,
+     "share_of_mask_pixels_pct": 0.1125,
+     "share_of_all_pixels_pct": 0.02986,
+     "intersection_over_union": 0.998876,
+     "mask_pixels": 2202269,
+     "filled_pixels": 2202770
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      15360,
+      8640
+     ],
+     "pixels_that_differ": 31275,
+     "share_of_mask_pixels_pct": 0.0887,
+     "share_of_all_pixels_pct": 0.02357,
+     "intersection_over_union": 0.999113,
+     "mask_pixels": 35245805,
+     "filled_pixels": 35250584
+    },
+    "polygon_area_px": 2203153.9,
+    "seconds": 1.3
+   },
+   "top view": {
+    "mask_file": "/home/user/workspace/mw/views/BD201/work/top_t3_mask.png",
+    "mask_size": [
+     3840,
+     2160
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 281,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 677,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 115,
+     "pieces_area_px": 256.5,
+     "holes": 155,
+     "holes_area_px": 285.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 5,
+    "pieces_under_200_px": 4,
+    "holes": 6,
+    "nodes_traced": 13142,
+    "nodes_after_simplifying": 4389,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      3840,
+      2160
+     ],
+     "pixels_that_differ": 677,
+     "share_of_mask_pixels_pct": 0.0477,
+     "share_of_all_pixels_pct": 0.00816,
+     "intersection_over_union": 0.999523,
+     "mask_pixels": 1419677,
+     "filled_pixels": 1419726
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      15360,
+      8640
+     ],
+     "pixels_that_differ": 16920,
+     "share_of_mask_pixels_pct": 0.0745,
+     "share_of_all_pixels_pct": 0.01275,
+     "intersection_over_union": 0.999255,
+     "mask_pixels": 22715374,
+     "filled_pixels": 22715294
+    },
+    "polygon_area_px": 1419726.5,
+    "seconds": 1.2
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon outline curves drawn on the pictures - 1717x2000.jpg",
+  "check_picture_scale": 0.4472
+ },
+ "BD77": {
+  "name": "Harp great bow",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/BD77/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 728,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1368,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 189,
+     "pieces_area_px": 166.5,
+     "holes": 524,
+     "holes_area_px": 384.7,
+     "largest_px": 10.61
+    },
+    "min_area_px": 12.0,
+    "pieces": 5,
+    "pieces_under_200_px": 2,
+    "holes": 10,
+    "nodes_traced": 50508,
+    "nodes_after_simplifying": 14902,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2841,
+     "share_of_mask_pixels_pct": 0.219,
+     "share_of_all_pixels_pct": 0.03425,
+     "intersection_over_union": 0.997813,
+     "mask_pixels": 1297491,
+     "filled_pixels": 1297922
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 45914,
+     "share_of_mask_pixels_pct": 0.2207,
+     "share_of_all_pixels_pct": 0.0346,
+     "intersection_over_union": 0.997796,
+     "mask_pixels": 20807336,
+     "filled_pixels": 20805510
+    },
+    "polygon_area_px": 1300494.4,
+    "seconds": 1.6
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/BD77/work/side_t3_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 184,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 438,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 80,
+     "pieces_area_px": 182.0,
+     "holes": 77,
+     "holes_area_px": 177.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 10,
+    "pieces_under_200_px": 8,
+    "holes": 17,
+    "nodes_traced": 17056,
+    "nodes_after_simplifying": 3926,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 438,
+     "share_of_mask_pixels_pct": 0.0737,
+     "share_of_all_pixels_pct": 0.00528,
+     "intersection_over_union": 0.999263,
+     "mask_pixels": 593936,
+     "filled_pixels": 593930
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 11518,
+     "share_of_mask_pixels_pct": 0.1212,
+     "share_of_all_pixels_pct": 0.00868,
+     "intersection_over_union": 0.998789,
+     "mask_pixels": 9503066,
+     "filled_pixels": 9502726
+    },
+    "polygon_area_px": 593933.5,
+    "seconds": 1.1
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "SW127": {
+  "name": "Prism scimitar",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/SW127/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 359,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 913,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 230,
+     "pieces_area_px": 206.4,
+     "holes": 117,
+     "holes_area_px": 150.6,
+     "largest_px": 10.78
+    },
+    "min_area_px": 12.0,
+    "pieces": 7,
+    "pieces_under_200_px": 6,
+    "holes": 5,
+    "nodes_traced": 15244,
+    "nodes_after_simplifying": 3091,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2499,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1483,
+     "share_of_mask_pixels_pct": 0.1055,
+     "share_of_all_pixels_pct": 0.01788,
+     "intersection_over_union": 0.998946,
+     "mask_pixels": 1405861,
+     "filled_pixels": 1405560
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 17952,
+     "share_of_mask_pixels_pct": 0.0798,
+     "share_of_all_pixels_pct": 0.01353,
+     "intersection_over_union": 0.999202,
+     "mask_pixels": 22499139,
+     "filled_pixels": 22496387
+    },
+    "polygon_area_px": 1406025.6,
+    "seconds": 1.1
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/SW127/work/side_t5_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 123,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 242,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 41,
+     "pieces_area_px": 42.5,
+     "holes": 68,
+     "holes_area_px": 145.0,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 1,
+    "pieces_under_200_px": 0,
+    "holes": 13,
+    "nodes_traced": 11314,
+    "nodes_after_simplifying": 3229,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 242,
+     "share_of_mask_pixels_pct": 0.0596,
+     "share_of_all_pixels_pct": 0.00292,
+     "intersection_over_union": 0.999404,
+     "mask_pixels": 406121,
+     "filled_pixels": 406237
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 8526,
+     "share_of_mask_pixels_pct": 0.1312,
+     "share_of_all_pixels_pct": 0.00642,
+     "intersection_over_union": 0.998689,
+     "mask_pixels": 6498308,
+     "filled_pixels": 6499858
+    },
+    "polygon_area_px": 406243.0,
+    "seconds": 1.2
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "SW184": {
+  "name": "Archangel scythe",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/SW184/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 711,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 938,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 199,
+     "pieces_area_px": 70.4,
+     "holes": 501,
+     "holes_area_px": 167.9,
+     "largest_px": 9.11
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 0,
+    "holes": 9,
+    "nodes_traced": 36754,
+    "nodes_after_simplifying": 7750,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2547,
+     "share_of_mask_pixels_pct": 0.1652,
+     "share_of_all_pixels_pct": 0.03071,
+     "intersection_over_union": 0.99835,
+     "mask_pixels": 1541778,
+     "filled_pixels": 1542317
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 35526,
+     "share_of_mask_pixels_pct": 0.1439,
+     "share_of_all_pixels_pct": 0.02677,
+     "intersection_over_union": 0.998562,
+     "mask_pixels": 24688842,
+     "filled_pixels": 24689128
+    },
+    "polygon_area_px": 1543062.6,
+    "seconds": 1.4
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/SW184/work/side_t4_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 259,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 588,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 106,
+     "pieces_area_px": 204.0,
+     "holes": 144,
+     "holes_area_px": 259.0,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 4,
+    "pieces_under_200_px": 3,
+    "holes": 5,
+    "nodes_traced": 13030,
+    "nodes_after_simplifying": 4300,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 588,
+     "share_of_mask_pixels_pct": 0.1607,
+     "share_of_all_pixels_pct": 0.00709,
+     "intersection_over_union": 0.998394,
+     "mask_pixels": 365898,
+     "filled_pixels": 365972
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 14826,
+     "share_of_mask_pixels_pct": 0.2532,
+     "share_of_all_pixels_pct": 0.01117,
+     "intersection_over_union": 0.997471,
+     "mask_pixels": 5854798,
+     "filled_pixels": 5855544
+    },
+    "polygon_area_px": 365972.5,
+    "seconds": 1.2
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "SW187": {
+  "name": "Seraph's oath long sword",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/SW187/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 917,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1661,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 282,
+     "pieces_area_px": 116.5,
+     "holes": 618,
+     "holes_area_px": 483.4,
+     "largest_px": 10.99
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 15,
+    "nodes_traced": 33162,
+    "nodes_after_simplifying": 7098,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2498,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3016,
+     "share_of_mask_pixels_pct": 0.238,
+     "share_of_all_pixels_pct": 0.03636,
+     "intersection_over_union": 0.997623,
+     "mask_pixels": 1267160,
+     "filled_pixels": 1267986
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 38840,
+     "share_of_mask_pixels_pct": 0.1914,
+     "share_of_all_pixels_pct": 0.02927,
+     "intersection_over_union": 0.998088,
+     "mask_pixels": 20297143,
+     "filled_pixels": 20301629
+    },
+    "polygon_area_px": 1268841.4,
+    "seconds": 1.4
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/SW187/work/side_t1m_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 132,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 321,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 34,
+     "pieces_area_px": 53.0,
+     "holes": 88,
+     "holes_area_px": 207.0,
+     "largest_px": 10.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 8,
+    "nodes_traced": 14344,
+    "nodes_after_simplifying": 3077,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 321,
+     "share_of_mask_pixels_pct": 0.0661,
+     "share_of_all_pixels_pct": 0.00387,
+     "intersection_over_union": 0.999339,
+     "mask_pixels": 485445,
+     "filled_pixels": 485626
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 8840,
+     "share_of_mask_pixels_pct": 0.1138,
+     "share_of_all_pixels_pct": 0.00666,
+     "intersection_over_union": 0.998863,
+     "mask_pixels": 7767444,
+     "filled_pixels": 7770212
+    },
+    "polygon_area_px": 485629.0,
+    "seconds": 1.1
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "SW190": {
+  "name": "Armillary staff",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/SW190/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 1760,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 3000,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 1186,
+     "pieces_area_px": 721.3,
+     "holes": 537,
+     "holes_area_px": 389.6,
+     "largest_px": 10.94
+    },
+    "min_area_px": 12.0,
+    "pieces": 11,
+    "pieces_under_200_px": 9,
+    "holes": 26,
+    "nodes_traced": 54062,
+    "nodes_after_simplifying": 17073,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 4482,
+     "share_of_mask_pixels_pct": 0.2105,
+     "share_of_all_pixels_pct": 0.05404,
+     "intersection_over_union": 0.997897,
+     "mask_pixels": 2129629,
+     "filled_pixels": 2128935
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 61935,
+     "share_of_mask_pixels_pct": 0.1814,
+     "share_of_all_pixels_pct": 0.04667,
+     "intersection_over_union": 0.998187,
+     "mask_pixels": 34139872,
+     "filled_pixels": 34121521
+    },
+    "polygon_area_px": 2132525.8,
+    "seconds": 3.7
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/SW190/work/side_t8_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 202,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 420,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 80,
+     "pieces_area_px": 87.0,
+     "holes": 105,
+     "holes_area_px": 240.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 15,
+    "nodes_traced": 18690,
+    "nodes_after_simplifying": 6221,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 420,
+     "share_of_mask_pixels_pct": 0.0643,
+     "share_of_all_pixels_pct": 0.00506,
+     "intersection_over_union": 0.999357,
+     "mask_pixels": 653193,
+     "filled_pixels": 653359
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 16822,
+     "share_of_mask_pixels_pct": 0.161,
+     "share_of_all_pixels_pct": 0.01268,
+     "intersection_over_union": 0.998392,
+     "mask_pixels": 10451586,
+     "filled_pixels": 10454452
+    },
+    "polygon_area_px": 653365.5,
+    "seconds": 2.0
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "SW218": {
+  "name": "Triple heart flail",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/SW218/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 1647,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 2299,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 963,
+     "pieces_area_px": 280.4,
+     "holes": 644,
+     "holes_area_px": 450.6,
+     "largest_px": 10.27
+    },
+    "min_area_px": 12.0,
+    "pieces": 1,
+    "pieces_under_200_px": 0,
+    "holes": 39,
+    "nodes_traced": 55288,
+    "nodes_after_simplifying": 14994,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 4076,
+     "share_of_mask_pixels_pct": 0.2872,
+     "share_of_all_pixels_pct": 0.04914,
+     "intersection_over_union": 0.997133,
+     "mask_pixels": 1419331,
+     "filled_pixels": 1419491
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 57975,
+     "share_of_mask_pixels_pct": 0.2547,
+     "share_of_all_pixels_pct": 0.04369,
+     "intersection_over_union": 0.997456,
+     "mask_pixels": 22761361,
+     "filled_pixels": 22755776
+    },
+    "polygon_area_px": 1422291.4,
+    "seconds": 1.7
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/SW218/work/side_t3s_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 442,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 907,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 165,
+     "pieces_area_px": 165.5,
+     "holes": 230,
+     "holes_area_px": 544.0,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 4,
+    "pieces_under_200_px": 3,
+    "holes": 43,
+    "nodes_traced": 39984,
+    "nodes_after_simplifying": 14150,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 907,
+     "share_of_mask_pixels_pct": 0.087,
+     "share_of_all_pixels_pct": 0.01094,
+     "intersection_over_union": 0.99913,
+     "mask_pixels": 1042440,
+     "filled_pixels": 1042851
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 37514,
+     "share_of_mask_pixels_pct": 0.2249,
+     "share_of_all_pixels_pct": 0.02827,
+     "intersection_over_union": 0.997754,
+     "mask_pixels": 16680044,
+     "filled_pixels": 16686110
+    },
+    "polygon_area_px": 1042870.5,
+    "seconds": 1.5
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "TR157": {
+  "name": "Mirror-shard daggers",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/TR157/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 297,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 695,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 97,
+     "pieces_area_px": 67.9,
+     "holes": 195,
+     "holes_area_px": 182.4,
+     "largest_px": 10.28
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 0,
+    "holes": 3,
+    "nodes_traced": 19356,
+    "nodes_after_simplifying": 2853,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2499,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1447,
+     "share_of_mask_pixels_pct": 0.057,
+     "share_of_all_pixels_pct": 0.01745,
+     "intersection_over_union": 0.999431,
+     "mask_pixels": 2540309,
+     "filled_pixels": 2540658
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 19919,
+     "share_of_mask_pixels_pct": 0.049,
+     "share_of_all_pixels_pct": 0.01501,
+     "intersection_over_union": 0.99951,
+     "mask_pixels": 40659683,
+     "filled_pixels": 40661286
+    },
+    "polygon_area_px": 2541341.0,
+    "seconds": 1.8
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/TR157/work/side_t1f_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 127,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 293,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 21,
+     "pieces_area_px": 44.5,
+     "holes": 95,
+     "holes_area_px": 190.5,
+     "largest_px": 9.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 1,
+    "holes": 8,
+    "nodes_traced": 18724,
+    "nodes_after_simplifying": 4923,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 293,
+     "share_of_mask_pixels_pct": 0.0272,
+     "share_of_all_pixels_pct": 0.00353,
+     "intersection_over_union": 0.999728,
+     "mask_pixels": 1076008,
+     "filled_pixels": 1076191
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 11058,
+     "share_of_mask_pixels_pct": 0.0642,
+     "share_of_all_pixels_pct": 0.00833,
+     "intersection_over_union": 0.999358,
+     "mask_pixels": 17216500,
+     "filled_pixels": 17218758
+    },
+    "polygon_area_px": 1076193.5,
+    "seconds": 1.3
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "TR251": {
+  "name": "Harvest moon sabre",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/TR251/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 980,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1686,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 244,
+     "pieces_area_px": 84.9,
+     "holes": 696,
+     "holes_area_px": 574.3,
+     "largest_px": 11.37
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 38,
+    "nodes_traced": 32900,
+    "nodes_after_simplifying": 6766,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2499,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2980,
+     "share_of_mask_pixels_pct": 0.1274,
+     "share_of_all_pixels_pct": 0.03593,
+     "intersection_over_union": 0.998727,
+     "mask_pixels": 2339119,
+     "filled_pixels": 2340189
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 40121,
+     "share_of_mask_pixels_pct": 0.1071,
+     "share_of_all_pixels_pct": 0.03023,
+     "intersection_over_union": 0.998929,
+     "mask_pixels": 37448166,
+     "filled_pixels": 37455317
+    },
+    "polygon_area_px": 2340953.6,
+    "seconds": 1.3
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/TR251/work/side_t5m_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 147,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 311,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 56,
+     "pieces_area_px": 106.0,
+     "holes": 85,
+     "holes_area_px": 134.5,
+     "largest_px": 10.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 5,
+    "pieces_under_200_px": 4,
+    "holes": 1,
+    "nodes_traced": 12466,
+    "nodes_after_simplifying": 4400,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 311,
+     "share_of_mask_pixels_pct": 0.0332,
+     "share_of_all_pixels_pct": 0.00375,
+     "intersection_over_union": 0.999668,
+     "mask_pixels": 937428,
+     "filled_pixels": 937471
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 10688,
+     "share_of_mask_pixels_pct": 0.0713,
+     "share_of_all_pixels_pct": 0.00805,
+     "intersection_over_union": 0.999288,
+     "mask_pixels": 14999080,
+     "filled_pixels": 14999456
+    },
+    "polygon_area_px": 937469.0,
+    "seconds": 1.1
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "TR284": {
+  "name": "Spring trap great maul",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/TR284/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 727,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1320,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 210,
+     "pieces_area_px": 113.4,
+     "holes": 495,
+     "holes_area_px": 358.9,
+     "largest_px": 10.14
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 2,
+    "holes": 19,
+    "nodes_traced": 28560,
+    "nodes_after_simplifying": 6414,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2340,
+     "share_of_mask_pixels_pct": 0.1612,
+     "share_of_all_pixels_pct": 0.02821,
+     "intersection_over_union": 0.99839,
+     "mask_pixels": 1451722,
+     "filled_pixels": 1452358
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 32814,
+     "share_of_mask_pixels_pct": 0.1412,
+     "share_of_all_pixels_pct": 0.02473,
+     "intersection_over_union": 0.998589,
+     "mask_pixels": 23244385,
+     "filled_pixels": 23247397
+    },
+    "polygon_area_px": 1452956.1,
+    "seconds": 1.4
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/TR284/work/side_t1f_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 239,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 625,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 84,
+     "pieces_area_px": 154.0,
+     "holes": 143,
+     "holes_area_px": 357.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 2,
+    "holes": 9,
+    "nodes_traced": 17024,
+    "nodes_after_simplifying": 5749,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 625,
+     "share_of_mask_pixels_pct": 0.0548,
+     "share_of_all_pixels_pct": 0.00754,
+     "intersection_over_union": 0.999453,
+     "mask_pixels": 1141240,
+     "filled_pixels": 1141473
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 17524,
+     "share_of_mask_pixels_pct": 0.096,
+     "share_of_all_pixels_pct": 0.0132,
+     "intersection_over_union": 0.999041,
+     "mask_pixels": 18260342,
+     "filled_pixels": 18263850
+    },
+    "polygon_area_px": 1141476.0,
+    "seconds": 2.1
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "TR287": {
+  "name": "Carousel charger war axe",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/TR287/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 1231,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1956,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 544,
+     "pieces_area_px": 195.8,
+     "holes": 672,
+     "holes_area_px": 399.1,
+     "largest_px": 11.42
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 2,
+    "holes": 12,
+    "nodes_traced": 33314,
+    "nodes_after_simplifying": 7358,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3367,
+     "share_of_mask_pixels_pct": 0.1555,
+     "share_of_all_pixels_pct": 0.04059,
+     "intersection_over_union": 0.998447,
+     "mask_pixels": 2165963,
+     "filled_pixels": 2166452
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 39494,
+     "share_of_mask_pixels_pct": 0.1139,
+     "share_of_all_pixels_pct": 0.02976,
+     "intersection_over_union": 0.998862,
+     "mask_pixels": 34674050,
+     "filled_pixels": 34676418
+    },
+    "polygon_area_px": 2167281.1,
+    "seconds": 1.3
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/TR287/work/side_t4_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 438,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 927,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 136,
+     "pieces_area_px": 172.0,
+     "holes": 279,
+     "holes_area_px": 547.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 4,
+    "pieces_under_200_px": 3,
+    "holes": 19,
+    "nodes_traced": 22570,
+    "nodes_after_simplifying": 7623,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 927,
+     "share_of_mask_pixels_pct": 0.0777,
+     "share_of_all_pixels_pct": 0.01118,
+     "intersection_over_union": 0.999224,
+     "mask_pixels": 1193816,
+     "filled_pixels": 1194263
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 27242,
+     "share_of_mask_pixels_pct": 0.1426,
+     "share_of_all_pixels_pct": 0.02053,
+     "intersection_over_union": 0.998575,
+     "mask_pixels": 19102510,
+     "filled_pixels": 19108266
+    },
+    "polygon_area_px": 1194270.5,
+    "seconds": 1.3
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "TR54": {
+  "name": "Masked sabre",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view": {
+    "mask_file": "/home/user/workspace/mw/TR54/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 549,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 943,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 122,
+     "pieces_area_px": 86.3,
+     "holes": 419,
+     "holes_area_px": 238.8,
+     "largest_px": 11.85
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 2,
+    "holes": 5,
+    "nodes_traced": 29402,
+    "nodes_after_simplifying": 6616,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2092,
+     "share_of_mask_pixels_pct": 0.1135,
+     "share_of_all_pixels_pct": 0.02522,
+     "intersection_over_union": 0.998866,
+     "mask_pixels": 1843927,
+     "filled_pixels": 1844333
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 29736,
+     "share_of_mask_pixels_pct": 0.1007,
+     "share_of_all_pixels_pct": 0.02241,
+     "intersection_over_union": 0.998993,
+     "mask_pixels": 29516692,
+     "filled_pixels": 29517590
+    },
+    "polygon_area_px": 1844880.7,
+    "seconds": 1.3
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/TR54/work/side_t3_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 224,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 474,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 44,
+     "pieces_area_px": 69.0,
+     "holes": 172,
+     "holes_area_px": 297.0,
+     "largest_px": 9.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 6,
+    "nodes_traced": 13208,
+    "nodes_after_simplifying": 4550,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 474,
+     "share_of_mask_pixels_pct": 0.0666,
+     "share_of_all_pixels_pct": 0.00571,
+     "intersection_over_union": 0.999334,
+     "mask_pixels": 711522,
+     "filled_pixels": 711814
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 13578,
+     "share_of_mask_pixels_pct": 0.1193,
+     "share_of_all_pixels_pct": 0.01023,
+     "intersection_over_union": 0.998808,
+     "mask_pixels": 11385160,
+     "filled_pixels": 11389042
+    },
+    "polygon_area_px": 711816.0,
+    "seconds": 1.4
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre outline curves drawn on the pictures - 2212x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "TR94": {
+  "name": "Strongman's great mallet",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "approved picture": {
+    "mask_file": "/home/user/workspace/mw/TR94/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 307,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 480,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 55,
+     "pieces_area_px": 33.7,
+     "holes": 245,
+     "holes_area_px": 121.5,
+     "largest_px": 8.7
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 2,
+    "holes": 4,
+    "nodes_traced": 13696,
+    "nodes_after_simplifying": 2151,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 990,
+     "share_of_mask_pixels_pct": 0.0412,
+     "share_of_all_pixels_pct": 0.01194,
+     "intersection_over_union": 0.999588,
+     "mask_pixels": 2400985,
+     "filled_pixels": 2401303
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 15011,
+     "share_of_mask_pixels_pct": 0.0391,
+     "share_of_all_pixels_pct": 0.01131,
+     "intersection_over_union": 0.999609,
+     "mask_pixels": 38423954,
+     "filled_pixels": 38424599
+    },
+    "polygon_area_px": 2401519.8,
+    "seconds": 1.2
+   },
+   "strict front view": {
+    "mask_file": "/home/user/workspace/mw/views/TR94/work/front_t1_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 270,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 750,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 33,
+     "pieces_area_px": 41.5,
+     "holes": 219,
+     "holes_area_px": 582.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 16,
+    "nodes_traced": 14182,
+    "nodes_after_simplifying": 3372,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 750,
+     "share_of_mask_pixels_pct": 0.0341,
+     "share_of_all_pixels_pct": 0.00904,
+     "intersection_over_union": 0.999659,
+     "mask_pixels": 2197381,
+     "filled_pixels": 2198015
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 16362,
+     "share_of_mask_pixels_pct": 0.0465,
+     "share_of_all_pixels_pct": 0.01233,
+     "intersection_over_union": 0.999535,
+     "mask_pixels": 35159164,
+     "filled_pixels": 35168178
+    },
+    "polygon_area_px": 2198022.0,
+    "seconds": 1.2
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/TR94/work/side_t2_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 219,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 584,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 32,
+     "pieces_area_px": 60.0,
+     "holes": 169,
+     "holes_area_px": 423.5,
+     "largest_px": 11.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 3,
+    "pieces_under_200_px": 2,
+    "holes": 15,
+    "nodes_traced": 12858,
+    "nodes_after_simplifying": 3904,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 584,
+     "share_of_mask_pixels_pct": 0.0392,
+     "share_of_all_pixels_pct": 0.00704,
+     "intersection_over_union": 0.999609,
+     "mask_pixels": 1491203,
+     "filled_pixels": 1491635
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 15098,
+     "share_of_mask_pixels_pct": 0.0633,
+     "share_of_all_pixels_pct": 0.01138,
+     "intersection_over_union": 0.999368,
+     "mask_pixels": 23860134,
+     "filled_pixels": 23866246
+    },
+    "polygon_area_px": 1491641.0,
+    "seconds": 1.4
+   }
+  },
+  "check_picture": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet outline curves drawn on the pictures - 3318x2000.jpg",
+  "check_picture_scale": 0.512
+ }
+}

@@ -7,6 +7,8 @@ Rules: model `nano_banana_pro` only; no other model, service or website gets a p
 
 ## Changes to the tools (newest first). Read these if you started before the time given.
 
+- 1:29 AM Dec 4: a front that is not approved yet can be used, through `fronts_not_approved.json` (BD195). One finder, `vcommon.front_source`, gives every tool the front; the approved path now stands in `vcommon.py` only (the unused copies in `place.py`, `profile.py`, `ruled.py`, `look.py`, `cmp.py` are gone). For approved weapons nothing changed: SW187 `landmarks.py`, `sheet.py`, `notes.py`, `profile.py` and TR94 `landmarks.py` (both ways) give the same output byte for byte before and after, but for the notes' "Written" line. **Nothing to re-run.** See "A front that is not approved yet".
+- 1:21 AM Dec 4: new `fill.py` for hand fills: it puts back, in one named box, the weapon's pixels that the cut-out took for ground, from the take itself. See "Hand fills" below. Made from sweetheart_a_worker's one-off for SW216. One line added to step 7 on how a round part's width is read (the measure itself is unchanged). **Nothing to re-run.**
 - 12:58 AM Dec 4: three additions, asked for by the lead after BD77 and SW216. **Nothing to re-run** unless one of them is your case.
   - `place.py` reads `"shift_cols": n` from `landmarks/CODE.json` (side and top views; not the strict front): the placed view is moved n columns, minus = left, plus = right. For a view that is wider on one side than the canvas has room for (BD77: the arrow fell off the right edge). `place.py` now also **prints a WARNING** with the pixel count when any of the weapon falls off the canvas, and the record gets `"shift_cols"` and `"off_canvas"`. Heights and the gate are not touched by a shift; the sheet shows the view where it was placed. See step 5.
   - `mend.py` takes an optional last argument `keep=x,y`: the connected piece that holds this point is the weapon, not the largest piece (SW216: the piece to take out was larger than the weapon). It also measures `view_rows` and `view_cols` again on the mended mask; before, the notes' "Placed takes" table printed the old column range after a mend. Records of mends made before this keep the old range until `mend.py` is run again; the pictures and the gate were never affected. See "Hand mends".
@@ -49,7 +51,7 @@ Makes `CODE/takes`, `work`, `out`, `CODE/ref_front.jpg` (the approved front at 1
 **5. Place.** `python3 tools/place.py CODE side CODE/takes/CODE_side_t1.png` (about 20 s)
 Cuts the take out with the pack's matte tool, scales it by one factor so that its top and bottom rows are the front's, sets it on the front's axis column, ground 110,110,112. Writes `CODE/work/side_t1.png`, `side_t1_mask.png`, `side_t1.json`.
 - If the cut-out left a window shut (ground seen through the weapon, still filled with the take's grey): add hand points in take pixels: `python3 tools/place.py CODE side CODE/takes/CODE_side_t1.png 8 s "775,640;780,900"` writes `side_t1s.*`. Look at what each point removed before you keep it.
-- If the cut-out bit into steel that is close to the ground's grey: name it as a fault with its place; do not mend by hand painting.
+- If the cut-out bit into steel that is close to the ground's grey: look at the take at full size; if the take shows the weapon there, `fill.py` brings the take's own pixels back in a named box (see "Hand fills"). Otherwise name it as a fault with its place. Never mend by hand painting.
 - If `place.py` prints `WARNING: N px of the weapon fall off the canvas`: the view is wider on one side of the front's axis than the canvas (a bow's arrow, a long spike). Add `"shift_cols": -300` (your number; minus = left, plus = right; the warning names how many columns fell off which edge) to `landmarks/CODE.json` and run `place.py` again on the same take: no new call. The setting holds for every side take of that weapon placed after it. The side view then no longer stands on the front's axis column in the sheet; rows are unchanged. `landmarks.py` finds the side view's axis on the placed take itself, so the gate numbers do not change with a shift (tried on SW187 with -300: the gate table came out the same line for line). Only if you set `"axis": {"side": n}` by hand: give the column as it is after the shift.
 
 **6. Landmarks.** Set `"side": "side_t1"` (or `side_t1s`) in `landmarks/CODE.json` and list **5 to 7 landmarks besides top and bottom**, spread over the whole length: ends of the grip, collars, guard, bottom and widest row of the head, round pommel. The format and the kinds are at the top of `tools/landmarks.py`; `landmarks/SW187.json` and `landmarks/TR287.json` are worked examples. Mark every round part `"round": true`.
@@ -60,6 +62,7 @@ Cuts the take out with the pack's matte tool, scales it by one factor so that it
 **7. Accept gate.** `landmarks.py` prints PASS or FAIL:
 - every landmark within **0.5 % of the weapon's height** of its row in the front;
 - every round part within **5 % of the front's width**.
+- What the width number is: the width at **one row**, the middle row of the part's widest stretch (all rows in the window within 2 px of the widest), in the front and in the side each at its own such row. It is not the widest width itself; it can read 1 or 2 px under it. For `narrowest` the same with the narrowest stretch. If a window holds two bulges of the same width, the middle row falls between them and reads too narrow: keep one part to a window.
 Then the look at full size (`python3 tools/look.py CODE x y w h 1.0 side_t1` writes `/tmp/look_CODE_x_y.jpg`: the front and the side at the same box; go down the whole weapon in boxes of about 900x900): **flares, haze or sparkles; added parts; doubled parts; lost parts; emblems, real writing, real runes.** A take that fails the numbers, or has a doubled or added main part, is rejected: new take, inside the cap. Small faults stay and are named in the notes with their rows.
 
 **8. Out files.** `python3 tools/sheet.py CODE` copies the kept take to `out/` under its name, checks the ground (it must print `not_ground_farther_than_8px: 0`) and writes the sheet. Look at the sheet.
@@ -83,6 +86,37 @@ Only for something that **does not touch the weapon**: a blob of haze beside it,
 4. `notes.py` lists every hand mend of the kept take under Method by itself. In `findings.md` say it too: in the Takes table ("kept, as side_t3m") and under Faults (what was there, that it was cut by hand, pixel count from the record).
 
 A hand mend costs no call. Do not write your own mending script; if `mend.py` cannot do it, message the lead.
+
+## Hand fills: putting back what the cut-out took from the weapon
+
+`fill.py` is the other way round from `mend.py`: `mend.py` takes out something that is not the weapon; `fill.py` puts back something that is. **It brings back what the take shows. It never paints**, never copies from another place and never makes a pixel up: every pixel it writes is the take's own pixel, scaled and set as `place.py` did it.
+
+**Use it when** the placed take has a hole, slit or bite of exact ground (110,110,112) inside the weapon or at its edge, **and the take, looked at at full size, shows the weapon whole there** (steel, cream or grey close to the ground's colour, which the cut-out took for ground).
+
+**Do not use it when**
+- the take shows ground there: then the gap is the picture model's own (a real slot, a gap it drew). Leave it and name it under Faults. `fill.py` refuses such a box by itself;
+- the hole is a window that should be open and is shut: that is `place.py` with hand points (step 5);
+- you want a part that the take does not have, or a better edge than the take's: there is nothing to bring back. New take, or name the fault;
+- the box lies along a true outline with no bite in it: it would only put back the take's soft edge beside the weapon. Where a box does cross the outline, the edge pixels in it become the take's own edge pixels in place of the placing step's blended ones (SW187 test: up to 12 levels' difference, within about 4 px of the outline).
+
+1. Look at the take and the placed take side by side at the place (`look.py`), 4x or more. Decide: weapon or ground in the take.
+2. Take a small box round the hole in the placed take's own pixels (`work/side_t1.png`; the same numbers as in `ruled.py`, `look.py`, `mend.py`), a few px of margin, and no real air you can leave out.
+3. `python3 tools/fill.py CODE side_t1 x0 y0 x1 y1 "what was put back and why"` (TR284: `... side_t1 1286 874 1312 948 "ragged bite out of the cream head beside the lever; the take shows the head whole"`).
+   - In the box a pixel is put back if the placed picture differs from the take there **and** the take is more than 12 levels off **the take's own ground** (the median of the take over the nearest clear air round the box; printed, with how even it is). Pixels where the take shows its ground are real air: left, and counted.
+   - It prints: px put back (how many were exact ground, how many were cut edge), px left as air, and `0 px changed outside the filled pixels` (it checks that the rest of the picture is byte for byte the picture it read, and stops if not).
+   - It **refuses**, writing nothing, if the box leaves the picture, if the scaled take does not lie on the placed picture, if nothing in the box differs from the take, if everything that differs is the take's ground, or if the take's ground beside the box is not even enough for the line (99 in 100 px of the nearest clear air must be within fewer levels than the line: a haze or glow beside the box fails this; then look at the take again and do not fill haze back in).
+   - `thr=N` as the last argument (3 to 60) lowers or raises the 12 levels. Only for a part that the take shows closer than 12 levels to its ground (TR157: a dull grey band 5 to 26 levels off, `thr=4`), after you have measured that the take's ground near it is quieter than N; it refuses if the ground there is too uneven for N. Say the thr in the notes.
+   - It writes `work/side_t1f.png`, `side_t1f_mask.png`, `side_t1f.json` with a `"hand_mend"` line (kind fill: box, counts, your words) and `view_rows` / `view_cols` measured again. A take whose name ends in `f` is changed in place and gets a second line. The take in `takes/` and `work/side_t1.*` are not changed.
+4. In `landmarks/CODE.json` set `"side": "side_t1f"`, then `landmarks.py`, `sheet.py`, `notes.py`. The gate should come out as before; if a line moved, the fill touched an outline: look again.
+5. `notes.py` lists the fill under Method with the other hand mends. In `findings.md` say it in the Takes table ("kept, as side_t1f") and under Faults (what the take showed, px put back, px left as air, thr if not 12).
+
+A hand fill costs no call. Look at the filled place in the out PNG at full size afterwards.
+
+## A front that is not approved yet
+
+- Only on the lead's order. The picture stays where it is and is **never** put into `approved/`. Add the code to `/home/user/workspace/mw/views/fronts_not_approved.json`: `{"CODE": {"picture": path, "mask": path of the cut-out alpha that belongs to it, "why": "who ordered it and why this picture"}}`. The picture must be named like an approved one (`.. - CODE name final picture.. - 2160x3840.png`); the name and upright / lying are read from the file name.
+- The tools then use that picture wherever they use the approved one, and each prints `FRONT NOT APPROVED: CODE uses <file> ...` and a line that checks the mask against the picture (both counts should be 0 or a few px). The front's weapon is still taken from the picture's own pixels, as for every weapon; the mask is only checked. The sheet's front column is titled "FRONT (NOT approved; made ahead of Brandon's pick)" and the notes say near the top "Front used: <file> (not approved; made ahead of Brandon's pick)". Say it in your findings and your report too.
+- If the code is in `approved/`, the approved picture wins and the entry is ignored, with a printed NOTE; take the entry out then and run `landmarks.py`, `sheet.py`, `notes.py` again, because the approved picture may differ from the one you gated against.
 
 ## A side view that is only partly turned (flails, chains: BD197, SW218)
 

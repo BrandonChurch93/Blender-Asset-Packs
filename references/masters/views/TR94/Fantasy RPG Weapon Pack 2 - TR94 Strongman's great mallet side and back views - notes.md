@@ -1,6 +1,6 @@
 # TR94 Strongman's great mallet - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:54 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:17 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -113,6 +113,8 @@ Side view (side_t2):
 - The bell shows slots towards both sides at the bottom; the front shows one slot facing the camera. A cross slot would give both, but that is not known: UNKNOWN.
 - No flare, haze or sparkle seen at full size; the eyes glow on the mask only. Cut-out: 0 ground px off, nothing bitten or shut found.
 - Emblems, writing, runes: none seen at full size. The mask is the approved picture's grinning mask; the star is a plain five-point star.
+- Blue-green speck in the left bell slot, found by the second look (bardic_worker, 1:03 AM Dec 4): 7 px, rows 3639 to 3641, cols 1012 to 1014 (MEASURED; strongest pixel RGB 46,77,81). It is not on the ground. It sits on the slot's rim inside the bell and is in the take itself at the same place (looked at at 8x): the picture model drew it. `mend.py` rightly refuses it (its box holds 64 px of the weapon), and `fill.py` has nothing to bring back. Left as it is. Do not build it.
+- Bottom edge of the bell, rows about 3680 to 3691, found rough by the second look: the dotted look is in the take itself. The take draws the bell's lip as a dark line with a row of pale beads under it and ends within one or two rows below them; the placed picture is the take there to within a few levels (looked at at 5x, colours compared at cols 1060, 1100, 1130, MEASURED). The cut-out did not bite: 23 single px of exact ground along the 220 px wide rim where the take is more than 12 levels off its ground (MEASURED). Not filled: at an outline a fill would bring back the take's soft edge, not weapon. Left as it is. Whether the lip is beaded or plain: take it from the approved picture.
 
 ## Do not mirror
 
@@ -187,9 +189,10 @@ Verdict: notes need the lines above
 
 ## What the lead did with it
 
-Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+Written by the lead, December 4, 2026, 1:32 AM Mountain Time.
 
-- The speck in the left bell slot and the rough fringe at the bell's bottom edge are being looked at on the raw take (trickster_a_worker). The pale fins at 9 and 3 o'clock stay, named: the fronts show no such part.
+- Looked at on the raw take (trickster_a_worker, 1:17 AM); no picture was changed. The speck in the left bell slot (7 px, rows 3639 to 3641, cols 1012 to 1014) is in the take itself and sits on the slot's rim, not on the ground: left, do not build it. The rough fringe at the bell's bottom edge (rows 3680 to 3691) is the take's own drawing, a dark line and then a row of pale beads: left; whether the lip is beaded or plain comes from the approved picture.
+- The pale fins at 9 and 3 o'clock stay, named: the fronts show no such part.
 - Strict front: the barrel's sheen is within 12 levels of the ground colour over 37,561 px. The cut-out is whole; anyone cutting this picture out by colour would open holes there. Use the masks.
 
 <!-- second look: end -->

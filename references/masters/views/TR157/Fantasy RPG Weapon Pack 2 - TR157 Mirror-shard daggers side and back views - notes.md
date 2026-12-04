@@ -1,13 +1,13 @@
 # TR157 Mirror-shard daggers - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:38 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:16 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
 
 ## Files
 
-- `Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png` (take `side_t1`)
+- `Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png` (take `side_t1f`)
 - `Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front, side and back views - 3670x2076.jpg`
 - No back picture: the back column of the sheet is the approved front flipped left to right by script.
 - Front the side view is placed on: `/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers final picture - 2160x3840.png`
@@ -22,6 +22,10 @@ Placed takes (MEASURED):
 | placed take | from | scale | weapon rows | across |
 |---|---|---|---|---|
 | side_t1 | TR157_side_t1.png | 1.3989 | 243-3593 | 418-1739 |
+| side_t1f | TR157_side_t1.png | 1.3989 | 243-3593 | 418-1739 |
+
+Hand mends of `side_t1f` (MEASURED; done after placing, the take itself is unchanged):
+- fill, box cols 579-588, rows 2112-2187: 757 px that the cut-out had taken from the weapon put back from the take TR157_side_t1.png itself (same scale and place as the placing step, Lanczos; nothing painted): 260 px that were exact ground and 497 px of cut edge; set to weapon in the mask. 0 px in the box were left as they are because the take shows its own ground there (within 4 levels of RGB 114,112,115). 0 px changed outside the filled pixels. left dagger, just above the guard: slit between the strip and the thin brown fin. The take shows a dull grey band there, not its ground: the same band runs on unbroken above the slit (rows 2040 to 2117, kept by the cut-out) and sits at the same place on the right dagger (kept there). It is close to the ground's colour (about 10 levels off the take's ground), which is why the cut-out took it; thr=4 for that reason. What part the band is, is not known.
 
 ## Takes
 
@@ -29,7 +33,7 @@ MEASURED: 1 picture call, 1 picture, none failed. Cap is 5; calls 2 to 5 were no
 
 | take | prompt key | kept | why |
 |---|---|---|---|
-| side_t1 | `side2` | yes | both daggers shown, each turned 90 degrees on its own long axis and each in its own place (bell columns within 3 px of the front's, see below); each blade is one thin strip on the middle line of its grip, each half mask is seen in profile. Not as asked in one point: the two daggers are turned opposite ways, so the left dagger's mask stands out to the right and the right dagger's mask to the left (the prompt asked for both turned the same way). Faults below. |
+| side_t1 | `side2` | yes, as `side_t1f` (the same take with one hole of the cut-out put back from the take, see Faults) | both daggers shown, each turned 90 degrees on its own long axis and each in its own place (bell columns within 3 px of the front's, see below); each blade is one thin strip on the middle line of its grip, each half mask is seen in profile. Not as asked in one point: the two daggers are turned opposite ways, so the left dagger's mask stands out to the right and the right dagger's mask to the left (the prompt asked for both turned the same way). Faults below. |
 
 A described variant (`side2`) was used instead of the generic `side` prompt with `"own"`, because the generic text speaks of one camera move round one axis, and from there one dagger would hide the other.
 
@@ -64,7 +68,7 @@ Weapon length 3349 px (rows 243 to 3591 in the front). MEASURED. The take is sca
 
 Gate (every landmark within 0.5 % of the length, round parts within 5 % of the front's width): **PASS**. Largest offset +0.24 % (left dagger guard widest). MEASURED.
 
-Canvas and ground (MEASURED): Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png, 2160x3840, RGB. Farther than 8 px from the weapon's outline 0 pixels are off 110,110,112 (the ground is exact there). Next to the outline there is a soft blended edge: 58600 px not exactly the ground colour, reaching 6.4 px outside the half-way outline. The take is enlarged by the scale factor above, so the picture is softer than the front.
+Canvas and ground (MEASURED): Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png, 2160x3840, RGB. Farther than 8 px from the weapon's outline 0 pixels are off 110,110,112 (the ground is exact there). Next to the outline there is a soft blended edge: 58117 px not exactly the ground colour, reaching 6.4 px outside the half-way outline. The take is enlarged by the scale factor above, so the picture is softer than the front.
 
 ## Thickness (side view)
 
@@ -91,6 +95,8 @@ Looked at at full size from row 220 to row 3630, both daggers, beside the front.
 - Parts counted: 2 daggers, each with 1 strip, 1 mask with 1 eye, 1 guard, 5 wire bands, 1 collar, 1 bell. Nothing doubled, no third weapon.
 - Flares, haze, sparkles, floating parts: none seen. Ground check of the out picture: 0 px off the ground farther than 8 px from the weapon (MEASURED by `sheet.py`). No text.
 - Writing, runes, emblems: none seen at full size.
+- **Slit in the left dagger just above the guard, found by the second look (bardic_worker, 1:01 AM Dec 4), now filled** (by trickster_a_worker). It was 260 px of exact ground at rows 2118 to 2184, cols 581 to 587 (MEASURED), between the strip and the thin brown fin. The take, looked at at 5x, shows a dull grey band there, not its ground: the same band runs on unbroken above the slit (rows about 2040 to 2117, kept by the cut-out) and sits at the same place on the right dagger (cols about 1569 to 1575, kept there). In the take the band is RGB about 111,101,103 against the take's ground 114,112,115: 5 to 26 levels off it, 10 in the middle (MEASURED); that closeness is why the cut-out took it. So it was a hole of the cut-out, not a gap in the drawing. `fill.py` (with thr=4 for that reason) put the take's own pixels back in the box cols 579-588, rows 2112-2187: 757 px (260 px that were exact ground and 497 px of cut edge); 0 px left as ground; 0 px changed outside the filled pixels (MEASURED by the tool). Nothing painted. The gate table is the same line for line after the fill. What part the band is (an inner face between the strip and the fin) is UNKNOWN; it is not in the front. The band is so close to the ground's grey that it hardly shows.
+- The pale specks at the slit's top end (two, at rows about 2110 and 2122, col about 581) are in the take itself, on that band: the picture model drew them. Left as they are; what they are is UNKNOWN. Do not build them.
 
 ## Do not mirror
 
@@ -163,9 +169,10 @@ Verdict: notes need the lines above (the slit in the left dagger)
 
 ## What the lead did with it
 
-Written by the lead, December 4, 2026, 1:13 AM Mountain Time. 
+Written by the lead, December 4, 2026, 1:32 AM Mountain Time.
 
-- The slit of ground in the left dagger above the guard (rows 2118 to 2184, cols 581 to 587) is being judged on the raw take (trickster_a_worker): a hole of the cut-out is filled from the take, a gap the picture model drew is left and said so above.
+- The slit of ground in the left dagger above the guard was a hole of the cut-out, not the picture model's gap: the take shows a dull grey band there, only 5 to 26 levels off its own ground. It was put back from the take's own pixels at 1:21 AM (trickster_a_worker, `fill.py` with threshold 4, box cols 579 to 588, rows 2112 to 2187: 757 px, 0 px changed outside; nothing painted). The lead looked at before and after at 6 times size. What part the band is: UNKNOWN; the front shows none. It runs on above the slit and sits at the same place on the right dagger. The gate is the same line for line as before.
+- Two pale specks at the top end of that band (rows about 2110 and 2122, col about 581) are in the take itself: left, do not build them.
 - The thin dark fin beside each strip stays, named, cause not known: the front shows no such part.
 
 <!-- second look: end -->

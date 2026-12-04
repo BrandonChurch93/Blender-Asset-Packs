@@ -1,0 +1,15 @@
+{
+ "name": "Eclipse staff",
+ "side": "side_t1",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "TOP PART top",
+   "kind": "top"
+  },
+  {
+   "name": "BOTTOM PART bottom",
+   "kind": "bottom"
+  }
+ ]
+}

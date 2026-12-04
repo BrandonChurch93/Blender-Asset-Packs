@@ -11,9 +11,9 @@
   112
  ],
  "length_runs_along": "rows",
- "gate": "PASS, each dagger on its own: 9 landmarks a dagger, largest row offset -0.27 % (right dagger tip), largest round-width offset +2.0 %. Four of the nine rows per dagger are read by eye",
+ "gate": "PASS, each dagger on its own: 9 landmarks a dagger, largest row offset -0.27 % (right dagger tip), largest round-width offset +2.0 %. Four of the nine rows per dagger are read by eye. Unchanged by the fill of 1:21 AM",
  "cautions": "Each dagger is turned on its own axis and the masks face each other. The guard is made up (a faceted point on both sides, no scrolls); the wire is drawn as 5 arches without its slant; the bell was not turned; frame thickness (69 to 85 px) and mask depth (226 px) are guesses",
- "side_view_take": "side_t1",
+ "side_view_take": "side_t1f",
  "strict_front_take": null,
  "weapon_ends_in_the_csv": {
   "front": [
@@ -62,10 +62,10 @@
     2160,
     3840
    ],
-   "mask_px": 1075265,
+   "mask_px": 1076008,
    "mask_px_exactly_ground_pct": 0.0,
-   "non_mask_px_more_than_12_levels_off_ground_pct": 0.3479,
-   "overlap_with_colour_rule_pct": 97.63
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.3461,
+   "overlap_with_colour_rule_pct": 97.61
   }
  ],
  "files": {
@@ -75,11 +75,11 @@
   },
   "side": {
    "picture": "/home/user/workspace/mw/views/TR157/out/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png",
-   "mask": "/home/user/workspace/mw/views/TR157/work/side_t1_mask.png"
+   "mask": "/home/user/workspace/mw/views/TR157/work/side_t1f_mask.png"
   }
  },
  "landmarks_front_against_side": {
-  "take": "side_t1",
+  "take": "side_t1f",
   "measured_on": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers final picture - 2160x3840.png",
   "length_px": 3349,
   "ends_by_landmarks_py": {

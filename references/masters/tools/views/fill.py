@@ -8,7 +8,8 @@ factor with Lanczos and set at the record's dx, dy, as place.py does). It never 
 Inside the box a pixel is put back if
   - the placed picture differs there from the scaled take (it is exact ground 110,110,112, or a cut edge blended with the ground), and
   - the take shows the weapon there: more than thr levels (default 12, the measuring tools' line) off the TAKE's own ground in any channel.
-    The take's ground is the median of the take over clear air near the box (placed ground farther than 25 px from the weapon); it is printed.
+    The take's ground is the median of the take over the nearest clear air (placed ground farther than 25 px from the weapon, inside the smallest
+    margin of 60, 120, 240 or 400 px round the box that holds 2000 px of it); it is printed, with how even it is.
 A pixel where the take shows its own ground is real air: it is left as it is and counted.
 REFUSES, writing nothing, if: the box leaves the picture; the scaled take does not lie on the placed picture (mapping check); the box holds no
 pixel that differs from the take; or every such pixel is the take's ground (then the gap is the picture model's, not the cut-out's: name it in
@@ -49,20 +50,21 @@ if same < 0.99: raise SystemExit('REFUSED: the scaled take does not lie on the p
 # the take's own ground near the box: the take over clear air (placed ground farther than 25 px from anything that is not ground)
 G = np.array([112, 110, 110], np.uint8)   # 110,110,112 in BGR
 ground = (im == G).all(2)
-far = (cv2.distanceTransform(ground.astype(np.uint8), cv2.DIST_L2, 3) > 25) & have
-near = np.zeros((H, W), bool); near[max(0, y0 - 400):y1 + 401, max(0, x0 - 400):x1 + 401] = True
-sel = far & near
-if sel.sum() < 2000: sel = far
-if sel.sum() < 2000: raise SystemExit('REFUSED: no clear air found to read the take\'s ground from. Nothing written.')
-tg = np.median(can[sel].reshape(-1, 3), 0); noise = float(np.percentile(np.abs(can[sel].astype(int) - tg).max(1), 99))
-print('the take\'s ground near the box: RGB %d,%d,%d (median of %d px of clear air; 99 %% of them within %.0f levels of it); line for "weapon": more than %d levels off it'
-      % (tg[2], tg[1], tg[0], int(sel.sum()), noise, thr))
-if noise >= thr: raise SystemExit('REFUSED: the take\'s ground near the box is not even enough for thr=%d (99 %% within %.0f levels). Give a higher thr=N. Nothing written.' % (thr, noise))
-off = np.abs(can.astype(int) - tg).max(2)
 box = np.zeros((H, W), bool); box[y0:y1 + 1, x0:x1 + 1] = True
 if not have[box].all(): raise SystemExit('REFUSED: the box reaches past the take\'s own edge. Nothing written.')
 differ = box & (df > 0); gpx = box & ground
 if not differ.any(): raise SystemExit('REFUSED: the box holds nothing to fill: every pixel in it already is the take\'s pixel. Nothing written.')
+far = (cv2.distanceTransform(ground.astype(np.uint8), cv2.DIST_L2, 3) > 25) & have
+for marg in (60, 120, 240, 400, 100000):   # the nearest clear air: the smallest margin round the box that holds 2000 px of it
+    near = np.zeros((H, W), bool); near[max(0, y0 - marg):y1 + marg + 1, max(0, x0 - marg):x1 + marg + 1] = True
+    sel = far & near
+    if sel.sum() >= 2000: break
+if sel.sum() < 2000: raise SystemExit('REFUSED: no clear air found to read the take\'s ground from. Nothing written.')
+tg = np.median(can[sel].reshape(-1, 3), 0); noise = float(np.percentile(np.abs(can[sel].astype(int) - tg).max(1), 99))
+print('the take\'s ground near the box: RGB %d,%d,%d (median of %d px of clear air within %s of the box; 99 %% of them within %.0f levels of it); line for "weapon": more than %d levels off it'
+      % (tg[2], tg[1], tg[0], int(sel.sum()), '%d px' % marg if marg < 100000 else 'the whole picture', noise, thr))
+if noise >= thr: raise SystemExit('REFUSED: the take\'s ground near the box is not even enough for thr=%d (99 %% within %.0f levels). Look at the take there: haze or a glow beside the box? Then do not fill. Else give a higher thr=N. Nothing written.' % (thr, noise))
+off = np.abs(can.astype(int) - tg).max(2)
 fill = differ & (off > thr); left = differ & ~fill
 n_g, n_e = int((fill & ground).sum()), int((fill & ~ground).sum())
 print('box cols %d-%d, rows %d-%d: %d px; %d of them exact ground in the placed picture, %d more differ from the take (cut edge blended with the ground)'
