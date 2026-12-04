@@ -1,17 +1,21 @@
 Fantasy RPG Weapon Pack 2 - B6 BD140 Treble-clef great sword - prompt for the final picture
 
-Written December 3, 2026, 4:50 PM Mountain Time by masters.py.
+Written December 3, 2026, 5:25 PM Mountain Time by masters.py.
 
 Picture model: nano_banana_pro (the model the close-ups were made with).
 Source: /home/user/workspace/mw/BD140/source.png
 Base: the source cut from its ground, set on flat grey RGB [110, 110, 112], enlarged 1.226 times to fill 92% of the 2160x3840 frame. No picture model in this step.
-Sections: 4, each 1440x1080 px of the frame, rendered at 2400x1792 with the one prompt below and joined.
+Sections: 4, all rendered with the one prompt below and joined. section 1: 810x1080 px of the frame, rendered at 1792x2400; section 2: 1440x1080 px of the frame, rendered at 2400x1792; section 3: 1440x1080 px of the frame, rendered at 2400x1792; section 4: 1440x1080 px of the frame, rendered at 2400x1792.
 
 Prompt, the same for every section (image 1 is the section cut from the base):
 
-Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. If image 1 shows the sword's blade: the pale yellow line with a fine dark red border that runs just inside both edges of the blade is a thin flat inlaid line of even colour, no brighter and no wider than in image 1, and it throws no light on the steel beside it; the channel down the middle of the blade is smooth dark slate grey, not wood. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. If image 1 shows the sword's blade: the pale yellow line that runs just inside both edges of the blade keeps exactly the width, colour and soft brightness it has in image 1, no brighter and no wider, and no light spreads from it onto the steel beyond what image 1 shows; the channel down the middle of the blade is smooth dark grey metal in exactly the colour of image 1, not wood. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
 
-The weapon's own sentence in that prompt ("If image 1 shows the sword's blade: the pale yellow line with a fine dark red border that runs just inside both edges of the blade is a thin flat inlaid line of even colour, no brighter and no wider than in image 1, and it throws no light on the steel beside it; the channel down the middle of the blade is smooth dark slate grey, not wood.") was added at 4:41 PM Mountain Time, after the same misreading came back in two takes. These takes were rendered before it, with the prompt without that sentence: BD140_s1_t1.png, BD140_s1_t2.png, BD140_s2_t1.png, BD140_s3_t1.png, BD140_s3_t2.png, BD140_s4_t1.png, BD140_s4_t2.png.
+The weapon's own sentence in that prompt: "If image 1 shows the sword's blade: the pale yellow line that runs just inside both edges of the blade keeps exactly the width, colour and soft brightness it has in image 1, no brighter and no wider, and no light spreads from it onto the steel beyond what image 1 shows; the channel down the middle of the blade is smooth dark grey metal in exactly the colour of image 1, not wood."
+
+Until 4:41 PM Mountain Time the prompt had no own sentence for this weapon. It was changed after a misreading came back in the takes. Takes rendered with that wording: BD140_s1_t1.png, BD140_s1_t2.png, BD140_s2_t1.png, BD140_s3_t1.png, BD140_s3_t2.png, BD140_s4_t1.png, BD140_s4_t2.png.
+
+Until 5:09 PM Mountain Time the prompt had this own sentence instead: "If image 1 shows the sword's blade: the pale yellow line with a fine dark red border that runs just inside both edges of the blade is a thin flat inlaid line of even colour, no brighter and no wider than in image 1, and it throws no light on the steel beside it; the channel down the middle of the blade is smooth dark slate grey, not wood.". It was changed after a misreading came back in the takes. Takes rendered with that wording: BD140_s3_t3.png, BD140_s4_t3.png.
 
 Prompt used to prepare the source before the base (see PLAN.md):
 
@@ -35,9 +39,9 @@ Cut-out settings set by hand for this weapon after the check of all 19 cut-outs 
   keep_polys: 1 set
 
 Sections used (the truest take of each; MEASURED against the base):
-  section 1: row 1, column 1, at x 423 y 93; BD140_s1_t3.png, 3 take(s) rendered; fit 0.838, colour drift 36.8, changed 18.16%; base pixels kept where it changed
+  section 1: row 1, column 1, at x 737 y 93; BD140_s1_t1.png, 3 take(s) rendered; fit 0.976, colour drift 8.1, changed 0.00%; base pixels kept where it changed
   section 2: row 2, column 1, at x 314 y 951; BD140_s2_t1.png, 1 take(s) rendered; fit 0.996, colour drift 3.9, changed 0.00%
   section 3: row 3, column 1, at x 424 y 1808; BD140_s3_t1.png, 3 take(s) rendered; fit 0.970, colour drift 11.3, changed 0.00%; base pixels kept where it changed
-  section 4: row 4, column 1, at x 478 y 2666; BD140_s4_t3.png, 3 take(s) rendered; fit 0.957, colour drift 7.6, changed 0.39%; base pixels kept where it changed
+  section 4: row 4, column 1, at x 478 y 2666; BD140_s4_t3.png, 3 take(s) rendered; fit 0.957, colour drift 7.6, changed 0.00%; base pixels kept where it changed
 
-Joined picture (MEASURED): outline match with the close-up 98.8%, sharpness 1.54 times the enlarged close-up, ground exactly flat: True.
+Joined picture (MEASURED): outline match with the close-up 99.0%, sharpness 1.49 times the enlarged close-up, ground exactly flat: True.
