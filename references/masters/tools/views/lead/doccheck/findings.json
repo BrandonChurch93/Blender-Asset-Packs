@@ -1,6 +1,13 @@
 {
- "run": "Dec 4 2:00 AM",
+ "run": "Dec 4 2:32 AM",
  "findings": [
+  {
+   "code": "BD140",
+   "check": 3,
+   "weight": 2,
+   "where": "BD140 landmarks.json",
+   "text": "\"gate\" is not status.json's gate line: published \"One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; ...\" | status \"NOT PASSED: 1 of 7 landmarks fails, the width of the tassel skirt, a soft hanging part: 109 px in th...\""
+  },
   {
    "code": "BD140",
    "check": 6,
@@ -9,18 +16,81 @@
    "text": "for reading: \"367 px at rows 2991 to 3012, cols 1118 to 1144\": the published picture now holds 305 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
   },
   {
-   "code": "SW187",
-   "check": 1,
+   "code": "BD195",
+   "check": 3,
    "weight": 1,
-   "where": "views/SW187/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword side and back views - notes.md",
-   "text": "same words as out/'s notes but for the \"Written\" stamp: published \"Friday Dec 4, 2026, 1:15 AM Mountain Time\", out/ \"Friday Dec 4, 2026, 1:28 AM Mountain Time\" (notes.py was run again in out/ after publishing; nothing else differs)"
+   "where": "BD195 landmarks.json",
+   "text": "\"cautions\" is not status.json's line: published \"Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o...\" | status \"Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o...\""
   },
   {
-   "code": "SW190",
+   "code": "BD195",
    "check": 3,
-   "weight": 2,
-   "where": "status.json SW190 gate",
-   "text": "\"11 landmarks\": the side gate counts 9 landmarks besides the two ends"
+   "weight": 0,
+   "where": "status.json BD195 cautions",
+   "text": "for reading: \"100 %\" is not an offset of the kept take's gate table (history, or stale?): \"...97 to 3311) can look like a stamp or two or three small characters at 100 %, nothing readable, ...\""
+  },
+  {
+   "code": "BD195",
+   "check": 4,
+   "weight": 0,
+   "where": "BD195 notes:12",
+   "text": "for reading: names \"BD195 Eclipse staff final picture with invented marks - 2160x3840.png\", found only in /home/user/workspace/mw/BD195"
+  },
+  {
+   "code": "BD195",
+   "check": 4,
+   "weight": 0,
+   "where": "BD195 notes:21",
+   "text": "for reading: names \"BD195 Eclipse staff final picture with invented marks - 2160x3840.png\", found only in /home/user/workspace/mw/BD195"
+  },
+  {
+   "code": "BD195",
+   "check": 4,
+   "weight": 0,
+   "where": "BD195 notes:52",
+   "text": "for reading: names \"BD195 Eclipse staff final picture with invented marks - 2160x3840.png\", found only in /home/user/workspace/mw/BD195"
+  },
+  {
+   "code": "BD195",
+   "check": 4,
+   "weight": 0,
+   "where": "BD195 notes:308",
+   "text": "for reading: names \"BD195 Eclipse staff final picture - notes.md\", found only in /home/user/workspace/wap2/references/masters"
+  },
+  {
+   "code": "BD195",
+   "check": 6,
+   "weight": 0,
+   "where": "BD195 notes:287",
+   "text": "for reading: \"6,257 px of exact ground are shut inside the weapon, rows 705 to 1142, cols 1104 to 1123\": the published picture now holds 6260 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
+  },
+  {
+   "code": "BD195",
+   "check": 6,
+   "weight": 0,
+   "where": "BD195 notes:306",
+   "text": "for reading: \"6,255 px of exact ground in one patch, rows 705 to 1141, cols 1104 to 1123\": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
+  },
+  {
+   "code": "BD195",
+   "check": 7,
+   "weight": 0,
+   "where": "views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json:1",
+   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway\""
+  },
+  {
+   "code": "BD195",
+   "check": 7,
+   "weight": 0,
+   "where": "views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff landmarks.json:83",
+   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway\""
+  },
+  {
+   "code": "BD195",
+   "check": 7,
+   "weight": 0,
+   "where": "views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md:201",
+   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Whichever he picks, once the picked picture is in `approved/`, the BD195 entry is to be taken out of `fronts_not_approved\""
   },
   {
    "code": "SW190",
@@ -103,120 +173,106 @@
    "code": "BD140",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/BD140/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Treble-clef great sword front view outline for Blender.svg (published 81123 bytes Dec 4 1:18 AM, source 81128 bytes Dec 4 1:58 AM); Treble-clef great sword front view outline polygons.json (published 74380 bytes Dec 4 1:18 AM, source 79560 bytes Dec 4 1:58 AM); Treble-clef great sword side view outline for Blender.svg (published 59989 bytes Dec 4 1:18 AM, source 59993 bytes Dec 4 1:58 AM); Treble-clef great sword side view outline polygons.json (published 49962 bytes Dec 4 1:18 AM, source 54504 bytes Dec 4 1:58 AM)"
+   "where": "mw/views/BD140/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Treble-clef great sword front, side and back views - 3670x2076.jpg (published 519898 bytes Dec 4 12:25 AM, source 519763 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "BD191",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/BD191/",
-   "text": "3 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Pride of lions hammer approved picture outline polygons.json (published 80255 bytes Dec 4 1:18 AM, source 81317 bytes Dec 4 1:58 AM); Pride of lions hammer side view outline polygons.json (published 87540 bytes Dec 4 1:18 AM, source 90943 bytes Dec 4 1:58 AM); Pride of lions hammer strict front view outline polygons.json (published 136417 bytes Dec 4 1:18 AM, source 139841 bytes Dec 4 1:58 AM)"
+   "where": "mw/views/BD191/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Pride of lions hammer front, side and back views - 4750x2076.jpg (published 1126927 bytes Dec 4 12:45 AM, source 1127042 bytes Dec 4 2:30 AM)"
+  },
+  {
+   "code": "BD195",
+   "check": 1,
+   "weight": 2,
+   "where": "mw/views/BD195/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Eclipse staff front, side and back views - 3670x2076.jpg (published 745185 bytes Dec 4 2:09 AM, source 745377 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "BD197",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/BD197/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Cathedral bell flail front view outline for Blender.svg (published 183096 bytes Dec 4 1:18 AM, source 183102 bytes Dec 4 1:58 AM); Cathedral bell flail front view outline polygons.json (published 165197 bytes Dec 4 1:18 AM, source 168237 bytes Dec 4 1:58 AM); Cathedral bell flail side view outline for Blender.svg (published 185639 bytes Dec 4 1:18 AM, source 185641 bytes Dec 4 1:58 AM); Cathedral bell flail side view outline polygons.json (published 149387 bytes Dec 4 1:18 AM, source 152869 bytes Dec 4 1:58 AM)"
-  },
-  {
-   "code": "BD201",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/outlines/out/BD201/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Lion's fanfare hand cannon front view outline for Blender.svg (published 115360 bytes Dec 4 1:18 AM, source 115361 bytes Dec 4 1:58 AM); Lion's fanfare hand cannon front view outline polygons.json (published 104458 bytes Dec 4 1:18 AM, source 106534 bytes Dec 4 1:58 AM); Lion's fanfare hand cannon top view outline for Blender.svg (published 85513 bytes Dec 4 1:18 AM, source 85517 bytes Dec 4 1:58 AM); Lion's fanfare hand cannon top view outline polygons.json (published 69814 bytes Dec 4 1:18 AM, source 72961 bytes Dec 4 1:58 AM)"
-  },
-  {
-   "code": "BD77",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/outlines/out/BD77/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Harp great bow front view outline for Blender.svg (published 291842 bytes Dec 4 1:18 AM, source 291845 bytes Dec 4 1:58 AM); Harp great bow front view outline polygons.json (published 262332 bytes Dec 4 1:18 AM, source 264315 bytes Dec 4 1:58 AM); Harp great bow side view outline for Blender.svg (published 79092 bytes Dec 4 1:18 AM, source 79100 bytes Dec 4 1:58 AM); Harp great bow side view outline polygons.json (published 65247 bytes Dec 4 1:18 AM, source 71489 bytes Dec 4 1:58 AM)"
+   "where": "mw/views/BD197/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Cathedral bell flail front, side and back views - 3670x2076.jpg (published 974713 bytes Dec 4 12:30 AM, source 975024 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "SW127",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/SW127/",
-   "text": "3 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Prism scimitar front view outline for Blender.svg (published 61273 bytes Dec 4 1:18 AM, source 61279 bytes Dec 4 1:58 AM); Prism scimitar front view outline polygons.json (published 56689 bytes Dec 4 1:18 AM, source 59915 bytes Dec 4 1:58 AM); Prism scimitar side view outline polygons.json (published 52639 bytes Dec 4 1:18 AM, source 56236 bytes Dec 4 1:58 AM)"
+   "where": "mw/views/SW127/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Prism scimitar front, side and back views - 3670x2076.jpg (published 571470 bytes Dec 4 12:49 AM, source 573276 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "SW184",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/SW184/",
-   "text": "3 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Archangel scythe front view outline polygons.json (published 136019 bytes Dec 4 1:18 AM, source 137113 bytes Dec 4 1:58 AM); Archangel scythe side view outline for Blender.svg (published 83075 bytes Dec 4 1:18 AM, source 83077 bytes Dec 4 1:58 AM); Archangel scythe side view outline polygons.json (published 67689 bytes Dec 4 1:18 AM, source 70021 bytes Dec 4 1:58 AM)"
-  },
-  {
-   "code": "SW187",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/outlines/out/SW187/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Seraph's oath long sword front view outline for Blender.svg (published 139438 bytes Dec 4 1:18 AM, source 139439 bytes Dec 4 1:58 AM); Seraph's oath long sword front view outline polygons.json (published 126354 bytes Dec 4 1:18 AM, source 128238 bytes Dec 4 1:58 AM); Seraph's oath long sword side view outline for Blender.svg (published 61127 bytes Dec 4 1:18 AM, source 61128 bytes Dec 4 1:58 AM); Seraph's oath long sword side view outline polygons.json (published 50623 bytes Dec 4 1:18 AM, source 52303 bytes Dec 4 1:58 AM)"
-  },
-  {
-   "code": "SW190",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/outlines/out/SW190/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Armillary staff front view outline for Blender.svg (published 332614 bytes Dec 4 1:32 AM, source 332624 bytes Dec 4 1:58 AM); Armillary staff front view outline polygons.json (published 298933 bytes Dec 4 1:32 AM, source 302696 bytes Dec 4 1:58 AM); Armillary staff side view outline for Blender.svg (published 120888 bytes Dec 4 1:32 AM, source 120889 bytes Dec 4 1:58 AM); Armillary staff side view outline polygons.json (published 97801 bytes Dec 4 1:32 AM, source 101257 bytes Dec 4 1:58 AM)"
-  },
-  {
-   "code": "SW216",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/outlines/out/SW216/",
-   "text": "3 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Rose in bloom great axe front view outline polygons.json (published 82624 bytes Dec 4 1:18 AM, source 83686 bytes Dec 4 1:58 AM); Rose in bloom great axe side view outline for Blender.svg (published 77880 bytes Dec 4 1:18 AM, source 77883 bytes Dec 4 1:58 AM); Rose in bloom great axe side view outline polygons.json (published 63837 bytes Dec 4 1:18 AM, source 66371 bytes Dec 4 1:58 AM)"
+   "where": "mw/views/SW184/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Archangel scythe front, side and back views - 3670x2076.jpg (published 674099 bytes Dec 4 12:25 AM, source 674514 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "SW218",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/SW218/",
-   "text": "3 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Triple heart flail front view outline polygons.json (published 261859 bytes Dec 4 1:18 AM, source 263314 bytes Dec 4 1:58 AM); Triple heart flail side view outline for Blender.svg (published 275058 bytes Dec 4 1:18 AM, source 275061 bytes Dec 4 1:58 AM); Triple heart flail side view outline polygons.json (published 220280 bytes Dec 4 1:19 AM, source 223605 bytes Dec 4 1:58 AM)"
+   "where": "mw/views/SW218/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Triple heart flail front, side and back views - 3670x2076.jpg (published 871529 bytes Dec 4 12:30 AM, source 871772 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "TR157",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/TR157/",
-   "text": "3 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Mirror-shard daggers front view outline polygons.json (published 51277 bytes Dec 4 1:32 AM, source 52962 bytes Dec 4 1:58 AM); Mirror-shard daggers side view outline for Blender.svg (published 96212 bytes Dec 4 1:32 AM, source 96213 bytes Dec 4 1:58 AM); Mirror-shard daggers side view outline polygons.json (published 78338 bytes Dec 4 1:32 AM, source 81018 bytes Dec 4 1:58 AM)"
+   "where": "mw/views/TR157/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Mirror-shard daggers front, side and back views - 3670x2076.jpg (published 790408 bytes Dec 4 1:16 AM, source 796762 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "TR251",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/TR251/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:58 AM): Harvest moon sabre front view outline for Blender.svg (published 129557 bytes Dec 4 1:19 AM, source 129558 bytes Dec 4 1:58 AM); Harvest moon sabre front view outline polygons.json (published 117131 bytes Dec 4 1:19 AM, source 119601 bytes Dec 4 1:58 AM); Harvest moon sabre side view outline for Blender.svg (published 85989 bytes Dec 4 1:19 AM, source 85993 bytes Dec 4 1:59 AM); Harvest moon sabre side view outline polygons.json (published 70217 bytes Dec 4 1:19 AM, source 72385 bytes Dec 4 1:59 AM)"
+   "where": "mw/views/TR251/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Harvest moon sabre front, side and back views - 3670x2076.jpg (published 800828 bytes Dec 4 12:27 AM, source 803121 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "TR284",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/TR284/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:59 AM): Spring trap great maul front view outline for Blender.svg (published 124494 bytes Dec 4 1:32 AM, source 124496 bytes Dec 4 1:59 AM); Spring trap great maul front view outline polygons.json (published 112813 bytes Dec 4 1:32 AM, source 114729 bytes Dec 4 1:59 AM); Spring trap great maul side view outline for Blender.svg (published 111114 bytes Dec 4 1:32 AM, source 111116 bytes Dec 4 1:59 AM); Spring trap great maul side view outline polygons.json (published 89936 bytes Dec 4 1:32 AM, source 92234 bytes Dec 4 1:59 AM)"
+   "where": "mw/views/TR284/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Spring trap great maul front, side and back views - 3670x2076.jpg (published 711775 bytes Dec 4 1:21 AM, source 712612 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "TR287",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/TR287/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:59 AM): Carousel charger war axe front view outline for Blender.svg (published 143153 bytes Dec 4 1:19 AM, source 143155 bytes Dec 4 1:59 AM); Carousel charger war axe front view outline polygons.json (published 129475 bytes Dec 4 1:19 AM, source 131780 bytes Dec 4 1:59 AM); Carousel charger war axe side view outline for Blender.svg (published 148495 bytes Dec 4 1:19 AM, source 148498 bytes Dec 4 1:59 AM); Carousel charger war axe side view outline polygons.json (published 119833 bytes Dec 4 1:19 AM, source 124334 bytes Dec 4 1:59 AM)"
+   "where": "mw/views/TR287/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Carousel charger war axe front, side and back views - 3670x2076.jpg (published 855742 bytes Dec 4 12:29 AM, source 857718 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "TR54",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/TR54/",
-   "text": "4 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:59 AM): Masked sabre front view outline for Blender.svg (published 127940 bytes Dec 4 1:19 AM, source 127942 bytes Dec 4 1:59 AM); Masked sabre front view outline polygons.json (published 115767 bytes Dec 4 1:19 AM, source 117487 bytes Dec 4 1:59 AM); Masked sabre side view outline for Blender.svg (published 89710 bytes Dec 4 1:19 AM, source 89711 bytes Dec 4 1:59 AM); Masked sabre side view outline polygons.json (published 73300 bytes Dec 4 1:19 AM, source 75561 bytes Dec 4 1:59 AM)"
+   "where": "mw/views/TR54/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Masked sabre front, side and back views - 3670x2076.jpg (published 785364 bytes Dec 4 12:40 AM, source 786406 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "TR94",
    "check": 1,
    "weight": 2,
-   "where": "mw/views/outlines/out/TR94/",
-   "text": "6 published files are NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 1:59 AM): Strongman's great mallet approved picture outline for Blender.svg (published 41633 bytes Dec 4 1:19 AM, source 41635 bytes Dec 4 1:59 AM); Strongman's great mallet approved picture outline polygons.json (published 38889 bytes Dec 4 1:19 AM, source 41198 bytes Dec 4 1:59 AM); Strongman's great mallet side view outline for Blender.svg (published 75606 bytes Dec 4 1:19 AM, source 75608 bytes Dec 4 1:59 AM); Strongman's great mallet side view outline polygons.json (published 61807 bytes Dec 4 1:19 AM, source 66276 bytes Dec 4 1:59 AM); Strongman's great mallet strict front view outline for Blender.svg (published 65396 bytes Dec 4 1:19 AM, source 65397 bytes Dec 4 1:59 AM); Strongman's great mallet strict front view outline polygons.json (published 53723 bytes Dec 4 1:19 AM, source 58155 bytes Dec 4 1:59 AM)"
+   "where": "mw/views/TR94/out/",
+   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Strongman's great mallet front, side and back views - 4750x2076.jpg (published 908503 bytes Dec 4 1:17 AM, source 910236 bytes Dec 4 2:30 AM)"
+  },
+  {
+   "code": "README",
+   "check": 4,
+   "weight": 0,
+   "where": "README.md:10",
+   "text": "for reading: path `references/approved/` is there from the repo root, not from the README's folder"
+  },
+  {
+   "code": "README",
+   "check": 7,
+   "weight": 0,
+   "where": "README.md:10",
+   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Nothing of BD195 is in `references/approved/`\""
   },
   {
    "code": "README",
@@ -229,7 +285,7 @@
  "summary": {
   "BD140": {
    "files": 11,
-   "same": 7,
+   "same": 10,
    "sheet_panel": [
     0.33,
     10
@@ -252,14 +308,14 @@
    "word": "NOT PASSED",
    "stamps": [
     4,
-    3
+    4
    ],
    "published": "December 4, 12:27 AM",
    "boxes": 1
   },
   "BD191": {
    "files": 14,
-   "same": 11,
+   "same": 13,
    "sheet_panel": [
     0.8,
     15
@@ -293,9 +349,39 @@
    "published": "December 4, 12:48 AM",
    "boxes": 0
   },
+  "BD195": {
+   "files": 11,
+   "same": 10,
+   "sheet_panel": [
+    0.34,
+    11
+   ],
+   "csv_rows": 3537,
+   "area": [
+    [
+     "side view",
+     307260,
+     307194,
+     0.021
+    ]
+   ],
+   "n": 9,
+   "bad": 1,
+   "gate": "FAIL",
+   "off": -0.59,
+   "w": 2.3,
+   "strict": "-",
+   "word": "NOT PASSED",
+   "stamps": [
+    4,
+    8
+   ],
+   "published": "December 4, 2:23 AM",
+   "boxes": 2
+  },
   "BD197": {
    "files": 11,
-   "same": 7,
+   "same": 10,
    "sheet_panel": [
     1.16,
     17
@@ -325,7 +411,7 @@
   },
   "BD201": {
    "files": 11,
-   "same": 7,
+   "same": 11,
    "sheet_panel": [
     0.9,
     16
@@ -354,7 +440,7 @@
   },
   "BD77": {
    "files": 11,
-   "same": 7,
+   "same": 11,
    "sheet_panel": [
     0.46,
     11
@@ -384,7 +470,7 @@
   },
   "SW127": {
    "files": 11,
-   "same": 8,
+   "same": 10,
    "sheet_panel": [
     0.35,
     12
@@ -414,7 +500,7 @@
   },
   "SW184": {
    "files": 11,
-   "same": 8,
+   "same": 10,
    "sheet_panel": [
     0.34,
     13
@@ -444,7 +530,7 @@
   },
   "SW187": {
    "files": 11,
-   "same": 7,
+   "same": 11,
    "sheet_panel": [
     0.41,
     13
@@ -474,7 +560,7 @@
   },
   "SW190": {
    "files": 11,
-   "same": 7,
+   "same": 11,
    "sheet_panel": [
     0.67,
     19
@@ -504,7 +590,7 @@
   },
   "SW216": {
    "files": 11,
-   "same": 8,
+   "same": 11,
    "sheet_panel": [
     0.42,
     14
@@ -534,7 +620,7 @@
   },
   "SW218": {
    "files": 11,
-   "same": 8,
+   "same": 10,
    "sheet_panel": [
     1.13,
     25
@@ -564,7 +650,7 @@
   },
   "TR157": {
    "files": 11,
-   "same": 8,
+   "same": 10,
    "sheet_panel": [
     0.69,
     14
@@ -587,14 +673,14 @@
    "word": "PASS",
    "stamps": [
     5,
-    3
+    4
    ],
    "published": "December 4, 1:31 AM",
    "boxes": 2
   },
   "TR251": {
    "files": 11,
-   "same": 7,
+   "same": 10,
    "sheet_panel": [
     0.64,
     15
@@ -624,7 +710,7 @@
   },
   "TR284": {
    "files": 11,
-   "same": 7,
+   "same": 10,
    "sheet_panel": [
     0.7,
     14
@@ -654,7 +740,7 @@
   },
   "TR287": {
    "files": 11,
-   "same": 7,
+   "same": 10,
    "sheet_panel": [
     0.89,
     16
@@ -684,7 +770,7 @@
   },
   "TR54": {
    "files": 11,
-   "same": 7,
+   "same": 10,
    "sheet_panel": [
     0.56,
     14
@@ -707,14 +793,14 @@
    "word": "PASS",
    "stamps": [
     4,
-    2
+    3
    ],
    "published": "December 4, 12:33 AM",
    "boxes": 1
   },
   "TR94": {
    "files": 14,
-   "same": 8,
+   "same": 13,
    "sheet_panel": [
     0.79,
     14

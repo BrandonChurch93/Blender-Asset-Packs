@@ -4,7 +4,7 @@ Step 11 of the brief: after approval, side and back views of each weapon as buil
 
 ## Where it stands
 
-December 4, 2026, 2:25 AM Mountain Time.
+December 4, 2026, 2:32 AM Mountain Time.
 
 - All 17 approved weapons have their second view here, each in its own folder with the sheet of the three views and the notes: 16 side views and, for BD201, a top view (it lies along the frame). 12 passed the measure against the front; 5 did not and are kept and named (BD201, BD77, BD140, TR284, SW216). The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).
 - B1 BD195 Eclipse staff is NOT APPROVED (Brandon has not chosen its shaft, version A or B). Its side view was made ahead of the pick, from version B with the shaft band made plain, and is in `BD195/` under that label; it did not pass and tells little (last row of the table). Nothing of BD195 is in `references/approved/`.

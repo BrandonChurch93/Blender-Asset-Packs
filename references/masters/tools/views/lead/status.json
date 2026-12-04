@@ -14,7 +14,7 @@
   "name": "Archangel scythe",
   "gate": "PASS: 6 landmarks, largest row offset +0.30 %, largest round-width offset -5.0 % (neck above the end heart, on the line)",
   "cautions": "Bow drawn on both sides of the shaft (take it from the front); heart crystal bulges out of both faces; wings 41 to 52 px and blade about 50 px thick are the model's guess; which face is the front cannot be told",
-  "published": "December 4, 12:26 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe side and back views - notes.md",
@@ -25,7 +25,7 @@
   "name": "Triple heart flail",
   "gate": "PASS: 7 landmarks, largest row offset -0.19 %, largest round-width offset +2.3 % (tassel large pearl)",
   "cautions": "Only the head is turned a quarter turn; handle and chain are the front again. Cage depth is a guess (541 px); an upright bar and side scrolls in the cage are invented; count the heart crystals from the front",
-  "published": "December 4, 12:31 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail side and back views - notes.md",
@@ -36,7 +36,7 @@
   "name": "Harvest moon sabre",
   "gate": "PASS: 9 landmarks, largest row offset +0.42 % (teeth line, read by eye), largest round-width offset 0.5 %",
   "cautions": "A floating second star was cut out by hand (mend.py, named in the notes); the head-on face with two eyes, a steel point on top, a stub above the guard and a slotted pommel knob are made up; blade thickness and the cutting edge's section cannot be told",
-  "published": "December 4, 12:28 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre side and back views - notes.md",
@@ -47,7 +47,7 @@
   "name": "Treble-clef great sword",
   "gate": "NOT PASSED: 1 of 7 landmarks fails, the width of the tassel skirt, a soft hanging part: 109 px in the front, 117 px in the side (+7.3 %; the line is 5 %). The six other landmarks and the two ends pass: largest row offset +0.25 % (the tassel skirt's own row), next -0.23 % (clef top, read by eye); neck 77/74, ball 216/218. Kept by the lead with the fail named, the gate not changed",
   "cautions": "The clef is drawn as two brass plates, one in front of and one behind the blade; its depth and layout are made up and differed in all five takes. Blade 24 to 71 px thick is a guess; the ring under the ball is drawn face-on; five cords on the tassel skirt in the front, three here",
-  "published": "December 4, 12:27 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword side and back views - notes.md",
@@ -58,7 +58,7 @@
   "name": "Carousel charger war axe",
   "gate": "PASS: 10 landmarks, largest row offset -0.17 % (grip top collar), largest round-width offset +4.0 % (neck above the end bell, 50/52 px)",
   "cautions": "The axe blade is not shown (it points away behind the head), so its thickness cannot be told; a dark spike right of the forelock and the chest engraving (its cap close to a fleur-de-lis) are made up; the reins are drawn as two bell strings; the ribbons are a made-up left-right pair",
-  "published": "December 4, 12:30 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe side and back views - notes.md",
@@ -69,7 +69,7 @@
   "name": "Cathedral bell flail",
   "gate": "PASS: 7 landmarks, largest row offset +0.49 % (bell rim, just inside the line: the front shows the bell a little from below), largest round-width offset -0.2 %",
   "cautions": "Only the head is turned a quarter turn; haft and chain are the front again. Rope, knot and both tassels are missing; the lion seen from the yoke's end reads as sitting upright (take both lions from the front); the end plate is invented; yoke depth 259 to 268 px is a guess; the bell is round, so the side adds little",
-  "published": "December 4, 12:31 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail side and back views - notes.md",
@@ -80,7 +80,7 @@
   "name": "Masked sabre",
   "gate": "PASS: 9 landmarks, largest row offset -0.28 % (cap bell rim, read by eye), largest round-width offset +2.0 %. Seven of the nine rows are read by eye, good to about 15 px; the nine spine bells each sit within 10 px of the front's",
   "cautions": "The back of the head is made up (a plain rounded brass back); the cap peak is drawn as a hook curling forward; a two-ring collar is added between mask and grip; the blade strip (95 to 98 px) does not taper and is a guess; the top 120 px of the spine have the wrong colour",
-  "published": "December 4, 12:33 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre side and back views - notes.md",
@@ -102,7 +102,7 @@
   "name": "Mirror-shard daggers",
   "gate": "PASS, each dagger on its own: 9 landmarks a dagger, largest row offset -0.27 % (right dagger tip), largest round-width offset +2.0 %. Four of the nine rows per dagger are read by eye. Unchanged by the fill of 1:21 AM",
   "cautions": "Each dagger is turned on its own axis and the masks face each other. The guard is made up (a faceted point on both sides, no scrolls); the wire is drawn as 5 arches without its slant; the bell was not turned; frame thickness (69 to 85 px) and mask depth (226 px) are guesses",
-  "published": "December 4, 1:31 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side and back views - notes.md",
@@ -135,7 +135,7 @@
   "name": "Spring trap great maul",
   "gate": "NOT PASSED: 2 of 11 landmarks fail, the lever's top end (front row 492, side row 397, -2.69 %: the lever leans in the front and stands upright in the side take) and the hat's side button (about 479 / 430, -1.39 %, read by eye). The other nine pass (largest -0.40 %, hat's lower stud); five round parts within -2.9 %. Best of 5 takes, kept and named as failed. Unchanged by the fill of 1:21 AM (same table line for line)",
   "cautions": "Use it for the face in profile, the jaws, the place of the spring and the round parts. Do not take from it: the lever (height and lean from the front), the hat button, the dark round plate behind the spring cap (added, about 237 px against a 157 px coil), or the back of the head (purple cloth is a guess). The spring coil is not seen, only its cap; a chain is drawn between hat button and stud where the front shows a narrow strip; the grip chain reads as three loops; the mouth glow is weaker",
-  "published": "December 4, 1:31 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side and back views - notes.md",
@@ -146,7 +146,7 @@
   "name": "Pride of lions hammer",
   "gate": "PASS, twice. Strict front against the approved picture: 7 pole and grip landmarks, largest row offset +0.34 % (collar under the glow), largest width offset -2.6 % (neck above the pommel). Side view against the strict front: 7 landmarks, largest row offset -0.23 % (lion's nose, read by eye), largest round-width offset +2.7 % (pole between the pearl panels). The approved picture is in its close-up's turned view, so the head of the side view is measured against the picture model's redrawing, not against the approved picture",
   "cautions": "The approved picture rules wherever the strict front differs: four tassels at four places and four lengths (the strict front has two pairs at one length), the drum bulges (drawn nearly straight), two pearl studs on the collar (drawn as one and two halves), one riveted horn band (drawn with two tiers); the right mask roars open-mouthed like the left, which the approved picture does not show. Side view: brass paler and pinker (take colours from the approved picture), tassels kept at the front's spacing, pole inlay repeated all round, flames and mane as one narrow column: all guesses. How far the mask stands out of the drum end cannot be told",
-  "published": "December 4, 12:48 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer front, side and back views - 4750x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer side and back views - notes.md",
@@ -158,7 +158,7 @@
   "name": "Prism scimitar",
   "gate": "PASS: 7 landmarks, largest row offset -0.31 % (sleeve under the heart), largest round-width offset +3.6 % (sleeve under the heart, 139 / 144 px). Five of the seven rows are read by eye, good to about 15 px",
   "cautions": "Use it for depths only. Pearls are drawn on both edges of the rose-gold strip (the front has one row of 28 on the front face); the pink heart gem shows past both sides; the hand guard is not shown at all (its thickness is not known); the bow is drawn small and facing the viewer; the bottom crystal ends in a point where the front's heart has two round lobes; the ribbon's crossing is lost. Blade thickness (about 96 px at the thickest) is the model's guess and drawn thicker than the metal back; cutting edge, bevel, facets and cracks are not shown",
-  "published": "December 4, 12:51 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar side and back views - notes.md",
@@ -169,7 +169,7 @@
   "name": "Strongman's great mallet",
   "gate": "PASS, twice. Strict front against the approved picture: 11 landmarks, largest row offset -0.25 % (star's top point, read by eye), widths within +1.7 %. Side view against the strict front: 10 landmarks, largest row offset +0.45 % (grip's widest stretch, close to the line), round widths within +2.0 %. One landmark was split in two during the check (its window held two notches and the script picked a different one in each picture; both new ones pass, the old window is in the findings). Head ring 1197 px across the stud tips in the side view against 1143 px tall in the strict front (+4.7 %, a hand measure, just inside the line)",
   "cautions": "The approved picture is in its close-up's turned view; the strict front and the side view are the picture model's redrawing, and the approved picture rules where they differ. Barrel length in the strict front (1631 px) is the model's choice; the mask's nose tip stands about 53 px past the right ring; the side view shows 16 studs on a narrow dull band outside the ring face (a trace of perspective) and the mask from straight in front; the bell shows slots to both sides. The far striking face and a star on the back are not known",
-  "published": "December 4, 1:31 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front, side and back views - 4750x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side and back views - notes.md",
@@ -192,7 +192,7 @@
   "name": "Eclipse staff",
   "gate": "NOT PASSED: 1 of the 11 gate lines fails (9 landmarks and the two ends): the disc rim's lower edge, front row 1478, side row 1457 (-0.59 %, 3.3 px over the line of 0.5 % of the length; read by eye). The other ten lines are within 0.17 %, round widths within +2.3 %. Best of 12 takes (side_t9, of round 2: the front squeezed to a tenth of its width as the only guide); kept by the lead and named as failed, the gate not changed. FRONT NOT APPROVED: made from version B (invented marks) with the shaft band made plain; versions A and B differ only in that band",
   "cautions": "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width our guide squeezed the disc to and not knowledge: the thickness of the disc, the rays, the plate and the arm is UNKNOWN and is set in the build. The arm and the crescent are not shown. The chimes are drawn as three thin rods lying on the shaft, not tubes on hooks. A closed slot of bare ground is drawn in the head's right side, rows 705 to 1141 (6,255 px, MEASURED; the outline curve holds it as a hole): the model's drawing, not a slot in the weapon. The spike is the front's spike again. Use it for nothing but the rows of block, collars and shaft, which the front gives as well. Named: the left of the two brass rivet rings on the foot spike of the front has a short tail and can read as a capital Q (versions A and B alike); a tiny pale mark on the lower collar's brass band in the side view (rows about 3297 to 3311) can look like a stamp or two or three small characters at 100 %, nothing readable, not in the front, do not copy",
-  "published": "December 4, 2:23 AM",
+  "published": "December 4, 2:32 AM",
   "files": [
    "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md",

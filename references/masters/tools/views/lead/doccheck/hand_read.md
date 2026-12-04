@@ -1,5 +1,10 @@
 ## Read by hand
 
+**This reading is of 2:00 AM and was NOT made again at the run of 2:32 AM** (note added 2:32 AM MT, Dec 4, by trickster_a_worker). What follows stands as it was written then; where a line below speaks of a finding, look in the script's tables above for whether it still stands. Known to be out of date:
+- The list "The lead must fix" was written against the 2:00 AM run (21 weighted findings). The script's tables above are the present state.
+- The three tool items at the end are done (2:11 AM): `notes.py` takes the largest offset over all rows and keeps the old "Written" stamp; the strict-front wording says "not approved" for a front that is not approved. `sheet.py` has a new owner since 2:18 AM (trickster_b_worker, the lead's order).
+- BD195 is in the script's scope since this run, under its label (front not approved, from `mw/views/fronts_not_approved.json`). It was not read by hand here: its second look is `mw/views/second/BD195/second_look.md`.
+
 By trickster_a_worker, Dec 4, 2026, 1:55 to 2:00 AM Mountain Time (MEASURED, the machine's clock; the lead's own stamps run about 5 minutes ahead of it). Read: the README from line 1 to the end of "What follows from it", all 17 files in `mw/views/lead/named/` (14,973 bytes), the gate and caution lines of status.json where the script pointed, and every "for reading" place above. STATED unless a line says MEASURED. Weights as above.
 
 ### What reads right

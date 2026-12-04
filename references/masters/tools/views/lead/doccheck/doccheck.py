@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Consistency check of the WORDS of the published side views against the files. READ ONLY outside its own folder.
   python3 doccheck.py        -> findings.json and report.md in this folder (report.md = the script's findings + hand_read.md if it is there)
-Scope: wap2/references/masters/views/ (README.md and the 17 weapon folders) against mw/views/lead/status.json, mw/views/landmarks/<CODE>.json,
+Scope: wap2/references/masters/views/ (README.md, the 17 approved weapons' folders and the folders of fronts named in mw/views/fronts_not_approved.json, today BD195) against mw/views/lead/status.json, mw/views/landmarks/<CODE>.json,
 mw/views/<CODE>/work/landmarks_out.json (and landmarks_strict_out.json), mw/views/<CODE>/out/ and work/, profiles/out/<CODE>/, outlines/out/<CODE>/.
 Left out: outlines/README.md, mw/hires/, pilot/. Runs no tool of the views, writes nothing but its own folder.
 Weights: 3 = a file, a take or a verdict is wrong; 2 = a number or a named file differs; 1 = a time or a word; 0 = for reading (the script cannot judge it).
@@ -29,6 +29,18 @@ def bgr(p):
     return a
 status = json.load(open(V + '/lead/status.json')); CODES = sorted(status)
 folders = sorted(d for d in os.listdir(R) if os.path.isdir(R + '/' + d) and d != 'pilot')
+# Fronts that are not approved (mw/views/fronts_not_approved.json): in scope, under their label. An entry counts only while nothing of the code is in approved/.
+NAF = json.load(open(V + '/fronts_not_approved.json')) if os.path.exists(V + '/fronts_not_approved.json') else {}
+NA = {c: e for c, e in NAF.items() if not glob.glob(AP + '/*' + c + ' *')}
+N_APPROVED = 17
+def approved_word(sentence):
+    """'approved' in a sentence with a not-approved code. Returns 3 = said of it without a 'not'; 0 = for reading (only the folder approved/, or a when/once/if sentence); None = no such word."""
+    if not re.search(r'\bapproved\b', sentence): return None
+    if re.search(r'not (yet )?approved|is not approved|not approved yet', sentence): return None
+    bare = re.sub(r'`?(?:references/)?approved/`?', ' ', sentence)
+    if not re.search(r'\bapproved\b', bare): return 0
+    if re.search(r'\b(?:when|once|if|until|before|whether)\b[^;]*\bapproved\b', bare, re.I): return 0
+    return 3
 WORDS = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10, 'eleven': 11, 'twelve': 12}
 MON = 'Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec'
 WD = {'Mon': 0, 'Tues': 1, 'Wednes': 2, 'Thurs': 3, 'Fri': 4, 'Satur': 5, 'Sun': 6}
@@ -341,7 +353,7 @@ def weapon(code):
         else:
             ln = lineno(T, m.start())
             if (m.group(1) == 'PASS') != LO['gate_pass']: add(code, 3, 3, '%s:%d' % (lab, ln), 'notes say gate **%s**, gate file says %s' % (m.group(1), 'PASS' if LO['gate_pass'] else 'FAIL'))
-            worst = max((r for r in LO['rows'] if r['kind'] not in ('top', 'bottom')), key=lambda r: abs(r['side_off_pct']))
+            worst = max(LO['rows'], key=lambda r: abs(r['side_off_pct']))   # over ALL rows, the two ends too, as tools/notes.py writes it since 2:09 AM Dec 4 (before: the rows that are not ends)
             if m.group(2) != '%+.2f' % worst['side_off_pct'] or m.group(3) != worst['name']: add(code, 3, 2, '%s:%d' % (lab, ln), 'notes say largest offset %s %% (%s), gate file %+.2f %% (%s)' % (m.group(2), m.group(3), worst['side_off_pct'], worst['name']))
         m = re.search(r'^Strict front gate: \*\*(\w+)\*\*', T, re.M)
         if strict and (not m or (m.group(1) == 'PASS') != LSO['gate_pass']): add(code, 3, 3, lab, 'strict front gate word in the notes: %s; gate file says %s' % (m.group(1) if m else 'none', 'PASS' if LSO['gate_pass'] else 'FAIL'))
@@ -386,8 +398,8 @@ def weapon(code):
         for m in re.finditer(r'Fantasy RPG Weapon Pack 2 - ([A-Z]{2}\d+) [^`\n|*"<>]+?\.(?:png|jpg|md|csv|svg|json|txt)\b', T):
             nm = m.group(0); c2 = m.group(1)
             if '...' in nm: continue
-            hit = [d for d in (R + '/' + c2, AP, '%s/%s/out' % (V, c2), '/home/user/workspace/mw/' + c2, R + '/pilot') if os.path.exists(d + '/' + nm)]
-            if not hit: add(code, 4, 2, '%s notes:%d' % (code, lineno(T, m.start())), 'names a file that is in none of: published folder, approved/, out/, mw/%s/, pilot/: "%s"' % (c2, nm.replace(PRE, '')))
+            hit = [d for d in (R + '/' + c2, AP, '%s/%s/out' % (V, c2), '/home/user/workspace/mw/' + c2, R + '/pilot', os.path.dirname(R)) if os.path.exists(d + '/' + nm)]
+            if not hit: add(code, 4, 2, '%s notes:%d' % (code, lineno(T, m.start())), 'names a file that is in none of: published folder, approved/, out/, mw/%s/, pilot/, references/masters/: "%s"' % (c2, nm.replace(PRE, '')))
             elif R + '/' + c2 not in hit and AP not in hit: add(code, 4, 0, '%s notes:%d' % (code, lineno(T, m.start())), 'for reading: names "%s", found only in %s' % (nm.replace(PRE, ''), ', '.join(rel(h) for h in hit)))
     # ----- check 5: times
     if T is not None:
@@ -453,7 +465,8 @@ def weapon(code):
                 add(code, 7, 3, '%s:%d' % (rel(p), lineno(t, m.start())), 'speaks of Blender with a word of testing and no "not": "%s"' % s.strip()[:200])
         for m in re.finditer(r'[^.\n|]*\bBD195\b[^.\n|]*', t):
             CNT['bd195'] += 1
-            if re.search(r'\bapproved\b', m.group(0)) and not re.search(r'not (yet )?approved|is not approved|not approved yet', m.group(0)): add(code, 7, 3, '%s:%d' % (rel(p), lineno(t, m.start())), '"approved" in a sentence with BD195: "%s"' % m.group(0).strip()[:200])
+            w_ = approved_word(m.group(0))
+            if w_ is not None: add(code, 7, w_, '%s:%d' % (rel(p), lineno(t, m.start())), '%s"approved" in a sentence with BD195: "%s"' % ('' if w_ else 'for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): ', m.group(0).strip()[:200]))
     SUM[code] = info
 
 for c in CODES:
@@ -467,9 +480,24 @@ for (code, sd, newer), L_ in sorted(STALE.items()):
 # ---------- README ----------
 rp = R + '/README.md'; RT = open(rp).read(); RL = RT.split('\n')
 if folders != CODES: add('README', 6, 3, 'views/', 'folders %s; status.json has %s' % (sorted(set(folders) - set(CODES)), sorted(set(CODES) - set(folders))))
-if len(folders) != 17: add('README', 6, 3, 'views/', '%d weapon folders, not 17' % len(folders))
-m = re.search(r'^- (\d+) of the 17 approved weapons', RT, re.M)
-if not m or int(m.group(1)) != len(CODES): add('README', 6, 2, 'README.md', '"%s": status.json has %d' % (m.group(0) if m else 'no count line', len(CODES)))
+na_in = sorted(c for c in NA if c in CODES); n_appr = len(CODES) - len(na_in)
+if len(folders) != N_APPROVED + len(na_in): add('README', 6, 3, 'views/', '%d weapon folders, not %d (%d approved%s)' % (len(folders), N_APPROVED + len(na_in), N_APPROVED, ''.join(' + %s not approved' % c for c in na_in)))
+m = re.search(r'^- (?:(\d+) of the|(All)) 17 approved weapons', RT, re.M)
+if not m or (N_APPROVED if m.group(2) else int(m.group(1))) != n_appr: add('README', 6, 2, 'README.md', '"%s": status.json has %d approved weapons%s' % (m.group(0) if m else 'no count line', n_appr, ''.join(' and %s (not approved)' % c for c in na_in)))
+# a not-approved front must carry its label wherever it is published
+for c in na_in:
+    e = NA[c]
+    if not os.path.exists(e.get('picture', '')): add(c, 7, 3, 'mw/views/fronts_not_approved.json', 'the front named for %s is not there: %s' % (c, e.get('picture')))
+    for f_ in sorted(os.listdir(R + '/' + c)) if os.path.isdir(R + '/' + c) else []:
+        if f_.endswith('and back views - notes.md'):
+            t_ = open(R + '/' + c + '/' + f_).read(); top_ = t_[:t_.index(BEGIN)] if BEGIN in t_ else t_
+            if e.get('line') and e['line'] not in top_: add(c, 7, 3, rel(R + '/' + c + '/' + f_), 'the notes do not carry the not-approved line of fronts_not_approved.json: "%s..."' % e['line'][:80])
+            if not re.search(r'not approved', top_[:600], re.I): add(c, 7, 3, rel(R + '/' + c + '/' + f_), 'the head of the notes (first 600 characters) does not say "not approved"')
+        if f_.endswith('landmarks.json'):
+            if not re.search(r'not approved', open(R + '/' + c + '/' + f_).read(), re.I): add(c, 7, 3, rel(R + '/' + c + '/' + f_), 'the published landmarks.json nowhere says "not approved"')
+    row_ = next((l for l in RL if re.match(r'\| %s ' % c, l)), None)
+    if row_ is None or 'NOT APPROVED' not in row_.split('|')[1]: add('README', 7, 3, 'README.md', 'the table row of %s does not say NOT APPROVED in its first cell' % c)
+    if not re.search(r'^- [^\n]*\b%s\b[^\n]*NOT APPROVED' % c, RT, re.M): add('README', 7, 3, 'README.md', 'no line under "Where it stands" says that %s is NOT APPROVED' % c)
 rows = {}
 for i, l in enumerate(RL):
     m = re.match(r'\| ([A-Z]{2}\d+) [^|]*\| `([A-Z]{2}\d+)/` \| (.*) \| (.*) \|$', l)
@@ -499,7 +527,9 @@ else: add('README', 5, 1, 'README.md', 'no date line under "Where it stands"')
 for m in re.finditer(r'`((?:\.\./)?[\w./-]+/[\w./-]*)`', RT):
     p = m.group(1)
     if '...' in p or '<' in p or p.startswith('http'): continue
-    if not os.path.exists(os.path.normpath(R + '/' + p)) and not re.match(r'[A-Z]{2}\d+/$', p): add('README', 4, 1, 'README.md:%d' % lineno(RT, m.start()), 'path `%s` is not there (looked from the README\'s folder)' % p)
+    if not os.path.exists(os.path.normpath(R + '/' + p)) and not re.match(r'[A-Z]{2}\d+/$', p):
+        root_ = os.path.exists(os.path.normpath('/home/user/workspace/wap2/' + p))
+        add('README', 4, 0 if root_ else 1, 'README.md:%d' % lineno(RT, m.start()), ('for reading: path `%s` is there from the repo root, not from the README\'s folder' if root_ else 'path `%s` is not there (looked from the README\'s folder and from the repo root)') % p)
 for m in re.finditer(r'Fantasy RPG Weapon Pack 2 - ([A-Z]{2}\d+) [^`\n|*"<>]+?\.(?:png|jpg|md|csv|svg|json|txt)\b', RT):
     nm = m.group(0)
     if '...' in nm: continue
@@ -509,7 +539,8 @@ for m in re.finditer(r'[^.\n|]*\bBlender\b[^.\n|]*', RT):
     if re.search(r'\b(tested|tried|imported|opened|loaded|verified|checked|works|worked|ran|proved|proven|confirmed)\b', s, re.I) and not re.search(r'\b(not|never|no one|nobody|nothing|untested)\b', s, re.I):
         add('README', 7, 3, 'README.md:%d' % lineno(RT, m.start()), 'speaks of Blender with a word of testing and no "not": "%s"' % s.strip()[:200])
 for m in re.finditer(r'[^.\n|]*\bBD195\b[^.\n|]*', RT):
-    if re.search(r'\bapproved\b', m.group(0)) and not re.search(r'not (yet )?approved|not approved yet', m.group(0)): add('README', 7, 3, 'README.md:%d' % lineno(RT, m.start()), '"approved" in a sentence with BD195: "%s"' % m.group(0).strip()[:200])
+    w_ = approved_word(m.group(0))
+    if w_ is not None: add('README', 7, w_, 'README.md:%d' % lineno(RT, m.start()), '%s"approved" in a sentence with BD195: "%s"' % ('' if w_ else 'for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): ', m.group(0).strip()[:200]))
 for m in re.finditer(r'\b(?:side|top|front|back)_t\d+\w*', RT):
     ln = lineno(RT, m.start()); c = next((k for k in rows if rows[k][0] == ln), None)
     kept_c = json.load(open('%s/landmarks/%s.json' % (V, c)))['side'] if c else None
@@ -522,7 +553,7 @@ json.dump(dict(run=hm(NOW), findings=F, summary=SUM), open(HERE + '/findings.jso
 # ---------- report ----------
 o = ['# Words against files: the published side views', '',
      'Made by `doccheck.py` (trickster_a_worker). Clock at the run: **%s, 2026, Mountain Time** (MEASURED, the machine\'s clock in America/Boise).' % hm(NOW), '',
-     'Scope: `wap2/references/masters/views/README.md` and the %d weapon folders, against `mw/views/lead/status.json`, `mw/views/landmarks/<CODE>.json`, `<CODE>/work/landmarks_out.json` (and `landmarks_strict_out.json`), `<CODE>/out/`, `<CODE>/work/`, `profiles/out/<CODE>/`, `outlines/out/<CODE>/`. Left out: `outlines/README.md`, `mw/hires/`, `pilot/`. Nothing was changed; no view tool was run.' % len(folders), '',
+     'Scope: `wap2/references/masters/views/README.md` and the %d weapon folders, against `mw/views/lead/status.json`, `mw/views/landmarks/<CODE>.json`, `<CODE>/work/landmarks_out.json` (and `landmarks_strict_out.json`), `<CODE>/out/`, `<CODE>/work/`, `profiles/out/<CODE>/`, `outlines/out/<CODE>/`. Left out: `outlines/README.md`, `mw/hires/`, `pilot/`. Nothing was changed; no view tool was run.%s' % (len(folders), ' In scope under its label: %s, whose front is NOT APPROVED (front and label from `mw/views/fronts_not_approved.json`); the script asks that the notes, the published landmarks.json and the README say so, flags "approved" said of it, and flags any file of it in `references/approved/`.' % ', '.join(sorted(NA)) if NA else ''), '',
      'Everything in the tables below is MEASURED by the script unless a line says "for reading" (the script found the place, a person must judge it). My own reading is in the part "Read by hand" and is labelled STATED.', '',
      'Weights: **3** a file, a take or a verdict is wrong; **2** a number or a named file differs; **1** a time or a word; **0** for reading.', '']
 CH = {0: 'script', 1: 'bytes', 2: 'take', 3: 'gate', 4: 'names, sizes', 5: 'times', 6: 'stale words', 7: 'house rules'}
@@ -535,7 +566,7 @@ for c in CODES:
     o.append('| %s | %s | %s | %s | %s | %s |' % (c, i.get('files', '?'), i.get('same', '?'), '`%s`' % cfg['side'] + (', strict `%s`' % cfg['strict_front'] if cfg.get('front') == 'strict' else ''),
              'side %s, %s of %s failed%s' % (i.get('gate'), i.get('bad'), i.get('n'), '' if i.get('strict', '-') == '-' else '; strict %s' % i['strict']), ' | '.join(cell(c, k) for k in range(1, 8))))
 o.append('| README | - | - | - | - | %s |' % ' | '.join(cell('README', k) for k in range(1, 8)))
-o += ['', 'Read by the script: %d lines of the notes\' gate tables and %d landmarks of the published landmarks.json files against the gate files; %d sentences with the word Blender and %d with BD195 in the 17 folders.' % (CNT['table_lines'], CNT['json_landmarks'], CNT['blender'], CNT['bd195'])]
+o += ['', 'Read by the script: %d lines of the notes\' gate tables and %d landmarks of the published landmarks.json files against the gate files; %d sentences with the word Blender and %d with BD195 in the %d folders.' % (CNT['table_lines'], CNT['json_landmarks'], CNT['blender'], CNT['bd195'], len(folders))]
 o += ['', 'Counts: %d findings with a weight, %d places for reading. Weapons with nothing weighted: %s.' % (sum(1 for f in F if f['weight'] > 0), sum(1 for f in F if f['weight'] == 0), ', '.join(c for c in CODES if not any(f['weight'] > 0 for f in F if f['code'] == c)) or 'none'), '']
 for c in CODES + ['README', 'RULES', 'status']:
     fs = [f for f in F if f['code'] == c]
