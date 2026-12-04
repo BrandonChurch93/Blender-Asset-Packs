@@ -7,6 +7,8 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 - `tools/recut-SW127/`: the working scripts of the Prism scimitar blade recut.
 - `tools/views/`, `tools/hires/`, `tools/build-aids/`: how the build aids were made and checked (side views; high-resolution fronts with the edge mend and the masks; the package in the build repo and its independent check). Scripts, settings, counts and reports; no picture over 400 KB. Each has its own README.
 - `tools/backgrounds-review/`: the source of the backgrounds review page Brandon asked for on December 3, 2026, 10:56 PM Mountain Time: a picking tool for the film's backgrounds, read from `references/drafts/` without changing it. It is not part of the final pictures and decides nothing; see its README.
+- `backgrounds/`: Brandon's background picks for the film (his word of December 4, 2026, 10:30 AM Mountain Time) and the new Bardic background options, round 1: 16 pictures, four sheets, the prompts and the checks. Options for the film, not final pictures; none is approved. See its README.
+- `Fantasy RPG Weapon Pack 2 - Approved weapons of all three sets - 3995x2088.jpg`: the sheet Brandon asked for on December 4: the three sets side by side with what is approved in each, made in code by `tools/three-packs/` from the approved pictures.
 - `full/`: the full-size PNGs that are not approved (2160x3840). The approved ones are in `../approved/`, with `MANIFEST.sha256`.
 - Beside this file, per weapon: a reduced JPG, the prompt with its section record, and notes (what was unclear and my reading; what is hard to build in Blender).
 - `views/`: side and back views as build aids for Blender (step 11 of the brief). Not final pictures, not for approval. Its README says what the two-weapon pilot found and what follows from it.
@@ -14,7 +16,7 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 
 ## Where it stands
 
-December 4, 2026, 4:20 AM Mountain Time.
+December 4, 2026, 10:57 AM Mountain Time.
 
 Brandon's word, December 3, 2026, 10:56 PM Mountain Time, in the Building chat (voice-typed, as written):
 
@@ -27,6 +29,8 @@ Brandon's word, December 4, 2026, 12:16 AM Mountain Time, in the Building chat (
 > "Let's go with recut A I'll give you the animations I want tomorrow. Keep working until the files are super hi res and perfect for blender. Let's reconnect at 9:00am"
 
 Read as: the Prism scimitar with recut blade A is approved; his background picks ("animations") come later; the pictures the build works from are to be made as high in resolution and as ready for Blender as they can be (`views/`). It is not read as the word to start the Blender build. He did not say which shaft the Eclipse staff gets.
+
+Brandon's word, December 4, 2026, 10:30 AM Mountain Time, in the Building chat: his background picks for Sweetheart and Trickster, new Bardic background options asked for, and one sheet of all three sets with what is approved. His words and how they are read: `backgrounds/README.md`. It changes no final picture. He did not say which shaft the Eclipse staff gets, and it is not read as the word to start the Blender build.
 
 | | Weapons | Where the full-size picture is |
 |---|---|---|

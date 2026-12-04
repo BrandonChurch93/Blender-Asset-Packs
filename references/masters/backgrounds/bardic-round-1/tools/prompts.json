@@ -1,0 +1,254 @@
+{
+ "model": "nano_banana_pro",
+ "aspect_ratio": "16:9",
+ "weapon": {
+  "BD195": [
+   "B1",
+   "Eclipse staff",
+   "a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it"
+  ],
+  "BD191": [
+   "B2",
+   "Pride of lions hammer",
+   "a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels"
+  ],
+  "BD197": [
+   "B3",
+   "Cathedral bell flail",
+   "a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle"
+  ],
+  "BD201": [
+   "B4",
+   "Lion's fanfare hand cannon",
+   "a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor"
+  ],
+  "BD77": [
+   "B5",
+   "Harp great bow",
+   "a great bow shaped like a carved wooden harp, with its arrow standing beside it"
+  ],
+  "BD140": [
+   "B6",
+   "Treble-clef great sword",
+   "a great sword with a brass treble clef wound round its blade and a red tassel"
+  ]
+ },
+ "pictures": [
+  {
+   "code": "BDBG1",
+   "name": "Cathedral light",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG1",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: the dark nave of a vast gothic cathedral, far behind the weapons and softly out of focus: three tall pointed-arch stained-glass windows, the middle one tallest, glowing in amber, sapphire blue and ruby red, their glass made only of abstract geometric panes and tracery (no figures, no crosses, no symbols, no writing); stone columns and ribbed vaults fade into blue-black darkness at both sides. Broad shafts of warm golden light slant down from the windows through thick incense haze and fall across the floor around the weapons, with fine dust motes glittering in the shafts. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG2",
+   "name": "Grand stage",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG2",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: a grand theatre stage: heavy deep-crimson velvet curtains drawn open at both sides of the frame and a swagged crimson valance with a plain gold fringe along the top edge, all plain cloth with no emblems; behind the weapons a soft bank of warm golden haze; five warm white-gold spotlights fan down from above through the haze, their beams clearly visible, crossing behind the weapons; a row of small glowing footlights along the front edge of the stage floor; flakes of gold leaf drift slowly down through the beams. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG3",
+   "name": "Sound rings",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG3",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: darkness filled with fine drifting mist; from one point behind the middle of the row, a series of large concentric rings of soft golden light spreads outward through the mist, like the sound of a struck bell made visible, like ripples on still water seen through fog: each ring is a soft hazy band of glow with feathered edges, scattered by the mist, not a solid hoop or a neon tube; each one wider and fainter than the one inside it, the largest dissolving before it reaches the edge of the frame; on the glossy floor matching ripples of light spread outward under the weapons; tiny gold sparks hang in the mist where the rings have passed. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG4",
+   "name": "Aurora of song",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG4",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: a deep midnight-blue night sky full of small stars; across the whole sky behind and above the weapons flows one broad aurora made of five parallel ribbons of light, like the five lines of a music staff turned into northern lights, warm gold blending into sapphire blue, rippling in slow waves from the lower left to the upper right, with soft curtains of glow hanging down from it; a sparse scatter of small glowing golden music notes rides along the ribbons like stars; fine star dust drifts down; low mist on the floor catches the gold and blue light. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. The only musical symbols in the air are the small notes on the aurora. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG5",
+   "name": "Eclipse",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG5",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: a huge total eclipse hangs in the background directly behind the middle of the row: a perfectly black disc ringed by a blazing white-gold corona, with long fine rays and streamers of golden light reaching out across a dark indigo sky with a few faint stars; thin haze makes the rays visible, and slow motes of gold dust drift through them; the weapons are rim-lit in gold from behind, and the floor mirrors the ring of light. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG6",
+   "name": "Great organ",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG6",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: the front of a colossal pipe organ rising behind the weapons: ranks of tall polished brass and pewter organ pipes of stepped heights fill the background from side to side, softly out of focus and running up out of the frame, with dark plain wood casework between the ranks (no inscriptions, no figures); warm light glows up from the foot of the pipes, narrow shafts of light fall between them through drifting haze, and gold glints run along the pipes; blue-black shadow above. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG7",
+   "name": "Strings of light",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG7",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: behind the weapons, from the floor up out of the top of the frame, a row of about thirty tall, thin, perfectly vertical strings of golden light, evenly spaced like the strings of a giant harp, softly out of focus; several of the strings are vibrating and blur into narrow glowing spindles that shed fine sparks drifting sideways, the others are hair-thin and still; dark teal-black space with thin mist behind the strings; the floor mirrors the strings as long streaks of light. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG8",
+   "name": "Hall of candles",
+   "kind": "set",
+   "weapons": [
+    "BD195",
+    "BD191",
+    "BD197",
+    "BD201",
+    "BD77",
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/lineup.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG8",
+   "prompt": "Image 1 is a 3D render of six fantasy weapons displayed in a row on a dark stage, from left to right: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it; a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels; a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle; a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor; a great bow shaped like a carved wooden harp, with its arrow standing beside it; a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep all six weapons exactly as they are in image 1: the same designs, shapes, colours and materials, the same sizes, positions and order, five standing upright on the floor and the hand cannon floating level; every weapon whole and fully visible. Do not add, remove, move, merge or restyle any weapon, and put no other object in front of them.\n\nReplace only the plain dark stage around and behind them with this background, as one frame of a cinematic fantasy game trailer: hundreds of small candle flames floating in the darkness behind and above the weapons at many depths: most are far out of focus, soft warm discs of light; a few nearer ones are sharper, each a small plain wax candle hanging in the air with no candlestick; a faint warm haze glows around them and a few slow embers rise; the floor mirrors the flames as trembling warm streaks; deep brown-black shadows. The background elements stay behind the weapons and never cover them; their light may rim the edges softly, but the weapons stay clearly readable in their own colours. A glossy black floor mirrors the weapons and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG11",
+   "name": "Cathedral light",
+   "kind": "one",
+   "weapons": [
+    "BD197"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD197.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG11",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: the dark nave of a vast gothic cathedral, far behind the weapon and softly out of focus: three tall pointed-arch stained-glass windows, the middle one tallest, glowing in amber, sapphire blue and ruby red, their glass made only of abstract geometric panes and tracery (no figures, no crosses, no symbols, no writing); stone columns and ribbed vaults fade into blue-black darkness at both sides. Broad shafts of warm golden light slant down from the windows through thick incense haze and fall across the floor around the weapon, with fine dust motes glittering in the shafts. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG12",
+   "name": "Grand stage",
+   "kind": "one",
+   "weapons": [
+    "BD201"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD201.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG12",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a brass hand cannon with trumpet valves, a roaring lion's head as its muzzle, a blade under the barrel and a red tassel, floating level above the floor. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: a grand theatre stage: heavy deep-crimson velvet curtains drawn open at both sides of the frame and a swagged crimson valance with a plain gold fringe along the top edge, all plain cloth with no emblems; behind the weapon a soft bank of warm golden haze; five warm white-gold spotlights fan down from above through the haze, their beams clearly visible, crossing behind the weapon; a row of small glowing footlights along the front edge of the stage floor; flakes of gold leaf drift slowly down through the beams. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG13",
+   "name": "Sound rings",
+   "kind": "one",
+   "weapons": [
+    "BD191"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD191.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG13",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: pure darkness filled with fine mist; from one point behind the weapon, a series of large concentric rings of golden light expands outward through the mist, like the sound of a struck bell made visible: each ring has a thin bright leading edge and a soft glowing trail, each one wider and fainter than the one inside it, the largest running off the frame; on the glossy floor matching ripples of light spread outward under the weapon; tiny gold sparks hang in the mist where the rings have passed. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG14",
+   "name": "Aurora of song",
+   "kind": "one",
+   "weapons": [
+    "BD140"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD140.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG14",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a great sword with a brass treble clef wound round its blade and a red tassel. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: a deep midnight-blue night sky full of small stars; across the whole sky behind and above the weapon flows one broad aurora made of five parallel ribbons of light, like the five lines of a music staff turned into northern lights, warm gold blending into sapphire blue, rippling in slow waves from the lower left to the upper right, with soft curtains of glow hanging down from it; a sparse scatter of small glowing golden music notes rides along the ribbons like stars; fine star dust drifts down; low mist on the floor catches the gold and blue light. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. The only musical symbols in the air are the small notes on the aurora. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG15",
+   "name": "Eclipse",
+   "kind": "one",
+   "weapons": [
+    "BD195"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD195.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG15",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a staff topped with a spiked sun disc that holds a crescent moon, with rows of hanging chime bars under it. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: a huge total eclipse hangs in the background directly behind the weapon: a perfectly black disc ringed by a blazing white-gold corona, with long fine rays and streamers of golden light reaching out across a dark indigo sky with a few faint stars; thin haze makes the rays visible, and slow motes of gold dust drift through them; the weapon is rim-lit in gold from behind, and the floor mirrors the ring of light. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG16",
+   "name": "Great organ",
+   "kind": "one",
+   "weapons": [
+    "BD191"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD191.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG16",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a war hammer whose head is a drum set between roaring golden lion faces with a flaming mane, with red tassels. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: the front of a colossal pipe organ rising behind the weapon: ranks of tall polished brass and pewter organ pipes of stepped heights fill the background from side to side, softly out of focus and running up out of the frame, with dark plain wood casework between the ranks (no inscriptions, no figures); warm light glows up from the foot of the pipes, narrow shafts of light fall between them through drifting haze, and gold glints run along the pipes; blue-black shadow above. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG17",
+   "name": "Strings of light",
+   "kind": "one",
+   "weapons": [
+    "BD77"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD77.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG17",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a great bow shaped like a carved wooden harp, with its arrow standing beside it. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: behind the weapon, from the floor up out of the top of the frame, a row of about thirty tall, thin, perfectly vertical strings of golden light, evenly spaced like the strings of a giant harp, softly out of focus; several of the strings are vibrating and blur into narrow glowing spindles that shed fine sparks drifting sideways, the others are hair-thin and still; dark teal-black space with thin mist behind the strings; the floor mirrors the strings as long streaks of light. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  },
+  {
+   "code": "BDBG18",
+   "name": "Hall of candles",
+   "kind": "one",
+   "weapons": [
+    "BD197"
+   ],
+   "base": "/home/user/workspace/mw/bdbg/base/one_BD197.png",
+   "filename": "/home/user/workspace/mw/bdbg/raw/BDBG18",
+   "prompt": "Image 1 is a 3D render of one fantasy weapon displayed in the middle of a dark stage: a flail made of a large brass bell hanging from a wooden yoke with two small golden lions, with a chain, a spiked glowing clapper and a wooden handle. Use image 1 as the base. Keep the weapon exactly as it is in image 1: the same design, shapes, colours and materials, the same size, position and angle, whole and fully visible. Do not add, remove or restyle any part of it, add no second weapon, and put no other object in front of it.\n\nReplace only the plain dark stage around and behind it with this background, as one frame of a cinematic fantasy game trailer: hundreds of small candle flames floating in the darkness behind and above the weapon at many depths: most are far out of focus, soft warm discs of light; a few nearer ones are sharper, each a small plain wax candle hanging in the air with no candlestick; a faint warm haze glows around them and a few slow embers rise; the floor mirrors the flames as trembling warm streaks; deep brown-black shadows. The background elements stay behind the weapon and never cover it; their light may rim the edges softly, but the weapon stays clearly readable in its own colours. A glossy black floor mirrors the weapon and the light. Photorealistic 3D render with volumetric light, the look of a high-end real-time game engine; not a drawing.\n\nWide 16:9 frame, straight-on camera at mid-height, the same framing as image 1. No musical notes, clefs or staff lines in the air. No text, letters, numbers, runes, logos, emblems, coats of arms or watermarks anywhere. No people, characters, creatures, hands or stands."
+  }
+ ]
+}
