@@ -9,6 +9,7 @@
               --tol 0.25              simplifying tolerance in frame pixels
               --min-area 12           pieces and holes under this area (frame pixels) are dropped and counted
               --fill none|grey        fill of the SVG paths (default none)
+              --no-slivers            leave the slivers out of the SVG (the JSON keeps them, flagged "sliver": true)
 
 Reads (never writes): profiles/out/<CODE>/"... landmarks.json" (which picture and which mask each view was read from),
 those pictures and masks, and mw/views/<CODE>/work/landmarks_out.json (the axis column).
@@ -27,12 +28,14 @@ GREEN = (60, 255, 0); ORANGE = (0, 140, 255)   # BGR
 
 
 def args():
-    a = sys.argv[1:]; o = dict(front_masks=None, out=HERE + 'out/', tol=0.25, min_area=12.0, fill='none'); codes = []
+    a = sys.argv[1:]; o = dict(front_masks=None, out=HERE + 'out/', tol=0.25, min_area=12.0, fill='none', slivers=True); codes = []
     i = 0
     while i < len(a):
         if a[i] in ('--front-masks', '--out', '--tol', '--min-area', '--fill'):
             k = a[i][2:].replace('-', '_'); o[k] = a[i + 1] if k in ('front_masks', 'out', 'fill') else float(a[i + 1]); i += 2
-        elif a[i].startswith('--'): raise SystemExit('unknown option ' + a[i])
+        elif a[i] == '--no-slivers': o['slivers'] = False; i += 1
+        elif a[i] in ('-h', '--help'): print(__doc__); raise SystemExit(0)
+        elif a[i].startswith('-'): raise SystemExit('unknown option ' + a[i])
         else: codes.append(a[i]); i += 1
     if not o['out'].endswith('/'): o['out'] += '/'
     if o['fill'] not in ('none', 'grey'): raise SystemExit('--fill none or grey')
@@ -49,6 +52,49 @@ def read_mask(path):
 def area_of(P):
     x, y = P[:, 0], P[:, 1]
     return 0.5 * float(np.dot(x, np.roll(y, -1)) - np.dot(y, np.roll(x, -1)))
+
+
+# ---- slivers: small, thin pieces lying along the edge of a larger piece (not parts of the weapon) ----
+SMALL_PX = 200.0      # a piece under this area (frame pixels) is "small" ...
+THIN_PX = 3.0         # ... and so is a piece under this many pixels ACROSS (short side of the smallest turned rectangle around it), however long.
+                      # thin: area divided by the long side of that rectangle (the mean width) is under this too
+NEAR_PX = 3.5         # near: the piece's nearer side lies within this distance of a ring of a larger piece ...
+NEAR_SHARE = 0.5      # ... along more than this share of its length
+
+
+def small_piece_measures(outer, area, big_rings):
+    """MEASURED, for one small piece: outer = its ring (n,2), area = its area_px, big_rings = every ring (outer lines and holes)
+    of the larger pieces in the same view (the pieces that are not small: SMALL_PX of area or more and THIN_PX or more across).
+    length_px, across_px: the sides of the smallest turned rectangle around the ring; width_px = area / length_px (the mean width).
+    The ring is walked in steps of 0.25 px and cut into slices 1 px long along the rectangle's long side; in every slice the
+    smallest distance to a larger piece's ring is the gap on the piece's nearer side.
+    near_share = share of the slices with a gap of NEAR_PX or less; gap_median_px, gap_largest_px over the slices."""
+    P = np.asarray(outer, np.float64)
+    (cx, cy), (w, h), _ = rect = cv2.minAreaRect(P.astype(np.float32)); B = cv2.boxPoints(rect).astype(np.float64)
+    e0, e1 = B[1] - B[0], B[2] - B[1]; u = e0 if np.hypot(*e0) >= np.hypot(*e1) else e1; long_ = float(max(w, h)); u = u / max(np.hypot(*u), 1e-9)
+    Q = np.vstack([P, P[:1]]); D = []
+    for a, b in zip(Q[:-1], Q[1:]):
+        n = max(1, int(np.ceil(np.hypot(*(b - a)) / 0.25))); D.append(a + (b - a) * (np.arange(n) / float(n))[:, None])
+    D = np.vstack(D); best = np.full(len(D), 1e9); x0, y0, x1, y1 = P[:, 0].min() - 40, P[:, 1].min() - 40, P[:, 0].max() + 40, P[:, 1].max() + 40
+    for R in big_rings:
+        if R[:, 0].max() < x0 or R[:, 0].min() > x1 or R[:, 1].max() < y0 or R[:, 1].min() > y1: continue
+        C = R.astype(np.float32).reshape(-1, 1, 2)
+        best = np.minimum(best, np.array([abs(cv2.pointPolygonTest(C, (float(x), float(y)), True)) for x, y in D]))
+    t = D @ u; b = np.floor(t - t.min()).astype(np.int64); gap = np.full(int(b.max()) + 1, 1e9); np.minimum.at(gap, b, best)
+    alone = bool(gap.min() > 1e8)                                        # no larger piece within 40 px
+    return dict(area_px=round(float(area), 1), length_px=round(long_, 1), across_px=round(float(min(w, h)), 2), width_px=round(float(area) / max(long_, 1e-9), 2),
+                near_share=0.0 if alone else round(float((gap <= NEAR_PX).mean()), 3), gap_median_px=None if alone else round(float(np.median(gap)), 2),
+                gap_largest_px=None if alone else round(float(gap.max()), 2))
+
+
+def is_sliver(m):
+    """the rule: small (by area, or under THIN_PX across over its whole length) AND thin AND along a larger piece for most of its length"""
+    return bool((m['area_px'] < SMALL_PX or m['across_px'] < THIN_PX) and m['width_px'] < THIN_PX and m['near_share'] > NEAR_SHARE)
+
+
+def measured_for_slivers(p):
+    """which pieces the rule looks at: under SMALL_PX of area, or under THIN_PX across (a strip, however long)"""
+    return bool(p['area_px'] < SMALL_PX or min(cv2.minAreaRect(np.asarray(p['outer'], np.float32))[1]) < THIN_PX)
 
 
 def trace(mask, level, fx, fy):
@@ -189,24 +235,56 @@ def do_view(code, name, key, word, d, frame, lying, o, axis):
                  pieces=len(pieces), pieces_under_200_px=small, holes=nh, nodes_traced=before, nodes_after_simplifying=after, tolerance_px=o['tol'],
                  largest_distance_curve_to_traced_line_px=round(maxdev, 4), filled_back_at_mask_size=c1, filled_back_enlarged=ck,
                  polygon_area_px=round(sum(p['area_px'] for p in pieces), 1))
+    # ---- slivers: measured on the rings as they go into the files; nothing above this line is changed by it ----
+    cand = [measured_for_slivers(p) for p in pieces]                        # the "larger pieces" are all the others
+    big = [r for p, c in zip(pieces, cand) if not c for r in [p['outer']] + p['holes']]; hole_rings = [h.astype(np.float32).reshape(-1, 1, 2) for p, c in zip(pieces, cand) if not c for h in p['holes']]
+    small_list = []; in_hole = 0
+    for p, c in zip(pieces, cand):
+        p['sliver'] = False
+        if c:
+            m = small_piece_measures(p['outer'], p['area_px'], big); p['sliver'] = is_sliver(m); p['measures'] = m
+            pt = (float(p['outer'][0, 0]), float(p['outer'][0, 1])); m['inside_a_hole_of_a_larger_piece'] = bool(any(cv2.pointPolygonTest(C, pt, False) > 0 for C in hole_rings))
+            in_hole += int(p['sliver'] and m['inside_a_hole_of_a_larger_piece'])
+    real = [p for p in pieces if not p['sliver']]; slv = [p for p in pieces if p['sliver']]          # each still largest first
+    for n, p in enumerate(real): p['id'] = 'piece_%03d' % (n + 1)
+    for n, p in enumerate(slv): p['id'] = 'sliver_%03d' % (n + 1)
+    ordered = real + slv
+    for n, p in enumerate(ordered):
+        p['piece'] = n + 1
+        if 'measures' in p: small_list.append(dict(id=p['id'], sliver=p['sliver'], **p['measures']))
+    # thin slits of ground that are closed all round and so count as holes (only counted; holes are not changed)
+    slits = []
+    for p in pieces:
+        if p['area_px'] < SMALL_PX: continue
+        for j, h in enumerate(p['holes']):
+            ah = abs(area_of(h))
+            if ah >= SMALL_PX: continue
+            others = [p['outer']] + [g for k, g in enumerate(p['holes']) if k != j]
+            m = small_piece_measures(h, ah, others)
+            if is_sliver(m): slits.append(dict(of=p['id'], hole=j + 1, bounding_box=[round(float(v), 1) for v in (h[:, 0].min(), h[:, 1].min(), h[:, 0].max(), h[:, 1].max())], **m))
+    check.update(slivers=len(slv), slivers_of_200_px_or_more=sum(1 for p in slv if p['area_px'] >= SMALL_PX), small_pieces_not_slivers=sum(1 for p in real if p['area_px'] < SMALL_PX), slivers_written_to_svg=bool(o['slivers']), slivers_inside_a_hole_of_a_larger_piece=in_hole,
+                 sliver_rule=dict(small_under_area_px=SMALL_PX, or_small_under_px_across=THIN_PX, thin_width_under_px=THIN_PX, near_within_px=NEAR_PX, near_along_more_than_share_of_length=NEAR_SHARE,
+                                  words='a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length'),
+                 small_pieces=small_list, thin_slit_holes=len(slits), thin_slit_holes_list=slits)
     stub = o['out'] + code + '/Fantasy RPG Weapon Pack 2 - %s %s %s ' % (code, name, word)
     fmt = lambda P: ' '.join(('M' if j == 0 else 'L') + ' %.3f %.3f' % (x, y) for j, (x, y) in enumerate(P)) + ' Z'
     fill = 'none' if o['fill'] == 'none' else '#808080'
     with open(stub + 'outline for Blender.svg', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="%d" height="%d" viewBox="0 0 %d %d">\n' % (Wf, Hf, Wf, Hf))
         f.write('<!-- %s %s, %s: outline at half cover of the cut-out mask, frame pixels, x = 0 at the left edge of the first pixel -->\n' % (code, name.replace('--', '-'), word))
-        for p in pieces:
-            f.write('<path id="piece_%03d" fill="%s" fill-rule="evenodd" stroke="#00a000" stroke-width="1" d="%s"/>\n' % (p['piece'], fill, '\n'.join([fmt(p['outer'])] + [fmt(h) for h in p['holes']])))
+        for p in (ordered if o['slivers'] else real):                     # real pieces first (largest first), then the slivers
+            f.write('<path id="%s" fill="%s" fill-rule="evenodd" stroke="#00a000" stroke-width="1" d="%s"/>\n' % (p['id'], fill, '\n'.join([fmt(p['outer'])] + [fmt(h) for h in p['holes']])))
         f.write('</svg>\n')
     L = lambda P: [[round(float(x), 3), round(float(y), 3)] for x, y in P]
     J = dict(code=code, name=name, view=word, frame=[Wf, Hf], units='frame pixels', rule=RULE,
-             what='Outline of the weapon at half cover of the cut-out mask. Every piece: one outer ring and its holes (negative spaces). Rings are closed; the first point is not repeated at the end.',
+             what='Outline of the weapon at half cover of the cut-out mask. Every piece: one outer ring and its holes (negative spaces). Rings are closed; the first point is not repeated at the end. '
+                  'Pieces with "sliver": true are thin strips along the edge of a larger piece, not parts of the weapon (rule and numbers in check.sliver_rule and check.small_pieces); they come last. "id" is the name of the path in the SVG.',
              picture=d['picture'], check=check)
     if axis is not None: J['axis'] = axis
-    J['pieces'] = [dict(piece=p['piece'], area_px=p['area_px'], bounding_box=p['bounding_box'], nodes=p['nodes'], outer=L(p['outer']), holes=[L(h) for h in p['holes']]) for p in pieces]
+    J['pieces'] = [dict(piece=p['piece'], id=p['id'], sliver=p['sliver'], area_px=p['area_px'], bounding_box=p['bounding_box'], nodes=p['nodes'], outer=L(p['outer']), holes=[L(h) for h in p['holes']]) for p in ordered]
     json.dump(J, open(stub + 'outline polygons.json', 'w'), separators=(',', ':'))
     check['seconds'] = round(time.time() - t0, 1)
-    return pieces, check
+    return ordered, check
 
 
 def check_picture(code, name, views, frame, lying, o):
@@ -260,8 +338,8 @@ def main():
                 pieces, check = do_view(code, name, key, word, d, frame, lying, o, axis_of(code, key, three, lying, frame))
                 views.append((key, word, d, pieces)); rec['views'][word] = check
                 c1, ck = check['filled_back_at_mask_size'], check['filled_back_enlarged']
-                print('   %-17s mask %dx%d | pieces %d (under 200 px: %d), holes %d | dropped %d pieces %.0f px, %d holes %.0f px | nodes %d -> %d | largest distance %.3f px | traced line filled back: %d px differ | at mask size: %d px differ (%d of them dropped specks; %.4f %% of the mask), IoU %.5f | %s | %.0f s'
-                      % (word, check['mask_size'][0], check['mask_size'][1], check['pieces'], check['pieces_under_200_px'], check['holes'], check['dropped_under_min_area']['pieces'], check['dropped_under_min_area']['pieces_area_px'],
+                print('   %-17s mask %dx%d | pieces %d (under 200 px: %d, slivers: %d), holes %d | dropped %d pieces %.0f px, %d holes %.0f px | nodes %d -> %d | largest distance %.3f px | traced line filled back: %d px differ | at mask size: %d px differ (%d of them dropped specks; %.4f %% of the mask), IoU %.5f | %s | %.0f s'
+                      % (word, check['mask_size'][0], check['mask_size'][1], check['pieces'], check['pieces_under_200_px'], check['slivers'], check['holes'], check['dropped_under_min_area']['pieces'], check['dropped_under_min_area']['pieces_area_px'],
                          check['dropped_under_min_area']['holes'], check['dropped_under_min_area']['holes_area_px'], check['nodes_traced'], check['nodes_after_simplifying'], check['largest_distance_curve_to_traced_line_px'], check['traced_line_filled_back_pixels_that_differ'],
                          c1['pixels_that_differ'], check['pixels_changed_by_dropping_specks'], c1['share_of_mask_pixels_pct'], c1['intersection_over_union'],
                          ('at %dx: %.4f %% differ, IoU %.5f' % (ck['times'], ck['share_of_mask_pixels_pct'], ck['intersection_over_union'])) if ck else 'no enlarged check (mask too large)', check['seconds']))
@@ -271,13 +349,13 @@ def main():
         except Exception as e:
             print('   STOPPED: %s' % e); numbers[code] = dict(stopped=str(e))
         json.dump(numbers, open(npath, 'w'), indent=1); del views
-    rows = ['| weapon | view | pieces | of them under 200 px | holes | dropped: pieces (px) | dropped: holes (px) | nodes traced | nodes kept | largest distance, px | differ at mask size, px | of them specks | % of mask | IoU | differ enlarged, % of mask | IoU enlarged |', '|' + '---|' * 16]
+    rows = ['| weapon | view | pieces | of them under 200 px | of them slivers | holes | dropped: pieces (px) | dropped: holes (px) | nodes traced | nodes kept | largest distance, px | differ at mask size, px | of them specks | % of mask | IoU | differ enlarged, % of mask | IoU enlarged |', '|' + '---|' * 17]
     for code in sorted(numbers):
         r = numbers[code]
-        if 'views' not in r: rows.append('| %s | %s |' % (code, 'WAITING' if r.get('waiting') else 'STOPPED: ' + r.get('stopped', '')) + ' |' * 14); continue
+        if 'views' not in r: rows.append('| %s | %s |' % (code, 'WAITING' if r.get('waiting') else 'STOPPED: ' + r.get('stopped', '')) + ' |' * 15); continue
         for word, c in r['views'].items():
             d = c['dropped_under_min_area']; c1 = c['filled_back_at_mask_size']; ck = c['filled_back_enlarged']
-            rows.append('| %s | %s | %d | %d | %d | %d (%.0f) | %d (%.0f) | %d | %d | %.3f | %d | %d | %.4f | %.5f | %s | %s |' % (code, word, c['pieces'], c['pieces_under_200_px'], c['holes'], d['pieces'], d['pieces_area_px'], d['holes'], d['holes_area_px'],
+            rows.append('| %s | %s | %d | %d | %d | %d | %d (%.0f) | %d (%.0f) | %d | %d | %.3f | %d | %d | %.4f | %.5f | %s | %s |' % (code, word, c['pieces'], c['pieces_under_200_px'], c['slivers'], c['holes'], d['pieces'], d['pieces_area_px'], d['holes'], d['holes_area_px'],
                         c['nodes_traced'], c['nodes_after_simplifying'], c['largest_distance_curve_to_traced_line_px'], c1['pixels_that_differ'], c['pixels_changed_by_dropping_specks'], c1['share_of_mask_pixels_pct'], c1['intersection_over_union'],
                         ('%.4f (%dx)' % (ck['share_of_mask_pixels_pct'], ck['times'])) if ck else '-', ('%.5f' % ck['intersection_over_union']) if ck else '-'))
     open(o['out'] + 'table.md', 'w').write('\n'.join(rows) + '\n')

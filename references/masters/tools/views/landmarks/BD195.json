@@ -1,15 +1,92 @@
 {
  "name": "Eclipse staff",
- "side": "side_t1",
+ "side": "side_t9",
  "direction": "right",
  "landmarks": [
   {
-   "name": "TOP PART top",
+   "name": "top ray tip (top)",
    "kind": "top"
   },
   {
-   "name": "BOTTOM PART bottom",
+   "name": "disc rim, upper edge on the axis",
+   "kind": "by_eye",
+   "front_row": 608,
+   "side_row": 609
+  },
+  {
+   "name": "disc rim, lower edge on the axis",
+   "kind": "by_eye",
+   "front_row": 1478,
+   "side_row": 1457
+  },
+  {
+   "name": "brass ring under the arm block widest",
+   "kind": "widest",
+   "rows": [
+    1812,
+    1845
+   ],
+   "round": true
+  },
+  {
+   "name": "brass collar under the cord wrap widest",
+   "kind": "widest_ext",
+   "rows": [
+    2060,
+    2180
+   ],
+   "round": true,
+   "half_cols": 88
+  },
+  {
+   "name": "longest chime, lower end",
+   "kind": "by_eye",
+   "front_row": 2431,
+   "side_row": 2426
+  },
+  {
+   "name": "wooden shaft narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2460,
+    2680
+   ],
+   "round": true
+  },
+  {
+   "name": "upper dark collar widest",
+   "kind": "widest_ext",
+   "rows": [
+    2740,
+    2830
+   ],
+   "half_cols": 110,
+   "round": true
+  },
+  {
+   "name": "lower dark collar widest",
+   "kind": "widest_ext",
+   "rows": [
+    3270,
+    3320
+   ],
+   "half_cols": 110,
+   "round": true
+  },
+  {
+   "name": "spike widest",
+   "kind": "widest_ext",
+   "rows": [
+    3400,
+    3450
+   ],
+   "half_cols": 110
+  },
+  {
+   "name": "spike tip (bottom)",
    "kind": "bottom"
   }
- ]
+ ],
+ "note": "side_t9 is KEPT AND NAMED AS NOT PASSED (the lead's word, 1:58 AM MT, Dec 4): it fails one line (disc rim lower edge, -0.59 %); the gate is not changed. Round 1 (calls 1 to 8): all the front view again. Round 2 (calls 9 to 12): redraws of a squeezed guide made by script from version B (BD195/make_guide.py, BD195/guide_ref.jpg); all four fail the gate. The by_eye rows are my pixel counts on work/side_t9.png. See BD195/findings.md.",
+ "side_title": "SIDE: NOT PASSED (1 line of 11). Head width is our guess; see notes"
 }

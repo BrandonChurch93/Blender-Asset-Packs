@@ -1,6 +1,7 @@
 # Outlines of the 17 weapons as curves (SVG and JSON), for the Blender build
 
 Made Dec 4, 2026 by sweetheart_a_worker. Folder: `/home/user/workspace/mw/views/outlines/`.
+Slivers named, and every table and total below refreshed, by sweetheart_b_worker from the run of 1:58 AM Mountain Time, Dec 4, 2026 (see "Slivers").
 
 **Import into Blender is NOT tested (Blender stays closed until Brandon gives the word).**
 The files hold frame pixels (2160 x 3840; BD201 3840 x 2160), nothing else, and y runs down in them.
@@ -23,8 +24,10 @@ build will use is UNKNOWN; check these numbers on the first import, against a kn
   so each `<path>` becomes one unfilled 3D curve object with one closed (cyclic) spline per ring, vector handles (straight segments),
   named by the path's `id` (`piece_001`, largest first). The XML comment is skipped. `fill-rule`, `stroke` and `stroke-width` are not read:
   with `--fill grey` the path becomes a filled 2D curve, and whether Blender's fill then leaves the holes open is UNKNOWN (not tested).
-- **Pieces under 200 px** come in as their own small curve objects (83 in the 36 files at the first run). They are slivers along an edge,
-  see "Thin parts"; a build can delete objects by the `area_px` in the JSON.
+- **Slivers** (thin strips of mask along an edge of the body, not parts of the weapon; see "Slivers") have the ids `sliver_001`, `sliver_002` ...
+  and stand after all pieces in the file, so each comes in as its own small curve object named `sliver_NNN` (83 in the 36 files, MEASURED at the
+  run of 1:58 AM). A build can delete every object whose name starts with `sliver_`, or write the files without them: `outlines.py --no-slivers`.
+  Real pieces are `piece_001` ... (largest first, 43 in the 36 files); two of them are under 200 px and are listed under "Slivers".
 - The same rings are in the `outline polygons.json` files as plain numbers, for building the curves or a mesh by script without the importer.
 
 Words on the numbers: MEASURED = a script measured it here. STATED = copied from another file, not measured here. UNKNOWN = not known.
@@ -37,12 +40,20 @@ In `out/<CODE>/`, for every view of the weapon:
   `width`, `height` and `viewBox` are the frame (`0 0 2160 3840`; BD201 `0 0 3840 2160`). One `<path>` per separate piece of
   weapon; its holes (negative spaces) are further sub-paths of the same path. Only absolute `M`, `L`, `Z`; `fill-rule="evenodd"`;
   no transforms, no CSS, no groups; `fill="none"` (or a flat grey with `--fill grey`), stroke 1 wide. One XML comment line says what the file is.
+  Every path has an `id`: `piece_001`, `piece_002` ... for the real pieces, largest first, then `sliver_001`, `sliver_002` ... for the slivers,
+  largest first (left out with `--no-slivers`).
 - `... <view> outline polygons.json`: the same rings as numbers. `frame`, `units`, `rule`, `picture`, `check` (all numbers of the
   check below, and `mask_file`), `axis`, and `pieces`: per piece `outer` (list of [x, y]), `holes` (list of rings), `area_px`,
-  `bounding_box` [x0, y0, x1, y1], `nodes`. Rings are closed; the first point is not repeated at the end. Pieces are sorted, largest first.
+  `bounding_box` [x0, y0, x1, y1], `nodes`, and `id` (the id of its path in the SVG), `sliver` (true or false), `piece` (running number in
+  the file's order). Rings are closed; the first point is not repeated at the end. Same order as the SVG: real pieces largest first, then the
+  slivers largest first. The JSON always holds the slivers, also with `--no-slivers`.
+  In `check`: `slivers`, `slivers_of_200_px_or_more`, `small_pieces_not_slivers`, `slivers_written_to_svg`, `slivers_inside_a_hole_of_a_larger_piece`,
+  `sliver_rule` (the rule's numbers), `small_pieces` (every piece the rule measured, with its numbers), `thin_slit_holes`, `thin_slit_holes_list`.
 - `... outline curves drawn on the pictures - WxH.jpg` (one per weapon, 2,000 px tall): the curves on the pictures, outer lines green, holes orange.
 
 In `out/`: `numbers.json` (every check number), `table.md` (the first table below), `thin_parts.json` and `thin_parts.md` (the second table), `last_run.log`.
+In `out/slivers/`: 13 sheets `small pieces at 4x or more - sheet NN of 13.jpg` (every piece the rule measured, picture and mask side by side,
+enlarged 6 to 10 times), `small_pieces.md` and `small_pieces.json` (one line per piece with its numbers).
 
 Views are the ones `profiles/` uses, with the same pictures and the same masks (read from `profiles/out/<CODE>/... landmarks.json`, key `files`):
 front view and side view; BD201 front view and top view; BD191 and TR94 approved picture, strict front view and side view. 17 weapons, 36 views.
@@ -52,9 +63,12 @@ when the run started at 1:12 AM and BD77 ran with the others.
 ## The command
 
     cd /home/user/workspace/mw/views
-    python3 outlines/outlines.py                    # every weapon in profiles/out/, one after the other (55 s for all 17, MEASURED)
+    python3 outlines/outlines.py                    # every weapon in profiles/out/, one after the other (58 to 62 s for all 17, MEASURED in three runs)
     python3 outlines/outlines.py SW216 TR94         # only the named ones
-    python3 outlines/thin_parts.py                  # the second table; reads what outlines.py wrote
+    python3 outlines/outlines.py --no-slivers       # the same, slivers left out of the SVG (the JSON keeps them, flagged)
+    python3 outlines/thin_parts.py                  # the second table; reads what outlines.py wrote (10 s)
+    python3 outlines/slivers_sheet.py               # the sheets in out/slivers/; reads what outlines.py wrote (6 s)
+    python3 outlines/same_rings.py outlines/work/before   # proof that a run holds the same rings as another run (here: the tool before the slivers)
 
 Options of `outlines.py`:
 
@@ -64,6 +78,8 @@ Options of `outlines.py`:
   Tested once (MEASURED) with my own 2x enlargement of TR157's front mask (4320 x 7680, cubic, made only for this test, in /tmp): the left dagger's
   bounding box came out at x 86.016 to 966.312 against 86.030 to 966.926 from the mask at frame size. Use `--out` with it if the frame-size results should stay.
 - `--out DIR` (default `outlines/out/`), `--tol 0.25` (frame pixels), `--min-area 12` (frame pixels of area), `--fill none|grey`.
+- `--no-slivers`: leave the slivers out of the SVG. Default: slivers in, named `sliver_NNN`, after all pieces. `-h` prints the help.
+- `outlines_before_slivers.py` is the tool as it was before the slivers were named (kept for the proof, not for use).
 - With a finer mask the tolerance stays 0.25 FRAME pixels unless `--tol` says otherwise; give a smaller `--tol` to keep more of the finer line.
 - The enlarged check runs at 4x of the mask up to masks 4,000 px wide, at 16000 // width above that, and not at all above 8,000 px wide.
 
@@ -97,57 +113,132 @@ Reads only; writes only `outlines/out/` (or `--out`). `thin_parts.py` is skipped
   in all 36 views. Lines not closed: 0. Holes without a piece: 0.
 - **Largest distance** between the curve and the traced half-cover line: measured at every traced node against the piece of curve that
   replaced it. Largest of all views 0.250 px (soft masks), 0.224 px (hard masks, whose nodes sit on half-pixel steps).
-- **Filled back at mask size** (a pixel is inside if its centre is, even-odd) and compared with mask > 127.5: 0.025 % to 0.287 % of the mask's
-  pixels differ; intersection over union 0.99713 to 0.99975. "of them specks" = pixels changed by dropping the specks alone; the rest are pixels
+- **Filled back at mask size** (a pixel is inside if its centre is, even-odd) and compared with mask > 127.5: 0.027 % to 0.287 % of the mask's
+  pixels differ; intersection over union 0.99713 to 0.99973. "of them specks" = pixels changed by dropping the specks alone; the rest are pixels
   whose centre lies within 0.25 px of the line (soft masks only; on hard masks all of the difference is dropped specks).
 - **Filled back at 4x** against the mask enlarged 4x (linear) at half cover: 0.039 % to 0.255 % differ; intersection over union 0.99746 to 0.99961.
   Part of this is the method: straight chords between pixel centres against a bilinear surface (SW216, all rings, nothing dropped, not
   simplified: front 0.027 %, side 0.067 %).
-- All 36 SVG parse as XML and hold only M, L, Z and numbers; all 36 JSON load; paths in the SVG = pieces in the JSON.
-- Totals: 126 pieces (83 of them under 200 px) and 486 holes kept; 7,108 pieces and 10,387 holes under 12 px dropped; 868,206 traced nodes, 229,514 kept.
+- All 36 SVG parse as XML and hold only M, L, Z and numbers; no `style` and no `transform` attribute; `fill="none"` as an attribute and an `id` on
+  every one of the 126 paths, no id twice in a file, every `sliver_NNN` after every `piece_NNN`; all 36 JSON load; paths and ids in the SVG = pieces
+  and ids in the JSON, same order (checked on the files of the 1:58 AM run, by `same_rings.py` and once more on the raw text).
+- Totals (run of 1:58 AM): 126 pieces and 491 holes kept. Of the 126 pieces 83 are under 200 px; 83 are slivers (81 of those under 200 px and two
+  long strips of 224.7 and 264.3 px); 43 are real pieces, two of them under 200 px. 7,128 pieces and 10,429 holes under 12 px dropped;
+  870,142 traced nodes, 230,467 kept. (Run of 1:19 AM: 486 holes, 7,108 and 10,387 dropped, 868,206 and 229,514 nodes; the side-view masks of
+  SW190, TR284 and TR157 changed in between.)
 
 ### Numbers per weapon and view
 
 "px" in the dropped columns is traced area; "differ" counts pixels; "% of mask" is the share of the mask's own pixels (not of the frame).
 
-| weapon | view | pieces | of them under 200 px | holes | dropped: pieces (px) | dropped: holes (px) | nodes traced | nodes kept | largest distance, px | differ at mask size, px | of them specks | % of mask | IoU | differ enlarged, % of mask | IoU enlarged |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BD140 | front view | 6 | 5 | 22 | 253 (169) | 425 (419) | 20250 | 4088 | 0.250 | 2158 | 1454 | 0.2451 | 0.99755 | 0.1854 (4x) | 0.99815 |
-| BD140 | side view | 6 | 5 | 13 | 73 (156) | 80 (149) | 12196 | 2967 | 0.224 | 381 | 381 | 0.1092 | 0.99891 | 0.1705 (4x) | 0.99830 |
-| BD191 | approved picture | 1 | 0 | 0 | 132 (58) | 255 (80) | 24818 | 4554 | 0.250 | 1615 | 591 | 0.0716 | 0.99928 | 0.0671 (4x) | 0.99933 |
-| BD191 | strict front view | 1 | 0 | 17 | 173 (272) | 263 (528) | 26828 | 8828 | 0.224 | 1018 | 1018 | 0.0457 | 0.99954 | 0.0836 (4x) | 0.99916 |
-| BD191 | side view | 1 | 0 | 17 | 32 (49) | 189 (416) | 17854 | 5528 | 0.224 | 575 | 575 | 0.0417 | 0.99958 | 0.0746 (4x) | 0.99925 |
-| BD197 | front view | 7 | 6 | 17 | 484 (428) | 421 (393) | 37474 | 9426 | 0.250 | 3329 | 1913 | 0.1454 | 0.99855 | 0.1257 (4x) | 0.99874 |
-| BD197 | side view | 3 | 2 | 17 | 182 (334) | 239 (526) | 26000 | 9518 | 0.224 | 1071 | 1071 | 0.0636 | 0.99936 | 0.1106 (4x) | 0.99889 |
-| BD201 | front view | 2 | 1 | 13 | 334 (92) | 560 (390) | 26044 | 6026 | 0.250 | 2477 | 1434 | 0.1125 | 0.99888 | 0.0887 (4x) | 0.99911 |
-| BD201 | top view | 5 | 4 | 6 | 115 (256) | 155 (286) | 13142 | 4389 | 0.224 | 677 | 677 | 0.0477 | 0.99952 | 0.0745 (4x) | 0.99926 |
-| BD77 | front view | 5 | 2 | 10 | 189 (166) | 524 (385) | 50508 | 14902 | 0.250 | 2841 | 1368 | 0.2190 | 0.99781 | 0.2207 (4x) | 0.99780 |
-| BD77 | side view | 10 | 8 | 17 | 80 (182) | 77 (178) | 17056 | 3926 | 0.224 | 438 | 438 | 0.0737 | 0.99926 | 0.1212 (4x) | 0.99879 |
-| SW127 | front view | 7 | 6 | 5 | 230 (206) | 117 (151) | 15244 | 3091 | 0.250 | 1483 | 913 | 0.1055 | 0.99895 | 0.0798 (4x) | 0.99920 |
-| SW127 | side view | 1 | 0 | 13 | 41 (42) | 68 (145) | 11314 | 3229 | 0.224 | 242 | 242 | 0.0596 | 0.99940 | 0.1312 (4x) | 0.99869 |
-| SW184 | front view | 2 | 0 | 9 | 199 (70) | 501 (168) | 36754 | 7750 | 0.250 | 2547 | 938 | 0.1652 | 0.99835 | 0.1439 (4x) | 0.99856 |
-| SW184 | side view | 4 | 3 | 5 | 106 (204) | 144 (259) | 13030 | 4300 | 0.224 | 588 | 588 | 0.1607 | 0.99839 | 0.2532 (4x) | 0.99747 |
-| SW187 | front view | 2 | 1 | 15 | 282 (116) | 618 (483) | 33162 | 7098 | 0.250 | 3016 | 1661 | 0.2380 | 0.99762 | 0.1914 (4x) | 0.99809 |
-| SW187 | side view | 2 | 1 | 8 | 34 (53) | 88 (207) | 14344 | 3077 | 0.224 | 321 | 321 | 0.0661 | 0.99934 | 0.1138 (4x) | 0.99886 |
-| SW190 | front view | 11 | 9 | 26 | 1186 (721) | 537 (390) | 54062 | 17073 | 0.250 | 4482 | 3000 | 0.2105 | 0.99790 | 0.1814 (4x) | 0.99819 |
-| SW190 | side view | 2 | 1 | 10 | 55 (94) | 67 (198) | 16488 | 5169 | 0.224 | 353 | 353 | 0.0565 | 0.99943 | 0.1327 (4x) | 0.99867 |
-| SW216 | front view | 1 | 0 | 4 | 65 (38) | 264 (99) | 25656 | 4689 | 0.250 | 1600 | 474 | 0.0822 | 0.99918 | 0.0775 (4x) | 0.99923 |
-| SW216 | side view | 4 | 3 | 5 | 52 (76) | 41 (86) | 12184 | 3964 | 0.224 | 209 | 209 | 0.0385 | 0.99962 | 0.1007 (4x) | 0.99899 |
-| SW218 | front view | 1 | 0 | 39 | 963 (280) | 644 (451) | 55288 | 14994 | 0.250 | 4076 | 2299 | 0.2872 | 0.99713 | 0.2547 (4x) | 0.99746 |
-| SW218 | side view | 4 | 3 | 43 | 165 (166) | 230 (544) | 39984 | 14150 | 0.224 | 907 | 907 | 0.0870 | 0.99913 | 0.2249 (4x) | 0.99775 |
-| TR157 | front view | 2 | 0 | 3 | 97 (68) | 195 (182) | 19356 | 2853 | 0.250 | 1447 | 695 | 0.0570 | 0.99943 | 0.0490 (4x) | 0.99951 |
-| TR157 | side view | 3 | 1 | 8 | 23 (48) | 90 (163) | 18808 | 4950 | 0.224 | 268 | 268 | 0.0249 | 0.99975 | 0.0622 (4x) | 0.99938 |
-| TR251 | front view | 2 | 1 | 38 | 244 (85) | 696 (574) | 32900 | 6766 | 0.250 | 2980 | 1686 | 0.1274 | 0.99873 | 0.1071 (4x) | 0.99893 |
-| TR251 | side view | 5 | 4 | 1 | 56 (106) | 85 (134) | 12466 | 4400 | 0.224 | 311 | 311 | 0.0332 | 0.99967 | 0.0713 (4x) | 0.99929 |
-| TR284 | front view | 3 | 2 | 19 | 210 (113) | 495 (359) | 28560 | 6414 | 0.250 | 2340 | 1320 | 0.1612 | 0.99839 | 0.1412 (4x) | 0.99859 |
-| TR284 | side view | 3 | 2 | 9 | 87 (162) | 144 (358) | 17206 | 5821 | 0.224 | 635 | 635 | 0.0557 | 0.99944 | 0.0973 (4x) | 0.99903 |
-| TR287 | front view | 3 | 2 | 12 | 544 (196) | 672 (399) | 33314 | 7358 | 0.250 | 3367 | 1956 | 0.1555 | 0.99845 | 0.1139 (4x) | 0.99886 |
-| TR287 | side view | 4 | 3 | 19 | 136 (172) | 279 (548) | 22570 | 7623 | 0.224 | 927 | 927 | 0.0777 | 0.99922 | 0.1426 (4x) | 0.99857 |
-| TR54 | front view | 3 | 2 | 5 | 122 (86) | 419 (239) | 29402 | 6616 | 0.250 | 2092 | 943 | 0.1135 | 0.99887 | 0.1007 (4x) | 0.99899 |
-| TR54 | side view | 2 | 1 | 6 | 44 (69) | 172 (297) | 13208 | 4550 | 0.224 | 474 | 474 | 0.0666 | 0.99933 | 0.1193 (4x) | 0.99881 |
-| TR94 | approved picture | 3 | 2 | 4 | 55 (34) | 245 (122) | 13696 | 2151 | 0.250 | 990 | 480 | 0.0412 | 0.99959 | 0.0391 (4x) | 0.99961 |
-| TR94 | strict front view | 2 | 1 | 16 | 33 (42) | 219 (582) | 14182 | 3372 | 0.224 | 750 | 750 | 0.0341 | 0.99966 | 0.0465 (4x) | 0.99953 |
-| TR94 | side view | 3 | 2 | 15 | 32 (60) | 169 (424) | 12858 | 3904 | 0.224 | 584 | 584 | 0.0392 | 0.99961 | 0.0633 (4x) | 0.99937 |
+| weapon | view | pieces | of them under 200 px | of them slivers | holes | dropped: pieces (px) | dropped: holes (px) | nodes traced | nodes kept | largest distance, px | differ at mask size, px | of them specks | % of mask | IoU | differ enlarged, % of mask | IoU enlarged |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BD140 | front view | 6 | 5 | 5 | 22 | 253 (169) | 425 (419) | 20250 | 4088 | 0.250 | 2158 | 1454 | 0.2451 | 0.99755 | 0.1854 (4x) | 0.99815 |
+| BD140 | side view | 6 | 5 | 4 | 13 | 73 (156) | 80 (149) | 12196 | 2967 | 0.224 | 381 | 381 | 0.1092 | 0.99891 | 0.1705 (4x) | 0.99830 |
+| BD191 | approved picture | 1 | 0 | 0 | 0 | 132 (58) | 255 (80) | 24818 | 4554 | 0.250 | 1615 | 591 | 0.0716 | 0.99928 | 0.0671 (4x) | 0.99933 |
+| BD191 | strict front view | 1 | 0 | 0 | 17 | 173 (272) | 263 (528) | 26828 | 8828 | 0.224 | 1018 | 1018 | 0.0457 | 0.99954 | 0.0836 (4x) | 0.99916 |
+| BD191 | side view | 1 | 0 | 0 | 17 | 32 (49) | 189 (416) | 17854 | 5528 | 0.224 | 575 | 575 | 0.0417 | 0.99958 | 0.0746 (4x) | 0.99925 |
+| BD197 | front view | 7 | 6 | 6 | 17 | 484 (428) | 421 (393) | 37474 | 9426 | 0.250 | 3329 | 1913 | 0.1454 | 0.99855 | 0.1257 (4x) | 0.99874 |
+| BD197 | side view | 3 | 2 | 2 | 17 | 182 (334) | 239 (526) | 26000 | 9518 | 0.224 | 1071 | 1071 | 0.0636 | 0.99936 | 0.1106 (4x) | 0.99889 |
+| BD201 | front view | 2 | 1 | 1 | 13 | 334 (92) | 560 (390) | 26044 | 6026 | 0.250 | 2477 | 1434 | 0.1125 | 0.99888 | 0.0887 (4x) | 0.99911 |
+| BD201 | top view | 5 | 4 | 4 | 6 | 115 (256) | 155 (286) | 13142 | 4389 | 0.224 | 677 | 677 | 0.0477 | 0.99952 | 0.0745 (4x) | 0.99926 |
+| BD77 | front view | 5 | 2 | 3 | 10 | 189 (166) | 524 (385) | 50508 | 14902 | 0.250 | 2841 | 1368 | 0.2190 | 0.99781 | 0.2207 (4x) | 0.99780 |
+| BD77 | side view | 10 | 8 | 8 | 17 | 80 (182) | 77 (178) | 17056 | 3926 | 0.224 | 438 | 438 | 0.0737 | 0.99926 | 0.1212 (4x) | 0.99879 |
+| SW127 | front view | 7 | 6 | 6 | 5 | 230 (206) | 117 (151) | 15244 | 3091 | 0.250 | 1483 | 913 | 0.1055 | 0.99895 | 0.0798 (4x) | 0.99920 |
+| SW127 | side view | 1 | 0 | 0 | 13 | 41 (42) | 68 (145) | 11314 | 3229 | 0.224 | 242 | 242 | 0.0596 | 0.99940 | 0.1312 (4x) | 0.99869 |
+| SW184 | front view | 2 | 0 | 0 | 9 | 199 (70) | 501 (168) | 36754 | 7750 | 0.250 | 2547 | 938 | 0.1652 | 0.99835 | 0.1439 (4x) | 0.99856 |
+| SW184 | side view | 4 | 3 | 2 | 5 | 106 (204) | 144 (259) | 13030 | 4300 | 0.224 | 588 | 588 | 0.1607 | 0.99839 | 0.2532 (4x) | 0.99747 |
+| SW187 | front view | 2 | 1 | 1 | 15 | 282 (116) | 618 (483) | 33162 | 7098 | 0.250 | 3016 | 1661 | 0.2380 | 0.99762 | 0.1914 (4x) | 0.99809 |
+| SW187 | side view | 2 | 1 | 1 | 8 | 34 (53) | 88 (207) | 14344 | 3077 | 0.224 | 321 | 321 | 0.0661 | 0.99934 | 0.1138 (4x) | 0.99886 |
+| SW190 | front view | 11 | 9 | 10 | 26 | 1186 (721) | 537 (390) | 54062 | 17073 | 0.250 | 4482 | 3000 | 0.2105 | 0.99790 | 0.1814 (4x) | 0.99819 |
+| SW190 | side view | 2 | 1 | 1 | 15 | 80 (87) | 105 (240) | 18690 | 6221 | 0.224 | 420 | 420 | 0.0643 | 0.99936 | 0.1610 (4x) | 0.99839 |
+| SW216 | front view | 1 | 0 | 0 | 4 | 65 (38) | 264 (99) | 25656 | 4689 | 0.250 | 1600 | 474 | 0.0822 | 0.99918 | 0.0775 (4x) | 0.99923 |
+| SW216 | side view | 4 | 3 | 3 | 5 | 52 (76) | 41 (86) | 12184 | 3964 | 0.224 | 209 | 209 | 0.0385 | 0.99962 | 0.1007 (4x) | 0.99899 |
+| SW218 | front view | 1 | 0 | 0 | 39 | 963 (280) | 644 (451) | 55288 | 14994 | 0.250 | 4076 | 2299 | 0.2872 | 0.99713 | 0.2547 (4x) | 0.99746 |
+| SW218 | side view | 4 | 3 | 3 | 43 | 165 (166) | 230 (544) | 39984 | 14150 | 0.224 | 907 | 907 | 0.0870 | 0.99913 | 0.2249 (4x) | 0.99775 |
+| TR157 | front view | 2 | 0 | 0 | 3 | 97 (68) | 195 (182) | 19356 | 2853 | 0.250 | 1447 | 695 | 0.0570 | 0.99943 | 0.0490 (4x) | 0.99951 |
+| TR157 | side view | 3 | 1 | 1 | 8 | 21 (44) | 95 (190) | 18724 | 4923 | 0.224 | 293 | 293 | 0.0272 | 0.99973 | 0.0642 (4x) | 0.99936 |
+| TR251 | front view | 2 | 1 | 1 | 38 | 244 (85) | 696 (574) | 32900 | 6766 | 0.250 | 2980 | 1686 | 0.1274 | 0.99873 | 0.1071 (4x) | 0.99893 |
+| TR251 | side view | 5 | 4 | 4 | 1 | 56 (106) | 85 (134) | 12466 | 4400 | 0.224 | 311 | 311 | 0.0332 | 0.99967 | 0.0713 (4x) | 0.99929 |
+| TR284 | front view | 3 | 2 | 2 | 19 | 210 (113) | 495 (359) | 28560 | 6414 | 0.250 | 2340 | 1320 | 0.1612 | 0.99839 | 0.1412 (4x) | 0.99859 |
+| TR284 | side view | 3 | 2 | 2 | 9 | 84 (154) | 143 (358) | 17024 | 5749 | 0.224 | 625 | 625 | 0.0548 | 0.99945 | 0.0960 (4x) | 0.99904 |
+| TR287 | front view | 3 | 2 | 2 | 12 | 544 (196) | 672 (399) | 33314 | 7358 | 0.250 | 3367 | 1956 | 0.1555 | 0.99845 | 0.1139 (4x) | 0.99886 |
+| TR287 | side view | 4 | 3 | 3 | 19 | 136 (172) | 279 (548) | 22570 | 7623 | 0.224 | 927 | 927 | 0.0777 | 0.99922 | 0.1426 (4x) | 0.99857 |
+| TR54 | front view | 3 | 2 | 2 | 5 | 122 (86) | 419 (239) | 29402 | 6616 | 0.250 | 2092 | 943 | 0.1135 | 0.99887 | 0.1007 (4x) | 0.99899 |
+| TR54 | side view | 2 | 1 | 1 | 6 | 44 (69) | 172 (297) | 13208 | 4550 | 0.224 | 474 | 474 | 0.0666 | 0.99933 | 0.1193 (4x) | 0.99881 |
+| TR94 | approved picture | 3 | 2 | 2 | 4 | 55 (34) | 245 (122) | 13696 | 2151 | 0.250 | 990 | 480 | 0.0412 | 0.99959 | 0.0391 (4x) | 0.99961 |
+| TR94 | strict front view | 2 | 1 | 1 | 16 | 33 (42) | 219 (582) | 14182 | 3372 | 0.224 | 750 | 750 | 0.0341 | 0.99966 | 0.0465 (4x) | 0.99953 |
+| TR94 | side view | 3 | 2 | 2 | 15 | 32 (60) | 169 (424) | 12858 | 3904 | 0.224 | 584 | 584 | 0.0392 | 0.99961 | 0.0633 (4x) | 0.99937 |
+
+## Slivers (added Dec 4, 2026, about 2 AM Mountain Time, by sweetheart_b_worker; all MEASURED unless marked)
+
+A sliver is a thin strip of mask lying along an edge of the body: on the soft masks a place where the cover dips under half between the body
+and its outermost pixels, on the hard masks a row of pixels that touches the body only by corners or not at all. It is not a part of the weapon.
+On import every path becomes its own curve object, so the slivers are told apart by a rule and named.
+
+**The rule** (`is_sliver` in `outlines.py`; its numbers are in every JSON under `check.sliver_rule`). A piece is a sliver when all three hold:
+
+1. **Small:** its area is under 200 px, or it is under 3 px across over its whole length (the short side of the smallest turned rectangle
+   around it is under 3 px), however long it is.
+2. **Thin:** its width is under 3.0 px. Width = area divided by the long side of that rectangle.
+3. **Along a larger piece:** its nearer side lies within 3.5 px of a ring (outer line or hole) of a larger piece along more than half of its
+   length. The ring is walked in steps of 0.25 px and cut into slices 1 px long along the rectangle's long side; in each slice the smallest
+   distance to a larger piece counts. "Larger piece" = any piece that is not small in the sense of point 1.
+
+**How the numbers were set.** I looked at every measured piece enlarged (sheets in `out/slivers/`, tiles at 6x to 10x; my viewer showed them
+at about 0.7 of that, so at 4.3x or more) and compared the rule with what I saw.
+
+- Width: the widest sliver is 2.58 px wide (SW216 side, 99.5 px), the next 2.50; the one small piece that is not thin is 4.05 px wide. 3.0 lies between.
+- Distance: with 3.0 px two pieces that are slivers by eye failed (TR54 front `sliver_002`, a streak along the top edge, share of length 0.47;
+  TR284 front `sliver_001`, a fleck in the soft fringe, share 0.50). With 3.5 px and with 4.0 px every verdict is what I saw (shares 0.59 and 0.63
+  for those two, a thin margin). With 4.5 px the cut-off tip of SW184 (below) would be called a sliver. Tried: 2.0, 2.5, 3.0, 3.25, 3.5, 4.0, 4.5, 5.0, 6.0 px.
+- Area: the lead's bound of 200 px misses two strips that are slivers by eye and by every other number: BD77 front `sliver_001` (224.7 px,
+  215.3 px long, 1.04 px wide, 1.1 px from the arrow shaft along all of its length) and SW190 front `sliver_001` (264.3 px, 182.6 px long,
+  1.45 px wide, 0.7 px from the edge of a hole of the body, inside that hole). That is why "small" also takes any piece under 3 px across.
+  Without that addition these two would be `piece_003` and `piece_002`.
+
+**Counts, all 36 views (run of 1:58 AM):**
+
+- 126 pieces = 43 real pieces + 83 slivers. Per view in the first table, column "of them slivers". 28 of the 36 views hold at least one sliver;
+  41 slivers are in views with a soft mask, 42 in views with a hard mask.
+- The 83 slivers: 7.3 to 264.3 px of area (2,341 px together), 7.0 to 215.3 px long, 0.13 to 2.58 px wide; the gap to the larger piece
+  (median along the sliver) is 0.64 to 3.3 px; 78 of the 83 lie within 3.5 px along all of their length, the lowest share is 0.59.
+- 9 slivers lie inside a hole of the body, along the hole's edge (BD197 side, SW187 front and side, SW190 front two, SW218 side, TR251 front,
+  TR284 front and side). The hole is the real opening there (450 to 79,270 px), not a slit.
+- **Small pieces that are NOT slivers: 2.** Neither is a loose bead or a chain link; both are the last pixels of a part, cut off from it by a gap in the hard mask:
+  - SW184 side view `piece_002`: x 1113 to 1117, y 1013 to 1021; 19.5 px, 8.0 px long, 2.44 px wide. The end of a pointed tip; it stands on
+    end to the body (within 3.5 px along 0.44 of its length), so it is thin but not along an edge. The curve of the tip ends a few pixels short there.
+  - BD140 side view `piece_002`: x 1152 to 1159, y 3681 to 3687; 26.5 px, 6.5 by 6.3 px, width 4.05 px. A round crumb at the end of the tassel,
+    2.5 px below the body; not thin.
+- Real pieces per view: one, except BD77 front and side 2 (bow and arrow), TR157 front and side 2 (two daggers), SW184 front 2 (the body and
+  the ring with crystals that floats above the wings, 57,333 px, a real separate thing; looked at), SW184 side 2 and BD140 side 2 (the two cut-off ends above).
+
+**Holes (counted only; no hole was changed).** No hole lies between a sliver and the body: a sliver is not joined to the body, so the ground
+between them is open at the sliver's ends (0 thin holes within 3.5 px of a sliver). The same flaw does make holes where the strip IS joined
+to the body at both ends: then the strip is part of the body and the slit of ground behind it is closed all round and counts as a hole.
+With the same measure (hole under 200 px, under 3.0 px wide, within 3.5 px of another ring of its own piece along more than half of its
+length): **226 of the 491 holes are such thin slits** (54 in soft-mask views, 172 in hard-mask views; 9.8 to 186.5 px each, 5,823 px together,
+up to 126 px long, up to 2.59 px wide). 202 of them lie beside the outer line of their piece, 24 beside a larger hole only. Per view:
+`check.thin_slit_holes`, with a list. Looked at: a sample of 24 of them on two sheets (`work/slit_holes_sample 01.jpg` and `03.jpg`): each is a
+line of empty mask pixels 1 to 2 px wide, 1 to 3 px inside the edge, where the picture shows weapon. The other 202 were counted, not looked at.
+A build that fills the outline can ignore holes that are in `thin_slit_holes_list`; whether one of the 226 is a real narrow gap is UNKNOWN.
+
+**Nothing else moved (proof, `same_rings.py`).** The tool as it was (`outlines_before_slivers.py`) was run on today's masks into
+`work/before/`, the new tool into `out/`. For all 36 views: every piece of the old file is in the new file with exactly the same outer ring
+(every number equal), the same holes in the same order, the same `area_px`, `bounding_box` and `nodes`; `frame`, `units`, `rule`, `picture`
+and `axis` are equal; every check value of the old file has the same value in the new one; the path data of the SVG are the same strings.
+Compared: 126 pieces, 617 rings, 230,467 nodes, 756 check values, 126 SVG paths; views that differ: 0 (`work/same_rings.log`). What differs,
+by design: the ids, the order (slivers last), the keys `id`, `sliver`, and the new check keys, and the `what` text. `--no-slivers` was tested on SW184
+and BD140 (`work/noslivers/`): the SVG holds only the real pieces, the JSON holds the same pieces as the default run.
+
+**Seen at 4x or more, for the build:**
+
+- SW216 side view: `sliver_001` (99.5 px, x 1140 to 1149, y 3544 to 3582) and `sliver_002` (78.5 px, x 969 to 993, y 525 to 551) are the weapon's own
+  bright rim, cut from the body by a slit in the hard mask (gap to the body 2.0 and 1.9 px, median; the slivers are up to 4.9 and 4.8 px across).
+  The true edge there is the sliver's outer side (by eye); the body's curve runs inside the rim. With `--no-slivers` the rim is missing at these two places.
+- TR251 side view: four slivers in one column (x 1158 to 1164, y 2148 to 2200), one broken strip beside the hilt's edge.
+- BD77 side view: eight slivers 1.0 to 1.8 px wide, 8 to 22 px long, beside the edges of bow and arrow.
+- The hard masks (side, strict front, top views) have stepped edges with single pixels standing off them; that is where their slivers and most of the thin slit holes come from.
 
 ## Thin parts: what the half-cover line does (MEASURED by `thin_parts.py`, and looked at)
 
@@ -161,14 +252,16 @@ I looked at the check JPG of BD77, BD197, SW218, TR157 and SW216 and at enlarged
 - **The extra pieces are slivers 1 to 2 px wide along an edge**, not weapon parts: places where the mask dips under half cover (soft
   masks) or touches only by a corner (hard masks) between the body and its outermost column of pixels. Examples: BD77 front, three
   slivers 1 px wide beside the arrow shaft (x 1863 to 1864, the longest 215 px long); BD197 front, six along the handle (three looked at, the other three by their position); SW216 side, three
-  by the leaf edges (the largest 99.5 px). They are in the files as their own paths; a build can ignore pieces under 200 px (column "of them under 200 px").
+  by the leaf edges (the largest 99.5 px). They are in the files as their own paths, named `sliver_NNN` (column "of them slivers"; rule and counts under "Slivers").
+  "Under 200 px" alone is not the test: two pieces under 200 px are not slivers and two slivers are over 200 px.
 - **Soft edges of the fronts.** The half-cover line sits inside the soft fringe of the mask. The outermost point of the curve lies up to
   4.0 px (SW187 front, bottom; next 3.9 px, SW190 front, left) inside the first pixel with one-eighth cover; every side is in the second table. Tips are that much shorter than the faintest edge of the cut-out.
 - **Hard masks** (side, strict front, top views) have no part cover; nothing falls below half cover there. Their edges are rough
   in places; by eye, around the arrow head of BD77 in the side view the line runs a few pixels off the picture's edge (not measured).
   The curve follows the mask, not the picture.
 - Pieces per view of the five: BD77 front 5, side 10; BD197 front 7, side 3; SW218 front 1, side 4; TR157 front 2 (the two daggers), side 3;
-  SW216 front 1, side 4. Real separate things: BD77 two (bow and arrow), TR157 two (two daggers), the others one.
+  SW216 front 1, side 4. Real separate things: BD77 two (bow and arrow), TR157 two (two daggers), the others one. Without the slivers
+  (MEASURED, run of 1:58 AM): BD77 front 2, side 2; BD197 1 and 1; SW218 1 and 1; TR157 2 and 2; SW216 1 and 1.
 
 Columns: "pieces if corner contacts joined" = groups of mask pixels above half cover of 12 pixels or more, touching by an edge or a corner
 (counted in pixels, so it can be larger than "pieces", which are counted by traced area); "pieces at one-eighth cover" = the same count
@@ -195,17 +288,17 @@ where the mask has at least one eighth cover; "pixels in parts under 2 px wide, 
 | SW187 | front view | soft | 2 | 2 | 1 | 15 | 1.1, 1.2, 1.4, 4.0 | 12563 | 5601 | 816 |
 | SW187 | side view | hard | 2 | 2 | 2 | 8 | 0.0, 0.0, 0.0, 0.0 | 6191 | 37 | 19 |
 | SW190 | front view | soft | 11 | 18 | 2 | 26 | 3.9, 2.2, 2.6, 2.4 | 18939 | 25323 | 2934 |
-| SW190 | side view | hard | 2 | 3 | 3 | 10 | 0.0, 0.0, 0.0, 0.0 | 6452 | 62 | 27 |
+| SW190 | side view | hard | 2 | 1 | 1 | 15 | 0.0, 0.0, 0.0, 0.0 | 7453 | 44 | 20 |
 | SW216 | front view | soft | 1 | 1 | 1 | 4 | 0.9, 1.2, 0.8, 2.0 | 9086 | 4438 | 686 |
 | SW216 | side view | hard | 4 | 1 | 1 | 5 | 0.0, 0.0, 0.0, 0.0 | 4715 | 69 | 34 |
 | SW218 | front view | soft | 1 | 4 | 3 | 39 | 1.1, 2.7, 2.9, 1.2 | 19011 | 16181 | 3337 |
 | SW218 | side view | hard | 4 | 2 | 2 | 43 | 0.0, 0.0, 0.0, 0.0 | 14463 | 83 | 52 |
 | TR157 | front view | soft | 2 | 3 | 3 | 3 | 2.0, 2.1, 2.2, 0.0 | 7713 | 4892 | 388 |
-| TR157 | side view | hard | 3 | 2 | 2 | 8 | 0.0, 0.0, 0.0, 0.0 | 7846 | 36 | 13 |
+| TR157 | side view | hard | 3 | 2 | 2 | 8 | 0.0, 0.0, 0.0, 0.0 | 7811 | 33 | 12 |
 | TR251 | front view | soft | 2 | 3 | 2 | 38 | 0.7, 1.6, 0.7, 0.0 | 11885 | 4098 | 1032 |
 | TR251 | side view | hard | 5 | 4 | 4 | 1 | 0.0, 0.0, 0.0, 1.0 | 4881 | 69 | 32 |
 | TR284 | front view | soft | 3 | 5 | 2 | 19 | 2.2, 0.9, 0.4, 0.1 | 10882 | 3447 | 893 |
-| TR284 | side view | hard | 3 | 3 | 3 | 9 | 0.0, 0.0, 0.0, 0.0 | 6923 | 111 | 48 |
+| TR284 | side view | hard | 3 | 3 | 3 | 9 | 0.0, 0.0, 0.0, 0.0 | 6854 | 102 | 45 |
 | TR287 | front view | soft | 3 | 5 | 1 | 12 | 0.8, 2.9, 0.3, 1.1 | 12283 | 6425 | 1196 |
 | TR287 | side view | hard | 4 | 3 | 3 | 19 | 0.0, 0.0, 0.0, 0.0 | 8267 | 141 | 60 |
 | TR54 | front view | soft | 3 | 2 | 5 | 5 | 3.0, 1.1, 1.6, 0.4 | 10994 | 3349 | 849 |
@@ -218,5 +311,5 @@ where the mask has at least one eighth cover; "pixels in parts under 2 px wide, 
 
 - Import into Blender is NOT tested (Blender stays closed until Brandon gives the word). Scale and y direction on import are STATED from the importer's source near the top of this file, not measured.
 - The curve follows the masks. Where a mask is wrong, the curve is wrong with it; this job did not judge the masks.
-- The tables above are from the run of 1:19 AM, Dec 4, 2026, on the masks at frame size. A later run writes fresh `out/table.md` and
+- The tables above are from the run of 1:58 AM, Dec 4, 2026, on the masks at frame size (`thin_parts.py` at 1:59 AM). A later run writes fresh `out/table.md` and
   `out/numbers.json`; this README's tables do not change by themselves.

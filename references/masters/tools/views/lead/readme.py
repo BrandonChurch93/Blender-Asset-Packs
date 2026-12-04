@@ -14,9 +14,11 @@ for c in ORDER:
         s=st[c]; rows.append(f"| {c} {NAMES[c]} | `{c}/` | {s['gate']} | {s['cautions']} |")
     else:
         rows.append(f"| {c} {NAMES[c]} | not yet | in work | |")
+if 'BD195' in st:
+    s=st['BD195']; rows.append(f"| BD195 B1 Eclipse staff (NOT APPROVED, shaft not picked) | `BD195/` | {s['gate']} | {s['cautions']} |")
 head=[now+' Mountain Time.','',
-f"- {len(done)} of the 17 approved weapons have their side view here, each in its own folder with the sheet of the three views and the notes. The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).",
-"- B1 BD195 Eclipse staff is not approved yet (Brandon has not chosen its shaft) and has no views.",
+f"- All {len(done)} approved weapons have their second view here, each in its own folder with the sheet of the three views and the notes: 16 side views and, for BD201, a top view (it lies along the frame). 12 passed the measure against the front; 5 did not and are kept and named (BD201, BD77, BD140, TR284, SW216). The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).",
+("- B1 BD195 Eclipse staff is NOT APPROVED (Brandon has not chosen its shaft, version A or B). Its side view was made ahead of the pick, from version B with the shaft band made plain, and is in `BD195/` under that label; it did not pass and tells little (last row of the table). Nothing of BD195 is in `references/approved/`." if 'BD195' in st else "- B1 BD195 Eclipse staff is not approved yet (Brandon has not chosen its shaft) and has no views."),
 "- The two-weapon pilot is in `pilot/`, unchanged. SW187 and TR287 were made again in the final format without new picture calls."]
 head+=extra.get('lines',[])
 body='\n'.join(head)+'\n\n'+'\n'.join(rows)+'\n\n'

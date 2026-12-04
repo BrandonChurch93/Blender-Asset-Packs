@@ -45,7 +45,7 @@
  },
  "BD140": {
   "name": "Treble-clef great sword",
-  "gate": "One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; every rigid part passes (largest row offset +0.25 %, neck 77/74, ball 216/218). Taken by the lead with the fail named, the gate not changed",
+  "gate": "NOT PASSED: 1 of 7 landmarks fails, the width of the tassel skirt, a soft hanging part: 109 px in the front, 117 px in the side (+7.3 %; the line is 5 %). The six other landmarks and the two ends pass: largest row offset +0.25 % (the tassel skirt's own row), next -0.23 % (clef top, read by eye); neck 77/74, ball 216/218. Kept by the lead with the fail named, the gate not changed",
   "cautions": "The clef is drawn as two brass plates, one in front of and one behind the blade; its depth and layout are made up and differed in all five takes. Blade 24 to 71 px thick is a guess; the ring under the ball is drawn face-on; five cords on the tassel skirt in the front, three here",
   "published": "December 4, 12:27 AM",
   "files": [
@@ -89,7 +89,7 @@
  },
  "SW190": {
   "name": "Armillary staff",
-  "gate": "PASS: 11 landmarks, largest row offset -0.37 % (level ring top, far rim), largest round-width offset +4.3 % (crown collar ring, 161 px in the front, 168 px in the side; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)",
+  "gate": "PASS: 9 landmarks, largest row offset -0.37 % (level ring top, far rim), largest round-width offset +4.3 % (crown collar ring, 161 px in the front, 168 px in the side; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)",
   "cautions": "The middle ring is drawn as a slanted bar over the right rows but 925 px across where a round ring tilted 42.4 degrees gives 744, and as a rod with capped ends where it is a ring seen edge-on; the upright ring's oval is 804 px wide where the front gives 729. Take the rings' sizes and tilts from the front. Third redraw: stronger pinks, dark drawn outlines, coarser scrollwork, a faint pink glow on the oval's band near its bottom. The two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known)",
   "published": "December 4, 1:31 AM",
   "files": [
@@ -186,6 +186,17 @@
    "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe front, side and back views - 3670x2076.jpg",
    "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side and back views - notes.md",
    "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view - 2160x3840.png"
+  ]
+ },
+ "BD195": {
+  "name": "Eclipse staff",
+  "gate": "NOT PASSED: 1 of the 11 gate lines fails (9 landmarks and the two ends): the disc rim's lower edge, front row 1478, side row 1457 (-0.59 %, 3.3 px over the line of 0.5 % of the length; read by eye). The other ten lines are within 0.17 %, round widths within +2.3 %. Best of 12 takes (side_t9, of round 2: the front squeezed to a tenth of its width as the only guide); kept by the lead and named as failed, the gate not changed. FRONT NOT APPROVED: made from version B (invented marks) with the shaft band made plain; versions A and B differ only in that band",
+  "cautions": "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width our guide squeezed the disc to and not knowledge: the thickness of the disc, the rays, the plate and the arm is UNKNOWN and is set in the build. The arm and the crescent are not shown. The chimes are drawn as three thin rods lying on the shaft, not tubes on hooks. The head's right side plate fades out about rows 700 to 1150 (by eye). The spike is the front's spike again. Use it for nothing but the rows of block, collars and shaft, which the front gives as well. Named: the left of the two brass rivet rings on the foot spike of the front has a short tail and can read as a capital Q (versions A and B alike)",
+  "published": "December 4, 2:04 AM",
+  "files": [
+   "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front, side and back views - 3670x2076.jpg",
+   "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md",
+   "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view - 2160x3840.png"
   ]
  }
 }

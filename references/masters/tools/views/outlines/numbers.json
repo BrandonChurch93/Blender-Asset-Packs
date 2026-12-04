@@ -61,7 +61,23 @@
      "filled_pixels": 31144331
     },
     "polygon_area_px": 1946528.0,
-    "seconds": 1.1
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 0,
+    "thin_slit_holes_list": [],
+    "seconds": 1.3
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/SW216/work/side_t3mf_mask.png",
@@ -118,7 +134,129 @@
      "filled_pixels": 8693116
     },
     "polygon_area_px": 543332.5,
-    "seconds": 1.1
+    "slivers": 3,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 99.5,
+      "length_px": 38.6,
+      "across_px": 4.87,
+      "width_px": 2.58,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 78.5,
+      "length_px": 34.7,
+      "across_px": 4.8,
+      "width_px": 2.26,
+      "near_share": 1.0,
+      "gap_median_px": 1.94,
+      "gap_largest_px": 3.01,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 14.5,
+      "length_px": 8.5,
+      "across_px": 2.79,
+      "width_px": 1.7,
+      "near_share": 1.0,
+      "gap_median_px": 2.43,
+      "gap_largest_px": 3.01,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 4,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1192.0,
+       2004.0,
+       1210.0,
+       2006.0
+      ],
+      "area_px": 28.5,
+      "length_px": 18.0,
+      "across_px": 2.0,
+      "width_px": 1.58,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       1010.0,
+       2436.0,
+       1018.0,
+       2457.0
+      ],
+      "area_px": 27.5,
+      "length_px": 21.8,
+      "across_px": 2.59,
+      "width_px": 1.26,
+      "near_share": 1.0,
+      "gap_median_px": 1.07,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1016.0,
+       3354.0,
+       1020.0,
+       3365.0
+      ],
+      "area_px": 18.5,
+      "length_px": 11.2,
+      "across_px": 3.14,
+      "width_px": 1.65,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.66
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       1011.0,
+       3288.0,
+       1015.0,
+       3299.0
+      ],
+      "area_px": 15.5,
+      "length_px": 11.4,
+      "across_px": 2.53,
+      "width_px": 1.36,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.83
+     }
+    ],
+    "seconds": 1.2
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe outline curves drawn on the pictures - 2212x2000.jpg",
@@ -186,7 +324,340 @@
      "filled_pixels": 14103794
     },
     "polygon_area_px": 881454.4,
-    "seconds": 1.2
+    "slivers": 5,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 54.0,
+      "length_px": 52.9,
+      "across_px": 2.09,
+      "width_px": 1.02,
+      "near_share": 1.0,
+      "gap_median_px": 1.36,
+      "gap_largest_px": 1.88,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 29.4,
+      "length_px": 29.8,
+      "across_px": 2.07,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 0.7,
+      "gap_largest_px": 1.2,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 23.1,
+      "length_px": 24.3,
+      "across_px": 1.62,
+      "width_px": 0.95,
+      "near_share": 1.0,
+      "gap_median_px": 1.24,
+      "gap_largest_px": 1.84,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 20.5,
+      "length_px": 21.1,
+      "across_px": 1.35,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 0.66,
+      "gap_largest_px": 2.4,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_005",
+      "sliver": true,
+      "area_px": 10.8,
+      "length_px": 16.4,
+      "across_px": 1.31,
+      "width_px": 0.66,
+      "near_share": 1.0,
+      "gap_median_px": 0.99,
+      "gap_largest_px": 1.32,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 15,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1268.1,
+       999.0,
+       1270.5,
+       1040.9
+      ],
+      "area_px": 54.3,
+      "length_px": 41.9,
+      "across_px": 2.28,
+      "width_px": 1.3,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.57
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1283.1,
+       1489.4,
+       1285.4,
+       1514.9
+      ],
+      "area_px": 35.1,
+      "length_px": 25.4,
+      "across_px": 2.28,
+      "width_px": 1.38,
+      "near_share": 1.0,
+      "gap_median_px": 1.13,
+      "gap_largest_px": 1.28
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1273.2,
+       1177.4,
+       1275.3,
+       1206.9
+      ],
+      "area_px": 23.2,
+      "length_px": 29.4,
+      "across_px": 1.74,
+      "width_px": 0.79,
+      "near_share": 1.0,
+      "gap_median_px": 0.89,
+      "gap_largest_px": 1.43
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       1251.1,
+       445.7,
+       1253.2,
+       464.9
+      ],
+      "area_px": 17.2,
+      "length_px": 19.2,
+      "across_px": 1.5,
+      "width_px": 0.9,
+      "near_share": 1.0,
+      "gap_median_px": 1.08,
+      "gap_largest_px": 1.8
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1088.7,
+       3668.5,
+       1093.9,
+       3679.5
+      ],
+      "area_px": 17.0,
+      "length_px": 11.8,
+      "across_px": 3.04,
+      "width_px": 1.43,
+      "near_share": 1.0,
+      "gap_median_px": 1.47,
+      "gap_largest_px": 1.68
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1287.1,
+       1585.6,
+       1288.3,
+       1608.8
+      ],
+      "area_px": 15.6,
+      "length_px": 23.2,
+      "across_px": 1.09,
+      "width_px": 0.67,
+      "near_share": 1.0,
+      "gap_median_px": 1.24,
+      "gap_largest_px": 1.61
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       824.2,
+       1801.7,
+       837.1,
+       1814.7
+      ],
+      "area_px": 16.4,
+      "length_px": 18.0,
+      "across_px": 0.99,
+      "width_px": 0.91,
+      "near_share": 1.0,
+      "gap_median_px": 1.28,
+      "gap_largest_px": 1.61
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1286.1,
+       1549.4,
+       1287.2,
+       1575.9
+      ],
+      "area_px": 15.7,
+      "length_px": 26.5,
+      "across_px": 1.12,
+      "width_px": 0.59,
+      "near_share": 1.0,
+      "gap_median_px": 1.05,
+      "gap_largest_px": 1.53
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       1275.1,
+       1212.3,
+       1276.2,
+       1239.9
+      ],
+      "area_px": 15.8,
+      "length_px": 27.6,
+      "across_px": 1.14,
+      "width_px": 0.57,
+      "near_share": 1.0,
+      "gap_median_px": 1.05,
+      "gap_largest_px": 1.55
+     },
+     {
+      "of": "piece_001",
+      "hole": 17,
+      "bounding_box": [
+       1254.1,
+       512.5,
+       1255.2,
+       532.0
+      ],
+      "area_px": 13.2,
+      "length_px": 19.5,
+      "across_px": 1.09,
+      "width_px": 0.68,
+      "near_share": 1.0,
+      "gap_median_px": 1.73,
+      "gap_largest_px": 1.87
+     },
+     {
+      "of": "piece_001",
+      "hole": 18,
+      "bounding_box": [
+       1285.1,
+       1521.4,
+       1286.3,
+       1543.9
+      ],
+      "area_px": 13.7,
+      "length_px": 22.5,
+      "across_px": 1.17,
+      "width_px": 0.61,
+      "near_share": 1.0,
+      "gap_median_px": 0.89,
+      "gap_largest_px": 1.44
+     },
+     {
+      "of": "piece_001",
+      "hole": 19,
+      "bounding_box": [
+       1255.1,
+       554.6,
+       1256.4,
+       567.8
+      ],
+      "area_px": 10.6,
+      "length_px": 13.1,
+      "across_px": 1.04,
+      "width_px": 0.81,
+      "near_share": 1.0,
+      "gap_median_px": 1.48,
+      "gap_largest_px": 1.54
+     },
+     {
+      "of": "piece_001",
+      "hole": 20,
+      "bounding_box": [
+       1291.1,
+       1696.3,
+       1292.0,
+       1717.8
+      ],
+      "area_px": 11.6,
+      "length_px": 21.5,
+      "across_px": 0.93,
+      "width_px": 0.54,
+      "near_share": 1.0,
+      "gap_median_px": 1.29,
+      "gap_largest_px": 1.57
+     },
+     {
+      "of": "piece_001",
+      "hole": 21,
+      "bounding_box": [
+       1289.8,
+       1669.6,
+       1291.1,
+       1687.0
+      ],
+      "area_px": 11.5,
+      "length_px": 17.4,
+      "across_px": 1.05,
+      "width_px": 0.66,
+      "near_share": 1.0,
+      "gap_median_px": 1.08,
+      "gap_largest_px": 1.39
+     },
+     {
+      "of": "piece_001",
+      "hole": 22,
+      "bounding_box": [
+       1265.1,
+       889.1,
+       1266.2,
+       908.9
+      ],
+      "area_px": 10.8,
+      "length_px": 19.8,
+      "across_px": 1.03,
+      "width_px": 0.54,
+      "near_share": 1.0,
+      "gap_median_px": 1.79,
+      "gap_largest_px": 2.14
+     }
+    ],
+    "seconds": 1.3
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/BD140/work/side_t2_mask.png",
@@ -243,6 +714,288 @@
      "filled_pixels": 5583932
     },
     "polygon_area_px": 348992.5,
+    "slivers": 4,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 1,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "piece_002",
+      "sliver": false,
+      "area_px": 26.5,
+      "length_px": 6.5,
+      "across_px": 6.31,
+      "width_px": 4.05,
+      "near_share": 0.571,
+      "gap_median_px": 2.46,
+      "gap_largest_px": 5.6,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 43.5,
+      "length_px": 21.4,
+      "across_px": 4.44,
+      "width_px": 2.04,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.77,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 23.5,
+      "length_px": 9.4,
+      "across_px": 3.73,
+      "width_px": 2.5,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.41,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 15.5,
+      "length_px": 11.1,
+      "across_px": 2.61,
+      "width_px": 1.39,
+      "near_share": 1.0,
+      "gap_median_px": 1.07,
+      "gap_largest_px": 1.59,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 12.5,
+      "length_px": 7.0,
+      "across_px": 2.0,
+      "width_px": 1.79,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 12,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1159.0,
+       1263.0,
+       1161.0,
+       1313.0
+      ],
+      "area_px": 81.5,
+      "length_px": 50.0,
+      "across_px": 2.0,
+      "width_px": 1.63,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       1154.0,
+       661.0,
+       1155.0,
+       733.0
+      ],
+      "area_px": 71.5,
+      "length_px": 72.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1106.0,
+       449.0,
+       1107.0,
+       511.0
+      ],
+      "area_px": 61.5,
+      "length_px": 62.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       1155.0,
+       804.0,
+       1156.0,
+       864.0
+      ],
+      "area_px": 59.5,
+      "length_px": 60.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       1157.0,
+       967.0,
+       1158.0,
+       1027.0
+      ],
+      "area_px": 59.5,
+      "length_px": 60.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1158.0,
+       1115.0,
+       1159.0,
+       1158.0
+      ],
+      "area_px": 42.5,
+      "length_px": 43.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1161.0,
+       1414.0,
+       1162.0,
+       1444.0
+      ],
+      "area_px": 29.5,
+      "length_px": 30.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1151.0,
+       452.0,
+       1152.0,
+       476.0
+      ],
+      "area_px": 23.5,
+      "length_px": 24.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1161.0,
+       1392.0,
+       1162.0,
+       1410.0
+      ],
+      "area_px": 17.5,
+      "length_px": 18.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       1078.0,
+       3607.0,
+       1081.0,
+       3615.0
+      ],
+      "area_px": 16.5,
+      "length_px": 8.0,
+      "across_px": 3.0,
+      "width_px": 2.06,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1077.0,
+       3617.0,
+       1079.0,
+       3628.0
+      ],
+      "area_px": 15.5,
+      "length_px": 11.0,
+      "across_px": 2.0,
+      "width_px": 1.41,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1152.0,
+       567.0,
+       1154.0,
+       580.0
+      ],
+      "area_px": 13.5,
+      "length_px": 13.0,
+      "across_px": 1.99,
+      "width_px": 1.04,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     }
+    ],
     "seconds": 1.1
    }
   },
@@ -311,6 +1064,22 @@
      "filled_pixels": 36088918
     },
     "polygon_area_px": 2255586.4,
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 0,
+    "thin_slit_holes_list": [],
     "seconds": 1.2
    },
    "strict front view": {
@@ -368,6 +1137,227 @@
      "filled_pixels": 35667094
     },
     "polygon_area_px": 2229190.0,
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 12,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       348.0,
+       1958.0,
+       373.0,
+       1986.0
+      ],
+      "area_px": 61.5,
+      "length_px": 36.9,
+      "across_px": 3.65,
+      "width_px": 1.67,
+      "near_share": 1.0,
+      "gap_median_px": 1.42,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       772.0,
+       2550.0,
+       773.0,
+       2593.0
+      ],
+      "area_px": 42.5,
+      "length_px": 43.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       991.0,
+       3580.0,
+       1002.0,
+       3600.0
+      ],
+      "area_px": 30.5,
+      "length_px": 22.4,
+      "across_px": 2.68,
+      "width_px": 1.36,
+      "near_share": 0.913,
+      "gap_median_px": 3.01,
+      "gap_largest_px": 4.27
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1007.0,
+       450.0,
+       1013.0,
+       468.0
+      ],
+      "area_px": 23.5,
+      "length_px": 18.7,
+      "across_px": 2.28,
+      "width_px": 1.26,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1893.0,
+       1727.0,
+       1907.0,
+       1739.0
+      ],
+      "area_px": 22.5,
+      "length_px": 17.8,
+      "across_px": 2.25,
+      "width_px": 1.26,
+      "near_share": 1.0,
+      "gap_median_px": 2.06,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       1024.0,
+       2535.0,
+       1025.0,
+       2556.0
+      ],
+      "area_px": 20.5,
+      "length_px": 21.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1807.0,
+       1965.0,
+       1825.0,
+       1983.0
+      ],
+      "area_px": 17.5,
+      "length_px": 24.7,
+      "across_px": 0.71,
+      "width_px": 0.71,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1132.0,
+       239.0,
+       1148.0,
+       255.0
+      ],
+      "area_px": 15.5,
+      "length_px": 21.9,
+      "across_px": 0.71,
+      "width_px": 0.71,
+      "near_share": 1.0,
+      "gap_median_px": 2.83,
+      "gap_largest_px": 2.83
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       1752.0,
+       1775.0,
+       1755.0,
+       1787.0
+      ],
+      "area_px": 15.5,
+      "length_px": 12.1,
+      "across_px": 2.29,
+      "width_px": 1.28,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       213.0,
+       1457.0,
+       221.0,
+       1465.0
+      ],
+      "area_px": 13.5,
+      "length_px": 10.6,
+      "across_px": 1.41,
+      "width_px": 1.27,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 1.82
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       198.0,
+       1465.0,
+       212.0,
+       1478.0
+      ],
+      "area_px": 13.5,
+      "length_px": 18.4,
+      "across_px": 1.41,
+      "width_px": 0.73,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 1.41
+     },
+     {
+      "of": "piece_001",
+      "hole": 17,
+      "bounding_box": [
+       1151.0,
+       229.0,
+       1159.0,
+       237.0
+      ],
+      "area_px": 12.5,
+      "length_px": 10.6,
+      "across_px": 1.41,
+      "width_px": 1.18,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.47
+     }
+    ],
     "seconds": 1.4
    },
    "side view": {
@@ -425,7 +1415,228 @@
      "filled_pixels": 22084640
     },
     "polygon_area_px": 1380298.0,
-    "seconds": 1.4
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 12,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       1029.0,
+       396.0,
+       1034.0,
+       435.0
+      ],
+      "area_px": 94.5,
+      "length_px": 39.2,
+      "across_px": 4.3,
+      "width_px": 2.41,
+      "near_share": 1.0,
+      "gap_median_px": 2.1,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       769.0,
+       2499.0,
+       771.0,
+       2577.0
+      ],
+      "area_px": 77.5,
+      "length_px": 78.0,
+      "across_px": 1.99,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1022.0,
+       2457.0,
+       1024.0,
+       2485.0
+      ],
+      "area_px": 40.5,
+      "length_px": 28.0,
+      "across_px": 2.0,
+      "width_px": 1.45,
+      "near_share": 1.0,
+      "gap_median_px": 1.67,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1033.0,
+       369.0,
+       1036.0,
+       395.0
+      ],
+      "area_px": 34.5,
+      "length_px": 26.1,
+      "across_px": 2.35,
+      "width_px": 1.32,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1009.0,
+       2239.0,
+       1013.0,
+       2257.0
+      ],
+      "area_px": 18.5,
+      "length_px": 18.1,
+      "across_px": 3.62,
+      "width_px": 1.02,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.83
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       754.0,
+       2390.0,
+       760.0,
+       2403.0
+      ],
+      "area_px": 16.5,
+      "length_px": 13.9,
+      "across_px": 2.9,
+      "width_px": 1.19,
+      "near_share": 1.0,
+      "gap_median_px": 1.8,
+      "gap_largest_px": 2.36
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1036.0,
+       355.0,
+       1038.0,
+       365.0
+      ],
+      "area_px": 14.5,
+      "length_px": 10.0,
+      "across_px": 2.0,
+      "width_px": 1.45,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       753.0,
+       2452.0,
+       759.0,
+       2462.0
+      ],
+      "area_px": 14.5,
+      "length_px": 11.2,
+      "across_px": 2.36,
+      "width_px": 1.3,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.3
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       1021.0,
+       2523.0,
+       1024.0,
+       2534.0
+      ],
+      "area_px": 14.5,
+      "length_px": 11.1,
+      "across_px": 2.53,
+      "width_px": 1.31,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1015.0,
+       554.0,
+       1017.0,
+       561.0
+      ],
+      "area_px": 12.5,
+      "length_px": 7.0,
+      "across_px": 2.0,
+      "width_px": 1.79,
+      "near_share": 1.0,
+      "gap_median_px": 3.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       757.0,
+       1151.0,
+       765.0,
+       1161.0
+      ],
+      "area_px": 12.5,
+      "length_px": 12.2,
+      "across_px": 2.0,
+      "width_px": 1.02,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 17,
+      "bounding_box": [
+       1021.0,
+       2543.0,
+       1023.0,
+       2553.0
+      ],
+      "area_px": 12.5,
+      "length_px": 10.0,
+      "across_px": 2.0,
+      "width_px": 1.25,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     }
+    ],
+    "seconds": 1.3
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer outline curves drawn on the pictures - 3318x2000.jpg",
@@ -493,7 +1704,148 @@
      "filled_pixels": 36663357
     },
     "polygon_area_px": 2291477.9,
-    "seconds": 1.6
+    "slivers": 6,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 17.2,
+      "length_px": 18.0,
+      "across_px": 1.7,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 0.95,
+      "gap_largest_px": 1.64,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 16.7,
+      "length_px": 15.9,
+      "across_px": 1.84,
+      "width_px": 1.05,
+      "near_share": 1.0,
+      "gap_median_px": 1.07,
+      "gap_largest_px": 1.69,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 15.7,
+      "length_px": 15.1,
+      "across_px": 1.73,
+      "width_px": 1.04,
+      "near_share": 1.0,
+      "gap_median_px": 0.9,
+      "gap_largest_px": 2.26,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 13.3,
+      "length_px": 16.9,
+      "across_px": 1.38,
+      "width_px": 0.79,
+      "near_share": 1.0,
+      "gap_median_px": 1.07,
+      "gap_largest_px": 1.64,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_005",
+      "sliver": true,
+      "area_px": 13.9,
+      "length_px": 13.4,
+      "across_px": 1.83,
+      "width_px": 1.03,
+      "near_share": 1.0,
+      "gap_median_px": 0.89,
+      "gap_largest_px": 1.63,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_006",
+      "sliver": true,
+      "area_px": 13.6,
+      "length_px": 11.5,
+      "across_px": 2.06,
+      "width_px": 1.19,
+      "near_share": 1.0,
+      "gap_median_px": 0.64,
+      "gap_largest_px": 1.33,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 3,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1244.2,
+       1213.3,
+       1269.9,
+       1233.0
+      ],
+      "area_px": 41.0,
+      "length_px": 32.0,
+      "across_px": 2.19,
+      "width_px": 1.28,
+      "near_share": 1.0,
+      "gap_median_px": 1.24,
+      "gap_largest_px": 1.57
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       2002.1,
+       3543.2,
+       2012.1,
+       3548.5
+      ],
+      "area_px": 17.3,
+      "length_px": 10.7,
+      "across_px": 3.4,
+      "width_px": 1.62,
+      "near_share": 1.0,
+      "gap_median_px": 2.07,
+      "gap_largest_px": 2.37
+     },
+     {
+      "of": "piece_001",
+      "hole": 17,
+      "bounding_box": [
+       2043.4,
+       3416.9,
+       2046.1,
+       3433.2
+      ],
+      "area_px": 10.8,
+      "length_px": 16.4,
+      "across_px": 2.12,
+      "width_px": 0.66,
+      "near_share": 1.0,
+      "gap_median_px": 2.04,
+      "gap_largest_px": 2.38
+     }
+    ],
+    "seconds": 1.4
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/BD197/work/side_t2_mask.png",
@@ -550,7 +1902,219 @@
      "filled_pixels": 26955750
     },
     "polygon_area_px": 1684737.0,
-    "seconds": 1.7
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 1,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 48.5,
+      "length_px": 37.0,
+      "across_px": 2.0,
+      "width_px": 1.31,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.0,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 21.5,
+      "length_px": 12.5,
+      "across_px": 3.05,
+      "width_px": 1.72,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.14,
+      "inside_a_hole_of_a_larger_piece": true
+     }
+    ],
+    "thin_slit_holes": 10,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1852.0,
+       1107.0,
+       1854.0,
+       1124.0
+      ],
+      "area_px": 30.5,
+      "length_px": 17.0,
+      "across_px": 2.0,
+      "width_px": 1.79,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1518.0,
+       2219.0,
+       1521.0,
+       2244.0
+      ],
+      "area_px": 27.5,
+      "length_px": 25.1,
+      "across_px": 2.82,
+      "width_px": 1.1,
+      "near_share": 1.0,
+      "gap_median_px": 1.5,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1532.0,
+       1179.0,
+       1551.0,
+       1188.0
+      ],
+      "area_px": 26.5,
+      "length_px": 20.6,
+      "across_px": 2.76,
+      "width_px": 1.29,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       2007.0,
+       3165.0,
+       2011.0,
+       3180.0
+      ],
+      "area_px": 20.5,
+      "length_px": 15.3,
+      "across_px": 2.3,
+      "width_px": 1.34,
+      "near_share": 1.0,
+      "gap_median_px": 1.86,
+      "gap_largest_px": 2.36
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       811.0,
+       1069.0,
+       815.0,
+       1085.0
+      ],
+      "area_px": 16.5,
+      "length_px": 16.1,
+      "across_px": 2.55,
+      "width_px": 1.03,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1717.0,
+       1173.0,
+       1718.0,
+       1190.0
+      ],
+      "area_px": 16.5,
+      "length_px": 17.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       1620.0,
+       1851.0,
+       1623.0,
+       1860.0
+      ],
+      "area_px": 13.5,
+      "length_px": 9.2,
+      "across_px": 2.63,
+      "width_px": 1.47,
+      "near_share": 1.0,
+      "gap_median_px": 1.23,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       2021.0,
+       3265.0,
+       2024.0,
+       3279.0
+      ],
+      "area_px": 13.5,
+      "length_px": 14.1,
+      "across_px": 2.51,
+      "width_px": 0.95,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.33
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       1812.0,
+       913.0,
+       1813.0,
+       926.0
+      ],
+      "area_px": 12.5,
+      "length_px": 13.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 17,
+      "bounding_box": [
+       1762.0,
+       1027.0,
+       1763.0,
+       1040.0
+      ],
+      "area_px": 12.5,
+      "length_px": 13.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.55
+     }
+    ],
+    "seconds": 1.4
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail outline curves drawn on the pictures - 2212x2000.jpg",
@@ -618,6 +2182,104 @@
      "filled_pixels": 35250584
     },
     "polygon_area_px": 2203153.9,
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 13.0,
+      "length_px": 26.0,
+      "across_px": 0.79,
+      "width_px": 0.5,
+      "near_share": 1.0,
+      "gap_median_px": 0.84,
+      "gap_largest_px": 1.14,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 4,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1891.8,
+       861.0,
+       1909.7,
+       862.9
+      ],
+      "area_px": 23.1,
+      "length_px": 17.9,
+      "across_px": 1.89,
+      "width_px": 1.29,
+      "near_share": 1.0,
+      "gap_median_px": 1.4,
+      "gap_largest_px": 2.36
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       2122.6,
+       867.0,
+       2148.7,
+       868.6
+      ],
+      "area_px": 12.6,
+      "length_px": 26.1,
+      "across_px": 1.58,
+      "width_px": 0.48,
+      "near_share": 1.0,
+      "gap_median_px": 1.45,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       2373.6,
+       875.5,
+       2388.0,
+       876.9
+      ],
+      "area_px": 14.9,
+      "length_px": 14.4,
+      "across_px": 1.34,
+      "width_px": 1.04,
+      "near_share": 1.0,
+      "gap_median_px": 1.86,
+      "gap_largest_px": 2.17
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1913.6,
+       859.9,
+       1935.2,
+       860.9
+      ],
+      "area_px": 11.4,
+      "length_px": 21.6,
+      "across_px": 0.87,
+      "width_px": 0.53,
+      "near_share": 1.0,
+      "gap_median_px": 1.37,
+      "gap_largest_px": 1.74
+     }
+    ],
     "seconds": 1.3
    },
    "top view": {
@@ -675,6 +2337,174 @@
      "filled_pixels": 22715294
     },
     "polygon_area_px": 1419726.5,
+    "slivers": 4,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 41.5,
+      "length_px": 27.8,
+      "across_px": 2.81,
+      "width_px": 1.49,
+      "near_share": 1.0,
+      "gap_median_px": 1.21,
+      "gap_largest_px": 1.65,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 31.5,
+      "length_px": 16.0,
+      "across_px": 2.0,
+      "width_px": 1.97,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 14.5,
+      "length_px": 15.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.0,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 13.5,
+      "length_px": 8.2,
+      "across_px": 2.67,
+      "width_px": 1.64,
+      "near_share": 1.0,
+      "gap_median_px": 1.12,
+      "gap_largest_px": 1.71,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 6,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 1,
+      "bounding_box": [
+       1034.0,
+       947.0,
+       1055.0,
+       948.0
+      ],
+      "area_px": 20.5,
+      "length_px": 21.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       2184.0,
+       854.0,
+       2197.0,
+       868.0
+      ],
+      "area_px": 19.5,
+      "length_px": 18.4,
+      "across_px": 2.12,
+      "width_px": 1.06,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 1.96
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       3332.0,
+       1303.0,
+       3345.0,
+       1309.0
+      ],
+      "area_px": 16.5,
+      "length_px": 13.9,
+      "across_px": 2.23,
+      "width_px": 1.18,
+      "near_share": 1.0,
+      "gap_median_px": 1.97,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1997.0,
+       863.0,
+       2006.0,
+       872.0
+      ],
+      "area_px": 15.5,
+      "length_px": 12.0,
+      "across_px": 1.41,
+      "width_px": 1.29,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       783.0,
+       944.0,
+       795.0,
+       946.0
+      ],
+      "area_px": 14.5,
+      "length_px": 12.0,
+      "across_px": 2.0,
+      "width_px": 1.21,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       2445.0,
+       849.0,
+       2453.0,
+       859.0
+      ],
+      "area_px": 12.5,
+      "length_px": 12.0,
+      "across_px": 2.12,
+      "width_px": 1.04,
+      "near_share": 1.0,
+      "gap_median_px": 1.59,
+      "gap_largest_px": 2.12
+     }
+    ],
     "seconds": 1.2
    }
   },
@@ -743,7 +2573,78 @@
      "filled_pixels": 20805510
     },
     "polygon_area_px": 1300494.4,
-    "seconds": 1.6
+    "slivers": 3,
+    "slivers_of_200_px_or_more": 1,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 224.7,
+      "length_px": 215.3,
+      "across_px": 1.55,
+      "width_px": 1.04,
+      "near_share": 1.0,
+      "gap_median_px": 1.08,
+      "gap_largest_px": 1.43,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 74.3,
+      "length_px": 91.2,
+      "across_px": 1.34,
+      "width_px": 0.81,
+      "near_share": 1.0,
+      "gap_median_px": 1.14,
+      "gap_largest_px": 1.44,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 9.6,
+      "length_px": 26.4,
+      "across_px": 0.73,
+      "width_px": 0.36,
+      "near_share": 1.0,
+      "gap_median_px": 0.7,
+      "gap_largest_px": 1.09,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 1,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1492.7,
+       3674.3,
+       1500.4,
+       3679.6
+      ],
+      "area_px": 12.6,
+      "length_px": 8.7,
+      "across_px": 2.75,
+      "width_px": 1.45,
+      "near_share": 1.0,
+      "gap_median_px": 1.74,
+      "gap_largest_px": 2.51
+     }
+    ],
+    "seconds": 1.7
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/BD77/work/side_t3_mask.png",
@@ -800,7 +2701,410 @@
      "filled_pixels": 9502726
     },
     "polygon_area_px": 593933.5,
-    "seconds": 1.1
+    "slivers": 8,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 23.5,
+      "length_px": 22.0,
+      "across_px": 2.0,
+      "width_px": 1.07,
+      "near_share": 1.0,
+      "gap_median_px": 1.77,
+      "gap_largest_px": 2.65,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 21.5,
+      "length_px": 21.0,
+      "across_px": 2.0,
+      "width_px": 1.02,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.46,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 21.5,
+      "length_px": 12.0,
+      "across_px": 2.0,
+      "width_px": 1.79,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 14.5,
+      "length_px": 15.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_005",
+      "sliver": true,
+      "area_px": 14.5,
+      "length_px": 9.0,
+      "across_px": 2.0,
+      "width_px": 1.61,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.12,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_006",
+      "sliver": true,
+      "area_px": 14.5,
+      "length_px": 8.0,
+      "across_px": 2.0,
+      "width_px": 1.81,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_007",
+      "sliver": true,
+      "area_px": 13.5,
+      "length_px": 8.0,
+      "across_px": 2.0,
+      "width_px": 1.69,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_008",
+      "sliver": true,
+      "area_px": 12.5,
+      "length_px": 13.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 17,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 1,
+      "bounding_box": [
+       1519.0,
+       3067.0,
+       1523.0,
+       3091.0
+      ],
+      "area_px": 50.5,
+      "length_px": 24.0,
+      "across_px": 4.0,
+      "width_px": 2.1,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1531.0,
+       3576.0,
+       1534.0,
+       3599.0
+      ],
+      "area_px": 41.5,
+      "length_px": 23.1,
+      "across_px": 2.84,
+      "width_px": 1.8,
+      "near_share": 0.958,
+      "gap_median_px": 2.83,
+      "gap_largest_px": 3.67
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       1543.0,
+       1410.0,
+       1544.0,
+       1449.0
+      ],
+      "area_px": 38.5,
+      "length_px": 39.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1515.0,
+       3208.0,
+       1518.0,
+       3228.0
+      ],
+      "area_px": 27.5,
+      "length_px": 20.0,
+      "across_px": 3.0,
+      "width_px": 1.38,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       1533.0,
+       354.0,
+       1535.0,
+       365.0
+      ],
+      "area_px": 19.5,
+      "length_px": 11.0,
+      "across_px": 2.0,
+      "width_px": 1.77,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       1519.0,
+       3268.0,
+       1521.0,
+       3281.0
+      ],
+      "area_px": 19.5,
+      "length_px": 13.0,
+      "across_px": 2.0,
+      "width_px": 1.5,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1523.0,
+       3409.0,
+       1525.0,
+       3420.0
+      ],
+      "area_px": 19.5,
+      "length_px": 11.0,
+      "across_px": 2.0,
+      "width_px": 1.77,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1519.0,
+       3117.0,
+       1521.0,
+       3134.0
+      ],
+      "area_px": 18.5,
+      "length_px": 17.0,
+      "across_px": 2.0,
+      "width_px": 1.09,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1544.0,
+       1142.0,
+       1546.0,
+       1152.0
+      ],
+      "area_px": 16.5,
+      "length_px": 10.0,
+      "across_px": 2.0,
+      "width_px": 1.65,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1540.0,
+       1677.0,
+       1541.0,
+       1693.0
+      ],
+      "area_px": 15.5,
+      "length_px": 16.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       1517.0,
+       3657.0,
+       1522.0,
+       3664.0
+      ],
+      "area_px": 15.5,
+      "length_px": 7.1,
+      "across_px": 4.24,
+      "width_px": 2.19,
+      "near_share": 0.625,
+      "gap_median_px": 2.83,
+      "gap_largest_px": 4.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1433.0,
+       3664.0,
+       1438.0,
+       3669.0
+      ],
+      "area_px": 14.5,
+      "length_px": 5.7,
+      "across_px": 3.54,
+      "width_px": 2.56,
+      "near_share": 1.0,
+      "gap_median_px": 1.03,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1542.0,
+       1715.0,
+       1543.0,
+       1728.0
+      ],
+      "area_px": 12.5,
+      "length_px": 13.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_002",
+      "hole": 1,
+      "bounding_box": [
+       1977.0,
+       1149.0,
+       1979.0,
+       1179.0
+      ],
+      "area_px": 55.5,
+      "length_px": 30.0,
+      "across_px": 2.0,
+      "width_px": 1.85,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_002",
+      "hole": 2,
+      "bounding_box": [
+       1976.0,
+       1076.0,
+       1977.0,
+       1112.0
+      ],
+      "area_px": 35.5,
+      "length_px": 36.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_002",
+      "hole": 3,
+      "bounding_box": [
+       1973.0,
+       997.0,
+       1975.0,
+       1010.0
+      ],
+      "area_px": 14.5,
+      "length_px": 13.0,
+      "across_px": 2.0,
+      "width_px": 1.12,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_002",
+      "hole": 4,
+      "bounding_box": [
+       1974.0,
+       1049.0,
+       1976.0,
+       1063.0
+      ],
+      "area_px": 14.5,
+      "length_px": 14.0,
+      "across_px": 1.99,
+      "width_px": 1.03,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.0
+     }
+    ],
+    "seconds": 1.4
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow outline curves drawn on the pictures - 2212x2000.jpg",
@@ -868,7 +3172,165 @@
      "filled_pixels": 22496387
     },
     "polygon_area_px": 1406025.6,
-    "seconds": 1.1
+    "slivers": 6,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 43.0,
+      "length_px": 48.5,
+      "across_px": 1.23,
+      "width_px": 0.89,
+      "near_share": 1.0,
+      "gap_median_px": 0.68,
+      "gap_largest_px": 1.45,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 30.6,
+      "length_px": 21.2,
+      "across_px": 3.04,
+      "width_px": 1.44,
+      "near_share": 1.0,
+      "gap_median_px": 2.13,
+      "gap_largest_px": 2.47,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 18.9,
+      "length_px": 28.6,
+      "across_px": 1.17,
+      "width_px": 0.66,
+      "near_share": 1.0,
+      "gap_median_px": 0.92,
+      "gap_largest_px": 1.71,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 15.3,
+      "length_px": 21.3,
+      "across_px": 1.1,
+      "width_px": 0.72,
+      "near_share": 1.0,
+      "gap_median_px": 0.97,
+      "gap_largest_px": 1.43,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_005",
+      "sliver": true,
+      "area_px": 15.9,
+      "length_px": 14.8,
+      "across_px": 2.02,
+      "width_px": 1.08,
+      "near_share": 1.0,
+      "gap_median_px": 2.11,
+      "gap_largest_px": 2.63,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_006",
+      "sliver": true,
+      "area_px": 9.9,
+      "length_px": 17.5,
+      "across_px": 1.07,
+      "width_px": 0.56,
+      "near_share": 1.0,
+      "gap_median_px": 1.23,
+      "gap_largest_px": 2.22,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 4,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1222.3,
+       1244.5,
+       1232.4,
+       1279.4
+      ],
+      "area_px": 27.1,
+      "length_px": 36.3,
+      "across_px": 1.58,
+      "width_px": 0.75,
+      "near_share": 1.0,
+      "gap_median_px": 1.22,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       1253.4,
+       1156.4,
+       1260.4,
+       1175.9
+      ],
+      "area_px": 15.6,
+      "length_px": 20.6,
+      "across_px": 1.43,
+      "width_px": 0.76,
+      "near_share": 1.0,
+      "gap_median_px": 1.25,
+      "gap_largest_px": 1.6
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       919.6,
+       3588.7,
+       922.0,
+       3596.0
+      ],
+      "area_px": 13.5,
+      "length_px": 7.4,
+      "across_px": 2.2,
+      "width_px": 1.83,
+      "near_share": 1.0,
+      "gap_median_px": 1.73,
+      "gap_largest_px": 2.64
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       975.0,
+       3681.4,
+       982.6,
+       3683.8
+      ],
+      "area_px": 11.2,
+      "length_px": 7.6,
+      "across_px": 2.36,
+      "width_px": 1.48,
+      "near_share": 1.0,
+      "gap_median_px": 1.1,
+      "gap_largest_px": 1.36
+     }
+    ],
+    "seconds": 1.2
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/SW127/work/side_t5_mask.png",
@@ -925,6 +3387,244 @@
      "filled_pixels": 6499858
     },
     "polygon_area_px": 406243.0,
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 13,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 1,
+      "bounding_box": [
+       1004.0,
+       3538.0,
+       1009.0,
+       3631.0
+      ],
+      "area_px": 186.5,
+      "length_px": 93.1,
+      "across_px": 4.16,
+      "width_px": 2.0,
+      "near_share": 0.989,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.67
+     },
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1100.0,
+       3515.0,
+       1102.0,
+       3581.0
+      ],
+      "area_px": 72.5,
+      "length_px": 66.0,
+      "across_px": 2.0,
+      "width_px": 1.1,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       980.0,
+       2928.0,
+       982.0,
+       2955.0
+      ],
+      "area_px": 39.5,
+      "length_px": 27.0,
+      "across_px": 2.0,
+      "width_px": 1.46,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1115.0,
+       2752.0,
+       1116.0,
+       2779.0
+      ],
+      "area_px": 26.5,
+      "length_px": 27.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.58
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       933.0,
+       3369.0,
+       934.0,
+       3396.0
+      ],
+      "area_px": 26.5,
+      "length_px": 27.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       990.0,
+       2754.0,
+       991.0,
+       2779.0
+      ],
+      "area_px": 24.5,
+      "length_px": 25.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1172.0,
+       3373.0,
+       1173.0,
+       3393.0
+      ],
+      "area_px": 19.5,
+      "length_px": 20.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1125.0,
+       2930.0,
+       1126.0,
+       2948.0
+      ],
+      "area_px": 17.5,
+      "length_px": 18.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       965.0,
+       2687.0,
+       973.0,
+       2699.0
+      ],
+      "area_px": 15.5,
+      "length_px": 13.9,
+      "across_px": 2.22,
+      "width_px": 1.12,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1100.0,
+       3599.0,
+       1101.0,
+       3614.0
+      ],
+      "area_px": 14.5,
+      "length_px": 15.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 3.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       985.0,
+       2738.0,
+       989.0,
+       2750.0
+      ],
+      "area_px": 13.5,
+      "length_px": 12.4,
+      "across_px": 2.68,
+      "width_px": 1.09,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1125.0,
+       3141.0,
+       1126.0,
+       3155.0
+      ],
+      "area_px": 13.5,
+      "length_px": 14.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       979.0,
+       3183.0,
+       980.0,
+       3196.0
+      ],
+      "area_px": 12.5,
+      "length_px": 13.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0
+     }
+    ],
     "seconds": 1.2
    }
   },
@@ -993,6 +3693,22 @@
      "filled_pixels": 24689128
     },
     "polygon_area_px": 1543062.6,
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 0,
+    "thin_slit_holes_list": [],
     "seconds": 1.4
    },
    "side view": {
@@ -1050,6 +3766,111 @@
      "filled_pixels": 5855544
     },
     "polygon_area_px": 365972.5,
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 1,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "piece_002",
+      "sliver": false,
+      "area_px": 19.5,
+      "length_px": 8.0,
+      "across_px": 4.0,
+      "width_px": 2.44,
+      "near_share": 0.444,
+      "gap_median_px": 4.06,
+      "gap_largest_px": 8.21,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 14.5,
+      "length_px": 9.0,
+      "across_px": 3.0,
+      "width_px": 1.61,
+      "near_share": 1.0,
+      "gap_median_px": 1.09,
+      "gap_largest_px": 2.83,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 13.5,
+      "length_px": 7.0,
+      "across_px": 3.0,
+      "width_px": 1.93,
+      "near_share": 0.875,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 4.3,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 3,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       1092.0,
+       1807.0,
+       1093.0,
+       1845.0
+      ],
+      "area_px": 37.5,
+      "length_px": 38.0,
+      "across_px": 1.0,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.55
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       976.0,
+       3217.0,
+       982.0,
+       3229.0
+      ],
+      "area_px": 20.5,
+      "length_px": 12.1,
+      "across_px": 3.45,
+      "width_px": 1.7,
+      "near_share": 0.692,
+      "gap_median_px": 3.0,
+      "gap_largest_px": 4.74
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       995.0,
+       918.0,
+       996.0,
+       936.0
+      ],
+      "area_px": 17.5,
+      "length_px": 18.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     }
+    ],
     "seconds": 1.2
    }
   },
@@ -1118,7 +3939,88 @@
      "filled_pixels": 20301629
     },
     "polygon_area_px": 1268841.4,
-    "seconds": 1.4
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 1,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 15.1,
+      "length_px": 10.5,
+      "across_px": 1.81,
+      "width_px": 1.44,
+      "near_share": 1.0,
+      "gap_median_px": 0.8,
+      "gap_largest_px": 1.12,
+      "inside_a_hole_of_a_larger_piece": true
+     }
+    ],
+    "thin_slit_holes": 3,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1348.4,
+       1823.3,
+       1376.5,
+       1827.5
+      ],
+      "area_px": 26.1,
+      "length_px": 28.3,
+      "across_px": 1.8,
+      "width_px": 0.92,
+      "near_share": 1.0,
+      "gap_median_px": 1.13,
+      "gap_largest_px": 1.55
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       1019.1,
+       3591.4,
+       1022.6,
+       3608.6
+      ],
+      "area_px": 12.8,
+      "length_px": 17.4,
+      "across_px": 1.62,
+      "width_px": 0.73,
+      "near_share": 1.0,
+      "gap_median_px": 2.08,
+      "gap_largest_px": 2.68
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1618.1,
+       2082.6,
+       1626.5,
+       2095.7
+      ],
+      "area_px": 12.4,
+      "length_px": 15.4,
+      "across_px": 1.42,
+      "width_px": 0.8,
+      "near_share": 1.0,
+      "gap_median_px": 1.18,
+      "gap_largest_px": 1.34
+     }
+    ],
+    "seconds": 1.5
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/SW187/work/side_t1m_mask.png",
@@ -1175,6 +4077,70 @@
      "filled_pixels": 7770212
     },
     "polygon_area_px": 485629.0,
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 1,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 12.5,
+      "length_px": 13.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": true
+     }
+    ],
+    "thin_slit_holes": 2,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1375.0,
+       1820.0,
+       1390.0,
+       1823.0
+      ],
+      "area_px": 16.5,
+      "length_px": 15.1,
+      "across_px": 2.11,
+      "width_px": 1.09,
+      "near_share": 1.0,
+      "gap_median_px": 1.94,
+      "gap_largest_px": 2.66
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1005.0,
+       2053.0,
+       1020.0,
+       2054.0
+      ],
+      "area_px": 14.5,
+      "length_px": 15.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     }
+    ],
     "seconds": 1.1
    }
   },
@@ -1243,7 +4209,179 @@
      "filled_pixels": 34121521
     },
     "polygon_area_px": 2132525.8,
-    "seconds": 3.7
+    "slivers": 10,
+    "slivers_of_200_px_or_more": 1,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 2,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 264.3,
+      "length_px": 182.6,
+      "across_px": 1.87,
+      "width_px": 1.45,
+      "near_share": 1.0,
+      "gap_median_px": 0.71,
+      "gap_largest_px": 1.59,
+      "inside_a_hole_of_a_larger_piece": true
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 24.2,
+      "length_px": 21.4,
+      "across_px": 1.79,
+      "width_px": 1.13,
+      "near_share": 1.0,
+      "gap_median_px": 1.11,
+      "gap_largest_px": 1.28,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 22.3,
+      "length_px": 24.4,
+      "across_px": 1.76,
+      "width_px": 0.91,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.34,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 16.1,
+      "length_px": 36.0,
+      "across_px": 0.77,
+      "width_px": 0.45,
+      "near_share": 1.0,
+      "gap_median_px": 2.01,
+      "gap_largest_px": 2.4,
+      "inside_a_hole_of_a_larger_piece": true
+     },
+     {
+      "id": "sliver_005",
+      "sliver": true,
+      "area_px": 18.0,
+      "length_px": 17.3,
+      "across_px": 1.57,
+      "width_px": 1.04,
+      "near_share": 1.0,
+      "gap_median_px": 0.92,
+      "gap_largest_px": 1.54,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_006",
+      "sliver": true,
+      "area_px": 17.0,
+      "length_px": 17.1,
+      "across_px": 1.64,
+      "width_px": 0.99,
+      "near_share": 1.0,
+      "gap_median_px": 1.29,
+      "gap_largest_px": 1.98,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_007",
+      "sliver": true,
+      "area_px": 14.4,
+      "length_px": 14.8,
+      "across_px": 1.48,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 1.2,
+      "gap_largest_px": 2.02,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_008",
+      "sliver": true,
+      "area_px": 13.6,
+      "length_px": 15.2,
+      "across_px": 1.29,
+      "width_px": 0.89,
+      "near_share": 1.0,
+      "gap_median_px": 1.07,
+      "gap_largest_px": 1.58,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_009",
+      "sliver": true,
+      "area_px": 12.3,
+      "length_px": 13.1,
+      "across_px": 1.55,
+      "width_px": 0.94,
+      "near_share": 0.714,
+      "gap_median_px": 1.34,
+      "gap_largest_px": 5.12,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_010",
+      "sliver": true,
+      "area_px": 11.5,
+      "length_px": 11.9,
+      "across_px": 1.81,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 0.9,
+      "gap_largest_px": 1.35,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 2,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 25,
+      "bounding_box": [
+       570.3,
+       1253.5,
+       574.8,
+       1275.4
+      ],
+      "area_px": 24.3,
+      "length_px": 22.2,
+      "across_px": 2.04,
+      "width_px": 1.09,
+      "near_share": 1.0,
+      "gap_median_px": 1.08,
+      "gap_largest_px": 2.11
+     },
+     {
+      "of": "piece_001",
+      "hole": 26,
+      "bounding_box": [
+       1385.0,
+       754.1,
+       1393.9,
+       761.2
+      ],
+      "area_px": 14.1,
+      "length_px": 10.8,
+      "across_px": 1.77,
+      "width_px": 1.31,
+      "near_share": 1.0,
+      "gap_median_px": 1.53,
+      "gap_largest_px": 1.74
+     }
+    ],
+    "seconds": 1.8
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/SW190/work/side_t8_mask.png",
@@ -1300,7 +4438,224 @@
      "filled_pixels": 10454452
     },
     "polygon_area_px": 653365.5,
-    "seconds": 2.0
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 30.5,
+      "length_px": 16.6,
+      "across_px": 2.79,
+      "width_px": 1.84,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.77,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 11,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       873.0,
+       736.0,
+       933.0,
+       772.0
+      ],
+      "area_px": 96.5,
+      "length_px": 69.5,
+      "across_px": 3.75,
+      "width_px": 1.39,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       1001.0,
+       3306.0,
+       1017.0,
+       3327.0
+      ],
+      "area_px": 39.5,
+      "length_px": 25.8,
+      "across_px": 4.39,
+      "width_px": 1.53,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1143.0,
+       3131.0,
+       1144.0,
+       3160.0
+      ],
+      "area_px": 28.5,
+      "length_px": 29.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.92
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1142.0,
+       1815.0,
+       1150.0,
+       1831.0
+      ],
+      "area_px": 22.5,
+      "length_px": 17.4,
+      "across_px": 2.24,
+      "width_px": 1.29,
+      "near_share": 1.0,
+      "gap_median_px": 1.42,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1006.0,
+       1809.0,
+       1013.0,
+       1828.0
+      ],
+      "area_px": 21.5,
+      "length_px": 19.9,
+      "across_px": 3.16,
+      "width_px": 1.08,
+      "near_share": 1.0,
+      "gap_median_px": 1.72,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1143.0,
+       3258.0,
+       1153.0,
+       3270.0
+      ],
+      "area_px": 21.5,
+      "length_px": 15.0,
+      "across_px": 2.94,
+      "width_px": 1.43,
+      "near_share": 1.0,
+      "gap_median_px": 1.5,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       1010.0,
+       3261.0,
+       1018.0,
+       3269.0
+      ],
+      "area_px": 19.5,
+      "length_px": 10.6,
+      "across_px": 2.12,
+      "width_px": 1.84,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 1.58
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1044.0,
+       1485.0,
+       1045.0,
+       1504.0
+      ],
+      "area_px": 18.5,
+      "length_px": 19.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1006.0,
+       3243.0,
+       1009.0,
+       3257.0
+      ],
+      "area_px": 15.5,
+      "length_px": 14.0,
+      "across_px": 2.77,
+      "width_px": 1.11,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       935.0,
+       731.0,
+       946.0,
+       737.0
+      ],
+      "area_px": 14.5,
+      "length_px": 12.1,
+      "across_px": 2.36,
+      "width_px": 1.2,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.55
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1143.0,
+       2622.0,
+       1149.0,
+       2631.0
+      ],
+      "area_px": 13.5,
+      "length_px": 10.2,
+      "across_px": 2.4,
+      "width_px": 1.32,
+      "near_share": 1.0,
+      "gap_median_px": 1.45,
+      "gap_largest_px": 2.13
+     }
+    ],
+    "seconds": 1.4
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff outline curves drawn on the pictures - 2212x2000.jpg",
@@ -1368,7 +4723,58 @@
      "filled_pixels": 22755776
     },
     "polygon_area_px": 1422291.4,
-    "seconds": 1.7
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 2,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 38,
+      "bounding_box": [
+       1080.3,
+       1378.3,
+       1108.7,
+       1380.0
+      ],
+      "area_px": 19.1,
+      "length_px": 28.4,
+      "across_px": 1.64,
+      "width_px": 0.67,
+      "near_share": 1.0,
+      "gap_median_px": 0.8,
+      "gap_largest_px": 1.46
+     },
+     {
+      "of": "piece_001",
+      "hole": 39,
+      "bounding_box": [
+       502.2,
+       1538.8,
+       503.3,
+       1557.6
+      ],
+      "area_px": 14.9,
+      "length_px": 18.8,
+      "across_px": 1.02,
+      "width_px": 0.79,
+      "near_share": 1.0,
+      "gap_median_px": 0.69,
+      "gap_largest_px": 1.0
+     }
+    ],
+    "seconds": 1.9
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/SW218/work/side_t3s_mask.png",
@@ -1425,7 +4831,197 @@
      "filled_pixels": 16686110
     },
     "polygon_area_px": 1042870.5,
-    "seconds": 1.5
+    "slivers": 3,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 1,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 36.5,
+      "length_px": 21.9,
+      "across_px": 2.62,
+      "width_px": 1.66,
+      "near_share": 1.0,
+      "gap_median_px": 1.03,
+      "gap_largest_px": 1.41,
+      "inside_a_hole_of_a_larger_piece": true
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 31.5,
+      "length_px": 18.6,
+      "across_px": 2.46,
+      "width_px": 1.69,
+      "near_share": 1.0,
+      "gap_median_px": 1.94,
+      "gap_largest_px": 2.65,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 15.5,
+      "length_px": 11.6,
+      "across_px": 2.24,
+      "width_px": 1.33,
+      "near_share": 1.0,
+      "gap_median_px": 1.59,
+      "gap_largest_px": 2.13,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 8,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 36,
+      "bounding_box": [
+       921.0,
+       3226.0,
+       928.0,
+       3273.0
+      ],
+      "area_px": 56.5,
+      "length_px": 47.4,
+      "across_px": 3.11,
+      "width_px": 1.19,
+      "near_share": 1.0,
+      "gap_median_px": 1.86,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 37,
+      "bounding_box": [
+       824.0,
+       2162.0,
+       842.0,
+       2198.0
+      ],
+      "area_px": 42.5,
+      "length_px": 39.8,
+      "across_px": 1.79,
+      "width_px": 1.07,
+      "near_share": 1.0,
+      "gap_median_px": 2.13,
+      "gap_largest_px": 2.84
+     },
+     {
+      "of": "piece_001",
+      "hole": 38,
+      "bounding_box": [
+       1010.0,
+       3242.0,
+       1014.0,
+       3266.0
+      ],
+      "area_px": 30.5,
+      "length_px": 24.2,
+      "across_px": 2.25,
+      "width_px": 1.26,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 39,
+      "bounding_box": [
+       884.0,
+       2282.0,
+       895.0,
+       2301.0
+      ],
+      "area_px": 27.5,
+      "length_px": 21.4,
+      "across_px": 2.4,
+      "width_px": 1.28,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.24
+     },
+     {
+      "of": "piece_001",
+      "hole": 40,
+      "bounding_box": [
+       876.0,
+       2266.0,
+       884.0,
+       2281.0
+      ],
+      "area_px": 17.5,
+      "length_px": 16.5,
+      "across_px": 1.79,
+      "width_px": 1.06,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.17
+     },
+     {
+      "of": "piece_001",
+      "hole": 41,
+      "bounding_box": [
+       1019.0,
+       3410.0,
+       1022.0,
+       3423.0
+      ],
+      "area_px": 16.5,
+      "length_px": 13.0,
+      "across_px": 2.99,
+      "width_px": 1.27,
+      "near_share": 1.0,
+      "gap_median_px": 2.58,
+      "gap_largest_px": 3.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 42,
+      "bounding_box": [
+       1128.0,
+       446.0,
+       1137.0,
+       454.0
+      ],
+      "area_px": 14.5,
+      "length_px": 11.4,
+      "across_px": 1.92,
+      "width_px": 1.27,
+      "near_share": 1.0,
+      "gap_median_px": 1.56,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 43,
+      "bounding_box": [
+       1119.0,
+       3387.0,
+       1124.0,
+       3396.0
+      ],
+      "area_px": 14.5,
+      "length_px": 9.8,
+      "across_px": 2.6,
+      "width_px": 1.47,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.12
+     }
+    ],
+    "seconds": 2.1
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail outline curves drawn on the pictures - 2212x2000.jpg",
@@ -1493,7 +5089,75 @@
      "filled_pixels": 40661286
     },
     "polygon_area_px": 2541341.0,
-    "seconds": 1.8
+    "slivers": 0,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [],
+    "thin_slit_holes": 3,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_002",
+      "hole": 1,
+      "bounding_box": [
+       1838.2,
+       1378.3,
+       1838.8,
+       1430.7
+      ],
+      "area_px": 20.7,
+      "length_px": 52.4,
+      "across_px": 0.53,
+      "width_px": 0.39,
+      "near_share": 1.0,
+      "gap_median_px": 2.06,
+      "gap_largest_px": 2.44
+     },
+     {
+      "of": "piece_002",
+      "hole": 2,
+      "bounding_box": [
+       1839.2,
+       1292.2,
+       1839.9,
+       1338.2
+      ],
+      "area_px": 19.1,
+      "length_px": 46.1,
+      "across_px": 0.7,
+      "width_px": 0.42,
+      "near_share": 1.0,
+      "gap_median_px": 1.93,
+      "gap_largest_px": 2.43
+     },
+     {
+      "of": "piece_002",
+      "hole": 3,
+      "bounding_box": [
+       1841.1,
+       1230.2,
+       1842.5,
+       1249.5
+      ],
+      "area_px": 13.1,
+      "length_px": 19.3,
+      "across_px": 1.2,
+      "width_px": 0.68,
+      "near_share": 1.0,
+      "gap_median_px": 0.92,
+      "gap_largest_px": 1.51
+     }
+    ],
+    "seconds": 1.2
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/TR157/work/side_t1f_mask.png",
@@ -1550,6 +5214,155 @@
      "filled_pixels": 17218758
     },
     "polygon_area_px": 1076193.5,
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 20.5,
+      "length_px": 11.2,
+      "across_px": 2.68,
+      "width_px": 1.83,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.65,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 7,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       592.0,
+       976.0,
+       593.0,
+       1003.0
+      ],
+      "area_px": 26.5,
+      "length_px": 27.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       423.0,
+       3475.0,
+       431.0,
+       3480.0
+      ],
+      "area_px": 19.5,
+      "length_px": 8.4,
+      "across_px": 3.94,
+      "width_px": 2.32,
+      "near_share": 1.0,
+      "gap_median_px": 3.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       592.0,
+       1012.0,
+       593.0,
+       1027.0
+      ],
+      "area_px": 14.5,
+      "length_px": 15.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_002",
+      "hole": 1,
+      "bounding_box": [
+       1564.0,
+       919.0,
+       1565.0,
+       1045.0
+      ],
+      "area_px": 125.5,
+      "length_px": 126.0,
+      "across_px": 1.0,
+      "width_px": 1.0,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_002",
+      "hole": 2,
+      "bounding_box": [
+       1635.0,
+       1631.0,
+       1637.0,
+       1653.0
+      ],
+      "area_px": 33.5,
+      "length_px": 22.0,
+      "across_px": 2.0,
+      "width_px": 1.52,
+      "near_share": 1.0,
+      "gap_median_px": 1.77,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_002",
+      "hole": 3,
+      "bounding_box": [
+       1635.0,
+       946.0,
+       1637.0,
+       958.0
+      ],
+      "area_px": 17.5,
+      "length_px": 12.0,
+      "across_px": 2.0,
+      "width_px": 1.46,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.94
+     },
+     {
+      "of": "piece_002",
+      "hole": 4,
+      "bounding_box": [
+       1564.0,
+       1085.0,
+       1565.0,
+       1103.0
+      ],
+      "area_px": 17.5,
+      "length_px": 18.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     }
+    ],
     "seconds": 1.3
    }
   },
@@ -1618,7 +5431,139 @@
      "filled_pixels": 37455317
     },
     "polygon_area_px": 2340953.6,
-    "seconds": 1.3
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 1,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 12.3,
+      "length_px": 11.5,
+      "across_px": 2.05,
+      "width_px": 1.07,
+      "near_share": 1.0,
+      "gap_median_px": 1.71,
+      "gap_largest_px": 2.02,
+      "inside_a_hole_of_a_larger_piece": true
+     }
+    ],
+    "thin_slit_holes": 6,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 33,
+      "bounding_box": [
+       606.7,
+       2291.1,
+       635.8,
+       2313.3
+      ],
+      "area_px": 41.7,
+      "length_px": 36.1,
+      "across_px": 1.84,
+      "width_px": 1.15,
+      "near_share": 1.0,
+      "gap_median_px": 1.59,
+      "gap_largest_px": 2.08
+     },
+     {
+      "of": "piece_001",
+      "hole": 34,
+      "bounding_box": [
+       451.4,
+       2144.2,
+       469.6,
+       2164.7
+      ],
+      "area_px": 35.0,
+      "length_px": 26.6,
+      "across_px": 2.05,
+      "width_px": 1.31,
+      "near_share": 1.0,
+      "gap_median_px": 1.42,
+      "gap_largest_px": 1.95
+     },
+     {
+      "of": "piece_001",
+      "hole": 35,
+      "bounding_box": [
+       475.2,
+       2170.5,
+       489.8,
+       2186.5
+      ],
+      "area_px": 32.1,
+      "length_px": 20.9,
+      "across_px": 2.24,
+      "width_px": 1.54,
+      "near_share": 1.0,
+      "gap_median_px": 1.46,
+      "gap_largest_px": 2.15
+     },
+     {
+      "of": "piece_001",
+      "hole": 36,
+      "bounding_box": [
+       434.8,
+       2124.1,
+       451.8,
+       2144.4
+      ],
+      "area_px": 31.9,
+      "length_px": 26.0,
+      "across_px": 2.0,
+      "width_px": 1.23,
+      "near_share": 1.0,
+      "gap_median_px": 1.68,
+      "gap_largest_px": 2.2
+     },
+     {
+      "of": "piece_001",
+      "hole": 37,
+      "bounding_box": [
+       635.7,
+       2313.1,
+       657.9,
+       2329.3
+      ],
+      "area_px": 30.4,
+      "length_px": 26.9,
+      "across_px": 1.81,
+      "width_px": 1.13,
+      "near_share": 1.0,
+      "gap_median_px": 1.62,
+      "gap_largest_px": 1.86
+     },
+     {
+      "of": "piece_001",
+      "hole": 38,
+      "bounding_box": [
+       657.8,
+       2329.2,
+       667.8,
+       2336.1
+      ],
+      "area_px": 13.2,
+      "length_px": 11.7,
+      "across_px": 1.64,
+      "width_px": 1.13,
+      "near_share": 1.0,
+      "gap_median_px": 1.67,
+      "gap_largest_px": 1.86
+     }
+    ],
+    "seconds": 2.0
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/TR251/work/side_t5m_mask.png",
@@ -1675,7 +5620,90 @@
      "filled_pixels": 14999456
     },
     "polygon_area_px": 937469.0,
-    "seconds": 1.1
+    "slivers": 4,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 19.5,
+      "length_px": 11.0,
+      "across_px": 2.0,
+      "width_px": 1.77,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 18.5,
+      "length_px": 11.0,
+      "across_px": 2.0,
+      "width_px": 1.68,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.41,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 15.5,
+      "length_px": 12.0,
+      "across_px": 2.0,
+      "width_px": 1.29,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_004",
+      "sliver": true,
+      "area_px": 13.5,
+      "length_px": 14.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.02,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 1,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 1,
+      "bounding_box": [
+       1179.0,
+       1987.0,
+       1181.0,
+       1995.0
+      ],
+      "area_px": 13.5,
+      "length_px": 8.0,
+      "across_px": 2.0,
+      "width_px": 1.69,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5
+     }
+    ],
+    "seconds": 2.1
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre outline curves drawn on the pictures - 2212x2000.jpg",
@@ -1743,7 +5771,83 @@
      "filled_pixels": 23247397
     },
     "polygon_area_px": 1452956.1,
-    "seconds": 1.4
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 1,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 13.2,
+      "length_px": 7.0,
+      "across_px": 3.74,
+      "width_px": 1.88,
+      "near_share": 0.625,
+      "gap_median_px": 3.01,
+      "gap_largest_px": 5.39,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 12.7,
+      "length_px": 22.9,
+      "across_px": 0.79,
+      "width_px": 0.55,
+      "near_share": 1.0,
+      "gap_median_px": 0.93,
+      "gap_largest_px": 1.33,
+      "inside_a_hole_of_a_larger_piece": true
+     }
+    ],
+    "thin_slit_holes": 2,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 18,
+      "bounding_box": [
+       1060.7,
+       3682.2,
+       1067.1,
+       3685.2
+      ],
+      "area_px": 16.6,
+      "length_px": 6.4,
+      "across_px": 3.01,
+      "width_px": 2.59,
+      "near_share": 1.0,
+      "gap_median_px": 0.73,
+      "gap_largest_px": 1.09
+     },
+     {
+      "of": "piece_001",
+      "hole": 19,
+      "bounding_box": [
+       995.0,
+       3130.3,
+       995.8,
+       3156.0
+      ],
+      "area_px": 9.8,
+      "length_px": 25.7,
+      "across_px": 0.65,
+      "width_px": 0.38,
+      "near_share": 1.0,
+      "gap_median_px": 1.15,
+      "gap_largest_px": 1.58
+     }
+    ],
+    "seconds": 2.1
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/TR284/work/side_t1f_mask.png",
@@ -1800,7 +5904,117 @@
      "filled_pixels": 18263850
     },
     "polygon_area_px": 1141476.0,
-    "seconds": 2.1
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 1,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 67.5,
+      "length_px": 35.0,
+      "across_px": 2.0,
+      "width_px": 1.93,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 19.5,
+      "length_px": 12.6,
+      "across_px": 2.6,
+      "width_px": 1.54,
+      "near_share": 1.0,
+      "gap_median_px": 0.75,
+      "gap_largest_px": 1.41,
+      "inside_a_hole_of_a_larger_piece": true
+     }
+    ],
+    "thin_slit_holes": 4,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       1253.0,
+       246.0,
+       1256.0,
+       265.0
+      ],
+      "area_px": 34.5,
+      "length_px": 19.0,
+      "across_px": 2.99,
+      "width_px": 1.81,
+      "near_share": 1.0,
+      "gap_median_px": 1.06,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1384.0,
+       1411.0,
+       1386.0,
+       1422.0
+      ],
+      "area_px": 16.5,
+      "length_px": 11.0,
+      "across_px": 2.0,
+      "width_px": 1.5,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1377.0,
+       1356.0,
+       1380.0,
+       1364.0
+      ],
+      "area_px": 14.5,
+      "length_px": 8.2,
+      "across_px": 2.85,
+      "width_px": 1.76,
+      "near_share": 1.0,
+      "gap_median_px": 1.17,
+      "gap_largest_px": 2.17
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       1005.0,
+       2345.0,
+       1007.0,
+       2355.0
+      ],
+      "area_px": 14.5,
+      "length_px": 10.0,
+      "across_px": 2.0,
+      "width_px": 1.45,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     }
+    ],
+    "seconds": 2.4
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul outline curves drawn on the pictures - 2212x2000.jpg",
@@ -1868,7 +6082,117 @@
      "filled_pixels": 34676418
     },
     "polygon_area_px": 2167281.1,
-    "seconds": 1.3
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 15.5,
+      "length_px": 26.9,
+      "across_px": 1.21,
+      "width_px": 0.58,
+      "near_share": 1.0,
+      "gap_median_px": 1.1,
+      "gap_largest_px": 1.37,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 7.3,
+      "length_px": 56.8,
+      "across_px": 0.26,
+      "width_px": 0.13,
+      "near_share": 1.0,
+      "gap_median_px": 1.06,
+      "gap_largest_px": 1.23,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 4,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       560.2,
+       1044.3,
+       567.1,
+       1075.5
+      ],
+      "area_px": 26.1,
+      "length_px": 31.7,
+      "across_px": 1.61,
+      "width_px": 0.82,
+      "near_share": 1.0,
+      "gap_median_px": 1.22,
+      "gap_largest_px": 1.77
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       155.7,
+       1746.9,
+       157.7,
+       1768.4
+      ],
+      "area_px": 20.3,
+      "length_px": 21.5,
+      "across_px": 1.71,
+      "width_px": 0.95,
+      "near_share": 1.0,
+      "gap_median_px": 0.93,
+      "gap_largest_px": 1.54
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       157.8,
+       1704.1,
+       159.9,
+       1720.5
+      ],
+      "area_px": 21.4,
+      "length_px": 16.4,
+      "across_px": 2.07,
+      "width_px": 1.3,
+      "near_share": 1.0,
+      "gap_median_px": 0.81,
+      "gap_largest_px": 1.08
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       156.7,
+       1722.2,
+       158.8,
+       1737.2
+      ],
+      "area_px": 22.1,
+      "length_px": 15.1,
+      "across_px": 2.16,
+      "width_px": 1.47,
+      "near_share": 1.0,
+      "gap_median_px": 0.4,
+      "gap_largest_px": 1.01
+     }
+    ],
+    "seconds": 2.1
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/TR287/work/side_t4_mask.png",
@@ -1925,7 +6249,299 @@
      "filled_pixels": 19108266
     },
     "polygon_area_px": 1194270.5,
-    "seconds": 1.3
+    "slivers": 3,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 39.5,
+      "length_px": 24.1,
+      "across_px": 2.39,
+      "width_px": 1.64,
+      "near_share": 1.0,
+      "gap_median_px": 0.71,
+      "gap_largest_px": 1.41,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 25.5,
+      "length_px": 13.1,
+      "across_px": 3.85,
+      "width_px": 1.94,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 19.5,
+      "length_px": 10.0,
+      "across_px": 3.0,
+      "width_px": 1.95,
+      "near_share": 1.0,
+      "gap_median_px": 1.18,
+      "gap_largest_px": 1.94,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 14,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       1472.0,
+       520.0,
+       1496.0,
+       546.0
+      ],
+      "area_px": 46.5,
+      "length_px": 34.7,
+      "across_px": 2.5,
+      "width_px": 1.34,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.55
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1424.0,
+       2535.0,
+       1442.0,
+       2551.0
+      ],
+      "area_px": 35.5,
+      "length_px": 23.4,
+      "across_px": 2.64,
+      "width_px": 1.52,
+      "near_share": 1.0,
+      "gap_median_px": 1.44,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1251.0,
+       444.0,
+       1269.0,
+       460.0
+      ],
+      "area_px": 29.5,
+      "length_px": 23.3,
+      "across_px": 2.12,
+      "width_px": 1.26,
+      "near_share": 1.0,
+      "gap_median_px": 1.8,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       856.0,
+       2338.0,
+       858.0,
+       2365.0
+      ],
+      "area_px": 26.5,
+      "length_px": 27.0,
+      "across_px": 1.96,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 1.18,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       778.0,
+       2385.0,
+       779.0,
+       2409.0
+      ],
+      "area_px": 23.5,
+      "length_px": 24.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       1430.0,
+       1607.0,
+       1449.0,
+       1627.0
+      ],
+      "area_px": 22.5,
+      "length_px": 26.9,
+      "across_px": 1.41,
+      "width_px": 0.84,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 1.47
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1104.0,
+       654.0,
+       1117.0,
+       666.0
+      ],
+      "area_px": 21.5,
+      "length_px": 17.0,
+      "across_px": 1.41,
+      "width_px": 1.27,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1437.0,
+       890.0,
+       1450.0,
+       900.0
+      ],
+      "area_px": 20.5,
+      "length_px": 15.8,
+      "across_px": 2.22,
+      "width_px": 1.3,
+      "near_share": 1.0,
+      "gap_median_px": 1.43,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       1095.0,
+       198.0,
+       1098.0,
+       213.0
+      ],
+      "area_px": 17.5,
+      "length_px": 14.9,
+      "across_px": 2.77,
+      "width_px": 1.17,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.66
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1240.0,
+       2617.0,
+       1250.0,
+       2627.0
+      ],
+      "area_px": 17.5,
+      "length_px": 13.4,
+      "across_px": 1.41,
+      "width_px": 1.3,
+      "near_share": 1.0,
+      "gap_median_px": 1.44,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       1031.0,
+       396.0,
+       1046.0,
+       406.0
+      ],
+      "area_px": 15.5,
+      "length_px": 17.5,
+      "across_px": 1.8,
+      "width_px": 0.89,
+      "near_share": 1.0,
+      "gap_median_px": 1.59,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 17,
+      "bounding_box": [
+       1460.0,
+       2081.0,
+       1470.0,
+       2087.0
+      ],
+      "area_px": 14.5,
+      "length_px": 10.6,
+      "across_px": 2.54,
+      "width_px": 1.37,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.3
+     },
+     {
+      "of": "piece_001",
+      "hole": 18,
+      "bounding_box": [
+       1100.0,
+       180.0,
+       1106.0,
+       189.0
+      ],
+      "area_px": 12.5,
+      "length_px": 10.3,
+      "across_px": 2.36,
+      "width_px": 1.21,
+      "near_share": 1.0,
+      "gap_median_px": 1.59,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 19,
+      "bounding_box": [
+       813.0,
+       2284.0,
+       821.0,
+       2293.0
+      ],
+      "area_px": 12.5,
+      "length_px": 11.3,
+      "across_px": 1.41,
+      "width_px": 1.1,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     }
+    ],
+    "seconds": 2.1
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe outline curves drawn on the pictures - 2212x2000.jpg",
@@ -1993,7 +6609,66 @@
      "filled_pixels": 29517590
     },
     "polygon_area_px": 1844880.7,
-    "seconds": 1.3
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 38.9,
+      "length_px": 35.3,
+      "across_px": 1.84,
+      "width_px": 1.1,
+      "near_share": 1.0,
+      "gap_median_px": 0.88,
+      "gap_largest_px": 1.87,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 23.9,
+      "length_px": 16.7,
+      "across_px": 2.07,
+      "width_px": 1.43,
+      "near_share": 0.588,
+      "gap_median_px": 3.3,
+      "gap_largest_px": 5.03,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 1,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       1140.7,
+       3651.3,
+       1147.8,
+       3659.6
+      ],
+      "area_px": 16.0,
+      "length_px": 10.6,
+      "across_px": 2.06,
+      "width_px": 1.51,
+      "near_share": 1.0,
+      "gap_median_px": 2.07,
+      "gap_largest_px": 3.16
+     }
+    ],
+    "seconds": 2.6
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/TR54/work/side_t3_mask.png",
@@ -2050,7 +6725,122 @@
      "filled_pixels": 11389042
     },
     "polygon_area_px": 711816.0,
-    "seconds": 1.4
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 14.5,
+      "length_px": 14.0,
+      "across_px": 1.99,
+      "width_px": 1.03,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 5,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1124.0,
+       1322.0,
+       1127.0,
+       1337.0
+      ],
+      "area_px": 27.5,
+      "length_px": 15.0,
+      "across_px": 3.0,
+      "width_px": 1.83,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       1056.0,
+       290.0,
+       1057.0,
+       310.0
+      ],
+      "area_px": 19.5,
+      "length_px": 20.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1238.0,
+       2859.0,
+       1254.0,
+       2866.0
+      ],
+      "area_px": 18.5,
+      "length_px": 17.1,
+      "across_px": 2.23,
+      "width_px": 1.08,
+      "near_share": 1.0,
+      "gap_median_px": 1.7,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       850.0,
+       2517.0,
+       854.0,
+       2530.0
+      ],
+      "area_px": 15.5,
+      "length_px": 13.3,
+      "across_px": 2.16,
+      "width_px": 1.16,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.36
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       956.0,
+       3546.0,
+       958.0,
+       3554.0
+      ],
+      "area_px": 12.5,
+      "length_px": 8.0,
+      "across_px": 2.0,
+      "width_px": 1.56,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 3.5
+     }
+    ],
+    "seconds": 1.5
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre outline curves drawn on the pictures - 2212x2000.jpg",
@@ -2118,7 +6908,117 @@
      "filled_pixels": 38424599
     },
     "polygon_area_px": 2401519.8,
-    "seconds": 1.2
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 24.4,
+      "length_px": 12.5,
+      "across_px": 2.65,
+      "width_px": 1.95,
+      "near_share": 1.0,
+      "gap_median_px": 1.54,
+      "gap_largest_px": 2.78,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 12.8,
+      "length_px": 8.0,
+      "across_px": 2.02,
+      "width_px": 1.6,
+      "near_share": 0.889,
+      "gap_median_px": 2.05,
+      "gap_largest_px": 3.85,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 4,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 1,
+      "bounding_box": [
+       1222.1,
+       3582.0,
+       1244.2,
+       3624.0
+      ],
+      "area_px": 64.8,
+      "length_px": 46.9,
+      "across_px": 3.52,
+      "width_px": 1.38,
+      "near_share": 1.0,
+      "gap_median_px": 2.09,
+      "gap_largest_px": 2.6
+     },
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1256.9,
+       3545.2,
+       1272.1,
+       3558.5
+      ],
+      "area_px": 28.3,
+      "length_px": 19.9,
+      "across_px": 3.6,
+      "width_px": 1.42,
+      "near_share": 1.0,
+      "gap_median_px": 1.38,
+      "gap_largest_px": 2.39
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       910.8,
+       3544.2,
+       921.6,
+       3557.5
+      ],
+      "area_px": 19.3,
+      "length_px": 16.8,
+      "across_px": 2.25,
+      "width_px": 1.14,
+      "near_share": 1.0,
+      "gap_median_px": 2.52,
+      "gap_largest_px": 2.74
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1211.7,
+       3624.0,
+       1222.0,
+       3636.3
+      ],
+      "area_px": 19.1,
+      "length_px": 15.2,
+      "across_px": 1.6,
+      "width_px": 1.26,
+      "near_share": 1.0,
+      "gap_median_px": 1.35,
+      "gap_largest_px": 1.95
+     }
+    ],
+    "seconds": 1.3
    },
    "strict front view": {
     "mask_file": "/home/user/workspace/mw/views/TR94/work/front_t1_mask.png",
@@ -2175,7 +7075,309 @@
      "filled_pixels": 35168178
     },
     "polygon_area_px": 2198022.0,
-    "seconds": 1.2
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 16.5,
+      "length_px": 17.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 16,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 1,
+      "bounding_box": [
+       909.0,
+       3458.0,
+       956.0,
+       3537.0
+      ],
+      "area_px": 132.5,
+      "length_px": 91.4,
+      "across_px": 11.4,
+      "width_px": 1.45,
+      "near_share": 1.0,
+      "gap_median_px": 1.43,
+      "gap_largest_px": 2.36
+     },
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1179.0,
+       3245.0,
+       1202.0,
+       3272.0
+      ],
+      "area_px": 46.5,
+      "length_px": 34.8,
+      "across_px": 2.35,
+      "width_px": 1.34,
+      "near_share": 1.0,
+      "gap_median_px": 1.43,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       982.0,
+       3247.0,
+       1003.0,
+       3271.0
+      ],
+      "area_px": 39.5,
+      "length_px": 31.2,
+      "across_px": 2.45,
+      "width_px": 1.27,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.4
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1257.0,
+       3541.0,
+       1274.0,
+       3562.0
+      ],
+      "area_px": 37.5,
+      "length_px": 26.4,
+      "across_px": 3.55,
+      "width_px": 1.42,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       911.0,
+       3550.0,
+       927.0,
+       3563.0
+      ],
+      "area_px": 31.5,
+      "length_px": 20.0,
+      "across_px": 3.33,
+      "width_px": 1.58,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.47
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       297.0,
+       229.0,
+       310.0,
+       247.0
+      ],
+      "area_px": 30.5,
+      "length_px": 21.6,
+      "across_px": 4.2,
+      "width_px": 1.41,
+      "near_share": 1.0,
+      "gap_median_px": 1.66,
+      "gap_largest_px": 2.33
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       954.0,
+       3615.0,
+       962.0,
+       3627.0
+      ],
+      "area_px": 29.5,
+      "length_px": 13.9,
+      "across_px": 3.33,
+      "width_px": 2.13,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.47
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1257.0,
+       3514.0,
+       1272.0,
+       3531.0
+      ],
+      "area_px": 28.5,
+      "length_px": 22.0,
+      "across_px": 3.27,
+      "width_px": 1.3,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       275.0,
+       894.0,
+       276.0,
+       919.0
+      ],
+      "area_px": 24.5,
+      "length_px": 25.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       1186.0,
+       2624.0,
+       1200.0,
+       2639.0
+      ],
+      "area_px": 21.5,
+      "length_px": 19.8,
+      "across_px": 2.47,
+      "width_px": 1.08,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       1242.0,
+       3498.0,
+       1252.0,
+       3512.0
+      ],
+      "area_px": 21.5,
+      "length_px": 16.6,
+      "across_px": 2.4,
+      "width_px": 1.3,
+      "near_share": 1.0,
+      "gap_median_px": 1.51,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1191.0,
+       3295.0,
+       1201.0,
+       3308.0
+      ],
+      "area_px": 18.5,
+      "length_px": 15.8,
+      "across_px": 2.05,
+      "width_px": 1.17,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.47
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       1224.0,
+       3611.0,
+       1232.0,
+       3623.0
+      ],
+      "area_px": 15.5,
+      "length_px": 13.8,
+      "across_px": 2.2,
+      "width_px": 1.12,
+      "near_share": 1.0,
+      "gap_median_px": 1.88,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       1211.0,
+       3629.0,
+       1219.0,
+       3637.0
+      ],
+      "area_px": 15.5,
+      "length_px": 9.9,
+      "across_px": 2.83,
+      "width_px": 1.57,
+      "near_share": 1.0,
+      "gap_median_px": 2.18,
+      "gap_largest_px": 2.83
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       983.0,
+       2627.0,
+       995.0,
+       2639.0
+      ],
+      "area_px": 14.5,
+      "length_px": 16.3,
+      "across_px": 1.41,
+      "width_px": 0.89,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       935.0,
+       3576.0,
+       940.0,
+       3585.0
+      ],
+      "area_px": 12.5,
+      "length_px": 9.8,
+      "across_px": 2.36,
+      "width_px": 1.27,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.12
+     }
+    ],
+    "seconds": 1.5
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/TR94/work/side_t2_mask.png",
@@ -2232,7 +7434,304 @@
      "filled_pixels": 23866246
     },
     "polygon_area_px": 1491641.0,
-    "seconds": 1.4
+    "slivers": 2,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 15.5,
+      "length_px": 13.0,
+      "across_px": 2.0,
+      "width_px": 1.19,
+      "near_share": 1.0,
+      "gap_median_px": 1.67,
+      "gap_largest_px": 2.92,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 13.5,
+      "length_px": 9.9,
+      "across_px": 1.41,
+      "width_px": 1.36,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 1.41,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 15,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 1,
+      "bounding_box": [
+       908.0,
+       3509.0,
+       937.0,
+       3540.0
+      ],
+      "area_px": 59.5,
+      "length_px": 41.7,
+      "across_px": 4.24,
+      "width_px": 1.43,
+      "near_share": 1.0,
+      "gap_median_px": 1.97,
+      "gap_largest_px": 2.14
+     },
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1177.0,
+       3247.0,
+       1204.0,
+       3278.0
+      ],
+      "area_px": 56.5,
+      "length_px": 40.5,
+      "across_px": 3.04,
+      "width_px": 1.4,
+      "near_share": 1.0,
+      "gap_median_px": 1.41,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       933.0,
+       3582.0,
+       941.0,
+       3598.0
+      ],
+      "area_px": 31.5,
+      "length_px": 17.0,
+      "across_px": 3.56,
+      "width_px": 1.85,
+      "near_share": 1.0,
+      "gap_median_px": 1.8,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       949.0,
+       1313.0,
+       969.0,
+       1333.0
+      ],
+      "area_px": 28.5,
+      "length_px": 27.6,
+      "across_px": 2.12,
+      "width_px": 1.03,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.83
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       911.0,
+       3554.0,
+       920.0,
+       3564.0
+      ],
+      "area_px": 22.5,
+      "length_px": 12.7,
+      "across_px": 2.83,
+      "width_px": 1.77,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       999.0,
+       2654.0,
+       1007.0,
+       2663.0
+      ],
+      "area_px": 19.5,
+      "length_px": 11.3,
+      "across_px": 2.12,
+      "width_px": 1.72,
+      "near_share": 1.0,
+      "gap_median_px": 2.11,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 7,
+      "bounding_box": [
+       1186.0,
+       2629.0,
+       1197.0,
+       2639.0
+      ],
+      "area_px": 18.5,
+      "length_px": 14.1,
+      "across_px": 1.41,
+      "width_px": 1.31,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 8,
+      "bounding_box": [
+       1260.0,
+       3551.0,
+       1271.0,
+       3564.0
+      ],
+      "area_px": 18.5,
+      "length_px": 16.3,
+      "across_px": 2.12,
+      "width_px": 1.14,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.14
+     },
+     {
+      "of": "piece_001",
+      "hole": 9,
+      "bounding_box": [
+       981.0,
+       2960.0,
+       982.0,
+       2977.0
+      ],
+      "area_px": 16.5,
+      "length_px": 17.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0
+     },
+     {
+      "of": "piece_001",
+      "hole": 10,
+      "bounding_box": [
+       575.0,
+       1002.0,
+       582.0,
+       1015.0
+      ],
+      "area_px": 14.5,
+      "length_px": 14.3,
+      "across_px": 1.79,
+      "width_px": 1.01,
+      "near_share": 1.0,
+      "gap_median_px": 2.06,
+      "gap_largest_px": 2.24
+     },
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       987.0,
+       2582.0,
+       995.0,
+       2592.0
+      ],
+      "area_px": 14.5,
+      "length_px": 12.2,
+      "across_px": 2.2,
+      "width_px": 1.19,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.3
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1153.0,
+       3673.0,
+       1163.0,
+       3678.0
+      ],
+      "area_px": 14.5,
+      "length_px": 10.7,
+      "across_px": 2.24,
+      "width_px": 1.35,
+      "near_share": 1.0,
+      "gap_median_px": 2.92,
+      "gap_largest_px": 3.16
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       987.0,
+       2633.0,
+       996.0,
+       2642.0
+      ],
+      "area_px": 13.5,
+      "length_px": 12.0,
+      "across_px": 1.41,
+      "width_px": 1.12,
+      "near_share": 1.0,
+      "gap_median_px": 1.94,
+      "gap_largest_px": 2.17
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       992.0,
+       3251.0,
+       1000.0,
+       3259.0
+      ],
+      "area_px": 13.5,
+      "length_px": 10.6,
+      "across_px": 1.41,
+      "width_px": 1.27,
+      "near_share": 1.0,
+      "gap_median_px": 2.12,
+      "gap_largest_px": 2.12
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1197.0,
+       2980.0,
+       1198.0,
+       2993.0
+      ],
+      "area_px": 12.5,
+      "length_px": 13.0,
+      "across_px": 1.0,
+      "width_px": 0.96,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     }
+    ],
+    "seconds": 1.5
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet outline curves drawn on the pictures - 3318x2000.jpg",

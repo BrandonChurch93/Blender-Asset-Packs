@@ -125,21 +125,21 @@
    "holes": 13,
    "pieces_under_2000_px": [
     [
-     43.5,
-     [
-      1043,
-      2447,
-      1064,
-      2452
-     ]
-    ],
-    [
      26.5,
      [
       1152,
       3681,
       1159,
       3687
+     ]
+    ],
+    [
+     43.5,
+     [
+      1043,
+      2447,
+      1064,
+      2452
      ]
     ],
     [
@@ -1858,84 +1858,84 @@
   },
   "side view": {
    "pieces": 2,
-   "holes": 10,
+   "holes": 15,
    "pieces_under_2000_px": [
     [
-     15.5,
+     30.5,
      [
-      1018,
-      1318,
-      1024,
-      1324
+      1527,
+      889,
+      1541,
+      899
      ]
     ]
    ],
    "mask_is": "hard (0 pixels of part cover)",
-   "groups_if_corner_contacts_joined_at_half_cover": 3,
-   "groups_at_one_eighth_cover": 3,
+   "groups_if_corner_contacts_joined_at_half_cover": 1,
+   "groups_at_one_eighth_cover": 1,
    "curve_ends_short_of_one_eighth_cover_px_left_top_right_bottom": [
     0.0,
     0.0,
     0.0,
     0.0
    ],
-   "pixels_inside_the_curve": 624826,
-   "thin_kept_pixels_in_parts_under_2_px_wide": 6452,
-   "cover_left_outside_pixels": 62,
-   "cover_left_outside_groups": 27,
+   "pixels_inside_the_curve": 653359,
+   "thin_kept_pixels_in_parts_under_2_px_wide": 7453,
+   "cover_left_outside_pixels": 44,
+   "cover_left_outside_groups": 20,
    "largest_groups_left_outside": [
     [
-     8,
+     5,
      [
-      1017,
-      2535,
-      1022,
-      2540
-     ]
-    ],
-    [
-     6,
-     [
-      1128,
-      1668,
-      1129,
-      1674
-     ]
-    ],
-    [
-     6,
-     [
-      1022,
-      2010,
-      1023,
-      2016
-     ]
-    ],
-    [
-     6,
-     [
-      1021,
-      2048,
-      1023,
-      2052
+      1470,
+      927,
+      1474,
+      931
      ]
     ],
     [
      5,
      [
+      1015,
+      3151,
       1019,
-      2498,
-      1023,
-      2500
+      3156
+     ]
+    ],
+    [
+     4,
+     [
+      1156,
+      2568,
+      1157,
+      2572
+     ]
+    ],
+    [
+     4,
+     [
+      1034,
+      683,
+      1035,
+      687
+     ]
+    ],
+    [
+     4,
+     [
+      1016,
+      1784,
+      1019,
+      1787
      ]
     ],
     [
      3,
      [
-      1488,
-      1159,
-      1491,
-      1160
+      676,
+      1167,
+      677,
+      1170
      ]
     ]
    ]
@@ -2395,10 +2395,10 @@
     0.0,
     0.0
    ],
-   "pixels_inside_the_curve": 1075413,
-   "thin_kept_pixels_in_parts_under_2_px_wide": 7846,
-   "cover_left_outside_pixels": 36,
-   "cover_left_outside_groups": 13,
+   "pixels_inside_the_curve": 1076191,
+   "thin_kept_pixels_in_parts_under_2_px_wide": 7811,
+   "cover_left_outside_pixels": 33,
+   "cover_left_outside_groups": 12,
    "largest_groups_left_outside": [
     [
      12,
@@ -2437,21 +2437,21 @@
      ]
     ],
     [
-     3,
-     [
-      581,
-      2122,
-      582,
-      2125
-     ]
-    ],
-    [
      2,
      [
       1699,
       2580,
       1700,
       2582
+     ]
+    ],
+    [
+     2,
+     [
+      1499,
+      3445,
+      1500,
+      3447
      ]
     ]
    ]
@@ -2780,10 +2780,10 @@
     0.0,
     0.0
    ],
-   "pixels_inside_the_curve": 1140715,
-   "thin_kept_pixels_in_parts_under_2_px_wide": 6923,
-   "cover_left_outside_pixels": 111,
-   "cover_left_outside_groups": 48,
+   "pixels_inside_the_curve": 1141473,
+   "thin_kept_pixels_in_parts_under_2_px_wide": 6854,
+   "cover_left_outside_pixels": 102,
+   "cover_left_outside_groups": 45,
    "largest_groups_left_outside": [
     [
      8,
@@ -3489,5 +3489,6 @@
     ]
    ]
   }
- }
+ },
+ "slivers": {}
 }
