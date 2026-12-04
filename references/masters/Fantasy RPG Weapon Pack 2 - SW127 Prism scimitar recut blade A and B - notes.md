@@ -1,6 +1,6 @@
 # S4 SW127 Prism scimitar: notes on the recut blade, A and B
 
-Not approved. Two versions for Brandon to choose from. Made December 3, 2026, 11:23 PM MST (Mountain Time) by the Building chat. Picture model: `nano_banana_pro` only.
+Brandon chose A on December 4, 2026, 12:16 AM Mountain Time ("Let's go with recut A"). Recut A is approved and its full-size picture is in `references/approved/`; recut B and the first blade stay in `references/masters/full/`, not approved. What follows was written before his choice, when both were open: two versions for Brandon to choose from. Made December 3, 2026, 11:23 PM MST (Mountain Time) by the Building chat. Picture model: `nano_banana_pro` only.
 
 ## Brandon's words (December 3, 2026, 10:56 PM MT, voice-typed)
 
