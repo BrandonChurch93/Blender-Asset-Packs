@@ -1,0 +1,95 @@
+BD140   S30   33 (paler 27; at mask 0 or 1: 22)  K    0 (anywhere 61)  D30   48 | outside the named box: STRONG 0, pair 0, specks only 8 | in the box: STRONG 0
+        specks only cell [1200, 2800, 1300, 2900]  S30 5 (paler 0)  K 0  D30 1
+        specks only cell [1300, 2800, 1400, 2900]  S30 5 (paler 0)  K 0  D30 1
+        specks only cell [1200, 2900, 1300, 3000]  S30 5 (paler 0)  K 0  D30 1
+        specks only cell [1300, 2900, 1400, 3000]  S30 5 (paler 0)  K 0  D30 1
+        specks only cell [1900, 6000, 2000, 6100]  S30 9 (paler 9)  K 0  D30 4
+        specks only cell [2000, 6000, 2100, 6100]  S30 8 (paler 8)  K 0  D30 2
+        specks only cell [1800, 6100, 1900, 6200]  S30 6 (paler 6)  K 0  D30 0
+        specks only cell [1900, 6100, 2000, 6200]  S30 8 (paler 8)  K 0  D30 4
+BD191   S30   15 (paler 7; at mask 0 or 1: 4)  K    4 (anywhere 4)  D30   17 | outside the named box: STRONG 0, pair 0, specks only 0 | in the box: STRONG 0
+BD195A  S30  116 (paler 93; at mask 0 or 1: 21)  K  440 (anywhere 5257)  D30   44 | outside the named box: STRONG 3, pair 35, specks only 4 | in the box: STRONG 0
+        STRONG      cell [1100, 2800, 1200, 2900]  S30 7 (paler 7)  K 39  D30 0
+        STRONG      cell [1600, 5700, 1700, 5800]  S30 7 (paler 7)  K 40  D30 0
+        STRONG      cell [1700, 5800, 1800, 5900]  S30 6 (paler 6)  K 25  D30 0
+        pair        cell [1200, 2800, 1300, 2900]  S30 4 (paler 4)  K 15  D30 0
+        pair        cell [1600, 3200, 1700, 3300]  S30 8 (paler 8)  K 4  D30 0
+        pair        cell [1700, 3200, 1800, 3300]  S30 8 (paler 8)  K 4  D30 0
+        pair        cell [1600, 3300, 1700, 3400]  S30 13 (paler 13)  K 4  D30 0
+        pair        cell [1700, 3300, 1800, 3400]  S30 13 (paler 13)  K 4  D30 0
+BD195B  S30  116 (paler 93; at mask 0 or 1: 21)  K  440 (anywhere 5266)  D30   44 | outside the named box: STRONG 3, pair 35, specks only 4 | in the box: STRONG 0
+        STRONG      cell [1100, 2800, 1200, 2900]  S30 7 (paler 7)  K 39  D30 0
+        STRONG      cell [1600, 5700, 1700, 5800]  S30 7 (paler 7)  K 40  D30 0
+        STRONG      cell [1700, 5800, 1800, 5900]  S30 6 (paler 6)  K 25  D30 0
+        pair        cell [1200, 2800, 1300, 2900]  S30 4 (paler 4)  K 15  D30 0
+        pair        cell [1600, 3200, 1700, 3300]  S30 8 (paler 8)  K 4  D30 0
+        pair        cell [1700, 3200, 1800, 3300]  S30 8 (paler 8)  K 4  D30 0
+        pair        cell [1600, 3300, 1700, 3400]  S30 13 (paler 13)  K 4  D30 0
+        pair        cell [1700, 3300, 1800, 3400]  S30 13 (paler 13)  K 4  D30 0
+BD197   S30   29 (paler 24; at mask 0 or 1: 13)  K   11 (anywhere 12)  D30   50 | outside the named box: STRONG 4, pair 4, specks only 1 | in the box: STRONG 0
+        STRONG      cell [3200, 5900, 3300, 6000]  S30 7 (paler 7)  K 9  D30 13
+        STRONG      cell [3200, 5800, 3300, 5900]  S30 6 (paler 6)  K 6  D30 9
+        STRONG      cell [3100, 5900, 3200, 6000]  S30 6 (paler 6)  K 8  D30 15
+        STRONG      cell [3100, 5800, 3200, 5900]  S30 5 (paler 5)  K 7  D30 15
+        pair        cell [3300, 5900, 3400, 6000]  S30 4 (paler 4)  K 2  D30 12
+        pair        cell [3300, 5800, 3400, 5900]  S30 4 (paler 4)  K 1  D30 11
+        pair        cell [3400, 5800, 3500, 5900]  S30 2 (paler 2)  K 1  D30 9
+        pair        cell [3400, 5900, 3500, 6000]  S30 2 (paler 2)  K 1  D30 3
+BD201   S30   31 (paler 23; at mask 0 or 1: 5)  K   36 (anywhere 38)  D30   27 | outside the named box: STRONG 0, pair 1, specks only 2 | in the box: STRONG 0
+        pair        cell [4300, 1400, 4400, 1500]  S30 1 (paler 1)  K 2  D30 0
+        specks only cell [300, 2500, 400, 2600]  S30 13 (paler 13)  K 0  D30 0
+        specks only cell [300, 2600, 400, 2700]  S30 13 (paler 13)  K 0  D30 0
+BD77    S30  254 (paler 107; at mask 0 or 1: 117)  K  103 (anywhere 103)  D30   92 | outside the named box: STRONG 2, pair 0, specks only 17 | in the box: STRONG 4
+        STRONG      cell [2900, 1700, 3000, 1800]  S30 13 (paler 0)  K 19  D30 3
+        STRONG      cell [2900, 1600, 3000, 1700]  S30 20 (paler 0)  K 6  D30 2
+        specks only cell [3000, 1200, 3100, 1300]  S30 20 (paler 0)  K 0  D30 0
+        specks only cell [2600, 1300, 2700, 1400]  S30 13 (paler 12)  K 0  D30 6
+        specks only cell [2900, 1300, 3000, 1400]  S30 29 (paler 0)  K 0  D30 0
+        specks only cell [3000, 1300, 3100, 1400]  S30 65 (paler 0)  K 0  D30 0
+        specks only cell [2600, 1400, 2700, 1500]  S30 11 (paler 9)  K 0  D30 8
+        specks only cell [2900, 1400, 3000, 1500]  S30 42 (paler 0)  K 0  D30 0
+SW127   S30  106 (paler 59; at mask 0 or 1: 86)  K  100 (anywhere 100)  D30   78 | outside the named box: STRONG 0, pair 0, specks only 1 | in the box: STRONG 7
+        specks only cell [2200, 1100, 2300, 1200]  S30 5 (paler 2)  K 0  D30 5
+SW184   S30   48 (paler 8; at mask 0 or 1: 21)  K    0 (anywhere 0)  D30  112 | outside the named box: STRONG 0, pair 0, specks only 5 | in the box: STRONG 0
+        specks only cell [900, 2600, 1000, 2700]  S30 7 (paler 3)  K 0  D30 5
+        specks only cell [900, 2700, 1000, 2800]  S30 10 (paler 3)  K 0  D30 21
+        specks only cell [1100, 4500, 1200, 4600]  S30 6 (paler 0)  K 0  D30 2
+        specks only cell [2100, 4500, 2200, 4600]  S30 6 (paler 0)  K 0  D30 4
+        specks only cell [2200, 4500, 2300, 4600]  S30 6 (paler 0)  K 0  D30 1
+SW187   S30   97 (paler 83; at mask 0 or 1: 8)  K    0 (anywhere 0)  D30   97 | outside the named box: STRONG 0, pair 0, specks only 20 | in the box: STRONG 0
+        specks only cell [1600, 600, 1700, 700]  S30 6 (paler 6)  K 0  D30 0
+        specks only cell [1700, 600, 1800, 700]  S30 6 (paler 6)  K 0  D30 0
+        specks only cell [1600, 700, 1700, 800]  S30 5 (paler 5)  K 0  D30 0
+        specks only cell [1700, 700, 1800, 800]  S30 5 (paler 5)  K 0  D30 0
+        specks only cell [1900, 700, 2000, 800]  S30 8 (paler 8)  K 0  D30 0
+        specks only cell [1900, 900, 2000, 1000]  S30 9 (paler 9)  K 0  D30 0
+        specks only cell [1900, 1000, 2000, 1100]  S30 7 (paler 7)  K 0  D30 0
+        specks only cell [600, 3400, 700, 3500]  S30 5 (paler 5)  K 0  D30 0
+SW190   S30   48 (paler 17; at mask 0 or 1: 16)  K    0 (anywhere 0)  D30  168 | outside the named box: STRONG 0, pair 0, specks only 3 | in the box: STRONG 0
+        specks only cell [1600, 1100, 1700, 1200]  S30 7 (paler 3)  K 0  D30 11
+        specks only cell [1500, 1200, 1600, 1300]  S30 19 (paler 8)  K 0  D30 12
+        specks only cell [1600, 1200, 1700, 1300]  S30 8 (paler 3)  K 0  D30 14
+SW216   S30   10 (paler 5; at mask 0 or 1: 4)  K    0 (anywhere 0)  D30    4 | outside the named box: STRONG 0, pair 0, specks only 0 | in the box: STRONG 0
+SW218   S30   15 (paler 6; at mask 0 or 1: 5)  K    0 (anywhere 3)  D30   38 | outside the named box: STRONG 0, pair 0, specks only 0 | in the box: STRONG 0
+TR157   S30    3 (paler 3; at mask 0 or 1: 3)  K   30 (anywhere 190)  D30   49 | outside the named box: STRONG 0, pair 5, specks only 0 | in the box: STRONG 0
+        pair        cell [800, 5900, 900, 6000]  S30 1 (paler 1)  K 1  D30 13
+        pair        cell [900, 5900, 1000, 6000]  S30 1 (paler 1)  K 7  D30 10
+        pair        cell [1000, 5900, 1100, 6000]  S30 1 (paler 1)  K 1  D30 10
+        pair        cell [2700, 5900, 2800, 6000]  S30 1 (paler 1)  K 13  D30 5
+        pair        cell [800, 6000, 900, 6100]  S30 1 (paler 1)  K 1  D30 0
+TR251   S30   18 (paler 15; at mask 0 or 1: 15)  K   18 (anywhere 18)  D30   47 | outside the named box: STRONG 2, pair 2, specks only 1 | in the box: STRONG 0
+        STRONG      cell [1800, 6000, 1900, 6100]  S30 8 (paler 8)  K 13  D30 2
+        STRONG      cell [1800, 6100, 1900, 6200]  S30 5 (paler 5)  K 11  D30 7
+        pair        cell [1900, 6000, 2000, 6100]  S30 5 (paler 5)  K 2  D30 0
+        pair        cell [1600, 6100, 1700, 6200]  S30 1 (paler 1)  K 2  D30 12
+        specks only cell [2000, 6000, 2100, 6100]  S30 6 (paler 6)  K 0  D30 3
+TR284   S30   20 (paler 8; at mask 0 or 1: 12)  K    3 (anywhere 72)  D30   16 | outside the named box: STRONG 0, pair 2, specks only 0 | in the box: STRONG 0
+        pair        cell [1800, 6100, 1900, 6200]  S30 4 (paler 4)  K 2  D30 1
+        pair        cell [1700, 6100, 1800, 6200]  S30 1 (paler 1)  K 1  D30 0
+TR287   S30   27 (paler 3; at mask 0 or 1: 11)  K    0 (anywhere 104)  D30   26 | outside the named box: STRONG 0, pair 0, specks only 2 | in the box: STRONG 0
+        specks only cell [300, 2300, 400, 2400]  S30 10 (paler 0)  K 0  D30 0
+        specks only cell [300, 2400, 400, 2500]  S30 6 (paler 0)  K 0  D30 0
+TR54    S30   27 (paler 19; at mask 0 or 1: 5)  K    0 (anywhere 4)  D30   21 | outside the named box: STRONG 0, pair 0, specks only 2 | in the box: STRONG 0
+        specks only cell [1300, 1400, 1400, 1500]  S30 6 (paler 2)  K 0  D30 1
+        specks only cell [900, 3600, 1000, 3700]  S30 5 (paler 3)  K 0  D30 0
+TR94    S30  101 (paler 101; at mask 0 or 1: 101)  K  125 (anywhere 142)  D30   84 | outside the named box: STRONG 0, pair 0, specks only 0 | in the box: STRONG 7

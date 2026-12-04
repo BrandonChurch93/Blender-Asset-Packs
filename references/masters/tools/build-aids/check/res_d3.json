@@ -1,0 +1,130 @@
+[
+ [
+  "BD140",
+  "whole",
+  "old 0.1463",
+  "new 0.1468",
+  "second look.md",
+  "ask). - Picture reduced with cv2 INTER_AREA against approved, over 913,414 weapon pixels, worst channel: mean 0.1463 (limit 0.30), 99.9th 2.36 (limit 2.5), largest 7.76 (limit "
+ ],
+ [
+  "BD191",
+  "whole",
+  "old 0.1225",
+  "new 0.1223",
+  "second look.md",
+  "k). - Picture reduced with cv2 INTER_AREA against approved, over 2,304,172 weapon pixels, worst channel: mean 0.1225 (limit 0.30), 99.9th 1.48 (limit 2.5), largest 9.04 (limit "
+ ],
+ [
+  "SW127",
+  "whole",
+  "old 0.1248",
+  "new 0.1249",
+  "notes.md",
+  "numbers.    - A ground-side rule over the whole picture, with a put-back at 12: 726 px changed, 70 left; lock 0.1248 / 1.76 / 16.76 / 6. Not taken for all 19 (see the counted s"
+ ],
+ [
+  "SW127",
+  "whole",
+  "old 0.1248",
+  "new 0.1249",
+  "measures.json",
+  "umbers.\",    \"A ground-side rule over the whole picture, with a put-back at 12: 726 px changed, 70 left; lock 0.1248 / 1.76 / 16.76 / 6. Not taken for all 19 (see the counted s"
+ ],
+ [
+  "SW127",
+  "whole",
+  "old 0.1248",
+  "new 0.1249",
+  "second look.md",
+  "line). MEASURED on the final file with look.py's own step-4 code (BD77/extra/lock2.py, relook/lock.txt): mean 0.1248 (limit 0.30) pass; 99.9th 1.72 (limit 2.5) pass; largest 25"
+ ],
+ [
+  "SW127",
+  "lock_after.whole",
+  "old 0.1248",
+  "new 0.1249",
+  "notes.md",
+  "numbers.    - A ground-side rule over the whole picture, with a put-back at 12: 726 px changed, 70 left; lock 0.1248 / 1.76 / 16.76 / 6. Not taken for all 19 (see the counted s"
+ ],
+ [
+  "SW127",
+  "lock_after.whole",
+  "old 0.1248",
+  "new 0.1249",
+  "measures.json",
+  "umbers.\",    \"A ground-side rule over the whole picture, with a put-back at 12: 726 px changed, 70 left; lock 0.1248 / 1.76 / 16.76 / 6. Not taken for all 19 (see the counted s"
+ ],
+ [
+  "SW127",
+  "lock_after.whole",
+  "old 0.1248",
+  "new 0.1249",
+  "second look.md",
+  "line). MEASURED on the final file with look.py's own step-4 code (BD77/extra/lock2.py, relook/lock.txt): mean 0.1248 (limit 0.30) pass; 99.9th 1.72 (limit 2.5) pass; largest 25"
+ ],
+ [
+  "SW190",
+  "whole",
+  "old 0.132",
+  "new 0.1312",
+  "second look.md",
+  "Reduced with cv2 INTER_AREA to 2160 x 3840 against approved, over 2,264,040 weapon pixels: worst channel mean 0.132 (limit 0.30: pass), 99.9th 2.04 (limit 2.5: pass), largest "
+ ],
+ [
+  "TR287",
+  "whole",
+  "old 0.128",
+  "new 0.1272",
+  "second look.md",
+  "ed with cv2 INTER_AREA to 2160 x 3840 against the approved, over 2,228,672 weapon pixels, worst channel: mean 0.128 (limit 0.30), 99.9th 1.88 (limit 2.5), largest 10.64 (limit"
+ ],
+ [
+  "BD197",
+  "whole",
+  "old 0.1295",
+  "new 0.1292",
+  "second look.md",
+  "k). - Picture reduced with cv2 INTER_AREA against approved, over 2,372,828 weapon pixels, worst channel: mean 0.1295 (limit 0.30), 99.9th 1.88 (limit 2.5), largest 10.48 (limit"
+ ],
+ [
+  "BD77",
+  "whole",
+  "old 0.1222",
+  "new 0.1224",
+  "second look.md",
+  "line). MEASURED on the final file with look.py's own step-4 code (BD77/extra/lock2.py, relook/lock.txt): mean 0.1222 (limit 0.30) pass; 99.9th 1.52 (limit 2.5) pass; largest 26"
+ ],
+ [
+  "BD77",
+  "lock_before.whole",
+  "old 0.121",
+  "new 0.1216",
+  "second look.md",
+  "ue 1, so this test does not see them.) - Reduced (INTER_AREA) against approved over 1,415,797 weapon px: mean 0.121 (limit 0.30): pass; 99.9th 1.48 (limit 2.5): pass; largest "
+ ],
+ [
+  "BD77",
+  "lock_after.whole",
+  "old 0.1222",
+  "new 0.1224",
+  "second look.md",
+  "line). MEASURED on the final file with look.py's own step-4 code (BD77/extra/lock2.py, relook/lock.txt): mean 0.1222 (limit 0.30) pass; 99.9th 1.52 (limit 2.5) pass; largest 26"
+ ],
+ [
+  "BD195A",
+  "whole",
+  "old 0.1421",
+  "new 0.1419",
+  "second look.md",
+  "ith cv2 INTER_AREA to 2160 x 3840 against the final picture, over 1,800,082 weapon pixels: worst channel mean 0.1421 (limit 0.30: pass), 99.9th 1.96 (limit 2.5: pass), largest "
+ ],
+ [
+  "BD195B",
+  "whole",
+  "old 0.1429",
+  "new 0.1427",
+  "second look.md",
+  "ith cv2 INTER_AREA to 2160 x 3840 against the final picture, over 1,800,082 weapon pixels: worst channel mean 0.1429 (limit 0.30: pass), 99.9th 2.08 (limit 2.5: pass), largest "
+ ]
+]

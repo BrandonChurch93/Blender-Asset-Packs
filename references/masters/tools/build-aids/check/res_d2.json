@@ -1,0 +1,74 @@
+{
+ "pictures": 229,
+ "pictures_same_as_a_source": 189,
+ "pictures_newer_than_job_C": [
+  "BD201/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon top view outline mask - 3840x2160.png"
+ ],
+ "pictures_no_source": [
+  "BD140/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword approved picture outline mask - 2160x3840.png",
+  "BD140/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword side view outline mask - 2160x3840.png",
+  "BD191/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer approved picture outline mask - 2160x3840.png",
+  "BD191/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer side view outline mask - 2160x3840.png",
+  "BD191/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer strict front view outline mask - 2160x3840.png",
+  "BD197/Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail approved picture outline mask - 2160x3840.png",
+  "BD197/Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail side view outline mask - 2160x3840.png",
+  "BD201/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon approved picture outline mask - 3840x2160.png",
+  "BD201/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon top view outline mask - 3840x2160.png",
+  "BD77/Fantasy RPG Weapon Pack 2 - BD77 Harp great bow approved picture outline mask - 2160x3840.png",
+  "BD77/Fantasy RPG Weapon Pack 2 - BD77 Harp great bow side view outline mask - 2160x3840.png",
+  "SW127/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar approved picture outline mask - 2160x3840.png",
+  "SW127/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar side view outline mask - 2160x3840.png",
+  "SW184/Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe approved picture outline mask - 2160x3840.png",
+  "SW184/Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe side view outline mask - 2160x3840.png",
+  "SW187/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword approved picture outline mask - 2160x3840.png",
+  "SW187/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword side view outline mask - 2160x3840.png",
+  "SW190/Fantasy RPG Weapon Pack 2 - SW190 Armillary staff approved picture outline mask - 2160x3840.png",
+  "SW190/Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side view outline mask - 2160x3840.png",
+  "SW216/Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe approved picture outline mask - 2160x3840.png",
+  "SW216/Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view outline mask - 2160x3840.png",
+  "SW218/Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail approved picture outline mask - 2160x3840.png",
+  "SW218/Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail side view outline mask - 2160x3840.png",
+  "TR157/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers approved picture outline mask - 2160x3840.png",
+  "TR157/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view outline mask - 2160x3840.png",
+  "TR251/Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre approved picture outline mask - 2160x3840.png",
+  "TR251/Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre side view outline mask - 2160x3840.png",
+  "TR284/Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul approved picture outline mask - 2160x3840.png",
+  "TR284/Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view outline mask - 2160x3840.png",
+  "TR287/Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe approved picture outline mask - 2160x3840.png",
+  "TR287/Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe side view outline mask - 2160x3840.png",
+  "TR54/Fantasy RPG Weapon Pack 2 - TR54 Masked sabre approved picture outline mask - 2160x3840.png",
+  "TR54/Fantasy RPG Weapon Pack 2 - TR54 Masked sabre side view outline mask - 2160x3840.png",
+  "TR94/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet approved picture outline mask - 2160x3840.png",
+  "TR94/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side view outline mask - 2160x3840.png",
+  "TR94/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet strict front view outline mask - 2160x3840.png",
+  "BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - 2160x3840.png",
+  "BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
+  "BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline mask - 2160x3840.png",
+  "BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline mask - 2160x3840.png"
+ ],
+ "text": {
+  "notes": [
+   19,
+   19
+  ],
+  "measures": [
+   19,
+   19
+  ],
+  "second_look": [
+   19,
+   19
+  ]
+ },
+ "text_differ": [],
+ "masks_with_job_C_hash": [
+  36,
+  36
+ ],
+ "other_text": {
+  "json": 56,
+  "csv": 18,
+  "md": 19
+ },
+ "job_C_time_utc": "10:38:02"
+}

@@ -25,7 +25,7 @@ g8 = h.G.astype(np.uint8)
 J = lambda name: json.load(open(os.path.join(h.OUT, name))) if os.path.exists(os.path.join(h.OUT, name)) else {}
 sha = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
 MENDED = ("SW127", "BD77", "TR94")
-SENTENCE = ("A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. "
+SENTENCE = ("A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (its second look had named the place without calling it a fault; this count showed it to be of the same kind, agreed by eye at 500 %); those three are mended. "
             "No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). "
             "MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. "
             "The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. "
@@ -65,7 +65,7 @@ NAMED = {
                    "Not mended: the lock's limit binds. MEASURED by the checker and by the lead (`mw/hires/lead_try/BD197_f.json`, `pair_count.json`)."),
               dict(box=[386, 3467, 402, 3589], what="The approved picture's own, found by the package checker and measured by the lead in the approved picture: between the thin cord and the tassel, frame x 231 to 241, y 2080 to 2153, "
                    "a wedge of neutral grey (123 to 135; ground 110, 110, 112) that the approved cut-out counts as weapon (cover 255, 220 frame px). By eye a gap between the cords. Build it as a gap. Nothing was changed. STATED by the lead.")],
-    "TR157": [dict(box=[860, 5890, 1070, 5990], what="Lower rims, this box and box [2600, 5880, 2810, 5980]: a faint form of the kind that was mended. Named only. Seen by the mend's checker (sweetheart_b_worker) at 500 %: "
+    "TR157": [dict(box=[860, 5890, 1070, 5990], what="Lower rims, this box and box [2600, 5880, 2810, 5990]: a faint form of the kind that was mended. Named only. Seen by the mend's checker (sweetheart_b_worker) at 500 %: "
                    "a hard black stepped line on the edge (23 of the black pixels are one flat row at y 5985), 3 pale dots in all; lock largest at the line 8.32. MEASURED by the checker.")],
     "TR284": [dict(box=[1600, 6030, 1810, 6130], what="Lower rim: a faint form of the kind that was mended. Named only. Seen by the mend's checker (sweetheart_b_worker) at 500 %: one short run of black teeth, 5 pale dots, "
                    "3 pure-black pixels the plain enlargement has not; lock largest there 8.08. MEASURED by the checker.")],

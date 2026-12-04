@@ -1,0 +1,205 @@
+{
+ "SW184": {
+  "lowest_row": 3252,
+  "highest_band_rows_steps_outline_percent": [
+   3227,
+   3397,
+   15,
+   301,
+   4.98
+  ]
+ },
+ "SW190": {
+  "lowest_row": 3685,
+  "highest_band_rows_steps_outline_percent": [
+   92,
+   262,
+   0,
+   302,
+   0.0
+  ]
+ },
+ "SW218": {
+  "lowest_row": 3513,
+  "highest_band_rows_steps_outline_percent": [
+   3306,
+   3476,
+   96,
+   2069,
+   4.64
+  ],
+  "rows_3306_to_3476": [
+   96,
+   2069,
+   4.64
+  ]
+ },
+ "SW127": {
+  "lowest_row": 3685,
+  "highest_band_rows_steps_outline_percent": [
+   3669,
+   3839,
+   13,
+   427,
+   3.04
+  ]
+ },
+ "SW187": {
+  "lowest_row": 3687,
+  "highest_band_rows_steps_outline_percent": [
+   3654,
+   3824,
+   6,
+   303,
+   1.98
+  ]
+ },
+ "SW216": {
+  "lowest_row": 3685,
+  "highest_band_rows_steps_outline_percent": [
+   45,
+   215,
+   0,
+   302,
+   0.0
+  ]
+ },
+ "BD191": {
+  "lowest_row": 3685,
+  "highest_band_rows_steps_outline_percent": [
+   3628,
+   3798,
+   17,
+   314,
+   5.41
+  ]
+ },
+ "BD197": {
+  "lowest_row": 3554,
+  "highest_band_rows_steps_outline_percent": [
+   3535,
+   3705,
+   39,
+   377,
+   10.34
+  ]
+ },
+ "BD201": {
+  "lowest_row": 2035,
+  "highest_band_rows_steps_outline_percent": [
+   443,
+   613,
+   24,
+   1320,
+   1.82
+  ]
+ },
+ "BD77": {
+  "lowest_row": 3684,
+  "highest_band_rows_steps_outline_percent": [
+   3635,
+   3805,
+   29,
+   428,
+   6.78
+  ]
+ },
+ "BD140": {
+  "lowest_row": 3685,
+  "highest_band_rows_steps_outline_percent": [
+   3669,
+   3839,
+   13,
+   359,
+   3.62
+  ]
+ },
+ "TR251": {
+  "lowest_row": 3684,
+  "highest_band_rows_steps_outline_percent": [
+   3574,
+   3744,
+   59,
+   973,
+   6.06
+  ]
+ },
+ "TR287": {
+  "lowest_row": 3683,
+  "highest_band_rows_steps_outline_percent": [
+   1861,
+   2031,
+   6,
+   1618,
+   0.37
+  ]
+ },
+ "TR284": {
+  "lowest_row": 3685,
+  "highest_band_rows_steps_outline_percent": [
+   3634,
+   3804,
+   33,
+   300,
+   11.0
+  ]
+ },
+ "TR157": {
+  "lowest_row": 3591,
+  "highest_band_rows_steps_outline_percent": [
+   3560,
+   3730,
+   41,
+   458,
+   8.95
+  ]
+ },
+ "TR94": {
+  "lowest_row": 3684,
+  "highest_band_rows_steps_outline_percent": [
+   3660,
+   3830,
+   21,
+   321,
+   6.54
+  ]
+ },
+ "TR54": {
+  "lowest_row": 3688,
+  "highest_band_rows_steps_outline_percent": [
+   99,
+   269,
+   5,
+   482,
+   1.04
+  ]
+ },
+ "BD195": {
+  "lowest_row": 3684,
+  "highest_band_rows_steps_outline_percent": [
+   2450,
+   2620,
+   39,
+   342,
+   11.4
+  ],
+  "lowest_171_rows": [
+   8,
+   437
+  ]
+ },
+ "TR157 860,5890": {
+  "pure_black_px": 9,
+  "most_in_one_row": [
+   5982,
+   5
+  ]
+ },
+ "TR157 2600,5880": {
+  "pure_black_px": 127,
+  "most_in_one_row": [
+   5975,
+   7
+  ]
+ }
+}

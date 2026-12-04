@@ -1,0 +1,19 @@
+{
+ "860,5890-1070,5990": {
+  "ground_side_over_30": 2,
+  "of_them_paler_than_ground": 2,
+  "ground_side_over_10": 91,
+  "pure_black_where_plain_is_over_8": 7,
+  "lock_largest_in_box": 8.32,
+  "weapon_px_in_box_at_half_cover": 15851
+ },
+ "2600,5880-2810,5980": {
+  "ground_side_over_30": 1,
+  "of_them_paler_than_ground": 1,
+  "ground_side_over_10": 32,
+  "pure_black_where_plain_is_over_8": 0,
+  "lock_largest_in_box": 3.44,
+  "weapon_px_in_box_at_half_cover": 19586
+ },
+ "whole_weapon_largest": 10.84
+}

@@ -1,0 +1,101 @@
+BD140 over 6 / 8 / 12: 11 / 0 / 0  (over 6 at the line 0)  largest 7.76   cells 2, outside the boxes 2
+     {"cell": [1500, 2800, 1600, 2900], "over_6": 3, "over_8": 0, "largest": 7.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1500, 3900, 1600, 4000], "over_6": 4, "over_8": 0, "largest": 6.8, "of_them_at_the_line": 0, "in_a_mended_box": false}
+BD191 over 6 / 8 / 12: 31 / 2 / 0  (over 6 at the line 4)  largest 9.04   cells 5, outside the boxes 5
+     {"cell": [2200, 1000, 2300, 1100], "over_6": 1, "over_8": 1, "largest": 9.04, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [2600, 1500, 2700, 1600], "over_6": 3, "over_8": 0, "largest": 6.72, "of_them_at_the_line": 3, "in_a_mended_box": false}
+     {"cell": [2100, 4000, 2200, 4100], "over_6": 3, "over_8": 1, "largest": 8.52, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1500, 4200, 1600, 4300], "over_6": 6, "over_8": 0, "largest": 7.72, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1400, 4400, 1500, 4500], "over_6": 7, "over_8": 0, "largest": 6.72, "of_them_at_the_line": 0, "in_a_mended_box": false}
+BD195A over 6 / 8 / 12: 90 / 42 / 12  (over 6 at the line 0)  largest 18.20   cells 17, outside the boxes 17
+     {"cell": [1200, 700, 1300, 800], "over_6": 3, "over_8": 0, "largest": 6.88, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1500, 800, 1600, 900], "over_6": 6, "over_8": 1, "largest": 8.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1000, 1400, 1100], "over_6": 4, "over_8": 2, "largest": 12.16, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1400, 1300, 1500, 1400], "over_6": 2, "over_8": 1, "largest": 8.04, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1500, 1300, 1600, 1400], "over_6": 6, "over_8": 4, "largest": 11.72, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1400, 1400, 1500], "over_6": 3, "over_8": 1, "largest": 10.68, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1100, 1600, 1200, 1700], "over_6": 4, "over_8": 4, "largest": 15.08, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1200, 1600, 1300, 1700], "over_6": 4, "over_8": 4, "largest": 16.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1600, 1400, 1700], "over_6": 4, "over_8": 2, "largest": 9.52, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1100, 1700, 1200, 1800], "over_6": 6, "over_8": 4, "largest": 12.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1800, 1400, 1900], "over_6": 3, "over_8": 1, "largest": 10.28, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1200, 1900, 1300, 2000], "over_6": 2, "over_8": 2, "largest": 13.64, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1900, 1400, 2000], "over_6": 5, "over_8": 1, "largest": 9.08, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1200, 2000, 1300, 2100], "over_6": 6, "over_8": 5, "largest": 18.2, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 2000, 1400, 2100], "over_6": 6, "over_8": 4, "largest": 11.72, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1400, 3100, 1500, 3200], "over_6": 5, "over_8": 1, "largest": 9.12, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1800, 5500, 1900, 5600], "over_6": 6, "over_8": 5, "largest": 13.96, "of_them_at_the_line": 0, "in_a_mended_box": false}
+BD195B over 6 / 8 / 12: 115 / 50 / 13  (over 6 at the line 0)  largest 18.20   cells 20, outside the boxes 20
+     {"cell": [1200, 700, 1300, 800], "over_6": 3, "over_8": 0, "largest": 6.88, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1500, 800, 1600, 900], "over_6": 6, "over_8": 1, "largest": 8.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1000, 1400, 1100], "over_6": 4, "over_8": 2, "largest": 12.16, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1400, 1300, 1500, 1400], "over_6": 2, "over_8": 1, "largest": 8.04, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1500, 1300, 1600, 1400], "over_6": 6, "over_8": 4, "largest": 11.72, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1400, 1400, 1500], "over_6": 3, "over_8": 1, "largest": 10.68, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1100, 1600, 1200, 1700], "over_6": 4, "over_8": 4, "largest": 15.08, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1200, 1600, 1300, 1700], "over_6": 4, "over_8": 4, "largest": 16.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1600, 1400, 1700], "over_6": 4, "over_8": 2, "largest": 9.52, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1100, 1700, 1200, 1800], "over_6": 6, "over_8": 4, "largest": 12.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1800, 1400, 1900], "over_6": 3, "over_8": 1, "largest": 10.28, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1200, 1900, 1300, 2000], "over_6": 2, "over_8": 2, "largest": 13.64, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1900, 1400, 2000], "over_6": 5, "over_8": 1, "largest": 9.08, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1200, 2000, 1300, 2100], "over_6": 6, "over_8": 5, "largest": 18.2, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 2000, 1400, 2100], "over_6": 6, "over_8": 4, "largest": 11.72, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1400, 3100, 1500, 3200], "over_6": 5, "over_8": 1, "largest": 9.12, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1700, 4300, 1800, 4400], "over_6": 13, "over_8": 5, "largest": 11.72, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1800, 4300, 1900, 4400], "over_6": 4, "over_8": 2, "largest": 12.12, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1700, 4400, 1800, 4500], "over_6": 3, "over_8": 1, "largest": 10.6, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1800, 5500, 1900, 5600], "over_6": 6, "over_8": 5, "largest": 13.96, "of_them_at_the_line": 0, "in_a_mended_box": false}
+BD197 over 6 / 8 / 12: 44 / 4 / 0  (over 6 at the line 17)  largest 10.48   cells 4, outside the boxes 4
+     {"cell": [1400, 1400, 1500, 1500], "over_6": 5, "over_8": 1, "largest": 10.48, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [400, 4400, 500, 4500], "over_6": 3, "over_8": 0, "largest": 7.56, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [3100, 5900, 3200, 6000], "over_6": 5, "over_8": 2, "largest": 10.04, "of_them_at_the_line": 5, "in_a_mended_box": false}
+     {"cell": [3300, 5900, 3400, 6000], "over_6": 3, "over_8": 1, "largest": 8.2, "of_them_at_the_line": 3, "in_a_mended_box": false}
+BD201 over 6 / 8 / 12: 3 / 1 / 0  (over 6 at the line 0)  largest 8.04   cells 1, outside the boxes 1
+     {"cell": [2700, 800, 2800, 900], "over_6": 2, "over_8": 1, "largest": 8.04, "of_them_at_the_line": 0, "in_a_mended_box": false}
+BD77 over 6 / 8 / 12: 28 / 15 / 3  (over 6 at the line 28)  largest 23.48   cells 5, outside the boxes 0
+SW127 over 6 / 8 / 12: 40 / 26 / 7  (over 6 at the line 39)  largest 17.92   cells 8, outside the boxes 1
+     {"cell": [2200, 1100, 2300, 1200], "over_6": 2, "over_8": 2, "largest": 16.48, "of_them_at_the_line": 2, "in_a_mended_box": false}
+SW184 over 6 / 8 / 12: 8 / 1 / 0  (over 6 at the line 5)  largest 8.24   cells 1, outside the boxes 1
+     {"cell": [1700, 1500, 1800, 1600], "over_6": 1, "over_8": 1, "largest": 8.24, "of_them_at_the_line": 1, "in_a_mended_box": false}
+SW187 over 6 / 8 / 12: 0 / 0 / 0  (over 6 at the line 0)  largest 5.92   cells 0, outside the boxes 0
+SW190 over 6 / 8 / 12: 33 / 2 / 0  (over 6 at the line 15)  largest 8.80   cells 5, outside the boxes 5
+     {"cell": [1600, 1200, 1700, 1300], "over_6": 4, "over_8": 0, "largest": 7.68, "of_them_at_the_line": 4, "in_a_mended_box": false}
+     {"cell": [2200, 4400, 2300, 4500], "over_6": 3, "over_8": 0, "largest": 6.88, "of_them_at_the_line": 1, "in_a_mended_box": false}
+     {"cell": [2100, 4500, 2200, 4600], "over_6": 3, "over_8": 0, "largest": 7.6, "of_them_at_the_line": 2, "in_a_mended_box": false}
+     {"cell": [1300, 5300, 1400, 5400], "over_6": 4, "over_8": 1, "largest": 8.04, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1600, 5600, 1700, 5700], "over_6": 1, "over_8": 1, "largest": 8.8, "of_them_at_the_line": 1, "in_a_mended_box": false}
+SW216 over 6 / 8 / 12: 2 / 0 / 0  (over 6 at the line 0)  largest 6.44   cells 0, outside the boxes 0
+SW218 over 6 / 8 / 12: 26 / 3 / 0  (over 6 at the line 16)  largest 9.12   cells 5, outside the boxes 5
+     {"cell": [2100, 600, 2200, 700], "over_6": 3, "over_8": 0, "largest": 7.88, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1300, 1700, 1400, 1800], "over_6": 2, "over_8": 2, "largest": 9.12, "of_them_at_the_line": 2, "in_a_mended_box": false}
+     {"cell": [1400, 1700, 1500, 1800], "over_6": 3, "over_8": 0, "largest": 6.76, "of_them_at_the_line": 2, "in_a_mended_box": false}
+     {"cell": [1800, 1700, 1900, 1800], "over_6": 3, "over_8": 0, "largest": 7.8, "of_them_at_the_line": 3, "in_a_mended_box": false}
+     {"cell": [800, 3200, 900, 3300], "over_6": 1, "over_8": 1, "largest": 8.76, "of_them_at_the_line": 0, "in_a_mended_box": false}
+TR157 over 6 / 8 / 12: 34 / 7 / 0  (over 6 at the line 17)  largest 10.84   cells 6, outside the boxes 6
+     {"cell": [500, 3400, 600, 3500], "over_6": 1, "over_8": 1, "largest": 8.32, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [600, 3400, 700, 3500], "over_6": 9, "over_8": 4, "largest": 10.84, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [700, 3400, 800, 3500], "over_6": 1, "over_8": 1, "largest": 9.84, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [500, 3700, 600, 3800], "over_6": 3, "over_8": 0, "largest": 7.2, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [900, 5900, 1000, 6000], "over_6": 3, "over_8": 1, "largest": 8.32, "of_them_at_the_line": 3, "in_a_mended_box": false}
+     {"cell": [2600, 5900, 2700, 6000], "over_6": 14, "over_8": 0, "largest": 7.6, "of_them_at_the_line": 14, "in_a_mended_box": false}
+TR251 over 6 / 8 / 12: 11 / 4 / 0  (over 6 at the line 11)  largest 9.20   cells 2, outside the boxes 2
+     {"cell": [1600, 6100, 1700, 6200], "over_6": 4, "over_8": 2, "largest": 8.72, "of_them_at_the_line": 4, "in_a_mended_box": false}
+     {"cell": [1800, 6100, 1900, 6200], "over_6": 3, "over_8": 2, "largest": 9.2, "of_them_at_the_line": 3, "in_a_mended_box": false}
+TR284 over 6 / 8 / 12: 16 / 1 / 0  (over 6 at the line 10)  largest 8.08   cells 3, outside the boxes 3
+     {"cell": [1800, 4700, 1900, 4800], "over_6": 3, "over_8": 0, "largest": 6.84, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1600, 6000, 1700, 6100], "over_6": 6, "over_8": 1, "largest": 8.08, "of_them_at_the_line": 6, "in_a_mended_box": false}
+     {"cell": [1800, 6100, 1900, 6200], "over_6": 3, "over_8": 0, "largest": 7.24, "of_them_at_the_line": 3, "in_a_mended_box": false}
+TR287 over 6 / 8 / 12: 51 / 9 / 0  (over 6 at the line 9)  largest 10.64   cells 9, outside the boxes 9
+     {"cell": [600, 2100, 700, 2200], "over_6": 1, "over_8": 1, "largest": 8.16, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [600, 2200, 700, 2300], "over_6": 4, "over_8": 1, "largest": 9.68, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [300, 2300, 400, 2400], "over_6": 4, "over_8": 1, "largest": 9.8, "of_them_at_the_line": 4, "in_a_mended_box": false}
+     {"cell": [700, 2600, 800, 2700], "over_6": 3, "over_8": 0, "largest": 7.0, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1100, 2700, 1200, 2800], "over_6": 2, "over_8": 1, "largest": 8.04, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1100, 3000, 1200, 3100], "over_6": 2, "over_8": 1, "largest": 10.64, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [600, 3200, 700, 3300], "over_6": 3, "over_8": 0, "largest": 6.64, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [600, 3300, 700, 3400], "over_6": 1, "over_8": 1, "largest": 8.96, "of_them_at_the_line": 0, "in_a_mended_box": false}
+     {"cell": [1900, 6000, 2000, 6100], "over_6": 6, "over_8": 3, "largest": 9.0, "of_them_at_the_line": 0, "in_a_mended_box": false}
+TR54 over 6 / 8 / 12: 8 / 2 / 0  (over 6 at the line 5)  largest 9.44   cells 1, outside the boxes 1
+     {"cell": [1800, 6000, 1900, 6100], "over_6": 3, "over_8": 2, "largest": 9.44, "of_them_at_the_line": 3, "in_a_mended_box": false}
+TR94 over 6 / 8 / 12: 38 / 21 / 5  (over 6 at the line 38)  largest 17.36   cells 7, outside the boxes 0

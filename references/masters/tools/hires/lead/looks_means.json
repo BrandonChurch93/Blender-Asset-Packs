@@ -1,0 +1,65 @@
+{
+ "SW190": {
+  "look_gives": "0.132",
+  "weapon_px": 2264040,
+  "single_precision_column_sum": 0.13147,
+  "single_precision_pairwise": 0.13119,
+  "double": 0.13119
+ },
+ "SW127": {
+  "look_gives": "0.1248",
+  "weapon_px": 1436971,
+  "single_precision_column_sum": 0.12479,
+  "single_precision_pairwise": 0.12492,
+  "double": 0.12492
+ },
+ "BD191": {
+  "look_gives": "0.1225",
+  "weapon_px": 2304172,
+  "single_precision_column_sum": 0.12254,
+  "single_precision_pairwise": 0.12228,
+  "double": 0.12228
+ },
+ "BD197": {
+  "look_gives": "0.1295",
+  "weapon_px": 2372828,
+  "single_precision_column_sum": 0.12951,
+  "single_precision_pairwise": 0.12916,
+  "double": 0.12916
+ },
+ "BD77": {
+  "look_gives": "0.1222",
+  "weapon_px": 1415808,
+  "single_precision_column_sum": 0.12216,
+  "single_precision_pairwise": 0.12238,
+  "double": 0.12238
+ },
+ "BD140": {
+  "look_gives": "0.1463",
+  "weapon_px": 913414,
+  "single_precision_column_sum": 0.14627,
+  "single_precision_pairwise": 0.14681,
+  "double": 0.14681
+ },
+ "TR287": {
+  "look_gives": "0.128",
+  "weapon_px": 2228672,
+  "single_precision_column_sum": 0.12746,
+  "single_precision_pairwise": 0.12718,
+  "double": 0.12718
+ },
+ "BD195A": {
+  "look_gives": "0.1421",
+  "weapon_px": 1800083,
+  "single_precision_column_sum": 0.1421,
+  "single_precision_pairwise": 0.14186,
+  "double": 0.14186
+ },
+ "BD195B": {
+  "look_gives": "0.1429",
+  "weapon_px": 1800083,
+  "single_precision_column_sum": 0.1429,
+  "single_precision_pairwise": 0.14268,
+  "double": 0.14268
+ }
+}

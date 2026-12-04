@@ -1,0 +1,336 @@
+{
+ "SW184": {
+  "notes": [
+   [
+    "0.126",
+    true,
+    "he approved picture, over the 1,616,219 weapon pixels, worst channel: mean difference 0.126 levels (0.1258; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.126",
+    true,
+    " x 3840 against approved, over 1,616,219 weapon pixels: worst channel mean 0.126 (limit 0.30: pass), 99.9th 1."
+   ]
+  ]
+ },
+ "SW190": {
+  "notes": [
+   [
+    "0.131",
+    true,
+    "he approved picture, over the 2,264,040 weapon pixels, worst channel: mean difference 0.131 levels (0.1312; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.132",
+    false,
+    " x 3840 against approved, over 2,264,040 weapon pixels: worst channel mean 0.132 (limit 0.30: pass), 99.9th 2."
+   ]
+  ]
+ },
+ "SW218": {
+  "notes": [
+   [
+    "0.128",
+    true,
+    "he approved picture, over the 1,553,625 weapon pixels, worst channel: mean difference 0.128 levels (0.1279; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.128",
+    true,
+    " pixels (approved pixels that are not exactly ground), worst channel: mean 0.128 (limit 0.30), 99.9th 1.88 (li"
+   ]
+  ]
+ },
+ "SW127": {
+  "notes": [
+   [
+    "0.125",
+    true,
+    "he approved picture, over the 1,436,971 weapon pixels, worst channel: mean difference 0.125 levels (0.1249; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.123",
+    true,
+    "m.) - Reduced (INTER_AREA) against approved over 1,436,970 weapon px: mean 0.123 (limit 0.30): pass; 99.9th 1."
+   ],
+   [
+    "0.1248",
+    false,
+    "ith look.py's own step-4 code (BD77/extra/lock2.py, relook/lock.txt): mean 0.1248 (limit 0.30) pass; 99.9th 1.7"
+   ]
+  ]
+ },
+ "SW187": {
+  "notes": [
+   [
+    "0.118",
+    true,
+    "he approved picture, over the 1,333,354 weapon pixels, worst channel: mean difference 0.118 levels (0.1184; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.118",
+    true,
+    "x.) - Reduced (INTER_AREA) against approved over 1,333,354 weapon px: mean 0.118 (limit 0.30): pass; 99.9th 0."
+   ]
+  ]
+ },
+ "SW216": {
+  "notes": [
+   [
+    "0.122",
+    true,
+    "he approved picture, over the 1,999,426 weapon pixels, worst channel: mean difference 0.122 levels (0.1219; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.122",
+    true,
+    "x.) - Reduced (INTER_AREA) against approved over 1,999,426 weapon px: mean 0.122 (limit 0.30): pass; 99.9th 1."
+   ]
+  ]
+ },
+ "BD191": {
+  "notes": [
+   [
+    "0.122",
+    true,
+    "he approved picture, over the 2,304,172 weapon pixels, worst channel: mean difference 0.122 levels (0.1223; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.1225",
+    false,
+    "R_AREA against approved, over 2,304,172 weapon pixels, worst channel: mean 0.1225 (limit 0.30), 99.9th 1.48 (li"
+   ]
+  ]
+ },
+ "BD197": {
+  "notes": [
+   [
+    "0.129",
+    true,
+    "he approved picture, over the 2,372,828 weapon pixels, worst channel: mean difference 0.129 levels (0.1292; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.1295",
+    false,
+    "R_AREA against approved, over 2,372,828 weapon pixels, worst channel: mean 0.1295 (limit 0.30), 99.9th 1.88 (li"
+   ]
+  ]
+ },
+ "BD201": {
+  "notes": [
+   [
+    "0.120",
+    true,
+    "he approved picture, over the 2,250,696 weapon pixels, worst channel: mean difference 0.120 levels (0.1198; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.120",
+    true,
+    "- Reduced (INTER_AREA) against the approved over 2,250,695 weapon px: mean 0.120 (limit 0.30), 99.9th 1.04 (li"
+   ]
+  ]
+ },
+ "BD77": {
+  "notes": [
+   [
+    "0.122",
+    true,
+    "he approved picture, over the 1,415,808 weapon pixels, worst channel: mean difference 0.122 levels (0.1224; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.121",
+    true,
+    "m.) - Reduced (INTER_AREA) against approved over 1,415,797 weapon px: mean 0.121 (limit 0.30): pass; 99.9th 1."
+   ],
+   [
+    "0.1222",
+    false,
+    "ith look.py's own step-4 code (BD77/extra/lock2.py, relook/lock.txt): mean 0.1222 (limit 0.30) pass; 99.9th 1.5"
+   ]
+  ]
+ },
+ "BD140": {
+  "notes": [
+   [
+    "0.147",
+    true,
+    " the approved picture, over the 913,414 weapon pixels, worst channel: mean difference 0.147 levels (0.1468; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.1463",
+    false,
+    "TER_AREA against approved, over 913,414 weapon pixels, worst channel: mean 0.1463 (limit 0.30), 99.9th 2.36 (li"
+   ]
+  ]
+ },
+ "TR251": {
+  "notes": [
+   [
+    "0.118",
+    true,
+    "he approved picture, over the 2,397,322 weapon pixels, worst channel: mean difference 0.118 levels (0.1179; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.118",
+    true,
+    "EA against the approved, over 2,397,322 weapon pixels, worst channel: mean 0.118 (limit 0.30), 99.9th 0.68 (li"
+   ]
+  ]
+ },
+ "TR287": {
+  "notes": [
+   [
+    "0.127",
+    true,
+    "he approved picture, over the 2,228,672 weapon pixels, worst channel: mean difference 0.127 levels (0.1272; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.128",
+    false,
+    "40 against the approved, over 2,228,672 weapon pixels, worst channel: mean 0.128 (limit 0.30), 99.9th 1.88 (li"
+   ]
+  ]
+ },
+ "TR284": {
+  "notes": [
+   [
+    "0.119",
+    true,
+    "he approved picture, over the 1,503,934 weapon pixels, worst channel: mean difference 0.119 levels (0.1191; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.119",
+    true,
+    " x 3840 against approved, over 1,503,934 weapon pixels: worst channel mean 0.119 (limit 0.30: pass), 99.9th 0."
+   ]
+  ]
+ },
+ "TR157": {
+  "notes": [
+   [
+    "0.117",
+    true,
+    "he approved picture, over the 2,580,445 weapon pixels, worst channel: mean difference 0.117 levels (0.1172; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.117",
+    true,
+    " x 3840 against approved, over 2,580,445 weapon pixels: worst channel mean 0.117 (limit 0.30: pass), 99.9th 0."
+   ]
+  ]
+ },
+ "TR94": {
+  "notes": [
+   [
+    "0.118",
+    true,
+    "he approved picture, over the 2,425,857 weapon pixels, worst channel: mean difference 0.118 levels (0.1184; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.118",
+    true,
+    " x 3840 against approved, over 2,425,857 weapon pixels: worst channel mean 0.118 (limit 0.30: pass), 99.9th 0."
+   ]
+  ]
+ },
+ "TR54": {
+  "notes": [
+   [
+    "0.122",
+    true,
+    "he approved picture, over the 1,902,283 weapon pixels, worst channel: mean difference 0.122 levels (0.1222; summed in dou"
+   ]
+  ],
+  "second look": [
+   [
+    "0.122",
+    true,
+    " x 3840 against approved, over 1,902,282 weapon pixels: worst channel mean 0.122 (limit 0.30: pass), 99.9th 0."
+   ]
+  ]
+ },
+ "BD195A": {
+  "notes": [
+   [
+    "0.142",
+    true,
+    "t the final picture, over the 1,800,083 weapon pixels, worst channel: mean difference 0.142 levels (0.1419; summed in dou"
+   ],
+   [
+    "0.138",
+    false,
+    "times, B 2.58 times. Reduced against the source picture in the box: A mean 0.138, largest 5.8; B mean 0.193, l"
+   ],
+   [
+    "0.193",
+    false,
+    "d against the source picture in the box: A mean 0.138, largest 5.8; B mean 0.193, largest 12.12.  ## The lead'"
+   ]
+  ],
+  "second look": [
+   [
+    "0.1421",
+    false,
+    "gainst the final picture, over 1,800,082 weapon pixels: worst channel mean 0.1421 (limit 0.30: pass), 99.9th 1."
+   ]
+  ]
+ },
+ "BD195B": {
+  "notes": [
+   [
+    "0.143",
+    true,
+    "t the final picture, over the 1,800,083 weapon pixels, worst channel: mean difference 0.143 levels (0.1427; summed in dou"
+   ],
+   [
+    "0.138",
+    false,
+    "times, B 2.58 times. Reduced against the source picture in the box: A mean 0.138, largest 5.8; B mean 0.193, l"
+   ],
+   [
+    "0.193",
+    false,
+    "d against the source picture in the box: A mean 0.138, largest 5.8; B mean 0.193, largest 12.12.  ## The lead'"
+   ]
+  ],
+  "second look": [
+   [
+    "0.1429",
+    false,
+    "gainst the final picture, over 1,800,082 weapon pixels: worst channel mean 0.1429 (limit 0.30: pass), 99.9th 2."
+   ]
+  ]
+ }
+}
