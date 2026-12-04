@@ -7,7 +7,7 @@ The main repo for Brandon Church's line of 3D asset packs built in Blender. It h
 - Idea rounds: `references/drafts/` (its README lists the codes)
 - Pack 2 final pictures: `references/masters/`
 
-Below is the working record of Fantasy RPG Weapon Pack 2's planning and of the idea rounds since, kept by the chat "RPG Weapon Packs (Generations)".
+Below is the working record of Fantasy RPG Weapon Pack 2's planning and of the idea rounds since. The chat "RPG Weapon Packs (Generations)" kept it up to round 9. From round 10 on, idea rounds are made and recorded by the 3d Asset Manager chat.
 
 ## Fantasy RPG Weapon Pack 2: planning record
 
@@ -23,7 +23,7 @@ It follows Fantasy Weapon Pack 1 (repo `Weapon-Asset-Pack1-Blender`) and re-uses
 
 ## Where it stands
 
-Stage: Planning.
+Stage: each pack's stage is in [REGISTER.md](REGISTER.md). What follows is the planning history, oldest first.
 
 Round 1 is done: nine rough-draft looks in `references/drafts/round-1/`. Brandon likes A Sweetheart and C Faewing, wants only one girly set, and set the other seven aside. He also asked for different kinds of weapons from Pack 1's.
 Round 2 is done: eleven rough-draft looks in `references/drafts/round-2/`, each with its own six weapons (spears, daggers, whips, shields, pistols, scythes, fans and more). Nine are new looks; two are Sweetheart and Faewing with new weapons.
@@ -41,8 +41,8 @@ Round 7 is done: 981 pictures in `references/drafts/round-7/`, made overnight on
 Brandon then said of round 7's three packs (December 3, 2026, 10:01 AM Mountain Time): "I actually don't like the coral pearl one, faewing, or the alchemist. We're gonna have to come up with three new options."
 Round 8 is done: twelve first looks of new sets in `references/drafts/round-8/`. Brandon's words to the 3d Asset Manager chat (December 3, 12:21 PM): "Out of all the options, my favorite is storybook. Let's lock that one in and generate 10 new ideas. We still need to pick two more ideas for Pack 3". Storybook is locked for Pack 3.
 Round 9 is done: ten first looks in `references/drafts/round-9/`. None was picked. Brandon's words to the 3d Asset Manager chat (December 3, 7:51 PM, as relayed by the manager): "By the way, after looking at the new sets, I don't love them either. I just like they're too narrow. It's like here's this one specific thing that we're hyper focusing on instead of just making a cool all-around set." Pack 3 still needs two sets.
-Round 10 is under way in `references/drafts/round-10/`: fifteen set ideas in words first, then ten first-look sheets on the manager's go. Each idea is a whole world whose six pieces have six different centrepieces. That a round 10 follows, and its rules, are the manager's call.
-See `references/drafts/README.md` for the codes. Brandon chooses the weapons of each set and one effect per set. Nothing is approved yet, so `references/approved/` is empty. No Blender work starts before he approves the designs.
+Round 10 is done: ten first looks in `references/drafts/round-10/`, made on December 3, 2026 in the 3d Asset Manager chat. Brandon's words there (11:05 PM): "Couldn't we do all the generation here and refine ourselves? If so, let's do that." Each look is a whole world whose six pieces have six different centrepieces: Chess Court, Round Table, Arcana, Olympus, Fortune, Emerald City, Elements, Valhalla, Wonderland and Toybox. None is picked; Brandon picks two to join Storybook. That a round 10 follows, its ten worlds and its rules are the manager's call.
+See `references/drafts/README.md` for the codes of rounds 1 to 8, and `references/drafts/round-9/IDEAS.md` and `references/drafts/round-10/IDEAS.md` for those rounds. Brandon chooses the weapons of each set and one effect per set. For Pack 2 he approved 16 final pictures on December 3 (recorded by the Building chat in commit `1f22792`); they are in `references/approved/` with a checksum list. No Blender work starts before he approves the designs.
 
 ## What comes next, in order
 
@@ -57,6 +57,6 @@ See `references/drafts/README.md` for the codes. Brandon chooses the weapons of 
 | Folder | What it holds |
 |---|---|
 | `references/drafts/` | Every draft picture made for Brandon to choose from, by round |
-| `references/approved/` | Pictures Brandon has approved. Empty until he says which |
+| `references/approved/` | Pictures Brandon has approved, with a checksum list. Pack 2: 16 final pictures since December 3 |
 | `tools/refs/` | Small scripts that label the draft pictures |
 | `tools/gallery/` | Source of the gallery page for looking through rounds 5 to 7 (pictures not included) |
