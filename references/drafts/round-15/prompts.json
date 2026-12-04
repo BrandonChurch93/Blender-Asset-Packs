@@ -1,0 +1,407 @@
+[
+ {
+  "code": "G1",
+  "name": "Goblin Sneak",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "G1 - Goblin Sneak posed final.png",
+  "as_generated_file": "as-generated/G1 take 1 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 G1 Goblin Sneak - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "references": [
+     "round 13 G1 Goblin Sneak posed final"
+    ],
+    "prompt": "Image 1 is the design reference: one goblin, an enemy creature for a fantasy game, on white, in an earlier pose. Draw this exact individual again: the same face, the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, holes, rust and wear. Only the pose and the view change, as described here. Do not copy the pose or the view of image 1.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the goblin sneak, complete from the tips of its ears and its raised blade to the lowest ends of everything that trails from it, with its whole weapon. The whole figure is centred and fills about 80 percent of the image; there is an even empty margin on all four sides and nothing is cropped. There is clear white space round the raised stiletto.\n\nView: from in front and a little from below. The creature comes at the camera at a slant, down from the upper right of the picture, turned about 20 degrees toward the left side of the picture. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening.\n\nPose: it has jumped down from a branch above the road and is caught in the air, dropping onto its victim, the viewer. It falls at a slant, head first, like a diving bat: the head and the reaching hand are the lowest and foremost part of it, in the lower left part of the picture, and the legs trail up behind it toward the upper right, knees bent, clawed toes spread. Its right arm (on the left side of the picture) is stretched down and forward toward the viewer, the hand open and the claws spread to grab. Its left arm (on the right side of the picture) is raised high and drawn back, the stiletto gripped point-down in the fist, at the top of a downward stab. The hood is up, with both big ears sticking out of it. The ragged cloak is blown up and open behind it by the fall, spread like two torn wings. The mouth is open in a hiss and its eyes are fixed on the viewer.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. No weapon crosses in front of the face. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a goblin, a small monster about 90 cm tall. It is squat and hunched, with a head too large for its body, enormous bat-like pointed ears that stick out sideways with notched edges and pinkish insides, a low heavy brow, small orange eyes that are glossy like wet glass (they do not glow), a very wide mouth with crooked, yellowed needle teeth, long sinewy arms, big hands with dark claws, short bowed legs and broad clawed feet. Leathery swamp-green skin with yellowish warts. No hair and no tail. It is a monster, not a small human, a child or a cute cartoon character.\n\nIts gear (keep exactly as in image 1): a ragged hooded cloak of mud-brown stitched sackcloth with holes worn in it, hood up, the two big ears sticking out at the sides of the hood; under it a ragged brown loincloth held by a rope belt knotted in front, with two small leather pouches on the hips. In its left hand a long, thin, rusty stiletto dagger. Nothing else is added and nothing is left out. It is the thinnest of its pack, wiry and long-armed.\n\nFace (keep as in image 1): a narrow, gaunt, pinched face under the hood, clearly lit: hollow cheeks, a long, thin, sharply pointed nose, a narrow pointed chin, eyes narrowed to cruel slits, lips drawn back in a hiss over small, even, needle-fine teeth.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: leathery skin with pores, wrinkles, warts and scars, wet gums and teeth, pitted and rusted iron, worn leather, coarse cloth, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light from outside. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor, no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the figure hangs in empty white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+   }
+  ],
+  "factual_check": "One goblin in the air, leaning toward the lower left of the picture, both knees bent, bare clawed feet. Hood up, ragged brown cloak flaring behind it toward the right, rope belt with one pouch, ragged loincloth, as in its round 13 picture. The rusty dagger is raised in its left hand (right side of the picture), point down; its right hand (left side of the picture) reaches forward and down with the claws spread. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "The prompt asked for a dive; the picture reads as a lunge in mid-air."
+ },
+ {
+  "code": "G5",
+  "name": "Goblin Thief",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "G5 - Goblin Thief posed final.png",
+  "as_generated_file": "as-generated/G5 take 1 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 G5 Goblin Thief - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "references": [
+     "round 13 G5 Goblin Thief posed final"
+    ],
+    "prompt": "Image 1 is the design reference: one goblin, an enemy creature for a fantasy game, on white, in an earlier pose. Draw this exact individual again: the same face, the same body, the same skin, the same outfit, gear and weapon, with the same shapes, materials, colours, holes, rust and wear. Only the pose and the view change, as described here. Do not copy the pose or the view of image 1.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the goblin thief, complete from the tips of its ears to the lowest ends of everything that trails from it, with its whole weapon. The whole figure is centred and fills about 80 percent of the image; there is an even empty margin on all four sides and nothing is cropped. There is clear white space round both daggers.\n\nView: from in front. The creature comes almost straight at the camera, turned only about 15 degrees toward the right side of the picture. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening.\n\nPose: it sprints flat out straight at its victim, the viewer, caught in mid-stride. The body is low and pitched far forward. One foot has just come down ahead with the knee bent; the other leg is kicked up behind, clear of the ground. Its right arm (on the left side of the picture) is stretched forward and a little out to the side, thrusting one dagger at the viewer point first. Its left arm (on the right side of the picture) is cocked back beside its head with the other dagger held point-down in the fist, ready to stab. The head is up and thrust forward, its eyes fixed on the viewer, its mouth pulled wide in a nasty grin that shows the teeth. The tails of the velvet doublet, the hanging sleeves and the gold chains fly back.\n\nThe pose must read clearly as a solid sculpture: both arms, both hands, both legs, both feet and the whole weapon are visible. The limbs are held away from the trunk, with white background showing between them and the body wherever the pose allows. No weapon crosses in front of the face. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur, no speed lines, no dust and no flying dirt or debris. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a goblin, a small monster about 90 cm tall. It is squat and hunched, with a head too large for its body, enormous bat-like pointed ears that stick out sideways with notched edges and pinkish insides, a low heavy brow, small orange eyes that are glossy like wet glass (they do not glow), a very wide mouth with crooked, yellowed needle teeth, long sinewy arms, big hands with dark claws, short bowed legs and broad clawed feet. Leathery swamp-green skin with yellowish warts. No hair and no tail. It is a monster, not a small human, a child or a cute cartoon character.\n\nIts gear (keep exactly as in image 1): a stolen nobleman's doublet of faded wine-red velvet, far too large, with brass buttons down the front, split hanging sleeves and cream linen cuffs; a wide brown leather belt with a big brass buckle; two tarnished gold chains round its neck and a gold ring in one ear. In each hand a slim, fine steel dagger with a narrow straight blade and a small cross guard. Nothing else is added and nothing is left out.\n\nFace (keep as in image 1, with a fiercer expression): a sly, clever face with a long, sharp, upturned nose and high cheekbones, as wrinkled, warty and leathery as the rest of its pack.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: leathery skin with pores, wrinkles, warts and scars, wet gums and teeth, pitted and rusted iron, worn leather, coarse cloth, crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light from outside. Effects are off: nothing glows; no smoke, mist, dust or particles.\n\nBackground: plain flat pure white from edge to edge, with no floor, no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the figure hangs in empty white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only.",
+    "note": "The first call for this picture failed with a connection error and returned no picture; the same call was sent again. A failed call is not a take."
+   }
+  ],
+  "factual_check": "One goblin running straight at the viewer, one bare foot forward with its sole toward the viewer, the other leg bent behind. Red velvet coat with gold buttons and cream cuffs, gold chains, a belt with a brass buckle, a grin, as in its round 13 picture. A straight dagger in each hand: the one in its right hand (left side of the picture) points across the picture, the one in its left hand (right side of the picture) points down. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "None found."
+ },
+ {
+  "code": "WA1",
+  "name": "Wraith King look A",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "WA1 - Wraith King look A posed final.png",
+  "as_generated_file": "as-generated/WA1 take 2 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 WA1 Wraith King (Look A) - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "result": "not used; its prompt is in unused/prompts-unused.json",
+    "file": "unused/WA1 take 1 (legs, not used).jpg"
+   },
+   {
+    "take": "2",
+    "made": "2026-12-04, 1:07 PM Mountain Time",
+    "references": [
+     "round 15 WA1 first take"
+    ],
+    "prompt": "Image 1 is a finished picture of one enemy creature for a fantasy game, a wraith, alone on a plain light background. Make the same picture again with the correction named here. Correction: a wraith floats and has no legs and no feet. In image 1 two armoured legs with boots hang down below the robes. Remove them completely: no thighs, no knees, no shins, no boots, no feet, no leg bones. Where they were there is only what hangs from the waist: the layered black robes and the long midnight-blue cloak, which runs down into long, heavy, torn tails that end in ragged points in the air, with the plain background below them. Through the gaps and the holes in the cloth one sees only the plain background or more cloth, never a leg.\n\nEverything else stays exactly as it is in image 1: the creature's design, every piece of its gear, its pose, the view, the light, the plain white background, and the creature's place and size in the picture. Do not redesign anything, do not add anything and do not change the pose. One figure only; no text, no labels, no floor, no shadow on the background.",
+    "why": "Take 1 came back with two armoured legs with boots below the robes. A wraith has no legs. Take 2 is take 1 fed back in with that one correction."
+   }
+  ],
+  "factual_check": "Take 2. One wraith, upright, floating. A closed helm with a crown of long spikes and light behind its two eye slits, a mail collar, a dark fur collar, pauldrons, a fluted breastplate with one crack of blue-white light, a belt with two tassets, a midnight-blue cloak and black robes that end in torn tails. No legs and no feet. The great sword with glowing runes is in its right hand (left side of the picture), held out to the side with the point up; its left hand reaches toward the viewer. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "The prompt asked for the sword raised above the head; it is held out to the side."
+ },
+ {
+  "code": "WA2",
+  "name": "Wraith Lantern-Bearer look A",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "WA2 - Wraith Lantern-Bearer look A posed final.png",
+  "as_generated_file": "as-generated/WA2 take 2 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 WA2 Wraith Lantern-Bearer (Look A) - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "result": "not used; its prompt is in unused/prompts-unused.json",
+    "file": "unused/WA2 take 1 (legs, not used).jpg"
+   },
+   {
+    "take": "2",
+    "made": "2026-12-04, 1:07 PM Mountain Time",
+    "references": [
+     "round 15 WA2 first take"
+    ],
+    "prompt": "Image 1 is a finished picture of one enemy creature for a fantasy game, a wraith, alone on a plain light background. Make the same picture again with the correction named here. Correction: a wraith floats and has no legs and no feet. In image 1 two armoured legs with boots hang down below the robes. Remove them completely: no thighs, no knees, no shins, no boots, no feet, no leg bones. Where they were there is only what hangs from the waist: the layered black and midnight-blue robes, with the chains among them, which runs down into long, heavy, torn tails that end in ragged points in the air, with the plain background below them. Through the gaps and the holes in the cloth one sees only the plain background or more cloth, never a leg.\n\nEverything else stays exactly as it is in image 1: the creature's design, every piece of its gear, its pose, the view, the light, the plain white background, and the creature's place and size in the picture. Do not redesign anything, do not add anything and do not change the pose. One figure only; no text, no labels, no floor, no shadow on the background.",
+    "why": "Take 1 came back with two armoured legs with boots below the robes. Take 2 is take 1 fed back in with that one correction."
+   }
+  ],
+  "factual_check": "Take 2. One wraith, floating, leaning toward the left of the picture. A black hood with a veil of chain mail under a spiked circlet, two points of light behind the veil, a yoke across the shoulders, a collar of large keys with a padlock, a second padlock on a chain, a belt with a pouch, chains, layered black and midnight-blue robes that end in torn tails. No legs and no feet. An iron cage lantern with blue-white fire hangs from its left hand (right side of the picture), held out to the side; a saw-toothed reaping hook is in its right hand (left side of the picture), held low. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "The prompt asked for the lantern in the right hand and the hook in the left; they are the other way round."
+ },
+ {
+  "code": "WA3",
+  "name": "Wraith Reaper look A",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "WA3 - Wraith Reaper look A posed final.png",
+  "as_generated_file": "as-generated/WA3 take 2 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 WA3 Wraith Reaper (Look A) - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "result": "not used; its prompt is in unused/prompts-unused.json",
+    "file": "unused/WA3 take 1 (boot, not used).jpg"
+   },
+   {
+    "take": "2",
+    "made": "2026-12-04, 1:07 PM Mountain Time",
+    "references": [
+     "round 15 WA3 first take"
+    ],
+    "prompt": "Image 1 is a finished picture of one enemy creature for a fantasy game, a wraith, alone on a plain light background. Make the same picture again with the correction named here. Correction: a wraith floats and has no legs and no feet. In image 1 one armoured boot shows under the robes at the lower right. Remove them completely: no thighs, no knees, no shins, no boots, no feet, no leg bones. Where they were there is only what hangs from the waist: the long black robes, with the chains among them, which runs down into long, heavy, torn tails that end in ragged points in the air, with the plain background below them. Through the gaps and the holes in the cloth one sees only the plain background or more cloth, never a leg.\n\nEverything else stays exactly as it is in image 1: the creature's design, every piece of its gear, its pose, the view, the light, the plain white background, and the creature's place and size in the picture. Do not redesign anything, do not add anything and do not change the pose. One figure only; no text, no labels, no floor, no shadow on the background.",
+    "why": "Take 1 came back with one armoured boot under the robes. Take 2 is take 1 fed back in with that one correction."
+   }
+  ],
+  "factual_check": "Take 2. One wraith diving toward the lower left of the picture. A riveted iron helm with light behind its eye slits, black armour wound with heavy chains, one crack of blue-white light in the breastplate, black robes and loose chains streaming up and to the right. No legs and no feet. Both hands hold a war scythe that has a curved blade at each end, both blades with glowing runes. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "The prompt asked for a leather hood and for one blade; the picture has a helm and a blade at both ends of the shaft."
+ },
+ {
+  "code": "WB1",
+  "name": "Wraith King look B",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "WB1 - Wraith King look B posed final.png",
+  "as_generated_file": "as-generated/WB1 take 1 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 WB1 Wraith King (Look B) - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "references": "none: drawn from words alone",
+    "prompt": "One enemy creature for a fantasy game: a wraith, drawn alone. Design goal: a boss-grade enemy, the most striking and menacing version of this idea. A strong, clear silhouette that reads at a glance from far away; rich, sharp, believable detail up close; dark materials with one clear accent, its cold light. It must look dangerous and magnificent, not plain.\n\nPurpose: the final design picture of this creature in its attack pose, and a clean input picture for an image-to-3D tool. Square 1:1 image showing ONE figure only: the wraith king, complete from the tip of its raised sword to the lowest ends of everything that trails from it, with its whole weapon. The whole figure is centred and fills about 80 percent of the image; there is an even empty margin on all four sides and nothing is cropped. There is clear white space above the tip of the sword.\n\nView: from in front. The creature comes almost straight at the camera, turned only about 15 degrees toward the right side of the picture. The camera is level with the middle of the figure and looks through a long lens, so there is no wide-angle distortion and nothing is blown up by foreshortening.\n\nPose: it surges forward and down at its victim, the viewer, like a king passing sentence; the body leans forward. Its right arm (on the left side of the picture) is raised high and holds the great sword up above its head with the blade pointing up and slightly back, at the top of a downward cut. Its left arm (on the right side of the picture) reaches forward toward the viewer and a little out to the side, the hand open, the long fingers spread and hooked to seize; the hand does not cover the chest or the face. The head is lowered and its gaze is fixed on the viewer. The cloak and the long torn tails of the robes stream out behind it and to both sides.\n\nThe pose must read clearly as a solid sculpture: the head, both arms, both hands and the whole weapon are visible. The arms are held away from the trunk, with white background showing between them and the body wherever the pose allows. No weapon and no hand crosses in front of the face or the chest. It is a frozen pose, like a cast statue: perfectly sharp, with no motion blur and no speed lines. Cloth, straps and chains are caught in mid-swing as solid, clearly shaped forms with some thickness, not as thin wisps or loose threads.\n\nThe creature: a wraith, the ghost of one of a cursed royal court, about 210 cm tall, gaunt, long-limbed and larger than a man. It floats: it has no legs and no feet. Below the ribs there is nothing but robes: no pelvis, no legs, no feet. The robes hang into long, heavy, torn tails that end in the air. What is left of its body is bare bone, old, ivory-brown, cracked and pitted, with no flesh and no skin: a skull, a ribcage, long arm bones and long bone hands. It is held together by ghostfire, a cold spectral green fire that burns in both eye sockets of the skull and inside the ribcage, where it shows between the ribs wherever the robes are torn open. It wears what it was buried in. It is not a person in a costume.\n\nThis individual: The king, the tallest and broadest of the three. Its head is a bare skull, long and ancient, with a cracked brow and the lower jaw hanging open over long teeth; green ghostfire burns in both eye sockets. On the skull sits a tall crown of tarnished gold with pointed, broken tips and empty gem settings. Over its shoulders lies a king's mantle of rotted, moth-eaten ermine fur, held by a heavy bronze chain of office with a large round medallion. Under it a breastplate of corroded bronze, green with verdigris, is split open down the middle, so that the ribcage shows, with the green fire burning inside it. The arm bones are bare from the elbows, with bronze arm rings; the long bone hands wear heavy gold rings. Long burial robes of faded black and ash grey with a rotted border of gold thread hang into long torn tails. Its weapon, in its right hand: an ancient king's sword about 150 cm long, with a broad blade of pitted, green-stained bronze engraved with old runes (they do not glow), a cross guard shaped like a crown and a grip bound with gold wire. Nothing else is added.\n\nRendering: a finished 3D game character model in a high-end real-time engine, with physically based materials: old bone, ivory-brown, cracked and pitted; grave linen and burial shrouds in ash grey and faded black, rotted, frayed and torn; corroded bronze, green with verdigris; tarnished gold with empty gem settings; rusted iron chain; yellowed wax; crisp fine detail. Not a drawing: no ink outlines, no cel shading, no painterly brush marks. Light: soft, even, diffuse studio light from the front and from both sides, low contrast, so every part of the figure is clearly lit, with no dark shadow areas, no hot white highlights, no rim light and no coloured light from outside. Effects are limited: the green ghostfire burns as small, clear tongues of fire with sharp shapes inside the eye sockets and inside the ribcage (and inside the lantern, where there is one). It throws a faint green light on the bone nearest to it and casts no rays, no haze and no halo on the white background. No flames outside the figure, no smoke, no mist, no sparks and no floating wisps.\n\nBackground: plain flat pure white from edge to edge, with no floor, no floor line, no horizon, no gradient, no vignette, no cast shadow and no reflection; the figure hangs in empty white.\n\nNo text, letters, numbers, labels, arrows, guide lines, grids, rulers, logos or watermarks. No second figure, no extra views, no close-ups, no extra props, no ground, no rocks, no base or stand. No blood, no gore. Original design only."
+   }
+  ],
+  "factual_check": "Take 1. One wraith, upright, floating, leaning toward the right of the picture. A crowned skull in a grey hood, green fire in the eye sockets and above the crown, an ermine collar with a chain, a split bronze breastplate over a ribcage lit green from inside, gold-bordered grave robes and a long torn cloak. No legs and no feet. The corroded great sword is raised in its right hand (left side of the picture); its left bone hand reaches toward the viewer. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "Green flames stand above the crown; the prompt did not ask for them."
+ },
+ {
+  "code": "WB2",
+  "name": "Wraith Lantern-Bearer look B",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "WB2 - Wraith Lantern-Bearer look B posed final.png",
+  "as_generated_file": "as-generated/WB2 take 2 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 WB2 Wraith Lantern-Bearer (Look B) - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "result": "not used; its prompt is in unused/prompts-unused.json",
+    "file": "unused/WB2 take 1 (leg bones and storm lantern, not used).jpg"
+   },
+   {
+    "take": "2",
+    "made": "2026-12-04, 1:07 PM Mountain Time",
+    "references": [
+     "round 15 WB2 first take"
+    ],
+    "prompt": "Image 1 is a finished picture of one enemy creature for a fantasy game, a wraith, alone on a plain light background. Make the same picture again with the correction named here. Correction: a wraith floats and has no legs and no feet. In image 1 two bone feet hang down below the shroud, and a bony knee and thigh show through the torn shroud on the right side of the picture. Remove them completely: no thighs, no knees, no shins, no boots, no feet, no leg bones. Where they were there is only what hangs from the waist: the ash-grey burial shroud, which runs down into long, heavy, torn tails that end in ragged points in the air, with the plain background below them. Through the gaps and the holes in the cloth one sees only the plain background or more cloth, never a leg. Below the ribcage there is nothing but the shroud and the rope belt. Second correction: the lantern. In image 1 it is a modern storm lantern of pressed tin with a glass globe and a wire guard. Replace it by an ancient lantern of the same size, hanging from the same hand by the same ring and short chain: six-sided, of corroded bronze, green with verdigris, with a pointed roof, a ring on top and panes of thin, cracked, yellowed horn; inside it burns one tall tongue of green fire.\n\nEverything else stays exactly as it is in image 1: the creature's design, every piece of its gear, its pose, the view, the light, the plain white background, and the creature's place and size in the picture. Do not redesign anything, do not add anything and do not change the pose. One figure only; no text, no labels, no floor, no shadow on the background.",
+    "why": "Take 1 came back with two bone feet below the shroud and a knee and thigh showing through it, and with a pressed-tin storm lantern with a glass globe, a nineteenth-century object. Take 2 is take 1 fed back in with those two corrections."
+   }
+  ],
+  "factual_check": "Take 2. One wraith, floating. A skull under a grey gauze veil with a thin circlet, clusters of burning candles on both shoulders, an ash-grey shroud torn open over a ribcage full of green fire, a rope belt with a ring of large keys; the shroud ends in torn tails. No legs, no feet and no leg bones. A six-sided bronze lantern, green with verdigris, with a pointed roof and one green flame, hangs by a ring and a short chain from its left hand (right side of the picture); a reaping hook is in its right hand (left side of the picture), with a shackle and a short chain on that wrist. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "The prompt asked for the lantern in the right hand and the hook in the left; they are the other way round."
+ },
+ {
+  "code": "WB3",
+  "name": "Wraith Reaper look B",
+  "kind": "single-creature picture in its attack pose, one figure on white, 1:1; also the input picture for the image-to-3D tool",
+  "file": "WB3 - Wraith Reaper look B posed final.png",
+  "as_generated_file": "as-generated/WB3 take 2 as generated.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 WB3 Wraith Reaper (Look B) - 2100x2100.png",
+  "size": [
+   2100,
+   2100
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "1:1",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "result": "not used; its prompt is in unused/prompts-unused.json",
+    "file": "unused/WB3 take 1 (robe cut by the frame, not used).jpg"
+   },
+   {
+    "take": "2",
+    "made": "2026-12-04, 1:07 PM Mountain Time",
+    "references": [
+     "round 15 WB3 first take at 84 percent on a white canvas"
+    ],
+    "prompt": "Image 1 is a finished picture of one enemy creature for a fantasy game, a wraith, alone on a plain light background. Make the same picture again with the correction named here. Correction: in image 1 the picture has been placed on a larger white canvas. The long torn tails of the robe run up to a straight horizontal line near the top, where they are cut off flat: that line was the edge of an earlier, smaller frame. Complete the tails: each one runs on a little further upward and ends in ragged, torn points, well inside the picture, with clear white space above and beside them. No tail touches an edge of the picture and none ends in a straight cut.\n\nEverything else stays exactly as it is in image 1: the creature's design, every piece of its gear, its pose, the view, the light, the plain white background, and the creature's place and size in the picture. Do not redesign anything, do not add anything and do not change the pose. One figure only; no text, no labels, no floor, no shadow on the background.",
+    "why": "In take 1 the robe's tails ran out of the top of the frame, which spoils the picture as an input for an image-to-3D tool. Take 1 was placed at 84 percent on a white canvas and fed back in with one correction: complete the tails inside the picture."
+   }
+  ],
+  "factual_check": "Take 2. One wraith diving head first toward the lower left of the picture. A skull in a black cowl, green fire in the eye sockets, a bare ribcage lit green from inside, rusted chains with padlocks on both wrists, a rope round the waist, an hourglass at the belt. Both bone hands hold a scythe with one blade. The long black robe streams up toward the upper right and ends in ragged points inside the picture. No legs and no feet. Plain white background, nothing cropped.",
+  "differs_from_the_prompt": "The scythe's shaft bows slightly; the prompt asked for a straight shaft."
+ },
+ {
+  "code": "SC4",
+  "name": "Goblin Scene",
+  "kind": "scene, one 16:9 picture, in its own place",
+  "place": "a sunken forest road at dusk",
+  "file": "SC4 - Goblin Scene.jpg",
+  "clean_file": "clean/SC4 - Goblin Scene.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 SC4 Goblin Scene - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "2",
+  "takes_made": 2,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, 1:21 PM Mountain Time",
+    "result": "not used; its prompt is in unused/prompts-unused.json",
+    "file": "unused/SC4 take 1 (not used).jpg"
+   },
+   {
+    "take": "2",
+    "made": "2026-12-04, 1:29 PM Mountain Time",
+    "references": [
+     "layout SC4B (make_layout15b.py: the five single-creature finals, cut out and placed by hand on a plain gradient, nothing mirrored)",
+     "round 15 G1 Goblin Sneak",
+     "round 13 G2 Goblin Scrapper",
+     "round 13 G3 Goblin Brute",
+     "round 13 G4 Goblin Bone-Wearer",
+     "round 15 G5 Goblin Thief"
+    ],
+    "prompt": "Image 1 is a rough layout collage: five cut-out renders of goblins pasted onto a plain gradient. It is the composition plan for one picture. It fixes the camera, where each goblin is in the frame, how large it is, and each goblin's pose. Images 2 to 6 show the same five goblins one at a time, larger, on white. Use them for the exact faces, bodies, outfits, gear and weapons: image 2 is the hooded sneak, image 3 the leather-clad scrapper, image 4 the pot-helmet brute, image 5 the bone-wearer, image 6 the thief in the red velvet coat.\n\nTask: turn the layout into ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic, set in a real place.\n\nKeep every goblin exactly as image 1 shows it: where it is in the frame, at that size, in that pose, with that face and that expression, facing the way it faces there, holding each thing in the hand that holds it there, wearing exactly what it wears there. Do not rearrange them, do not swap their places, do not turn them, do not re-pose them, do not redesign them, and do not add or leave out a goblin: there are exactly five, and there is no other creature and no person in the picture. Each goblin has its own face, as in image 1: do not give them one common face. All five are barefoot, with bare clawed feet: no boots, no shoes.\n\nThe moment: a goblin pack springs its ambush on a sunken forest road, and the camera is the victim. Five small, vicious goblins, each about 90 cm (3 ft) tall, are on their victim at once. Everything is frozen, like a photograph taken at 1/8000 of a second.\n\nThe five, from left to right in the frame:\n1. Left, on the road, running straight at the camera: the thief (image 6). Short red velvet coat, gold chains, a fine straight dagger in each hand, a grin.\n2. Left of centre, the nearest and the largest, in the air at the top of its leap: the scrapper (image 3). It screams, mouth wide open. The saw-toothed dagger is raised in its right hand (on the left side of the picture), its left hand reaches forward with the claws spread, and it wears one iron pauldron, on its left shoulder (on the right side of the picture). Patched leather jerkin.\n3. Centre, the furthest back and the smallest, standing on the road with its feet planted wide: the bone-wearer (image 5). Skull cap, fur mantle, tooth necklace, red wraps. It holds the black obsidian dagger aloft in its left hand (on the right side of the picture).\n4. Upper right, in the air, above and behind the brute: the sneak (image 2). It is in free fall, in the middle of a long jump, and touches nothing: hood up, the ragged cloak flaring behind it, its right hand clawing forward and down, the rusty dagger raised in its left hand (on the right side of the picture).\n5. Right, large, charging at a full run, bellowing: the brute (image 4). Its helmet is an upturned, dented cooking pot, not a real helmet. A dented iron breastplate, a belt of heavy chain, the heavy dagger in its left hand (on the right side of the picture).\n\nThe place (it replaces the plain gradient of image 1 completely): a sunken cart road through an ancient oak forest, in late autumn, at dusk. Centuries of wheels have worn the road down between two steep earth banks, about as high as a man, laced with exposed oak roots and hung with ferns and moss. The camera stands on the road and looks along it. The road is packed dark earth with two wheel ruts, shallow puddles and a litter of fallen oak leaves in copper, rust and dull gold. On top of both banks stand huge old oaks with thick, twisted, mossy trunks; their boughs meet over the road, most of their leaves have fallen, and those that are left are copper-coloured. The banks rise at the left and right edges of the frame and run back on both sides of the goblins. Behind the goblins the road runs on into the forest, which goes dark blue-green, with thin evening mist between the trunks. Between the branches at the top there are a few patches of dull orange and violet evening sky. The scrapper and the sneak have jumped down from the banks. No buildings, no cart, no animals.\n\nLight: the last low sun shines along the road from behind the camera's left shoulder. It is warm amber and strikes the goblins from the front left, so that every form is modelled; the forest behind them is in cool blue-green shadow, and a faint cool light from the sky rims their edges. One light for everything: the goblins, the road, the banks and the trees are lit by the same sun. Nothing glows. The goblins' eyes are red-orange, as in the references.\n\nWhat you add, to make it one real scene:\n- Shadows for this light: the flat grey shadow blobs of image 1 are placeholders and are gone. Every goblin that stands or runs has a contact shadow under its feet, and all five cast long, soft shadows on the road that fall away from the camera, toward the right and the back. The scrapper and the sneak, which are in the air, cast their shadows on the road below them.\n- Frozen in the air: oak leaves whirled up by the running feet, clods of earth, small stones and drops of puddle water; a little loose earth and a few leaves falling from the edges of the banks where the two jumped. All of it is sharp, none of it blurred.\n- Depth: the nearest goblins are crisp and contrasty; the bone-wearer at the back is slightly veiled by the thin mist. No lens blur anywhere: everything is in focus.\n- The pasted look goes: no white or light fringes, no cut-out edges, no outlines, no flat stuck-on shadows. Where one creature is in front of another, it really overlaps it and casts a soft shadow onto it.\n\nMaterials stay as in the references: leathery green goblin skin with warts and scars, pitted and rusted iron, worn leather, fur, bone, velvet, ragged cloth. The goblins are monsters, not people: big bat ears, long noses, sharp teeth, clawed hands and feet.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no lightning. No text, letters, numbers, logos, watermarks, frames or borders. No fire, no magic effects.",
+    "why": "Take 1 damaged designs that were already fixed. What changed for take 2: a clean collage of the five single pictures on a plain gradient as image 1, no bough, and bare feet, the cooking pot and each goblin's own face said in words."
+   }
+  ],
+  "factual_check": "Take 2. Five goblins, each where the layout collage puts it, in the pose of its single picture: the thief at the left, running, on the leaf litter at the foot of the left bank; the scrapper left of centre, in the air, the largest; the bone-wearer in the centre at the back, the smallest, standing on the road; the sneak at the upper right, in the air, touching nothing; the brute at the right, running. Gear and sides as in the single pictures: the scrapper screams, its saw-toothed dagger in its right hand (left side of the picture), its pauldron on its left shoulder; the bone-wearer's obsidian dagger aloft in its left hand, skull cap, fur mantle, tooth necklace, red wraps; the sneak's dagger raised in its left hand, hood, cloak, rope belt and pouch; the brute's upturned cooking pot, breastplate, chain belt and its dagger in its left hand; the thief's two daggers, red velvet coat and gold chains. All five are barefoot. The place: a sunken road of dark earth with wheel ruts, puddles and fallen oak leaves, between two earth banks laced with roots, ferns and moss; old mossy oaks on both banks with boughs over the road; blue-green forest and mist behind; a patch of evening sky at the top. Warm low light on the leaves and the right bank. Leaves and a few clods hang in the air. No blood, no writing.",
+  "differs_from_the_prompt": "The cast shadows of the two goblins in the air cannot be told apart from the shadow that lies across the road. Boughs pass behind the scrapper's and the sneak's dagger hands. The bone-wearer's milky eye and ear ring are too small to check at this size."
+ },
+ {
+  "code": "SC5",
+  "name": "Wraith Scene look A",
+  "kind": "scene, one 16:9 picture, in its own place",
+  "place": "the graveyard of a ruined abbey at night",
+  "file": "SC5 - Wraith Scene look A.jpg",
+  "clean_file": "clean/SC5 - Wraith Scene look A.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 SC5 Wraith Scene (Look A) - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, 1:21 PM Mountain Time",
+    "references": [
+     "layout SC5 (make_layout15.py: the three look A singles, cut out and placed by hand, nothing mirrored)",
+     "round 15 WA1 Wraith King",
+     "round 15 WA2 Wraith Lantern-Bearer",
+     "round 15 WA3 Wraith Reaper"
+    ],
+    "prompt": "Image 1 is a rough layout collage: three cut-out renders of wraiths pasted onto a plain dark gradient. It is the composition plan for one picture. It fixes the camera, where each wraith is in the frame, how large it is, and each wraith's pose. Images 2 to 4 show the same three wraiths one at a time, larger, on white (image 2: the king; image 3: the lantern-bearer; image 4: the reaper). Use them for the exact helms, hoods, armour, robes, gear and weapons.\n\nTask: turn the layout into ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic, set in a real place.\n\nKeep every wraith exactly as image 1 shows it: where it is in the frame, at that size, in that pose, facing the way it faces there, holding each thing in the hand that holds it there. Do not rearrange them, do not turn them, do not re-pose them, do not redesign them, and do not add or leave out a wraith: there are exactly three, and there is no other creature and no person in the picture.\n\nThe moment: the three wraiths of a cursed royal court have risen from their graves and come down on their victim, and the camera is the victim. Each wraith is about 210 cm (7 ft) tall and floats in the air. Everything is frozen, like a photograph taken at 1/8000 of a second.\n\nThe three, from left to right in the frame:\n1. Left, a little further back: the king (image 2). A closed black helm forged in one piece with a crown of long iron spikes, black fluted armour, a collar of dark fur, a midnight-blue cloak. The great sword with the glowing runes is in its right hand (on the left side of the picture), held out to the side; its left hand reaches out toward the viewer.\n2. Centre, the nearest and the largest: the lantern-bearer (image 3). A black hood with a veil of iron chain mail under a spiked circlet, and an iron yoke hung with keys and padlocks. The iron cage lantern with the blue-white fire hangs from its left hand (on the right side of the picture), held out to the side. The saw-toothed reaping hook is in its right hand (on the left side of the picture), held out wide and low.\n3. Right, a little further back: the reaper (image 4). A riveted iron helm with a visor, black armour wound with heavy chains. It dives at a slant toward the lower left with both hands on its great war scythe, exactly as in image 4; the black robes and the chains stream up and away behind it.\n\nThey have no faces and no bodies: they are black armour and robes filled with a cold fire. Behind the slits of the two helms and behind the mail veil there is only cold blue-white light: no skull, no skin, no eyes. The same light shows in the runes of the sword and the scythe and in the crack of each breastplate. The wraiths have no legs and no feet: below the waist there are only robes that end in long torn tails, which hang in the air clear of the ground.\n\nThe place (it replaces the plain gradient of image 1 completely): the graveyard of a ruined abbey, deep at night. The camera stands among the graves, at a standing person's eye level, and looks slightly upward at the wraiths. Behind them stands the roofless shell of the abbey church: a row of tall, broken, pointed arches and one great round window that still has its stone tracery but no glass, dark against the sky. Around and in front of the ruin: old leaning headstones, stone crosses, one table tomb with a cracked lid, a bare dead tree and a length of rusted iron railing, in long dead grass. A thick, low fog, about knee deep, lies over the whole graveyard and flows between the stones; the headstones stand up out of it. The sky is full of heavy, broken night clouds. A full moon, veiled by thin cloud, stands in the gap of sky between the king and the lantern-bearer, in the upper left part of the frame. No buildings other than the ruin, no animals, no birds.\n\nLight: cold moonlight from behind and above gives every wraith and every stone a thin silver-blue rim. From the front, a weak, soft, cold light (the glow of the pale fog) lights the sides of the wraiths that face the camera, so that their forms and every detail of them read clearly: it is night, but nothing is a black silhouette and nothing is murky. The lantern is the brightest thing in the picture: its cold blue-white light falls on the lantern-bearer's own arm and side, on the fog below it and on the nearest headstone. The blue-white fire of each wraith keeps its own sharp shape and tints only what is next to it.\n\nWhat you add, to make it one real scene:\n- Fog and trails: the tails of the robes end in the air above the fog. Where a wraith passes, the fog is drawn up after it in a few thin trails toward the ends of its tails.\n- Each wraith dims the fog below it with a soft shadow.\n- Depth: the lantern-bearer is crisp and contrasty; the king and the reaper are slightly veiled by thin mist. No lens blur anywhere: everything is in focus.\n- The pasted look goes: no white or light fringes, no cut-out edges, no outlines, no flat stuck-on shadows. Where one creature is in front of another, it really overlaps it and casts a soft shadow onto it. Small light specks inside the robes of image 1 are cutting mistakes; they are not in the finished picture.\n\nColour: a cold night palette of blue-black, slate and silver; the blue-white fire is the only strong light on the figures.\n\nMaterials stay as in the references: black iron plate with tarnished silver engraving, iron chain mail, heavy torn cloth in black and midnight blue, dark fur, old leather, heavy iron chain.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no lightning. No text, letters, numbers, logos, watermarks, frames or borders. No fire other than the wraiths' own, no sparks, no smoke."
+   }
+  ],
+  "factual_check": "Three wraiths, each where the layout collage puts it, in the pose of its single picture: the king at the left, the lantern-bearer in the centre and the largest, the reaper at the upper right, diving. King: spiked crown on a closed helm, light behind the eye slits, fur collar, breastplate with a crack of light, the rune sword in its right hand (left side of the picture), its left hand reaching. Lantern-bearer: mail veil under a spiked circlet, yoke, collar of keys and padlocks, the cage lantern with blue-white fire in its left hand (right side of the picture), the saw-toothed hook in its right hand. Reaper: riveted helm, chains, both hands on the scythe with a rune blade at each end. No wraith has a face, legs or feet; the robes end in torn tails above the grass. The place: a graveyard in long grass with low fog, leaning headstones, stone crosses, a table tomb with a cracked lid, a length of rusted iron railing, a bare dead tree, and behind them the roofless shell of a church with pointed arches and a round window with stone tracery and no glass. Heavy night cloud; a full moon between the king and the lantern-bearer. Thin trails of fog rise below the reaper. No blood.",
+  "differs_from_the_prompt": "One headstone at the lower left carries faint carving that cannot be read; the prompt asked for no writing."
+ },
+ {
+  "code": "SC6",
+  "name": "Wraith Scene look B",
+  "kind": "scene, one 16:9 picture, in its own place",
+  "place": "the graveyard of a ruined abbey at night",
+  "file": "SC6 - Wraith Scene look B.jpg",
+  "clean_file": "clean/SC6 - Wraith Scene look B.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 SC6 Wraith Scene (Look B) - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, 1:21 PM Mountain Time",
+    "references": [
+     "layout SC6 (make_layout15.py: the three look B singles, cut out and placed by hand, nothing mirrored)",
+     "round 15 WB1 Wraith King",
+     "round 15 WB2 Wraith Lantern-Bearer",
+     "round 15 WB3 Wraith Reaper"
+    ],
+    "prompt": "Image 1 is a rough layout collage: three cut-out renders of wraiths pasted onto a plain dark gradient. It is the composition plan for one picture. It fixes the camera, where each wraith is in the frame, how large it is, and each wraith's pose. Images 2 to 4 show the same three wraiths one at a time, larger, on white (image 2: the king; image 3: the lantern-bearer; image 4: the reaper). Use them for the exact skulls, bones, grave clothes, gear and weapons.\n\nTask: turn the layout into ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic, set in a real place.\n\nKeep every wraith exactly as image 1 shows it: where it is in the frame, at that size, in that pose, facing the way it faces there, holding each thing in the hand that holds it there. Do not rearrange them, do not turn them, do not re-pose them, do not redesign them, and do not add or leave out a wraith: there are exactly three, and there is no other creature and no person in the picture.\n\nThe moment: the three wraiths of a cursed royal court have risen from their graves and come down on their victim, and the camera is the victim. Each wraith is about 210 cm (7 ft) tall and floats in the air. Everything is frozen, like a photograph taken at 1/8000 of a second.\n\nThe three, from left to right in the frame:\n1. Left, a little further back: the king (image 2). A crowned skull in a grey hood, green ghostfire in its eye sockets and above its crown, an ermine collar, a split bronze breastplate over a ribcage lit from inside, gold-bordered grave robes and a long torn cloak. The corroded great sword is raised in its right hand (on the left side of the picture); its left bone hand reaches out toward the viewer.\n2. Centre, the nearest and the largest: the lantern-bearer (image 3). A skull under a grey gauze veil and a thin circlet, clusters of burning candles on both shoulders, a ragged ash-grey shroud torn open over a ribcage full of green fire, a rope belt with a ring of large keys. The six-sided bronze lantern with the green flame hangs from its left hand (on the right side of the picture), held out to the side. The reaping hook is in its right hand (on the left side of the picture), held low.\n3. Right, a little further back: the reaper (image 4). A skull in a black cowl, a bare ribcage lit green from inside, rusted chains and padlocks on both wrists, an hourglass at its belt. It dives head first at a slant toward the lower left with both bone hands on its scythe, exactly as in image 4; the long black robe streams up and away behind it.\n\nWhat is left of their bodies is bare old bone, with no flesh and no skin: skulls, ribcages, arm bones and bone hands. Green ghostfire burns in their eye sockets and inside their ribcages. The wraiths have no legs and no feet: below the waist there are only robes that end in long torn tails, which hang in the air clear of the ground.\n\nThe place (it replaces the plain gradient of image 1 completely): the graveyard of a ruined abbey, deep at night. The camera stands among the graves, at a standing person's eye level, and looks slightly upward at the wraiths. Behind them stands the roofless shell of the abbey church: a row of tall, broken, pointed arches and one great round window that still has its stone tracery but no glass, dark against the sky. Around and in front of the ruin: old leaning headstones, stone crosses, one table tomb with a cracked lid, a bare dead tree and a length of rusted iron railing, in long dead grass. A thick, low fog, about knee deep, lies over the whole graveyard and flows between the stones; the headstones stand up out of it. The sky is full of heavy, broken night clouds. A full moon, veiled by thin cloud, stands in the gap of sky between the king and the lantern-bearer, in the upper left part of the frame. No buildings other than the ruin, no animals, no birds.\n\nLight: cold moonlight from behind and above gives every wraith and every stone a thin silver-blue rim. From the front, a weak, soft, cold light (the glow of the pale fog) lights the sides of the wraiths that face the camera, so that their forms and every detail of them read clearly: it is night, but nothing is a black silhouette and nothing is murky. The lantern is the brightest thing in the picture: its green light falls on the lantern-bearer's own arm and side, on the fog below it and on the nearest headstone. The green fire of each wraith keeps its own sharp shape and tints only what is next to it.\n\nWhat you add, to make it one real scene:\n- Fog and trails: the tails of the robes end in the air above the fog. Where a wraith passes, the fog is drawn up after it in a few thin trails toward the ends of its tails.\n- Each wraith dims the fog below it with a soft shadow.\n- Depth: the lantern-bearer is crisp and contrasty; the king and the reaper are slightly veiled by thin mist. No lens blur anywhere: everything is in focus.\n- The pasted look goes: no white or light fringes, no cut-out edges, no outlines, no flat stuck-on shadows. Where one creature is in front of another, it really overlaps it and casts a soft shadow onto it. Small light specks inside the robes of image 1 are cutting mistakes; they are not in the finished picture.\n\nColour: a cold night palette of blue-black, slate and silver; the green ghostfire is the only strong colour.\n\nMaterials stay as in the references: old ivory-brown bone, ragged grave cloth, grey gauze, ermine, corroded bronze green with verdigris, tarnished gold thread, rusted iron, candle wax.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no lightning. No text, letters, numbers, logos, watermarks, frames or borders. No fire other than the wraiths' own, no sparks, no smoke."
+   }
+  ],
+  "factual_check": "Three wraiths, each where the layout collage puts it, in the pose of its single picture: the king at the left, the lantern-bearer in the centre and the largest, the reaper at the right, diving head first. King: crowned skull, green fire in the sockets and above the crown, ermine collar, split breastplate over a lit ribcage, the sword raised in its right hand (left side of the picture), its left bone hand reaching. Lantern-bearer: veiled skull, candles on both shoulders, lit ribcage, rope belt with keys, the six-sided bronze lantern with a green flame in its left hand (right side of the picture), the hook in its right hand. Reaper: skull in a black cowl, lit ribcage, chains and padlocks on the wrists, hourglass, both bone hands on the scythe, the robe streaming up. No wraith has legs or feet. The place: the same kind of graveyard as SC5, drawn anew: headstones, stone crosses, a table tomb with a cracked lid, a bare dead tree, low fog, the roofless shell of a church with pointed arches and an empty traceried window; heavy night cloud; a full moon between the king and the lantern-bearer. The lantern throws green light on the fog and the nearest stones. No blood, no writing.",
+  "differs_from_the_prompt": "There is no iron railing; the prompt asked for one. The graveyard is not the same drawing as in SC5: the stones and the ruin stand differently."
+ },
+ {
+  "code": "SC7",
+  "name": "Troll Scene",
+  "kind": "scene, one 16:9 picture, in its own place",
+  "place": "an old stone bridge in a mountain gorge",
+  "file": "SC7 - Troll Scene.jpg",
+  "clean_file": "clean/SC7 - Troll Scene.jpg",
+  "delivered_as": "Fantasy RPG Enemies (Pack 3) - Round 15 SC7 Troll Scene - 2752x1686.jpg",
+  "size": [
+   2752,
+   1536
+  ],
+  "model": "nano_banana_pro",
+  "aspect_ratio": "16:9",
+  "made_in": "3d Asset Manager chat",
+  "take_used": "1",
+  "takes_made": 1,
+  "takes": [
+   {
+    "take": "1",
+    "made": "2026-12-04, about 1:04 PM Mountain Time",
+    "references": [
+     "round 14 SC3 troll scene at 86 percent on a 2752x1536 canvas, grey bands above and at the sides (make_canvas15.py)",
+     "round 13 T1 Troll posed final"
+    ],
+    "prompt": "Image 1 is a finished picture of a troll charging at the viewer. It has been placed on a slightly larger canvas: the plain grey band above it and the plain grey bands on both sides are empty space to be filled. Image 2 shows the same troll alone on white, with its whole club.\n\nTask: make ONE finished picture: a wide 16:9 frame of a single frozen moment in a fantasy game, rendered like a high-end real-time engine cinematic. It is the picture of image 1 with the same troll, the same pose, the same instant and the same camera, now in a real place, and with the whole club inside the frame.\n\nKeep exactly as in image 1: the troll itself (its face, body, hide, moss and gear), its pose, the huge open hand that reaches for the lens, the arm guard on that forearm, the roar, the hide kilt, the cauldron and the chain at its hip, its place and its size in the frame, and the burst of broken stones, clods of earth and grit that its leading foot throws into the air, every piece where it is, sharp and frozen. Do not redesign, re-pose, move, turn or resize the troll, and do not remove the flying stones.\n\nComplete the club. In image 1 the thick end of the club runs off the top of the picture. In the finished picture the whole club is inside the frame: its splintered thick end, bound with two rusted iron bands and studded with big square iron nails, as image 2 shows it, with clear sky above it.\n\nReplace the grey mist, the empty grey bands and the bare ground with this place: an ancient stone bridge high in a mountain gorge. The viewer stands on the bridge, and the troll charges along it straight at the viewer.\n- The bridge: a causeway of huge, worn, grey stone blocks, about 5 metres wide, that runs straight back from the camera to the far cliff, with low, broken parapet walls on both sides, moss and tufts of grass in the joints and shallow puddles. Where the troll's leading foot comes down the paving breaks: the flying stones and earth of image 1 are pieces of this paving, and cracks run out from the foot.\n- Round it: on both sides the gorge falls away into mist. Steep grey cliffs with dark pines on their ledges rise on the left and on the right. Far off on the left a thin white waterfall drops into the gorge. At the far end of the bridge, behind the troll and small with distance, the black mouth of a cave opens in the cliff.\n- Sky and light: cold grey daylight under heavy cloud. The light on the troll comes from above and from behind the camera's left shoulder, as in image 1. Behind the troll, pale cloud drifts through the gorge, so that its dark shape stands out clearly against it, with a faint cold rim of light along its outline. Nothing glows.\n- Colours: cold greys, slate blue, dark pine green and moss green. No warm sunset colours.\n\nThere is exactly one troll, and there is no other creature and no person in the picture: the viewer is the victim. Everything is in focus: no lens blur anywhere.\n\nNo blood, no gore, no wounds. No motion blur, no speed lines, no fire, no lightning, no rain. No magic effects. No text, letters, numbers, logos, watermarks, frames or borders: the finished picture fills the whole frame, with no grey bands left."
+   }
+  ],
+  "factual_check": "One troll, the troll of round 14 SC3 in the same lunge: its right hand (left side of the picture) open and reaching at the lens, the iron bracer on that forearm; the club in its left hand above the head, whole and inside the frame, with two iron bands and nails and sky above it; the cauldron on its chain at the left hip; rope belt and hide loincloth; the roar. Its leading foot breaks the paving: cracked slabs, with stones and grit in the air. The troll is at 86 percent of its size in round 14 SC3. The place: a causeway of large worn stone blocks with low broken parapets, moss and puddles; the gorge falls away on both sides; grey cliffs with pines; a thin waterfall at the left; the mouth of a cave at the far end, on the right; grey cloud. No grey bands and no seams are left from the larger canvas. No blood, no writing.",
+  "differs_from_the_prompt": "None found."
+ }
+]

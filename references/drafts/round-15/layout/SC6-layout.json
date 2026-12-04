@@ -1,0 +1,35 @@
+{
+ "WB1": {
+  "box": [
+   10,
+   30,
+   910,
+   1010
+  ],
+  "height_px": 980,
+  "haze": 0.12,
+  "cropped_by_frame": false
+ },
+ "WB3": {
+  "box": [
+   1960,
+   20,
+   2702,
+   900
+  ],
+  "height_px": 880,
+  "haze": 0.12,
+  "cropped_by_frame": false
+ },
+ "WB2": {
+  "box": [
+   690,
+   170,
+   1907,
+   1410
+  ],
+  "height_px": 1240,
+  "haze": 0.0,
+  "cropped_by_frame": false
+ }
+}

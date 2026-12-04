@@ -1,0 +1,35 @@
+{
+ "WA1": {
+  "box": [
+   20,
+   30,
+   800,
+   1030
+  ],
+  "height_px": 1000,
+  "haze": 0.12,
+  "cropped_by_frame": false
+ },
+ "WA3": {
+  "box": [
+   1930,
+   20,
+   2742,
+   780
+  ],
+  "height_px": 760,
+  "haze": 0.12,
+  "cropped_by_frame": false
+ },
+ "WA2": {
+  "box": [
+   680,
+   170,
+   1919,
+   1410
+  ],
+  "height_px": 1240,
+  "haze": 0.0,
+  "cropped_by_frame": false
+ }
+}
