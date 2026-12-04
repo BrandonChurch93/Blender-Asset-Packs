@@ -3,6 +3,11 @@
 Written December 3, 2026, 2:30 PM Mountain Time, by Brandon's 3d Asset Manager.
 For the chat "Fantasy RPG Weapon Pack 2 (Building)": https://www.perplexity.ai/computer/tasks/7f7c664b-afe6-4933-a5df-0920879dd31b
 
+Amended December 3, 2026, 7:58 PM Mountain Time (repos, on Brandon's word of 7:51 PM):
+
+- This repo is now the main repo for the whole line and was renamed: https://github.com/BrandonChurch93/Blender-Asset-Packs (was `Weapon-Asset-Pack2-Blender-`; the old address redirects). No path moved.
+- Pack 2 has its own private build repo: https://github.com/BrandonChurch93/Fantasy-RPG-Weapon-Pack-2. Stages 2 to 5 live there. Stage 1 stays here.
+
 Read this whole file before you do anything. Brandon's words are quoted with the date. Everything not quoted is the manager's call, made for him. Where his own words to you differ from this file, his words win; tell the manager.
 
 ## Who speaks for Brandon here
@@ -29,7 +34,7 @@ Brandon, December 3, 2:27 PM: "We're not actually building the weapons yet we're
 | Stage | What happens | What ends it |
 |---|---|---|
 | 1. Final pictures (now) | One final, ultra high fidelity picture per pick, shown beside the pick | Brandon approves pictures and names the 18 |
-| 2. Plan and kit | Plan, kit and config written into the repo from Pack 1's kit and the Studio Workflow kit template | The manager checks it; Brandon gives the word to build |
+| 2. Plan and kit | Plan, kit and config written into the build repo (`Fantasy-RPG-Weapon-Pack-2`) from Pack 1's kit and the Studio Workflow kit template | The manager checks it; Brandon gives the word to build |
 | 3. Blender build | All 18 weapons through the full chain, judged, frozen | Quality 7 or higher, or the 24 hours run out |
 | 4. Film | Showcase film cut to his track, with the set reveals and effects | Brandon has watched it and it is delivered |
 | 5. Portfolio and review | Screenshot, 6 to 9 second loop, review page, portfolio package | Brandon moves the chat title to (Finished) |
@@ -78,7 +83,7 @@ Steps:
 8. Points to check in the final design, from the manager's reading of the picks: the Harvest moon sabre must read as a sabre with a clear cutting edge; the Harp great bow (BD77) is the plainest of Bardic's six; the Treble-clef great sword keeps its strings and notes.
 9. Deliver in your chat set by set (Sweetheart, Bardic, Trickster): each final picture beside its close-up, at most ten attachments a message, pictures cut to about 2,100 pixels tall or less so they open at full size. End with one question for Brandon: which six per set, and which pictures he approves.
 10. Mail the manager one line after each set is delivered. Then wait for Brandon. Do not cut any list yourself, and put nothing into `references/approved/` without his approval of that picture.
-11. After his approval only: side and back views as build aids, the checksum list for `references/approved/`, then Stage 2.
+11. After his approval only: move each approved full-size picture to `references/approved/` here with `git mv`, copy the approved pictures with a checksum list into `references/approved/` of the build repo, make side and back views as build aids, then Stage 2 in the build repo.
 
 ## The film: what is settled and what is open
 
@@ -93,7 +98,7 @@ Steps:
 
 - Multi-agent. Model: Fable 5.2, or Astra. Brandon, December 3, 2:05 PM: "I definitely don't wanna switch anything less than 5.2 fable. I'm OK with moving to Astra". If a turn is stopped by the model and you are offered a switch, do not pick a lower model; mail the manager.
 - This repo is shared for now with the chat "RPG Weapon Packs (Generations)", which keeps making ideas for later packs in `references/drafts/`. Stay in `references/masters/` and `references/approved/` in Stage 1. Pull with rebase before every push. Do not edit its files or the README.
-- Where the Blender build lives (this repo or a build repo of its own) is settled with Brandon before Stage 3. Do not create, rename or change the visibility of a repo. This repo is public today: commit no keys, no music and no shippable files.
+- Where the Blender build lives: settled December 3, 7:51 PM. The build repo is `BrandonChurch93/Fantasy-RPG-Weapon-Pack-2` (private), made by the manager on Brandon's word ("I think you even asked me permission to go ahead and set that up and I granted them to you."). Do not create, rename or change the visibility of any repo yourself. This main repo is public while builds run (Studio Workflow house rule of November 27): commit no keys, no music and no shippable files here.
 - Pack 1 is the model for Stages 2 to 5: repo `BrandonChurch93/Weapon-Asset-Pack1-Blender` (private): `PLAN.md`, `kit/`, `pipeline/`, `tools/`, `film/`, `look/`, `review/`, `config/showcase.json`. The house rules and the kit template are in `BrandonChurch93/studio-workflow` (private; read only).
 - Times in Mountain Time; run the clock before you write a time. Label what you report MEASURED, STATED or UNKNOWN. Say "ordered" until you have seen it done.
 - File names: "Fantasy RPG Weapon Pack 2 - <what it is> - <resolution>".
@@ -104,4 +109,4 @@ Steps:
 
 - Which six per set (18 in all), and whether the Trickster list went past number 6.
 - Which effect ideas he wants for each set's reveal.
-- The track file, film resolution, licence, and where the build's repo lives.
+- The track file, film resolution and licence.
