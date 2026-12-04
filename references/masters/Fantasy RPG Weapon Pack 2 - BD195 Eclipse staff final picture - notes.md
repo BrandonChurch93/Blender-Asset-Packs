@@ -9,7 +9,11 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat, as
 
 ## What was unclear in the close-up, and my reading
 
-1. Four pale marks are inlaid on the upper shaft. They look like runes. Reading: abstract marks, kept exactly as picked. No section was allowed to turn them into letters (the manager's word, December 3).
+1. Four pale marks are inlaid on the upper shaft. They are not abstract: they read as real runes. From the top: one like the fehu rune; the othala rune (the diamond with two crossed legs), which the ADL lists in its hate symbols database while noting that such symbols must be judged in context (https://www.adl.org/resources/hate-symbol/othala-rune); a short bar; one like the uruz rune. The picture is kept exactly as picked, and no section was allowed to turn the marks into letters. Because of the second mark there is also a second version for Brandon to choose from (the manager's word, December 3):
+   - Second version, full size: `full/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png`
+   - Both shaft sections side by side: `Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff shaft marks as picked and invented - 1128x1144.jpg`
+   - It is the same picture with only the shaft strip redrawn (36,032 px differ, all inside x 1038 to 1119, y 2219 to 2694, MEASURED). Same four positions and size. Inlay tone: mark pixels average RGB 213,198,175 against 213,193,168 as picked (MEASURED; the middles of the wider shapes were lifted to the picked strokes' tone after the render).
+   - The invented marks, from the top: a sun over a wave, a crescent moon, sound spreading from a dot, an eclipse ring with a dot above and below. No letters or runes. In doubt: the third can read like today's signal icon turned upside down.
 2. A warm haze of light hangs in the air beside the brass chimes. Reading: an effect, so it is off. The glowing crescent itself is unchanged.
 3. The soft floor shadow under the spike came off with the ground.
 

@@ -350,8 +350,13 @@ def cmd_join(code, sigma=28.0, feather=4.0):
     # what is well inside the base's weapon stays: a pale part the colour of the ground (the grey underside of a white
     # petal) is not ground. Only the edge itself is cut again.
     inside = cv2.erode((balpha > 0.5).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+    # a part whose own colour is the new ground's colour (a grey petal underside, a pearl in shade) cannot be told
+    # from ground by colour at its edge either, so there the base's outline holds right up to the edge
+    inside |= (balpha > 0.5) & (np.linalg.norm(base - T.astype(np.float32), axis=2) < w.get("ground_like", 35.0))
     fin, falpha, minfo = matte.cut_out(joined, sal=S, ground=T, verbose=False, keep_mask=inside,
                                        allow_holes=(w.get("cut") or {}).get("allow_holes", True))
+    # the cut's edge band reads a ground-coloured part as half clear; where the base's outline holds, so does its alpha
+    falpha = np.where(inside, np.maximum(falpha, balpha), falpha).astype(np.float32)
     # nothing may stay where the base had clear ground well outside the weapon (a haze the model put back)
     far = (S < 0.02) & (falpha > 0)
     fin[far] = T.astype(np.uint8); falpha[far] = 0.0
