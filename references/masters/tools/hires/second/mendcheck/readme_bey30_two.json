@@ -1,0 +1,24 @@
+{
+ "BD197": {
+  "box": [
+   3160,
+   5880,
+   3520,
+   5940
+  ],
+  "ground_side_over_30_beyond_the_approved_range_only": 10,
+  "paler": 10,
+  "darker": 0
+ },
+ "TR251": {
+  "box": [
+   1630,
+   6030,
+   2040,
+   6135
+  ],
+  "ground_side_over_30_beyond_the_approved_range_only": 12,
+  "paler": 11,
+  "darker": 1
+ }
+}

@@ -1,0 +1,321 @@
+[
+ {
+  "code": "BD140",
+  "mean_in_measures_before": 0.1463,
+  "mean_single_measured_now": 0.1463,
+  "mean_double": 0.1468,
+  "mean_double_unrounded": 0.14681020803176967,
+  "p999": 2.36,
+  "largest": 7.76,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "BD191",
+  "mean_in_measures_before": 0.1225,
+  "mean_single_measured_now": 0.1225,
+  "mean_double": 0.1223,
+  "mean_double_unrounded": 0.122283883402534,
+  "p999": 1.48,
+  "largest": 9.04,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "SW127",
+  "mean_in_measures_before": 0.1248,
+  "mean_single_measured_now": 0.1248,
+  "mean_double": 0.1249,
+  "mean_double_unrounded": 0.12492222428434081,
+  "p999": 1.72,
+  "largest": 25.4,
+  "px_over_12": 68,
+  "verdict_before": "FAIL",
+  "lock_before.whole": [
+   0.1227,
+   0.1229
+  ],
+  "lock_before.outside_the_box": [
+   0.1218,
+   0.122
+  ],
+  "lock_before.inside_the_box": [
+   0.1841,
+   0.1841
+  ],
+  "lock_after.whole": [
+   0.1248,
+   0.1249
+  ],
+  "lock_after.outside_the_box": [
+   0.1218,
+   0.122
+  ],
+  "lock_after.inside_the_box": [
+   0.282,
+   0.282
+  ],
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "SW184",
+  "mean_in_measures_before": 0.1258,
+  "mean_single_measured_now": 0.1258,
+  "mean_double": 0.1258,
+  "mean_double_unrounded": 0.12581306477071927,
+  "p999": 1.68,
+  "largest": 8.24,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "SW187",
+  "mean_in_measures_before": 0.118,
+  "mean_single_measured_now": 0.118,
+  "mean_double": 0.1184,
+  "mean_double_unrounded": 0.1183770627261378,
+  "p999": 0.72,
+  "largest": 5.92,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "SW190",
+  "mean_in_measures_before": 0.1315,
+  "mean_single_measured_now": 0.1315,
+  "mean_double": 0.1312,
+  "mean_double_unrounded": 0.13118732785363937,
+  "p999": 2.04,
+  "largest": 8.8,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "SW216",
+  "mean_in_measures_before": 0.1221,
+  "mean_single_measured_now": 0.1221,
+  "mean_double": 0.1219,
+  "mean_double_unrounded": 0.12192631571618934,
+  "p999": 1.36,
+  "largest": 6.44,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "SW218",
+  "mean_in_measures_before": 0.1278,
+  "mean_single_measured_now": 0.1278,
+  "mean_double": 0.1279,
+  "mean_double_unrounded": 0.12786817989215857,
+  "p999": 1.88,
+  "largest": 9.12,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "TR54",
+  "mean_in_measures_before": 0.1224,
+  "mean_single_measured_now": 0.1224,
+  "mean_double": 0.1222,
+  "mean_double_unrounded": 0.12220170069312444,
+  "p999": 0.84,
+  "largest": 9.44,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "TR94",
+  "mean_in_measures_before": 0.1187,
+  "mean_single_measured_now": 0.1187,
+  "mean_double": 0.1184,
+  "mean_double_unrounded": 0.1183727456569482,
+  "p999": 1.04,
+  "largest": 25.12,
+  "px_over_12": 73,
+  "verdict_before": "FAIL",
+  "lock_before.whole": [
+   0.1177,
+   0.1175
+  ],
+  "lock_before.outside_the_box": [
+   0.1172,
+   0.1169
+  ],
+  "lock_before.inside_the_box": [
+   0.1483,
+   0.1483
+  ],
+  "lock_after.whole": [
+   0.1187,
+   0.1184
+  ],
+  "lock_after.outside_the_box": [
+   0.1172,
+   0.1169
+  ],
+  "lock_after.inside_the_box": [
+   0.2033,
+   0.2032
+  ],
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "TR157",
+  "mean_in_measures_before": 0.1175,
+  "mean_single_measured_now": 0.1175,
+  "mean_double": 0.1172,
+  "mean_double_unrounded": 0.11722751625965819,
+  "p999": 0.64,
+  "largest": 10.84,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "TR284",
+  "mean_in_measures_before": 0.1189,
+  "mean_single_measured_now": 0.1189,
+  "mean_double": 0.1191,
+  "mean_double_unrounded": 0.11907839936957655,
+  "p999": 0.92,
+  "largest": 8.08,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "TR287",
+  "mean_in_measures_before": 0.1275,
+  "mean_single_measured_now": 0.1275,
+  "mean_double": 0.1272,
+  "mean_double_unrounded": 0.1271761719645234,
+  "p999": 1.88,
+  "largest": 10.64,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "BD197",
+  "mean_in_measures_before": 0.1295,
+  "mean_single_measured_now": 0.1295,
+  "mean_double": 0.1292,
+  "mean_double_unrounded": 0.129155867295527,
+  "p999": 1.88,
+  "largest": 10.48,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "TR251",
+  "mean_in_measures_before": 0.1182,
+  "mean_single_measured_now": 0.1182,
+  "mean_double": 0.1179,
+  "mean_double_unrounded": 0.11789798375282871,
+  "p999": 0.68,
+  "largest": 9.2,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "BD77",
+  "mean_in_measures_before": 0.1222,
+  "mean_single_measured_now": 0.1222,
+  "mean_double": 0.1224,
+  "mean_double_unrounded": 0.12238342766217135,
+  "p999": 1.52,
+  "largest": 26.4,
+  "px_over_12": 34,
+  "verdict_before": "FAIL",
+  "lock_before.whole": [
+   0.1214,
+   0.1216
+  ],
+  "lock_before.outside_the_box": [
+   0.121,
+   0.1212
+  ],
+  "lock_before.inside_the_box": [
+   0.1534,
+   0.1534
+  ],
+  "lock_after.whole": [
+   0.1222,
+   0.1224
+  ],
+  "lock_after.outside_the_box": [
+   0.121,
+   0.1212
+  ],
+  "lock_after.inside_the_box": [
+   0.1925,
+   0.1925
+  ],
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "BD201",
+  "mean_in_measures_before": 0.1201,
+  "mean_single_measured_now": 0.1201,
+  "mean_double": 0.1198,
+  "mean_double_unrounded": 0.11984929131222663,
+  "p999": 1.04,
+  "largest": 8.04,
+  "px_over_12": 0,
+  "verdict_before": "PASS",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "BD195A",
+  "mean_in_measures_before": 0.1421,
+  "mean_single_measured_now": 0.1421,
+  "mean_double": 0.1419,
+  "mean_double_unrounded": 0.1418639200251112,
+  "p999": 1.96,
+  "largest": 18.2,
+  "px_over_12": 12,
+  "verdict_before": "FAIL",
+  "moved": [],
+  "written": true
+ },
+ {
+  "code": "BD195B",
+  "mean_in_measures_before": 0.1429,
+  "mean_single_measured_now": 0.1429,
+  "mean_double": 0.1427,
+  "mean_double_unrounded": 0.1426820627824535,
+  "p999": 2.08,
+  "largest": 18.2,
+  "px_over_12": 13,
+  "verdict_before": "FAIL",
+  "moved": [],
+  "written": true
+ }
+]

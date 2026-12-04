@@ -43,3 +43,5 @@ Looked at: whole weapon reduced with both edges drawn, 8 places at 100 % (chains
 
 ## UNKNOWN
 - Whether the tracer uses the outline mask or the closed one: UNKNOWN. With the outline mask the slit of item 2 would be traced as a cut.
+
+Lead, December 4, 2026, 3:58 AM Mountain Time. On the closed mask only. Every line above about the closed mask was written on the earlier closed mask. After this look the mask closed for tracing was made again by another rule (the plain mask with pixels raised to 255 only where a closing at half cover shuts gaps of up to 2 px, nothing lowered; `closed.py`, sha256 67ee66b3...75fc), and that is the file in the folder now. It was tested by a worker who did not write the rule (`report_closed.md`: all 19 pass), and its numbers stand in this weapon's notes and measures.json. The lines on the closed mask in this look were not counted again one by one. The first line of this look stays as it is.

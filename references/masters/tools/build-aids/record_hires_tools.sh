@@ -20,7 +20,7 @@ for c in $(ls $S | grep -E '^[A-Z]{2}[0-9]+[AB]?$'); do
 done
 # the edge mend and the closed masks: the maker's records, the lead's own trials and counts, the two independent checks (scripts and tables, no pictures)
 mkdir -p "$D/mend" "$D/lead" "$D/second/closedcheck" "$D/second/mendcheck"
-for f in mend.json finish_dry.json finish_dry.log finish_written.json mask_mend_written.json ab_counts.json ab_counts.log ab_counts_table.md ab_counts_before_mend.json third_places.json sha_before_closed.json sha_after_closed.json sha_after_notes.json closed_trial.log closed_written.log closed_report.txt measures_written.log notes_written.log; do [ -f "$S/$f" ] && cp "$S/$f" "$D/mend/"; done
+for f in mend.json finish_dry.json finish_dry.log finish_written.json mask_mend_written.json ab_counts.json ab_counts.log ab_counts_table.md ab_counts_before_mend.json third_places.json sha_before_closed.json sha_after_closed.json sha_after_notes.json means_test.json means_written.json ab_counts_first_run.json final_prove.json closed_trial.log closed_written.log closed_report.txt measures_written.log notes_written.log; do [ -f "$S/$f" ] && cp "$S/$f" "$D/mend/"; done
 cp $S/lead_try/*.py "$D/lead/"
 for f in $S/lead_try/*_f.json $S/lead_try/mend_numbers.json $S/lead_try/pair_count.json $S/lead_try/hard_low.json $S/lead_try/*.txt $S/lead_try/*.log; do [ -f "$f" ] && cp "$f" "$D/lead/"; done
 cp $S/second/closedcheck/*.md $S/second/closedcheck/*.py "$D/second/closedcheck/"

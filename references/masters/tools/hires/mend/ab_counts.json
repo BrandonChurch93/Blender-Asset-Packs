@@ -278,13 +278,14 @@
   },
   "lock": {
    "px": 1436971,
-   "mean": 0.1248,
+   "mean": 0.1249,
    "p999": 1.72,
    "largest": 25.4,
    "px_over_12": 68,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": false
+   "largest_ok": false,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 2,
@@ -589,13 +590,14 @@
   },
   "lock": {
    "px": 1415808,
-   "mean": 0.1222,
+   "mean": 0.1224,
    "p999": 1.52,
    "largest": 26.4,
    "px_over_12": 34,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": false
+   "largest_ok": false,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 10,
@@ -882,13 +884,14 @@
   },
   "lock": {
    "px": 1800083,
-   "mean": 0.1421,
+   "mean": 0.1419,
    "p999": 1.96,
    "largest": 18.2,
    "px_over_12": 12,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": false
+   "largest_ok": false,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 11,
@@ -1068,13 +1071,14 @@
   },
   "lock": {
    "px": 2425857,
-   "mean": 0.1187,
+   "mean": 0.1184,
    "p999": 1.04,
    "largest": 25.12,
    "px_over_12": 73,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": false
+   "largest_ok": false,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 1,
@@ -1361,13 +1365,14 @@
   },
   "lock": {
    "px": 1800083,
-   "mean": 0.1429,
+   "mean": 0.1427,
    "p999": 2.08,
    "largest": 18.2,
    "px_over_12": 13,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": false
+   "largest_ok": false,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 11,
@@ -1617,13 +1622,14 @@
   },
   "lock": {
    "px": 913414,
-   "mean": 0.1463,
+   "mean": 0.1468,
    "p999": 2.36,
    "largest": 7.76,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 8,
@@ -1840,13 +1846,14 @@
   },
   "lock": {
    "px": 2304172,
-   "mean": 0.1225,
+   "mean": 0.1223,
    "p999": 1.48,
    "largest": 9.04,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 1,
@@ -2052,13 +2059,14 @@
   },
   "lock": {
    "px": 2372828,
-   "mean": 0.1295,
+   "mean": 0.1292,
    "p999": 1.88,
    "largest": 10.48,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 15,
@@ -2275,13 +2283,14 @@
   },
   "lock": {
    "px": 2250696,
-   "mean": 0.1201,
+   "mean": 0.1198,
    "p999": 1.04,
    "largest": 8.04,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 10,
@@ -2564,7 +2573,8 @@
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 10,
@@ -2808,13 +2818,14 @@
   },
   "lock": {
    "px": 1333354,
-   "mean": 0.118,
+   "mean": 0.1184,
    "p999": 0.72,
    "largest": 5.92,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 13,
@@ -3080,13 +3091,14 @@
   },
   "lock": {
    "px": 2264040,
-   "mean": 0.1315,
+   "mean": 0.1312,
    "p999": 2.04,
    "largest": 8.8,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 25,
@@ -3302,13 +3314,14 @@
   },
   "lock": {
    "px": 1999426,
-   "mean": 0.1221,
+   "mean": 0.1219,
    "p999": 1.36,
    "largest": 6.44,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 5,
@@ -3552,13 +3565,14 @@
   },
   "lock": {
    "px": 1553625,
-   "mean": 0.1278,
+   "mean": 0.1279,
    "p999": 1.88,
    "largest": 9.12,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 38,
@@ -3723,13 +3737,14 @@
   },
   "lock": {
    "px": 2580445,
-   "mean": 0.1175,
+   "mean": 0.1172,
    "p999": 0.64,
    "largest": 10.84,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 1,
@@ -3966,13 +3981,14 @@
   },
   "lock": {
    "px": 2397322,
-   "mean": 0.1182,
+   "mean": 0.1179,
    "p999": 0.68,
    "largest": 9.2,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 33,
@@ -4202,13 +4218,14 @@
   },
   "lock": {
    "px": 1503934,
-   "mean": 0.1189,
+   "mean": 0.1191,
    "p999": 0.92,
    "largest": 8.08,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 17,
@@ -4454,13 +4471,14 @@
   },
   "lock": {
    "px": 2228672,
-   "mean": 0.1275,
+   "mean": 0.1272,
    "p999": 1.88,
    "largest": 10.64,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 9,
@@ -4703,13 +4721,14 @@
   },
   "lock": {
    "px": 1902283,
-   "mean": 0.1224,
+   "mean": 0.1222,
    "p999": 0.84,
    "largest": 9.44,
    "px_over_12": 0,
    "p999_ok": true,
    "mean_ok": true,
-   "largest_ok": true
+   "largest_ok": true,
+   "mean_summed_in": "means summed in double precision (float64); put in from final.py means on 2026-12-04, nothing else in this file was touched"
   },
   "true_outside": {
    "regions": 4,

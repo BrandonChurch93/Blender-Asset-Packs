@@ -51,3 +51,5 @@ SW218 Triple heart flail, high-resolution front view, second look. Written 02:14
 
 - Why the maker's step left the area [1564, 1922, 1675, 2002] enlarged only: not said in the notes that I read; the measure and the eye find it no softer than its surroundings.
 - Whether the darker outline (b) matters once the picture is traced or cut out along the mask: it lies outside the half-cover edge in the approved picture too; what the build does with that rim was not tested here.
+
+Lead, December 4, 2026, 3:58 AM Mountain Time. On the closed mask only. Every line above about the closed mask was written on the earlier closed mask. After this look the mask closed for tracing was made again by another rule (the plain mask with pixels raised to 255 only where a closing at half cover shuts gaps of up to 2 px, nothing lowered; `closed.py`, sha256 67ee66b3...75fc), and that is the file in the folder now. It was tested by a worker who did not write the rule (`report_closed.md`: all 19 pass), and its numbers stand in this weapon's notes and measures.json. The lines on the closed mask in this look were not counted again one by one. The first line of this look stays as it is.

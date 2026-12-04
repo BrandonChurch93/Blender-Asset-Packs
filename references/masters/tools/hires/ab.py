@@ -71,7 +71,7 @@ def numbers(d, sel):
     dw = d[sel]
     if not len(dw):
         return dict(px=0)
-    return dict(px=int(sel.sum()), mean=round(float(dw.mean(axis=0).max()), 4), p999=round(float(np.percentile(dw, 99.9, axis=0).max()), 3),
+    return dict(px=int(sel.sum()), mean=round(float(dw.mean(axis=0, dtype=np.float64).max()), 4), p999=round(float(np.percentile(dw, 99.9, axis=0).max()), 3),
                 largest=round(float(dw.max()), 2), px_over_12=int((dw.max(axis=1) > h.LOCK["max"]).sum()))
 
 

@@ -262,5 +262,29 @@
     "over_30": 22
    }
   }
+ },
+ "SW187": {
+  "now": {
+   "whole_wide_over_10": 3696,
+   "whole_wide_over_30": 50,
+   "whole_narrow_over_30": 3,
+   "whole_black": 0,
+   "table_wide": {
+    "over_10": 3696,
+    "over_30": 50
+   }
+  }
+ },
+ "TR54": {
+  "now": {
+   "whole_wide_over_10": 2330,
+   "whole_wide_over_30": 23,
+   "whole_narrow_over_30": 2,
+   "whole_black": 4,
+   "table_wide": {
+    "over_10": 2330,
+    "over_30": 23
+   }
+  }
  }
 }

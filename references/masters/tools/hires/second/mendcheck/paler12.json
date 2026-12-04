@@ -1,0 +1,29 @@
+{
+ "SW127": {
+  "over_12": 67,
+  "reduced_paler_than_approved": 56,
+  "darker": 11,
+  "approved_brightness_there_median": 37.7,
+  "approved_under_60": 43,
+  "approved_over_150": 7,
+  "mean_difference_of_the_three_channels": 10.57
+ },
+ "BD77": {
+  "over_12": 34,
+  "reduced_paler_than_approved": 34,
+  "darker": 0,
+  "approved_brightness_there_median": 25.0,
+  "approved_under_60": 34,
+  "approved_over_150": 0,
+  "mean_difference_of_the_three_channels": 13.78
+ },
+ "TR94": {
+  "over_12": 72,
+  "reduced_paler_than_approved": 70,
+  "darker": 2,
+  "approved_brightness_there_median": 24.3,
+  "approved_under_60": 70,
+  "approved_over_150": 0,
+  "mean_difference_of_the_three_channels": 12.73
+ }
+}

@@ -1,0 +1,1182 @@
+{
+ "BD140": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   153,
+   3685
+  ],
+  "low": {
+   "full_to_none": 23,
+   "outline_px": 998,
+   "percent": 2.3
+  },
+  "rest_all_but_low": {
+   "full_to_none": 1,
+   "outline_px": 20265,
+   "percent": 0.0
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 583,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 1,
+   "outline_px": 19682,
+   "percent": 0.01
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3514,
+    3684
+   ],
+   "full_to_none": 23
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3669,
+    3839
+   ],
+   "full_to_none": 13,
+   "outline_px": 359,
+   "percent": 3.62
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    569,
+    739
+   ],
+   "full_to_none": 1,
+   "outline_px": 442,
+   "percent": 0.23
+  }
+ },
+ "BD191": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   151,
+   3685
+  ],
+  "low": {
+   "full_to_none": 18,
+   "outline_px": 669,
+   "percent": 2.69
+  },
+  "rest_all_but_low": {
+   "full_to_none": 13,
+   "outline_px": 24857,
+   "percent": 0.05
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 772,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 13,
+   "outline_px": 24085,
+   "percent": 0.05
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3513,
+    3683
+   ],
+   "full_to_none": 18
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3628,
+    3798
+   ],
+   "full_to_none": 17,
+   "outline_px": 314,
+   "percent": 5.41
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    2575,
+    2745
+   ],
+   "full_to_none": 12,
+   "outline_px": 1552,
+   "percent": 0.77
+  }
+ },
+ "BD195A": {
+  "cover_same_as_the_package_file": null,
+  "weapon_rows": [
+   153,
+   3684
+  ],
+  "low": {
+   "full_to_none": 8,
+   "outline_px": 437,
+   "percent": 1.83
+  },
+  "rest_all_but_low": {
+   "full_to_none": 163,
+   "outline_px": 52456,
+   "percent": 0.31
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 1003,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 163,
+   "outline_px": 51453,
+   "percent": 0.32
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    2066,
+    2236
+   ],
+   "full_to_none": 47
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    2450,
+    2620
+   ],
+   "full_to_none": 39,
+   "outline_px": 342,
+   "percent": 11.4
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    2450,
+    2620
+   ],
+   "full_to_none": 39,
+   "outline_px": 342,
+   "percent": 11.4
+  }
+ },
+ "BD195B": {
+  "cover_same_as_the_package_file": null,
+  "weapon_rows": [
+   153,
+   3684
+  ],
+  "low": {
+   "full_to_none": 8,
+   "outline_px": 437,
+   "percent": 1.83
+  },
+  "rest_all_but_low": {
+   "full_to_none": 163,
+   "outline_px": 52456,
+   "percent": 0.31
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 1003,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 163,
+   "outline_px": 51453,
+   "percent": 0.32
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    2066,
+    2236
+   ],
+   "full_to_none": 47
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    2450,
+    2620
+   ],
+   "full_to_none": 39,
+   "outline_px": 342,
+   "percent": 11.4
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    2450,
+    2620
+   ],
+   "full_to_none": 39,
+   "outline_px": 342,
+   "percent": 11.4
+  }
+ },
+ "BD197": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   284,
+   3554
+  ],
+  "low": {
+   "full_to_none": 57,
+   "outline_px": 1013,
+   "percent": 5.63
+  },
+  "rest_all_but_low": {
+   "full_to_none": 27,
+   "outline_px": 37586,
+   "percent": 0.07
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 2472,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 27,
+   "outline_px": 35114,
+   "percent": 0.08
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3384,
+    3554
+   ],
+   "full_to_none": 57
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3548,
+    3718
+   ],
+   "full_to_none": 27,
+   "outline_px": 205,
+   "percent": 13.17
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    2106,
+    2276
+   ],
+   "full_to_none": 22,
+   "outline_px": 1616,
+   "percent": 1.36
+  },
+  "place": {
+   "box": [
+    3160,
+    5880,
+    3520,
+    5940
+   ],
+   "frame_rows": [
+    3528,
+    3563
+   ],
+   "starts_inside_the_lowest_171_rows": true,
+   "black_px_all_in_the_lowest_171_rows": true,
+   "lowest_171_rows": [
+    3384,
+    3554
+   ],
+   "full_to_none_in_the_place": 39,
+   "outline_px_in_the_place": 389,
+   "percent": 10.03,
+   "black_px": {
+    "px": 11,
+    "on_a_full_to_none_frame_px": 4,
+    "on_or_beside_one": 8,
+    "on_an_outline_frame_px": 11,
+    "on_or_beside_a_step_of_half_or_more": 11,
+    "cover_there_lowest": 188,
+    "cover_there_250_or_more": 4
+   },
+   "outline_px_on_or_beside_a_full_to_none_px": 95,
+   "full_to_none_px_with_a_black_px_on_them": 4
+  }
+ },
+ "BD201": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   123,
+   2035
+  ],
+  "low": {
+   "full_to_none": 0,
+   "outline_px": 975,
+   "percent": 0.0
+  },
+  "rest_all_but_low": {
+   "full_to_none": 44,
+   "outline_px": 26239,
+   "percent": 0.17
+  },
+  "top": {
+   "full_to_none": 2,
+   "outline_px": 3381,
+   "percent": 0.06
+  },
+  "middle": {
+   "full_to_none": 42,
+   "outline_px": 22858,
+   "percent": 0.18
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    278,
+    448
+   ],
+   "full_to_none": 24
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    443,
+    613
+   ],
+   "full_to_none": 24,
+   "outline_px": 1320,
+   "percent": 1.82
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    443,
+    613
+   ],
+   "full_to_none": 24,
+   "outline_px": 1320,
+   "percent": 1.82
+  }
+ },
+ "BD77": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   154,
+   3684
+  ],
+  "low": {
+   "full_to_none": 32,
+   "outline_px": 801,
+   "percent": 4.0
+  },
+  "rest_all_but_low": {
+   "full_to_none": 34,
+   "outline_px": 50618,
+   "percent": 0.07
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 656,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 34,
+   "outline_px": 49962,
+   "percent": 0.07
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3514,
+    3684
+   ],
+   "full_to_none": 32
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3635,
+    3805
+   ],
+   "full_to_none": 29,
+   "outline_px": 428,
+   "percent": 6.78
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    779,
+    949
+   ],
+   "full_to_none": 25,
+   "outline_px": 2321,
+   "percent": 1.08
+  },
+  "place": {
+   "box": [
+    2243,
+    5901,
+    2669,
+    6147
+   ],
+   "frame_rows": [
+    3540,
+    3687
+   ],
+   "starts_inside_the_lowest_171_rows": true,
+   "black_px_all_in_the_lowest_171_rows": true,
+   "lowest_171_rows": [
+    3514,
+    3684
+   ],
+   "full_to_none_in_the_place": 32,
+   "outline_px_in_the_place": 625,
+   "percent": 5.12,
+   "black_px": {
+    "px": 81,
+    "on_a_full_to_none_frame_px": 6,
+    "on_or_beside_one": 36,
+    "on_an_outline_frame_px": 73,
+    "on_or_beside_a_step_of_half_or_more": 81,
+    "cover_there_lowest": 192,
+    "cover_there_250_or_more": 6
+   },
+   "outline_px_on_or_beside_a_full_to_none_px": 124,
+   "full_to_none_px_with_a_black_px_on_them": 6
+  }
+ },
+ "SW127": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   154,
+   3685
+  ],
+  "low": {
+   "full_to_none": 14,
+   "outline_px": 1839,
+   "percent": 0.76
+  },
+  "rest_all_but_low": {
+   "full_to_none": 33,
+   "outline_px": 13864,
+   "percent": 0.24
+  },
+  "top": {
+   "full_to_none": 10,
+   "outline_px": 553,
+   "percent": 1.81
+  },
+  "middle": {
+   "full_to_none": 23,
+   "outline_px": 13311,
+   "percent": 0.17
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    2305,
+    2475
+   ],
+   "full_to_none": 14
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    53,
+    223
+   ],
+   "full_to_none": 9,
+   "outline_px": 232,
+   "percent": 3.88
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    53,
+    223
+   ],
+   "full_to_none": 9,
+   "outline_px": 232,
+   "percent": 3.88
+  },
+  "place": {
+   "box": [
+    1515,
+    5945,
+    1995,
+    6147
+   ],
+   "frame_rows": [
+    3567,
+    3687
+   ],
+   "starts_inside_the_lowest_171_rows": true,
+   "black_px_all_in_the_lowest_171_rows": true,
+   "lowest_171_rows": [
+    3515,
+    3685
+   ],
+   "full_to_none_in_the_place": 14,
+   "outline_px_in_the_place": 959,
+   "percent": 1.46,
+   "black_px": {
+    "px": 100,
+    "on_a_full_to_none_frame_px": 5,
+    "on_or_beside_one": 15,
+    "on_an_outline_frame_px": 79,
+    "on_or_beside_a_step_of_half_or_more": 99,
+    "cover_there_lowest": 28,
+    "cover_there_250_or_more": 5
+   },
+   "outline_px_on_or_beside_a_full_to_none_px": 51,
+   "full_to_none_px_with_a_black_px_on_them": 5
+  }
+ },
+ "SW184": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   589,
+   3252
+  ],
+  "low": {
+   "full_to_none": 15,
+   "outline_px": 798,
+   "percent": 1.88
+  },
+  "rest_all_but_low": {
+   "full_to_none": 11,
+   "outline_px": 36601,
+   "percent": 0.03
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 1536,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 11,
+   "outline_px": 35065,
+   "percent": 0.03
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3081,
+    3251
+   ],
+   "full_to_none": 15
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3228,
+    3398
+   ],
+   "full_to_none": 15,
+   "outline_px": 297,
+   "percent": 5.05
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    1613,
+    1783
+   ],
+   "full_to_none": 6,
+   "outline_px": 2464,
+   "percent": 0.24
+  }
+ },
+ "SW187": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   149,
+   3687
+  ],
+  "low": {
+   "full_to_none": 11,
+   "outline_px": 791,
+   "percent": 1.39
+  },
+  "rest_all_but_low": {
+   "full_to_none": 2,
+   "outline_px": 33531,
+   "percent": 0.01
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 504,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 2,
+   "outline_px": 33027,
+   "percent": 0.01
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3517,
+    3687
+   ],
+   "full_to_none": 11
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3655,
+    3825
+   ],
+   "full_to_none": 6,
+   "outline_px": 299,
+   "percent": 2.01
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    902,
+    1072
+   ],
+   "full_to_none": 1,
+   "outline_px": 656,
+   "percent": 0.15
+  }
+ },
+ "SW190": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   153,
+   3685
+  ],
+  "low": {
+   "full_to_none": 0,
+   "outline_px": 726,
+   "percent": 0.0
+  },
+  "rest_all_but_low": {
+   "full_to_none": 0,
+   "outline_px": 55046,
+   "percent": 0.0
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 479,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 0,
+   "outline_px": 54567,
+   "percent": 0.0
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    0,
+    170
+   ],
+   "full_to_none": 0
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    56,
+    226
+   ],
+   "full_to_none": 0,
+   "outline_px": 203,
+   "percent": 0.0
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    56,
+    226
+   ],
+   "full_to_none": 0,
+   "outline_px": 203,
+   "percent": 0.0
+  }
+ },
+ "SW216": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   153,
+   3685
+  ],
+  "low": {
+   "full_to_none": 0,
+   "outline_px": 696,
+   "percent": 0.0
+  },
+  "rest_all_but_low": {
+   "full_to_none": 0,
+   "outline_px": 25394,
+   "percent": 0.0
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 676,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 0,
+   "outline_px": 24718,
+   "percent": 0.0
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    0,
+    170
+   ],
+   "full_to_none": 0
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    31,
+    201
+   ],
+   "full_to_none": 0,
+   "outline_px": 201,
+   "percent": 0.0
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    31,
+    201
+   ],
+   "full_to_none": 0,
+   "outline_px": 201,
+   "percent": 0.0
+  }
+ },
+ "SW218": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   326,
+   3513
+  ],
+  "low": {
+   "full_to_none": 49,
+   "outline_px": 1672,
+   "percent": 2.93
+  },
+  "rest_all_but_low": {
+   "full_to_none": 62,
+   "outline_px": 54382,
+   "percent": 0.11
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 2904,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 62,
+   "outline_px": 51478,
+   "percent": 0.12
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3256,
+    3426
+   ],
+   "full_to_none": 98
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3306,
+    3476
+   ],
+   "full_to_none": 96,
+   "outline_px": 2069,
+   "percent": 4.64
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    3170,
+    3340
+   ],
+   "full_to_none": 53,
+   "outline_px": 2636,
+   "percent": 2.01
+  }
+ },
+ "TR157": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   246,
+   3591
+  ],
+  "low": {
+   "full_to_none": 78,
+   "outline_px": 1355,
+   "percent": 5.76
+  },
+  "rest_all_but_low": {
+   "full_to_none": 1,
+   "outline_px": 19082,
+   "percent": 0.01
+  },
+  "top": {
+   "full_to_none": 1,
+   "outline_px": 957,
+   "percent": 0.1
+  },
+  "middle": {
+   "full_to_none": 0,
+   "outline_px": 18125,
+   "percent": 0.0
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3420,
+    3590
+   ],
+   "full_to_none": 78
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3583,
+    3753
+   ],
+   "full_to_none": 22,
+   "outline_px": 205,
+   "percent": 10.73
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    114,
+    284
+   ],
+   "full_to_none": 1,
+   "outline_px": 203,
+   "percent": 0.49
+  }
+ },
+ "TR251": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   154,
+   3684
+  ],
+  "low": {
+   "full_to_none": 60,
+   "outline_px": 1375,
+   "percent": 4.36
+  },
+  "rest_all_but_low": {
+   "full_to_none": 25,
+   "outline_px": 33805,
+   "percent": 0.07
+  },
+  "top": {
+   "full_to_none": 11,
+   "outline_px": 1677,
+   "percent": 0.66
+  },
+  "middle": {
+   "full_to_none": 14,
+   "outline_px": 32128,
+   "percent": 0.04
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3514,
+    3684
+   ],
+   "full_to_none": 60
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3666,
+    3836
+   ],
+   "full_to_none": 15,
+   "outline_px": 210,
+   "percent": 7.14
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    180,
+    350
+   ],
+   "full_to_none": 23,
+   "outline_px": 2072,
+   "percent": 1.11
+  },
+  "place": {
+   "box": [
+    1630,
+    6030,
+    2040,
+    6135
+   ],
+   "frame_rows": [
+    3618,
+    3680
+   ],
+   "starts_inside_the_lowest_171_rows": true,
+   "black_px_all_in_the_lowest_171_rows": true,
+   "lowest_171_rows": [
+    3514,
+    3684
+   ],
+   "full_to_none_in_the_place": 14,
+   "outline_px_in_the_place": 395,
+   "percent": 3.54,
+   "black_px": {
+    "px": 16,
+    "on_a_full_to_none_frame_px": 6,
+    "on_or_beside_one": 9,
+    "on_an_outline_frame_px": 16,
+    "on_or_beside_a_step_of_half_or_more": 16,
+    "cover_there_lowest": 209,
+    "cover_there_250_or_more": 7
+   },
+   "outline_px_on_or_beside_a_full_to_none_px": 63,
+   "full_to_none_px_with_a_black_px_on_them": 6
+  }
+ },
+ "TR284": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   152,
+   3685
+  ],
+  "low": {
+   "full_to_none": 44,
+   "outline_px": 780,
+   "percent": 5.64
+  },
+  "rest_all_but_low": {
+   "full_to_none": 4,
+   "outline_px": 29055,
+   "percent": 0.01
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 2323,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 4,
+   "outline_px": 26732,
+   "percent": 0.01
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3513,
+    3683
+   ],
+   "full_to_none": 44
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3659,
+    3829
+   ],
+   "full_to_none": 31,
+   "outline_px": 210,
+   "percent": 14.76
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    941,
+    1111
+   ],
+   "full_to_none": 2,
+   "outline_px": 892,
+   "percent": 0.22
+  },
+  "place": {
+   "box": [
+    1600,
+    6030,
+    1810,
+    6130
+   ],
+   "frame_rows": [
+    3618,
+    3677
+   ],
+   "starts_inside_the_lowest_171_rows": true,
+   "black_px_all_in_the_lowest_171_rows": true,
+   "lowest_171_rows": [
+    3515,
+    3685
+   ],
+   "full_to_none_in_the_place": 10,
+   "outline_px_in_the_place": 118,
+   "percent": 8.47,
+   "black_px": {
+    "px": 0,
+    "on_a_full_to_none_frame_px": 0,
+    "on_or_beside_one": 0,
+    "on_an_outline_frame_px": 0,
+    "on_or_beside_a_step_of_half_or_more": 0,
+    "cover_there_lowest": null,
+    "cover_there_250_or_more": 0
+   },
+   "outline_px_on_or_beside_a_full_to_none_px": 41,
+   "full_to_none_px_with_a_black_px_on_them": 0
+  }
+ },
+ "TR287": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   153,
+   3683
+  ],
+  "low": {
+   "full_to_none": 0,
+   "outline_px": 692,
+   "percent": 0.0
+  },
+  "rest_all_but_low": {
+   "full_to_none": 14,
+   "outline_px": 34324,
+   "percent": 0.04
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 720,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 14,
+   "outline_px": 33604,
+   "percent": 0.04
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    1855,
+    2025
+   ],
+   "full_to_none": 6
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    1861,
+    2031
+   ],
+   "full_to_none": 6,
+   "outline_px": 1618,
+   "percent": 0.37
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    1861,
+    2031
+   ],
+   "full_to_none": 6,
+   "outline_px": 1618,
+   "percent": 0.37
+  }
+ },
+ "TR54": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   153,
+   3688
+  ],
+  "low": {
+   "full_to_none": 8,
+   "outline_px": 1432,
+   "percent": 0.56
+  },
+  "rest_all_but_low": {
+   "full_to_none": 27,
+   "outline_px": 29358,
+   "percent": 0.09
+  },
+  "top": {
+   "full_to_none": 5,
+   "outline_px": 681,
+   "percent": 0.73
+  },
+  "middle": {
+   "full_to_none": 22,
+   "outline_px": 28677,
+   "percent": 0.08
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3494,
+    3664
+   ],
+   "full_to_none": 8
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    99,
+    269
+   ],
+   "full_to_none": 5,
+   "outline_px": 482,
+   "percent": 1.04
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    99,
+    269
+   ],
+   "full_to_none": 5,
+   "outline_px": 482,
+   "percent": 1.04
+  }
+ },
+ "TR94": {
+  "cover_same_as_the_package_file": true,
+  "weapon_rows": [
+   153,
+   3684
+  ],
+  "low": {
+   "full_to_none": 62,
+   "outline_px": 1249,
+   "percent": 4.96
+  },
+  "rest_all_but_low": {
+   "full_to_none": 9,
+   "outline_px": 13287,
+   "percent": 0.07
+  },
+  "top": {
+   "full_to_none": 0,
+   "outline_px": 2987,
+   "percent": 0.0
+  },
+  "middle": {
+   "full_to_none": 9,
+   "outline_px": 10300,
+   "percent": 0.09
+  },
+  "band_of_171_rows_with_the_most": {
+   "rows": [
+    3513,
+    3683
+   ],
+   "full_to_none": 62
+  },
+  "band_of_171_rows_with_the_highest_share": {
+   "rows": [
+    3669,
+    3839
+   ],
+   "full_to_none": 18,
+   "outline_px": 234,
+   "percent": 7.69
+  },
+  "highest_share_in_a_band_clear_of_the_lowest_171_rows": {
+   "rows": [
+    1475,
+    1645
+   ],
+   "full_to_none": 7,
+   "outline_px": 342,
+   "percent": 2.05
+  },
+  "place": {
+   "box": [
+    1500,
+    5890,
+    2160,
+    6165
+   ],
+   "frame_rows": [
+    3534,
+    3698
+   ],
+   "starts_inside_the_lowest_171_rows": true,
+   "black_px_all_in_the_lowest_171_rows": true,
+   "lowest_171_rows": [
+    3514,
+    3684
+   ],
+   "full_to_none_in_the_place": 62,
+   "outline_px_in_the_place": 1158,
+   "percent": 5.35,
+   "black_px": {
+    "px": 125,
+    "on_a_full_to_none_frame_px": 30,
+    "on_or_beside_one": 84,
+    "on_an_outline_frame_px": 123,
+    "on_or_beside_a_step_of_half_or_more": 125,
+    "cover_there_lowest": 98,
+    "cover_there_250_or_more": 30
+   },
+   "outline_px_on_or_beside_a_full_to_none_px": 236,
+   "full_to_none_px_with_a_black_px_on_them": 25
+  }
+ }
+}

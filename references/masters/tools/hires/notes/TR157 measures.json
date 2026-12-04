@@ -13,9 +13,9 @@
  "ground_exact": true,
  "reduced_vs_approved": {
   "mean_abs": [
-   0.1169,
-   0.1171,
-   0.1175
+   0.1167,
+   0.1168,
+   0.1172
   ],
   "p999": [
    0.64,
@@ -27,12 +27,13 @@
    10.84,
    9.84
   ],
-  "mean_worst": 0.1175,
+  "mean_worst": 0.1172,
   "p999_worst": 0.64,
   "max_worst": 10.84,
   "weapon_px": 2580445,
   "px_over_largest_limit": 0,
-  "places_over_largest_limit": []
+  "places_over_largest_limit": [],
+  "mean_summed_in": "Each mean is summed in double precision (float64) over the weapon's frame pixels, per channel, the worst channel given. Until December 4, 2026 the tool summed them in single precision, which was off by up to 5 in the fourth decimal; the 99.9th percentile, the largest and the counts were not touched by that."
  },
  "outline": {
   "iou": 0.999971,
@@ -707,10 +708,10 @@
    "small_regions_not_outside": 531,
    "px_under_half_cover_not_outside": 2140
   },
-  "sentence": "A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons whose cut-out is cut hardest at the lower end, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. Why the approved cut-outs are hard at the lower end is UNKNOWN. A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).",
+  "sentence": "A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons whose cut-out is cut hardest at the lower end by share of the outline pixels in the lowest 171 frame rows, among the 17 approved, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. That is a link, not a proven cause: the cause of the saw-tooth is UNKNOWN. Why the approved cut-outs are hard at the lower end is UNKNOWN. A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).",
   "test_of_record": "The test of record for \"of the kind that was mended\": pale ground-side specks over 30 together with pixels at 0,0,0 that the plain enlargement has not, at the same edge. Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines.",
   "lower_end": {
-   "text": "Why the place lies at the lower end: it lies where the approved cut-out is cut hardest. There its cover steps from full straight to none within one frame pixel, with no soft pixel between: 78 of 1,355 outline pixels in the lowest 171 frame rows (5.76 %), against 1 of 19,082 along the rest of the outline (0.005 %). So a near-black outline pixel stands straight against the exact ground, and at 5 hi-res pixels to 3 frame pixels the lock cannot follow that step without pure-black teeth. The other approved weapons have 0 to 2.93 % such steps at the lower end. Why the approved cut-out is hard at the lower end: UNKNOWN. MEASURED by the lead on the approved cut-out at frame size (`mw/hires/lead_try/hard_low.py`, numbers in `hard_low.json`).",
+   "text": "What the place shares with the other places of the kind: it lies where the approved cut-out most often steps from full cover straight to none within one frame pixel, with no soft pixel between: 78 of 1,355 outline pixels in the lowest 171 frame rows (5.76 %), against 1 of 19,082 along the rest of the outline (0.005 %); the six weapons named for such places but SW127 have 4.00 to 5.76 % such steps in their lowest rows (this one 5.76 %), the other eleven approved weapons 0 to 2.93 %, SW127 with 0.76 % among them. This is a link, not a proven cause. Counted by the checker, the pure-black pixels of the places sit on or beside such a step two to three times as often as the outline there does, but most such steps carry no tooth, a third to a half of the teeth are not at one, and the share does not sort the places by strength (TR157 and TR284, the faint ones, have the highest). The cause is UNKNOWN, and so is why the approved cut-out is hard at the lower end. MEASURED by the lead on the approved cut-out at frame size (`mw/hires/lead_try/hard_low.py`, numbers in `hard_low.json`); counted again to the pixel by the checker with his own code (`mw/hires/second/mendcheck/results/hardlow.json`).",
    "steps_full_to_none_in_the_lowest_171_frame_rows": [
     78,
     1355

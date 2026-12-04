@@ -1,0 +1,3 @@
+{'manifest_lines': 381, 'files_on_disk_without_the_manifest_itself': 381, 'sha_ok': 381, 'weapon_folders': 18, 'weapons_in_index': 17, 'files_named_in_index': 379, 'per_weapon_files': {'SW184': 20, 'SW190': 20, 'SW218': 20, 'SW127': 20, 'SW187': 20, 'SW216': 20, 'BD191': 24, 'BD197': 20, 'BD201': 20, 'BD77': 20, 'BD140': 20, 'TR251': 20, 'TR287': 20, 'TR284': 20, 'TR157': 20, 'TR94': 24, 'TR54': 20}, 'not_approved_files': {'BD195': 31}}
+manifest: 1 findings
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "README.md"}

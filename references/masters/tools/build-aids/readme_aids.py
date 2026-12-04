@@ -156,7 +156,7 @@ assert len(bd195_30) == 1 and w30[-2][0] < min(bd195_30) < w30[-1][0], 'BD195 st
 bd195_30 = bd195_30.pop()
 A('- **Single stray pixels at the edge.** %s' % (extra['specks'] % dict(lo30=w30[0][0], hi30=w30[-1][0], most30=', '.join('%s %d' % (c, n) for n, c in w30[::-1][:3]), n_lo=n30[0], n_hi=n30[-1], bd195_30=bd195_30)))
 A('- **Places that are enlarged only** (no rendered section showed them as approved: mends, kept base pixels) are listed with their boxes in each weapon\'s notes; their share of the weapon is in the table.')
-A('- Limits of the lock, set on the pilot and not loosened: mean 0.30, 99.9th percentile 2.5, largest 12 levels (worst channel, over weapon pixels); outline overlap 0.999 at half cover.\n')
+A('- Limits of the lock, set on the pilot and not loosened: mean 0.30, 99.9th percentile 2.5, largest 12 levels (worst channel, over weapon pixels); outline overlap 0.999 at half cover. The means are summed in double precision (the first table summed them in single precision and was one off in the last digit in five rows; found by the package checker, counted again by the maker).\n')
 A('| Weapon | Size | Reduced against the approved picture: mean / 99.9th / largest | Lock | Outline overlap | Fine detail against the plain enlargement (from the sections alone) | Enlarged only | Independent look at 100 % |')
 A('|---|---|---|---|---|---|---|---|')
 P.extend(rows_h)

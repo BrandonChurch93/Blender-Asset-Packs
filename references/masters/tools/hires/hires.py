@@ -564,7 +564,7 @@ def measure(code, A8, alpha8, H8, U8, mask8, Wsum, tall, ground):
     R = down(H8.astype(np.float32), (FW, FH))
     dif = np.abs(R - A)
     dw = dif[wpn]                                        # n x 3
-    mean_c = dw.mean(axis=0); p999_c = np.percentile(dw, 99.9, axis=0); max_c = dw.max(axis=0)
+    mean_c = dw.mean(axis=0, dtype=np.float64); p999_c = np.percentile(dw, 99.9, axis=0); max_c = dw.max(axis=0)   # double: a float32 sum down a column is off in the 4th decimal
     # the same after rounding the reduced picture to 8 bits (what a viewer would compare)
     # where the largest differences sit (hard one-pixel steps cannot be met exactly at a 5:3 size ratio)
     dmax = dif.max(axis=2) * wpn
@@ -905,7 +905,7 @@ def cmd_notes(code):
          "- What the lock says: reduced by area averaging (cv2 INTER_AREA) this picture gives the approved picture back. It is not locked for any other way of reducing; the numbers for two other filters are given below.",
          f"- Size {W_}x{H_}: {yn(lk['size_ok'])}. Ground corner pixel {m['corner']}, ground flat everywhere outside the outline: {yn(lk['corner_ok'])}.",
          f"- Reduced to the approved size by area averaging (cv2 INTER_AREA) against the approved picture, over the {r['weapon_px']:,} weapon pixels, worst channel: "
-         f"mean difference {r['mean_worst']:.3f} levels (limit {LOCK['mean']}): {yn(lk['mean_ok'])}; 99.9th percentile {r['p999_worst']:.2f} (limit {LOCK['p999']}): {yn(lk['p999_ok'])}; "
+         f"mean difference {r['mean_worst']:.3f} levels ({r['mean_worst']:.4f}; summed in double precision, as every mean of the lock in these notes; limit {LOCK['mean']}): {yn(lk['mean_ok'])}; 99.9th percentile {r['p999_worst']:.2f} (limit {LOCK['p999']}): {yn(lk['p999_ok'])}; "
          f"largest {r['max_worst']:.1f} (limit {LOCK['max']}): {yn(lk['max_ok'])}.",
          *([f"- The {r['px_over_largest_limit']} pixels over the limit for the largest difference sit in {len(r['places_over_largest_limit'])} place(s) (frame boxes): "
             + "; ".join(f"{p_['box']} ({p_['px']} px, up to {p_['largest']}" + (", on the outline" if p_['on_outline'] else ", inside the weapon") + ")" for p_ in r['places_over_largest_limit'])

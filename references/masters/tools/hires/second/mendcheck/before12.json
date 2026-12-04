@@ -1,0 +1,286 @@
+{
+ "SW127": {
+  "before": {
+   "over_12": 7,
+   "on_an_outline_px": 6,
+   "on_or_beside_one": 7,
+   "within_2_px_of_the_half_cover_line": 7,
+   "under_half_cover": 0,
+   "largest": 17.92,
+   "not_within_2_px": []
+  },
+  "now": {
+   "over_12": 67,
+   "on_an_outline_px": 48,
+   "on_or_beside_one": 66,
+   "within_2_px_of_the_half_cover_line": 67,
+   "under_half_cover": 18,
+   "largest": 25.4,
+   "not_within_2_px": []
+  }
+ },
+ "BD77": {
+  "before": {
+   "over_12": 3,
+   "on_an_outline_px": 3,
+   "on_or_beside_one": 3,
+   "within_2_px_of_the_half_cover_line": 3,
+   "under_half_cover": 0,
+   "largest": 23.48,
+   "not_within_2_px": []
+  },
+  "now": {
+   "over_12": 34,
+   "on_an_outline_px": 34,
+   "on_or_beside_one": 34,
+   "within_2_px_of_the_half_cover_line": 34,
+   "under_half_cover": 0,
+   "largest": 26.4,
+   "not_within_2_px": []
+  }
+ },
+ "TR94": {
+  "before": {
+   "over_12": 5,
+   "on_an_outline_px": 5,
+   "on_or_beside_one": 5,
+   "within_2_px_of_the_half_cover_line": 5,
+   "under_half_cover": 0,
+   "largest": 17.36,
+   "not_within_2_px": []
+  },
+  "now": {
+   "over_12": 72,
+   "on_an_outline_px": 70,
+   "on_or_beside_one": 72,
+   "within_2_px_of_the_half_cover_line": 72,
+   "under_half_cover": 2,
+   "largest": 25.12,
+   "not_within_2_px": []
+  }
+ },
+ "BD195A": {
+  "before": {
+   "over_12": 12,
+   "on_an_outline_px": 0,
+   "on_or_beside_one": 0,
+   "within_2_px_of_the_half_cover_line": 0,
+   "under_half_cover": 0,
+   "largest": 18.2,
+   "not_within_2_px": [
+    {
+     "xy": [
+      817,
+      602
+     ],
+     "cover": 255,
+     "diff": 12.16
+    },
+    {
+     "xy": [
+      730,
+      974
+     ],
+     "cover": 255,
+     "diff": 16.48
+    },
+    {
+     "xy": [
+      731,
+      974
+     ],
+     "cover": 255,
+     "diff": 12.04
+    },
+    {
+     "xy": [
+      700,
+      1016
+     ],
+     "cover": 255,
+     "diff": 15.08
+    },
+    {
+     "xy": [
+      700,
+      1017
+     ],
+     "cover": 255,
+     "diff": 12.6
+    },
+    {
+     "xy": [
+      700,
+      1070
+     ],
+     "cover": 255,
+     "diff": 12.48
+    },
+    {
+     "xy": [
+      778,
+      1195
+     ],
+     "cover": 255,
+     "diff": 13.64
+    },
+    {
+     "xy": [
+      778,
+      1202
+     ],
+     "cover": 255,
+     "diff": 16.32
+    },
+    {
+     "xy": [
+      778,
+      1203
+     ],
+     "cover": 255,
+     "diff": 18.2
+    },
+    {
+     "xy": [
+      779,
+      1203
+     ],
+     "cover": 255,
+     "diff": 12.6
+    },
+    {
+     "xy": [
+      1111,
+      3301
+     ],
+     "cover": 255,
+     "diff": 13.32
+    },
+    {
+     "xy": [
+      1112,
+      3301
+     ],
+     "cover": 255,
+     "diff": 13.96
+    }
+   ]
+  }
+ },
+ "BD195B": {
+  "before": {
+   "over_12": 13,
+   "on_an_outline_px": 0,
+   "on_or_beside_one": 0,
+   "within_2_px_of_the_half_cover_line": 0,
+   "under_half_cover": 0,
+   "largest": 18.2,
+   "not_within_2_px": [
+    {
+     "xy": [
+      817,
+      602
+     ],
+     "cover": 255,
+     "diff": 12.16
+    },
+    {
+     "xy": [
+      730,
+      974
+     ],
+     "cover": 255,
+     "diff": 16.48
+    },
+    {
+     "xy": [
+      731,
+      974
+     ],
+     "cover": 255,
+     "diff": 12.04
+    },
+    {
+     "xy": [
+      700,
+      1016
+     ],
+     "cover": 255,
+     "diff": 15.08
+    },
+    {
+     "xy": [
+      700,
+      1017
+     ],
+     "cover": 255,
+     "diff": 12.6
+    },
+    {
+     "xy": [
+      700,
+      1070
+     ],
+     "cover": 255,
+     "diff": 12.48
+    },
+    {
+     "xy": [
+      778,
+      1195
+     ],
+     "cover": 255,
+     "diff": 13.64
+    },
+    {
+     "xy": [
+      778,
+      1202
+     ],
+     "cover": 255,
+     "diff": 16.32
+    },
+    {
+     "xy": [
+      778,
+      1203
+     ],
+     "cover": 255,
+     "diff": 18.2
+    },
+    {
+     "xy": [
+      779,
+      1203
+     ],
+     "cover": 255,
+     "diff": 12.6
+    },
+    {
+     "xy": [
+      1080,
+      2617
+     ],
+     "cover": 255,
+     "diff": 12.12
+    },
+    {
+     "xy": [
+      1111,
+      3301
+     ],
+     "cover": 255,
+     "diff": 13.32
+    },
+    {
+     "xy": [
+      1112,
+      3301
+     ],
+     "cover": 255,
+     "diff": 13.96
+    }
+   ]
+  }
+ }
+}

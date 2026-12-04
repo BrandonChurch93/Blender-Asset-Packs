@@ -30,7 +30,8 @@ SENTENCE = ("A saw-tooth (pure-black teeth with pale dots beside them) was found
             "MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. "
             "The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. "
             "All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons "
-            "whose cut-out is cut hardest at the lower end, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. Why the approved cut-outs are hard at the lower end is UNKNOWN. "
+            "whose cut-out is cut hardest at the lower end by share of the outline pixels in the lowest 171 frame rows, among the 17 approved, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. "
+            "That is a link, not a proven cause: the cause of the saw-tooth is UNKNOWN. Why the approved cut-outs are hard at the lower end is UNKNOWN. "
             "A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).")
 KIND = ("The test of record for \"of the kind that was mended\": pale ground-side specks over 30 together with pixels at 0,0,0 that the plain enlargement has not, at the same edge. "
         "Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines.")
@@ -80,11 +81,11 @@ THIN_EYE = {
 EXACT = {"SW127": (67, 1), "BD77": (34, 1), "TR94": (72, 3)}
 NAMED["BD195B"] = NAMED["BD195A"]
 TRIED = {
-    "SW127": ["First band mend (the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend): lock 0.1227 / 1.64 / 17.92 / 7 px -> 0.1334 / 3.12 / 47.44 / 517 px over 12; the 99.9th limit of 2.5 broke and the cap shifted hue (345 px bluer than plain by more than 12). The same band with no cap: 0.1292 / 2.40 / 43.88 / 246.",
+    "SW127": ["First band mend (the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend): lock 0.1229 / 1.64 / 17.92 / 7 px -> 0.1334 / 3.12 / 47.44 / 517 px over 12; the 99.9th limit of 2.5 broke and the cap shifted hue (345 px bluer than plain by more than 12). The same band with no cap: 0.1292 / 2.40 / 43.88 / 246.",
               "Weapon-side clamps toward the plain enlargement at 60, 40 and 25 levels: 12, 71 and 321 px changed, largest 22.5, 27.8, 32.6; the saw-tooth was still there by eye.",
               "Stretches along the edge: withdrawn by the lead before a picture was made; no numbers.",
               "A ground-side rule over the whole picture, with a put-back at 12: 726 px changed, 70 left; lock 0.1248 / 1.76 / 16.76 / 6. Not taken for all 19 (see the counted specks). Without the put-back threshold: 63,305 px, 99.9th 5.56."],
-    "BD77": ["First band mend (the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend): lock 0.1214 / 1.48 / 23.48 / 3 px -> 0.1228 / 1.56 / 21.28 / 51 px over 12. Withdrawn with SW127's, where the same rule broke the 99.9th limit.",
+    "BD77": ["First band mend (the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend): lock 0.1216 / 1.48 / 23.48 / 3 px -> 0.1228 / 1.56 / 21.28 / 51 px over 12. Withdrawn with SW127's, where the same rule broke the 99.9th limit.",
              "Weapon-side clamps toward the plain enlargement at 60, 40 and 25 levels: 0, 11 and 153 px changed (largest 23.7).",
              "Stretches along the edge: withdrawn by the lead before a picture was made; no numbers.",
              "A ground-side rule over the whole picture, with a put-back at 12: 577 px changed, 126 left; lock 0.1229 / 1.60 / 21.00 / 3. Not taken for all 19. Without the put-back threshold: 270,357 px, 99.9th 7.40."],
@@ -98,19 +99,30 @@ LOW_PLACE = ("BD77", "TR94", "BD197", "TR251", "TR157", "TR284")
 def lower_end(code):
     """The lead's measure of the approved cut-out at frame size (mw/hires/lead_try/hard_low.py, hard_low.json): outline pixels whose cover steps
     from full straight to none (cover 250 or more with a neighbour of 5 or less among its 8), in the lowest 171 frame rows against the rest."""
-    d = J("lead_try/hard_low.json").get(code)
-    if not d or code not in LOW_PLACE + ("SW127", "BD140"):
+    allw = J("lead_try/hard_low.json"); d = allw.get(code)
+    if not d or code not in LOW_PLACE + ("SW127", "BD140", "BD201"):
         return None
+    pc = {c: 100.0 * v["very_low"][0] / v["very_low"][1] for c, v in allw.items()}; assert len(pc) == 17
+    six = (min(pc[c] for c in LOW_PLACE), max(pc[c] for c in LOW_PLACE)); o11 = [pc[c] for c in pc if c not in LOW_PLACE]; rest11 = (min(o11), max(o11)); sw = pc["SW127"]
+    assert len(o11) == 11 and rest11[0] == 0 and (round(six[0], 2), round(six[1], 2), round(rest11[1], 2), round(sw, 2)) == (4.00, 5.76, 2.93, 0.76)
     lo, m_ = d["very_low"][:2]; r, n_ = d["very_top"][0] + d["very_rest"][0], d["very_top"][1] + d["very_rest"][1]
     num = f"{lo:,} of {m_:,} outline pixels in the lowest 171 frame rows ({100.0 * lo / m_:.2f} %), against {r:,} of {n_:,} along the rest of the outline ({100.0 * r / n_:.3f} %)"
     src = " MEASURED by the lead on the approved cut-out at frame size (`mw/hires/lead_try/hard_low.py`, numbers in `hard_low.json`)."
     if code in LOW_PLACE:
-        t = ("Why the place lies at the lower end: it lies where the approved cut-out is cut hardest. There its cover steps from full straight to none within one frame pixel, with no soft pixel between: " + num
-             + ". So a near-black outline pixel stands straight against the exact ground, and at 5 hi-res pixels to 3 frame pixels the lock cannot follow that step without pure-black teeth. "
-             "The other approved weapons have 0 to 2.93 % such steps at the lower end. Why the approved cut-out is hard at the lower end: UNKNOWN." + src)
+        t = ("What the place shares with the other places of the kind: it lies where the approved cut-out most often steps from full cover straight to none within one frame pixel, with no soft pixel between: " + num
+             + f"; the six weapons named for such places but SW127 have {six[0]:.2f} to {six[1]:.2f} % such steps in their lowest rows (this one {100.0 * lo / m_:.2f} %), "
+             f"the other eleven approved weapons {rest11[0]:.0f} to {rest11[1]:.2f} %, SW127 with {sw:.2f} % among them. This is a link, not a proven cause. Counted by the checker, the pure-black pixels of the places sit on or beside such a step "
+             "two to three times as often as the outline there does, but most such steps carry no tooth, a third to a half of the teeth are not at one, and the share does not sort the places by strength "
+             "(TR157 and TR284, the faint ones, have the highest). The cause is UNKNOWN, and so is why the approved cut-out is hard at the lower end. "
+             "MEASURED by the lead on the approved cut-out at frame size (`mw/hires/lead_try/hard_low.py`, numbers in `hard_low.json`); counted again to the pixel by the checker with his own code "
+             "(`mw/hires/second/mendcheck/results/hardlow.json`).")
+        src = ""
     elif code == "SW127":
         t = ("Why the place lies at the lower end: not explained by the cut-out's hardness. On the pale crystal the approved cut-out has few steps from full cover straight to none: " + num
              + "; the six other weapons with a place at the lower end have 4.00 to 5.76 % there. The cause here is UNKNOWN beyond what `mw/hires/why_largest.json` says about the failing pixels." + src)
+    elif code == "BD201":
+        t = ("On \"the lowest 171 frame rows\" for this weapon: it lies on its side in its picture, so those rows are a long side of the weapon, not an end (remark of the package checker, bardic_worker). "
+             "Steps from full cover straight to none in the approved cut-out: " + num + "." + src)
     else:
         t = ("The tassel ends lie at the weapon's lower end too. Steps from full cover straight to none in the approved cut-out: " + num
              + "; the six weapons with a place of the mended kind at the lower end have 4.00 to 5.76 % there." + src)
@@ -145,11 +157,11 @@ def remeasure(code, m):
         dif = np.abs(h.down(P8.astype(np.float32), (FW, FH)) - A)
         def num(sel):
             dw = dif[sel]
-            return dict(px=int(sel.sum()), mean=round(float(dw.mean(axis=0).max()), 4), p999=round(float(np.percentile(dw, 99.9, axis=0).max()), 3),
+            return dict(px=int(sel.sum()), mean=round(float(dw.mean(axis=0, dtype=np.float64).max()), 4), p999=round(float(np.percentile(dw, 99.9, axis=0).max()), 3),
                         largest=round(float(dw.max()), 2), px_over_12=int((dif.max(axis=2)[sel] > h.LOCK["max"]).sum()))
         return dif, dict(whole=num(wpn), outside_the_box=num(wpn & ~fb), inside_the_box=num(wpn & fb))
     _, L0 = lock(old); dif, L1 = lock(H8)
-    dw = dif[wpn]; mean_c = dw.mean(axis=0); p999_c = np.percentile(dw, 99.9, axis=0); max_c = dw.max(axis=0)
+    dw = dif[wpn]; mean_c = dw.mean(axis=0, dtype=np.float64); p999_c = np.percentile(dw, 99.9, axis=0); max_c = dw.max(axis=0)
     dmax = dif.max(axis=2) * wpn
     over = (dmax > h.LOCK["max"]).astype(np.uint8)
     nO, labO, stO, _ = cv2.connectedComponentsWithStats(cv2.dilate(over, np.ones((9, 9), np.uint8)), connectivity=8)
@@ -229,6 +241,82 @@ def remeasure(code, m):
     m["files"]["picture_bytes"] = os.path.getsize(pic)
     sheet(code, m, U8, H8, old)
     return m
+
+
+MEAN_NOTE = ("Each mean is summed in double precision (float64) over the weapon's frame pixels, per channel, the worst channel given. "
+             "Until December 4, 2026 the tool summed them in single precision, which was off by up to 5 in the fourth decimal; the 99.9th percentile, the largest and the counts were not touched by that.")
+
+
+def lock_again(code, write=False):
+    """Any of the 19: the lock's numbers measured again on the picture in out/, in the working frame of hires.measure (BD201 turned).
+    The means are summed in double precision. Everything else (99.9th, largest, counts, verdict) must come out as measures.json
+    has it: if one moves, nothing is written and the move is returned. Returns a record for the table."""
+    mp = os.path.join(h.OUT, code, "out", "measures.json"); m = json.load(open(mp))
+    A8, alpha8, tall = h.load_weapon(code)
+    pic, msk, cls = nb.files(code)
+    turn = (lambda x: x) if tall else (lambda x: np.ascontiguousarray(x.transpose(1, 0, 2)))
+    H8 = turn(h.rd(pic)); FH, FW = A8.shape[:2]
+    assert H8.shape[:2] == (FH * 5 // 3, FW * 5 // 3)
+    A = A8.astype(np.float32); wpn = alpha8 > 0
+    dmap = lambda P8: np.abs(h.down(P8.astype(np.float32), (FW, FH)) - A)
+    def num(dif, sel):
+        dw = dif[sel]
+        return dict(px=int(sel.sum()), mean=round(float(dw.mean(axis=0, dtype=np.float64).max()), 4), p999=round(float(np.percentile(dw, 99.9, axis=0).max()), 3),
+                    largest=round(float(dw.max()), 2), px_over_12=int((dif.max(axis=2)[sel] > h.LOCK["max"]).sum()))
+    dif = dmap(H8); dw = dif[wpn]
+    mean64 = dw.mean(axis=0, dtype=np.float64); mean32 = dw.mean(axis=0); p999_c = np.percentile(dw, 99.9, axis=0); max_c = dw.max(axis=0)
+    over = int(((dif.max(axis=2) * wpn) > h.LOCK["max"]).sum())
+    r = m["reduced_vs_approved"]; lk = m["lock"]; moved = []
+    new = dict(p999=[round(float(v), 3) for v in p999_c], max=[round(float(v), 2) for v in max_c], p999_worst=round(float(p999_c.max()), 3), max_worst=round(float(max_c.max()), 2),
+               weapon_px=int(wpn.sum()), px_over_largest_limit=over)
+    for k, v in new.items():
+        if r.get(k, 0 if k == "px_over_largest_limit" else None) != v:
+            moved.append((k, r.get(k), v))
+    rec = dict(code=code, mean_in_measures_before=r["mean_worst"], mean_single_measured_now=round(float(mean32.max()), 4), mean_double=round(float(mean64.max()), 4),
+               mean_double_unrounded=float(mean64.max()), p999=new["p999_worst"], largest=new["max_worst"], px_over_12=over, verdict_before="PASS" if lk["pass"] else "FAIL")
+    r2 = dict(mean_abs=[round(float(v), 4) for v in mean64], mean_worst=round(float(mean64.max()), 4))
+    mean_ok = r2["mean_worst"] <= h.LOCK["mean"]
+    if mean_ok != lk["mean_ok"]:
+        moved.append(("mean_ok", lk["mean_ok"], mean_ok))
+    e = m.get("edge_mend") if code in MENDED else None
+    if e:
+        assert tall
+        old = h.rd(before_file(code, pic)); fb = np.zeros((FH, FW), bool)
+        for x0, y0, x1, y1 in [j["box"] for j in mend_entries(code, "held solve")]:
+            fb[max(0, int(y0 / h.K) - 1):int(y1 / h.K) + 2, max(0, int(x0 / h.K) - 1):int(x1 / h.K) + 2] = True
+        d0 = dmap(old); del old
+        L = dict(lock_before={k: num(d0, s_) for k, s_ in (("whole", wpn), ("outside_the_box", wpn & ~fb), ("inside_the_box", wpn & fb))},
+                 lock_after={k: num(dif, s_) for k, s_ in (("whole", wpn), ("outside_the_box", wpn & ~fb), ("inside_the_box", wpn & fb))})
+        for ba in L:
+            for part in L[ba]:
+                for q in ("px", "p999", "largest", "px_over_12"):
+                    if L[ba][part][q] != e[ba][part][q]:
+                        moved.append((f"edge_mend.{ba}.{part}.{q}", e[ba][part][q], L[ba][part][q]))
+                rec[f"{ba}.{part}"] = [e[ba][part]["mean"], L[ba][part]["mean"]]
+        assert L["lock_after"]["whole"]["mean"] == r2["mean_worst"]
+    rec["moved"] = moved
+    if write and not moved:
+        r.update(r2); r["mean_summed_in"] = MEAN_NOTE
+        if e:
+            for ba in L:
+                for part in L[ba]:
+                    e[ba][part]["mean"] = L[ba][part]["mean"]
+        lk["mean_ok"] = mean_ok; lk["pass"] = all(v for k, v in lk.items() if k.endswith("_ok"))
+        assert ("PASS" if lk["pass"] else "FAIL") == rec["verdict_before"]
+        json.dump(m, open(mp, "w"), indent=1)
+        rec["written"] = True
+    return rec
+
+
+def cmd_means(codes, write):
+    """Test first (means_dry), then write (means): one weapon at a time."""
+    out = []
+    for code in codes:
+        rec = lock_again(code, write=write); out.append(rec)
+        print(f"{code}: mean in measures {rec['mean_in_measures_before']:.4f}; single now {rec['mean_single_measured_now']:.4f}; double {rec['mean_double']:.4f} ({rec['mean_double_unrounded']:.6f}); "
+              f"99.9th {rec['p999']} largest {rec['largest']} over 12: {rec['px_over_12']}; {rec['verdict_before']}; moved: {rec['moved'] or 'nothing'}" + ("; WRITTEN" if rec.get("written") else ""), flush=True)
+    name = "means_written.json" if write else "means_test.json"
+    json.dump(out, open(os.path.join(h.OUT, name), "w"), indent=1)
 
 
 def sheet(code, m, U8, H8, old8):
@@ -311,6 +399,8 @@ def cmd_measures(code, words_only=False):
         m = remeasure(code, m)
         cl = counts[code]["lock"]
         assert abs(cl["largest"] - m["reduced_vs_approved"]["max_worst"]) < 0.006, "the count table was not made on the mended picture"
+    if code in MENDED and words_only:
+        m["edge_mend"]["tried_and_not_taken"] = TRIED.get(code, [])        # words: as they stand in this file now
     if code in MENDED:
         e = m["edge_mend"]; sc = e.get("sheet_crops_that_show_the_box") or []
         sh = glob.glob(os.path.join(od, "*full-size details*.jpg")); kf = os.path.join(keep, os.path.basename(sh[0]))
@@ -602,7 +692,9 @@ def mend_lines(code, m):
         L.append(f"- Outside the box not one pixel differs from the file before the mend (MEASURED: {e['changed_outside_the_boxes_px']} pixels differ outside; the file before is kept in `mw/hires/{code}/work/before_mend/`, "
                  f"sha256 before {e['sha256_before']}, after {e['sha256_after']}). The plain outline mask is byte for byte the same.")
         if e.get("tried_and_not_taken"):
-            L.append("- Tried and not taken (MEASURED at the time; lock as mean / 99.9th / largest / px over 12):")
+            L.append("- Tried and not taken (MEASURED at the time; lock as mean / 99.9th / largest / px over 12; the mean of each trial's result was summed in single precision then "
+                     "and was not measured again, so it can be off in the fourth decimal: the 19 means of the lock moved by 0 to 5 in that digit when summed in double precision. "
+                     "A mean before an arrow is the picture before the mend, in double precision):")
             L += ["   - " + t for t in e["tried_and_not_taken"]]
     w = m.get("mask_mend")
     if w:
@@ -665,7 +757,8 @@ def specks_lines(m):
 
 
 def mask_lines(code, m):
-    """The outline masks section. The "Extra file" sentence is trickster_b_worker's (second/closedcheck/DROP_IN.md), word for word."""
+    """The outline masks section. The "Extra file" sentence is trickster_b_worker's (second/closedcheck/DROP_IN.md), word for word but for
+    "gaps of one or two pixels" (was "one-pixel gaps"), changed on the lead's order: the rule also shuts two-pixel gaps (package checker, report_C.md part f)."""
     cm, mr = m["closed_mask"], m["mask_rule"]
     assert cm.get("made_by"), "the closed mask in out/ is not closed.py's yet"
     h_, q = cm["holes"], cm["pieces"]; ao = m["approved_outline_edge"]
@@ -679,7 +772,7 @@ def mask_lines(code, m):
             f"carry mask value 1 of 255. The other way round is allowed: {mr['mask_over_0_and_exactly_ground_px']:,} pixels have a mask above 0 and are exactly ground.",
             "- The first outline mask is the approved outline as it is: the approved picture's own cut-out at this size, soft edge kept. Reduced, it gives the approved outline back (numbers above). The second is for tracing.",
             f"- The approved cut-out's edge is not clean at the pixel level: at half cover it has {ao['pinholes_6_or_under']} pinholes and {ao['specks_6_or_under']} loose specks of 6 pixels or fewer (MEASURED on the approved outline, at its own size). They come from the cut-out, not from this step.",
-            f"- Extra file, closed for tracing = the plain mask, raised to 255 only where a closing at half cover shuts gaps up to 2 px: one-pixel gaps between parts of the same piece and thin slits just inside an edge, "
+            f"- Extra file, closed for tracing = the plain mask, raised to 255 only where a closing at half cover shuts gaps up to 2 px: gaps of one or two pixels between parts of the same piece and thin slits just inside an edge, "
             f"{h_['slits_over_200_shut_or_now_200_or_under']} of them over 200 px ({slits}). No real opening is touched beyond its rim. "
             f"MEASURED on the file: {cm['px_raised']:,} pixels raised in {cm['places_raised']:,} places, none lowered, none farther than {cm['farthest_raised_from_plain_half_cover_px']} px from the plain mask at half cover; "
             f"real openings (holes deeper than 2.0 px) {h_['real_openings_before']} before, {h_['real_openings_after']} after, each still one hole ({cm['bridges_put_back']} bridges, {cm['bridges_put_back_px']} px, left open to keep them whole); "
@@ -698,6 +791,8 @@ if __name__ == "__main__":
         cmd_prove()
     if cmd == "table":
         cmd_table()
+    if cmd in ("means", "means_dry"):
+        cmd_means(sys.argv[2:], write=cmd == "means"); sys.exit(0)
     for code in sys.argv[2:]:
         if cmd == "measures":
             cmd_measures(code)

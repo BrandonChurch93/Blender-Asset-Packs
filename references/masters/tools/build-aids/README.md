@@ -1,6 +1,6 @@
 # Build-aid package: how it is put together and how it was checked
 
-Written by the Building chat, December 4, 2026, 4:01 AM Mountain Time. Words on the numbers: MEASURED = run or looked at here; STATED = taken from a file or a source, not run; UNKNOWN = not known.
+Written by the Building chat, December 4, 2026, 4:06 AM Mountain Time. Words on the numbers: MEASURED = run or looked at here; STATED = taken from a file or a source, not run; UNKNOWN = not known.
 
 The build aids themselves (high-resolution fronts, side views, masks, outline numbers and curves) are in the build repo, `references/build-aids/` (private). This folder holds no picture: only the tools that pack them and the record of the independent check.
 
@@ -39,7 +39,7 @@ Fourth check, the whole package as packed and pushed at 3:35 AM (`check/report_C
 - Weight 1: 6. `index.json` does not name the README and itself (the README says 379 now); "one-pixel gaps" where the rule also shuts gaps of two pixels between parts of one piece; "pale pixels" that are in part darker than the ground (SW127 57 paler, 25 darker; TR94 102 and 4; BD77 43 and 0); "the other approved weapons have 0 to 2.93 %" where that is the range of the eleven outside the six; the Eclipse staff's role texts in `index.json` called its picture approved; the notes name files by `mw/` paths of the making machine and the README did not say where those lead.
 - Could not be counted by the checker and so STATED in the README: the split of the 15 failing pixels and the best reachable "largest" (they need the lead's block solve, `../hires/why_largest.json`); the mends tried on copies of BD197 and TR251 (the copies are not in the package; the numbers are in `../hires/lead/`); everything seen by eye.
 
-What was done with the nine: in work as this is written. The maker is summing the means again in double precision and rewording the notes; the README maker, the role texts in the collector and the paragraph on the second looks are reworded; each of the 19 second looks carries a dated line of the lead. The package in the build repo is still the one packed at 3:35 AM until the repack.
+What was done with the nine: all nine are mended in numbers and words, and the package was repacked and pushed to the build repo at 4:05 AM (381 of 381 checksums OK; 60 text files changed: 19 notes, 19 measures, 19 second looks, `index.json`, the README and the checksum list; no picture, mask, sheet or curve). The maker sums the means in double precision now (`../hires/final.py`, test record `../hires/mend/means_test.json`: the five rows come out as the checker's exact values, and the 99.9th, the largest, every count and every verdict stand as before in all 19). The README gives the rim test with the plain mask and with the closed mask as it is now, says that the second looks' lines on the closed mask describe the earlier one, gives the ratios per 100 pixels of outline with their numbers, TR157's two boxes and where paths beginning `mw/` lead. Each of the 19 second looks ends with a dated line of the lead on the closed mask (`looks_closed_line.py`). The Eclipse staff's role texts in `index.json` no longer call its picture approved.
 
 A read of the README by the worker who checked the edge mend (`../hires/second/mendcheck/readme_read_message.md`, his message word for word and what the lead did with each finding): counts right throughout; eight word findings, three of weight 2 (pale pixels that are in part darker; a cause sentence that said more than the count; who found TR94's place). All eight taken: the cause sentence is out, and the README and the notes say "a link, not a proven cause; the cause is UNKNOWN".
 
@@ -47,5 +47,5 @@ The edge mend of three high-resolution fronts (SW127, BD77, TR94; one box each) 
 
 ## Not done yet
 
-- A second pass of the checker over the package after the nine findings of the fourth check were mended: not run yet.
+- A second pass of the checker over the package after the nine findings of the fourth check were mended: running as this is written; its result goes into `check/report_D.md`.
 - UNKNOWN: how Blender's own importer reads the outline files. Blender has not been opened; it stays closed until Brandon gives the word to build.

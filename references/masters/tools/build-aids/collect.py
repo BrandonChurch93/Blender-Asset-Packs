@@ -62,6 +62,7 @@ def role_of(b, na=False):
             if na:   # BD195 is not approved: its role texts must not call its picture approved
                 what = (what.replace(' (hand cannon 6400x3600)', '').replace('approved picture enlarged', 'the final picture of this version enlarged')
                             .replace('the approved picture', 'the final picture of this version (not approved)'))
+                if role in ('side', 'top'): what = what.replace('of this version ', '')   # the side view serves both versions
             return role, what
     return None, None
 def sha(p):
