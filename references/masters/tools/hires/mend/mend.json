@@ -1,0 +1,93 @@
+{
+ "BD77": [
+  {
+   "box": [
+    2243,
+    5901,
+    2669,
+    6147
+   ],
+   "what": "Lower tip of the bow, the scroll's lower and right edge: the hi-res step had turned the approved cut-out's one-pixel staircase into a thin black saw-tooth line and put pale dots on the ground side of it (30 pixels in 26 specks outside the outline, brightness 140 to 178 against the ground's 110). The box holds the whole run of hard cut-out edge at this tip; the place first named was about [2340, 6000, 2640, 6145].",
+   "found_by": "the second look (sweetheart_a_worker), agreed by the lead",
+   "mend": "held solve",
+   "tried_and_not_taken": [
+    "First band mend (the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend): lock 0.1214 / 1.48 / 23.48 / 3 px -> 0.1228 / 1.56 / 21.28 / 51 px over 12. Withdrawn with SW127's, where the same rule broke the 99.9th limit.",
+    "Weapon-side clamps toward the plain enlargement at 60, 40 and 25 levels: 0, 11 and 153 px changed (largest 23.7).",
+    "Stretches along the edge: withdrawn by the lead before a picture was made; no numbers.",
+    "A ground-side rule over the whole picture, with a put-back at 12: 577 px changed, 126 left; lock 0.1229 / 1.60 / 21.00 / 3. Not taken for all 19. Without the put-back threshold: 270,357 px, 99.9th 7.40."
+   ]
+  }
+ ],
+ "SW127": [
+  {
+   "box": [
+    1515,
+    5945,
+    1995,
+    6147
+   ],
+   "what": "Lower edge of the bottom heart crystal (lower left x 1532 to 1750, lower right x 1892 to 1979): the approved picture has a serrated black outline there, its own; the hi-res step had made it a hard black saw-tooth and put pale dots on the ground side of it (60 pixels at that edge, 38 brighter and 22 darker; of the 38 brighter 32 on mask value 1, brightness 151 to 197 against the ground's 110).",
+   "found_by": "the second look (sweetheart_a_worker), agreed by the lead at 600 %",
+   "mend": "held solve",
+   "tried_and_not_taken": [
+    "First band mend (the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend): lock 0.1227 / 1.64 / 17.92 / 7 px -> 0.1334 / 3.12 / 47.44 / 517 px over 12; the 99.9th limit of 2.5 broke and the cap shifted hue (345 px bluer than plain by more than 12). The same band with no cap: 0.1292 / 2.40 / 43.88 / 246.",
+    "Weapon-side clamps toward the plain enlargement at 60, 40 and 25 levels: 12, 71 and 321 px changed, largest 22.5, 27.8, 32.6; the saw-tooth was still there by eye.",
+    "Stretches along the edge: withdrawn by the lead before a picture was made; no numbers.",
+    "A ground-side rule over the whole picture, with a put-back at 12: 726 px changed, 70 left; lock 0.1248 / 1.76 / 16.76 / 6. Not taken for all 19 (see the counted specks). Without the put-back threshold: 63,305 px, 99.9th 5.56."
+   ]
+  },
+  {
+   "box": [
+    2262,
+    1108,
+    2298,
+    1146
+   ],
+   "what": "Tip of the rose-gold frame: pale pixels at mask value 1 beside a black pixel pair, by the failing frame pixel. Named, not mended. The ground-side rule (a trial: a true-outside pixel at mask 0 or 1, more than 10 levels outside the span ground..plain enlargement and more than 10 beyond the approved picture's values within one frame pixel, limited to that span; then put back wherever a frame pixel goes over max(12, what it was)) took 3 pixels in this box and the put-back gave all 3 back, 0 changed: [2278,1126] 62,45,52 (dark; plain 87,76,80), [2279,1126] 136,152,150 (pale; plain 115,119,121), [2279,1127] 133,164,159 (pale; plain 114,117,119). Taking them moves frame pixel [1367,676] from 1.68 to 20.04 levels (limit 12) and the whole weapon's largest from 17.92 to 20.04, 7 to 8 frame pixels over 12; frame pixels [1365,676] at 16.48 and [1365,677] at 12.04 are over the limit before and stay as they are. The held solve was tried here by the lead and not taken (largest 32.7 for two pale pixels). The plain enlargement has a paler dot at the same place, weaker: 115,119,121 and 114,117,119 against the ground's 110,110,112.",
+   "found_by": "the second look (sweetheart_a_worker), agreed by the lead",
+   "mend": "named, not mended"
+  }
+ ],
+ "BD195A": [
+  {
+   "box": [
+    2084,
+    3415,
+    2096,
+    3592
+   ],
+   "what": "Left side of a brass chime: a slit 1 pixel wide and 161 pixels long in the outline masks at x 2090, y 3423 to 3584 (row 3503 reads 108, 138, 109, 215): a trace at half cover gets a sliver. The final picture's cover has no dip there. The pictures are clean and are not touched.",
+   "found_by": "the second look (trickster_a_worker), sent on by the lead",
+   "mend": "masks only"
+  }
+ ],
+ "BD195B": [
+  {
+   "box": [
+    2084,
+    3415,
+    2096,
+    3592
+   ],
+   "what": "Left side of a brass chime: a slit 1 pixel wide and 161 pixels long in the outline masks at x 2090, y 3423 to 3584 (row 3503 reads 108, 138, 109, 215): a trace at half cover gets a sliver. The final picture's cover has no dip there. The pictures are clean and are not touched.",
+   "found_by": "the second look (trickster_a_worker), sent on by the lead",
+   "mend": "masks only"
+  }
+ ],
+ "TR94": [
+  {
+   "box": [
+    1500,
+    5890,
+    2160,
+    6165
+   ],
+   "what": "Lower end of the weapon, both flanks and the bottom edge: the hi-res step had made the approved cut-out's dark edge a hard black saw-tooth line (125 pixels at 0,0,0 where the plain enlargement is over 8) and put a row of pale dots on the ground side of it (in the two windows first looked at: 30 and 16 specks over 30, brightness 135 to 198 against the ground's 110). The plain enlargement has a soft dark stair and a soft pale rim there, no black, no dots.",
+   "found_by": "the maker's count table (hires_front_worker: the only place besides the two mended boxes with pale specks over 30 together with pixels at 0,0,0 that the plain enlargement has not), agreed by the lead at 500 %",
+   "mend": "held solve",
+   "tried_and_not_taken": [
+    "Only the held solve was run here, after it was settled on SW127 and BD77 (what was tried there and not taken is in their notes)."
+   ]
+  }
+ ]
+}

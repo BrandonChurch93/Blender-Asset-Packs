@@ -1,0 +1,754 @@
+{
+ "SW127": {
+  "code": "SW127",
+  "run_at": "2026-12-04 02:46:21 AM MST",
+  "before_dir": "/home/user/workspace/mw/hires/second/mendcheck/before/SW127/",
+  "after_dir": "/home/user/workspace/mw/hires/SW127/out/",
+  "boxes_mode": "named",
+  "scheme": "v2",
+  "T": 40.0,
+  "plain_for_verdict": "L4",
+  "files": {
+   "picture": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view at rendered resolution - 3600x6400.png",
+   "mask": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline mask - 3600x6400.png",
+   "mask_closed": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline mask closed for tracing - 3600x6400.png"
+  },
+  "sha256": {
+   "before": {
+    "picture": "365fa4b0968936f8e181118716e00ad59061f95d8be823d8d2b767a05faca90e",
+    "mask": "770ea523ae06c08c49d6b82f87c98c5652ed3bab3a1ca628d211558ea6c986b7",
+    "mask_closed": "f62e1934e31c36a584d879a9593470696e04369a1229c1aae386ce4f5ea78d43"
+   },
+   "after": {
+    "picture": "365fa4b0968936f8e181118716e00ad59061f95d8be823d8d2b767a05faca90e",
+    "mask": "770ea523ae06c08c49d6b82f87c98c5652ed3bab3a1ca628d211558ea6c986b7",
+    "mask_closed": "f62e1934e31c36a584d879a9593470696e04369a1229c1aae386ce4f5ea78d43",
+    "measures": "2b225178a1437711801d2c9182ef917bf0070c2c2992de346ba60a2ef9d27095"
+   }
+  },
+  "changed_px": 0,
+  "named_boxes_mend_json": [
+   [
+    1515,
+    5945,
+    1995,
+    6147
+   ],
+   [
+    2262,
+    1108,
+    2298,
+    1146
+   ]
+  ],
+  "mend_json_sha256": "63fb5ebff83ff718499b228f4a16f1fddeba3930dea2619b8e4477b2bdc1a2cb",
+  "approved_picture": {
+   "file": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar final picture with recut blade A - 2160x3840.png",
+   "sha256": "cf86495155233ade7ba45437700efd91e82c2b9f403d3c76c4f0c6190a1e905e",
+   "alpha_file": "/home/user/workspace/mw/SW127/final_alpha.png",
+   "alpha_sha256": "93e9f65521eb2205a21190ca3236c3b07ff9aff33989e2e5dddffd1051ac3d64",
+   "alpha_0_but_not_ground_px": 0
+  },
+  "changed_px_in_named_boxes": 0,
+  "changed_px_outside_named_boxes": 0,
+  "named_places": {
+   "changed_px": 0,
+   "by_mask_before": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   },
+   "largest_change_levels": 0,
+   "weapon_side_changed_px": 0,
+   "weapon_side_farthest_from_half_cover_line_hires_px": 0.0,
+   "ground_side_changed_px": 0,
+   "ground_side_farthest_from_half_cover_line_hires_px": 0.0,
+   "between_old_and_enlargement": {
+    "L4": {
+     "px_outside": 0,
+     "largest_outside_levels": 0.0,
+     "px_outside_also_counting_the_ground": 0,
+     "largest_outside_also_counting_the_ground": 0.0
+    },
+    "L3": {
+     "px_outside": 0,
+     "largest_outside_levels": 0.0,
+     "px_outside_also_counting_the_ground": 0,
+     "largest_outside_also_counting_the_ground": 0.0
+    },
+    "BC": {
+     "px_outside": 0,
+     "largest_outside_levels": 0.0,
+     "px_outside_also_counting_the_ground": 0,
+     "largest_outside_also_counting_the_ground": 0.0
+    }
+   },
+   "places_outside_L4": [],
+   "mask": {
+    "px_changed_in_boxes": 0,
+    "px_changed_outside_boxes": 0,
+    "largest_change": 0,
+    "px_crossing_half_cover": 0,
+    "from_to": []
+   },
+   "mask_closed": {
+    "px_changed_in_boxes": 0,
+    "px_changed_outside_boxes": 0,
+    "largest_change": 0,
+    "px_crossing_half_cover": 0,
+    "from_to": []
+   }
+  },
+  "cond1": {
+   "where": "whole picture",
+   "changed_px": 0,
+   "by_mask_before": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   },
+   "weapon_side_changed_px": 0,
+   "by_closed_mask_before": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   }
+  },
+  "cond2": {
+   "where": "whole picture, ground side",
+   "allow_levels": 1.0,
+   "verdict_by": "L4",
+   "px": 0,
+   "L4": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0,
+    "channels_changed": 0,
+    "changed_channels_that_were_already_in_the_span": 0,
+    "changed_channels_not_at_the_span_end": 0,
+    "px_with_such_a_channel": 0
+   },
+   "L3": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0,
+    "channels_changed": 0,
+    "changed_channels_that_were_already_in_the_span": 0,
+    "changed_channels_not_at_the_span_end": 0,
+    "px_with_such_a_channel": 0
+   },
+   "BC": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0,
+    "channels_changed": 0,
+    "changed_channels_that_were_already_in_the_span": 0,
+    "changed_channels_not_at_the_span_end": 0,
+    "px_with_such_a_channel": 0
+   }
+  },
+  "cond3": {
+   "where": "whole picture",
+   "mask": {
+    "file_same": true,
+    "px_differ": 0,
+    "px_differ_outside_named_boxes": 0,
+    "px_crossing_half_cover": 0
+   },
+   "mask_closed": {
+    "file_same": true,
+    "px_differ": 0,
+    "px_differ_outside_named_boxes": 0,
+    "px_crossing_half_cover": 0
+   },
+   "picture_px_changed_at_half_cover_or_more": 0,
+   "picture_px_changed_at_half_cover_or_more_closed_mask": 0
+  },
+  "ground_true_outside": {
+   "ground_side_changed_px": 0,
+   "in_named_boxes": 0,
+   "in_ground_regions_of_600_px_or_less_4_connected": 0,
+   "smallest_ground_region_touched_px_4_connected": null,
+   "in_ground_regions_of_600_px_or_less_8_connected": 0,
+   "smallest_ground_region_touched_px_8_connected": null,
+   "where_the_closed_mask_says_weapon": 0
+  },
+  "weapon_side": {
+   "weapon_side_changed_px": 0,
+   "outside_named_boxes": 0,
+   "T": 40.0,
+   "farthest_inside_centre_to_nearest_ground_side_centre": 0.0,
+   "farthest_inside_from_the_line": 0.0,
+   "px_over_2_from_the_line": 0,
+   "px_over_2_centre_to_centre": 0,
+   "largest_change_levels": 0,
+   "L4": {
+    "px_not_between_old_and_plain": 0,
+    "largest_beyond": 0.0,
+    "largest_distance_from_plain_after": 0.0,
+    "px_ending_over_T_from_plain": 0,
+    "changed_channels": 0,
+    "changed_channels_that_were_within_T": 0,
+    "changed_channels_not_at_T_from_plain": 0,
+    "px_that_were_within_T_in_every_channel": 0,
+    "px_moved_toward_ground": 0,
+    "of_them_plain_does_not_lie_that_way": 0
+   },
+   "L3": {
+    "px_not_between_old_and_plain": 0,
+    "largest_beyond": 0.0,
+    "largest_distance_from_plain_after": 0.0,
+    "px_ending_over_T_from_plain": 0,
+    "changed_channels": 0,
+    "changed_channels_that_were_within_T": 0,
+    "changed_channels_not_at_T_from_plain": 0,
+    "px_that_were_within_T_in_every_channel": 0,
+    "px_moved_toward_ground": 0,
+    "of_them_plain_does_not_lie_that_way": 0
+   },
+   "BC": {
+    "px_not_between_old_and_plain": 0,
+    "largest_beyond": 0.0,
+    "largest_distance_from_plain_after": 0.0,
+    "px_ending_over_T_from_plain": 0,
+    "changed_channels": 0,
+    "changed_channels_that_were_within_T": 0,
+    "changed_channels_not_at_T_from_plain": 0,
+    "px_that_were_within_T_in_every_channel": 0,
+    "px_moved_toward_ground": 0,
+    "of_them_plain_does_not_lie_that_way": 0
+   }
+  },
+  "cond4": {
+   "after": {
+    "mask_0_not_ground_px": 0,
+    "closed_mask_0_not_ground_px": 0,
+    "mask_over_0_but_exact_ground_px": 526
+   },
+   "before": {
+    "mask_0_not_ground_px": 0,
+    "closed_mask_0_not_ground_px": 0,
+    "mask_over_0_but_exact_ground_px": 526
+   }
+  },
+  "cond5": {
+   "noblend_rule2": {
+    "before": {
+     "off_ground_px": 11155,
+     "px": 5214,
+     "over_10": 1037,
+     "over_30": 86,
+     "over_10_brighter": 172,
+     "over_10_darker": 865,
+     "largest": 92.0
+    },
+    "after": {
+     "off_ground_px": 11155,
+     "px": 5214,
+     "over_10": 1037,
+     "over_30": 86,
+     "over_10_brighter": 172,
+     "over_10_darker": 865,
+     "largest": 92.0
+    },
+    "plain_enlargement_L4_with_the_mask_after": {
+     "off_ground_px": 13159,
+     "px": 2833,
+     "over_10": 204,
+     "over_30": 0,
+     "over_10_brighter": 95,
+     "over_10_darker": 109,
+     "largest": 25.0
+    }
+   },
+   "speck4": {
+    "before": {
+     "brighter": 40,
+     "darker": 42,
+     "px": 82,
+     "brighter_mask_8_or_less": 34,
+     "darker_mask_8_or_less": 23,
+     "largest_brighter": 71.0,
+     "largest_darker": 69.0
+    },
+    "after": {
+     "brighter": 40,
+     "darker": 42,
+     "px": 82,
+     "brighter_mask_8_or_less": 34,
+     "darker_mask_8_or_less": 23,
+     "largest_brighter": 71.0,
+     "largest_darker": 69.0
+    }
+   },
+   "at_places": [
+    {
+     "box": [
+      1515,
+      5945,
+      1995,
+      6147
+     ],
+     "noblend_over_10": [
+      190,
+      190
+     ],
+     "noblend_over_30": [
+      62,
+      62
+     ],
+     "speck4": [
+      64,
+      64
+     ]
+    },
+    {
+     "box": [
+      2262,
+      1108,
+      2298,
+      1146
+     ],
+     "noblend_over_10": [
+      7,
+      7
+     ],
+     "noblend_over_30": [
+      3,
+      3
+     ],
+     "speck4": [
+      3,
+      3
+     ]
+    },
+    {
+     "box": [
+      1520,
+      5950,
+      1990,
+      6145
+     ],
+     "noblend_over_10": [
+      190,
+      190
+     ],
+     "noblend_over_30": [
+      62,
+      62
+     ],
+     "speck4": [
+      64,
+      64
+     ]
+    },
+    {
+     "box": [
+      2259,
+      1106,
+      2299,
+      1147
+     ],
+     "noblend_over_10": [
+      7,
+      7
+     ],
+     "noblend_over_30": [
+      3,
+      3
+     ],
+     "speck4": [
+      3,
+      3
+     ]
+    }
+   ],
+   "places_left_noblend_over_10": [
+    {
+     "px": 51,
+     "box": [
+      1537,
+      6068,
+      1656,
+      6144
+     ]
+    },
+    {
+     "px": 41,
+     "box": [
+      1665,
+      6083,
+      1753,
+      6142
+     ]
+    },
+    {
+     "px": 40,
+     "box": [
+      1441,
+      4096,
+      1536,
+      4180
+     ]
+    }
+   ],
+   "places_left_speck4": [
+    {
+     "px": 25,
+     "box": [
+      1537,
+      6067,
+      1620,
+      6140
+     ]
+    },
+    {
+     "px": 16,
+     "box": [
+      1670,
+      6087,
+      1749,
+      6136
+     ]
+    },
+    {
+     "px": 11,
+     "box": [
+      1940,
+      6054,
+      1979,
+      6115
+     ]
+    }
+   ]
+  },
+  "cond6": {
+   "file_before": {
+    "mean": 0.1227,
+    "p999": 1.64,
+    "largest": 17.92,
+    "px_over_largest_limit": 7,
+    "outline_overlap": 0.999929,
+    "farthest_outside_frame_px": 0.84,
+    "lock_pass": false,
+    "lock_flags": {
+     "size_ok": true,
+     "corner_ok": true,
+     "mean_ok": true,
+     "p999_ok": true,
+     "max_ok": false,
+     "iou_ok": true,
+     "outside_ok": true,
+     "not_bitten_ok": true
+    }
+   },
+   "file_after": {
+    "mean": 0.1227,
+    "p999": 1.64,
+    "largest": 17.92,
+    "px_over_largest_limit": 7,
+    "outline_overlap": 0.999929,
+    "farthest_outside_frame_px": 0.84,
+    "lock_pass": false,
+    "lock_flags": {
+     "size_ok": true,
+     "corner_ok": true,
+     "mean_ok": true,
+     "p999_ok": true,
+     "max_ok": false,
+     "iou_ok": true,
+     "outside_ok": true,
+     "not_bitten_ok": true
+    }
+   },
+   "worse_in_file": [],
+   "mine_after": {
+    "mean": [
+     0.1229,
+     0.1206,
+     0.1217
+    ],
+    "p999": [
+     1.64,
+     1.6,
+     1.6
+    ],
+    "largest": [
+     11.4,
+     17.92,
+     15.0
+    ],
+    "mean_worst": 0.1229,
+    "mean_worst_single_precision": 0.1227,
+    "p999_worst": 1.64,
+    "largest_worst": 17.92,
+    "weapon_px": 1436971,
+    "px_over_largest_limit": 7,
+    "outline_overlap": 0.999929
+   },
+   "mine_before": {
+    "mean": [
+     0.1229,
+     0.1206,
+     0.1217
+    ],
+    "p999": [
+     1.64,
+     1.6,
+     1.6
+    ],
+    "largest": [
+     11.4,
+     17.92,
+     15.0
+    ],
+    "mean_worst": 0.1229,
+    "mean_worst_single_precision": 0.1227,
+    "p999_worst": 1.64,
+    "largest_worst": 17.92,
+    "weapon_px": 1436971,
+    "px_over_largest_limit": 7,
+    "outline_overlap": 0.999929
+   },
+   "mine_agrees_with_file_after": {
+    "mean": true,
+    "p999": true,
+    "largest": true,
+    "px_over_largest_limit": true,
+    "outline_overlap": true
+   },
+   "mine_after_over_every_not_ground_frame_px": {
+    "mean": [
+     0.1229,
+     0.1206,
+     0.1217
+    ],
+    "p999": [
+     1.64,
+     1.6,
+     1.6
+    ],
+    "largest": [
+     11.4,
+     17.92,
+     15.0
+    ],
+    "mean_worst": 0.1229,
+    "mean_worst_single_precision": 0.1227,
+    "p999_worst": 1.64,
+    "largest_worst": 17.92,
+    "weapon_px": 1436970,
+    "px_over_largest_limit": 7
+   },
+   "weapon_px_rule": "frame pixels where the approved picture's outline (final_alpha.png) is over 0"
+  },
+  "lock_by_region": {
+   "before": {
+    "whole weapon": {
+     "frame_px": 1436971,
+     "mean": 0.1229,
+     "p999": 1.64,
+     "largest": 17.92,
+     "px_over_largest_limit": 7
+    },
+    "outside the named boxes": {
+     "frame_px": 1407611,
+     "mean": 0.1219,
+     "p999": 1.6,
+     "largest": 6.92,
+     "px_over_largest_limit": 0
+    },
+    "inside the named boxes": {
+     "frame_px": 29360,
+     "mean": 0.1865,
+     "p999": 7.131,
+     "largest": 17.92,
+     "px_over_largest_limit": 7
+    }
+   },
+   "after": {
+    "whole weapon": {
+     "frame_px": 1436971,
+     "mean": 0.1229,
+     "p999": 1.64,
+     "largest": 17.92,
+     "px_over_largest_limit": 7
+    },
+    "outside the named boxes": {
+     "frame_px": 1407611,
+     "mean": 0.1219,
+     "p999": 1.6,
+     "largest": 6.92,
+     "px_over_largest_limit": 0
+    },
+    "inside the named boxes": {
+     "frame_px": 29360,
+     "mean": 0.1865,
+     "p999": 7.131,
+     "largest": 17.92,
+     "px_over_largest_limit": 7
+    }
+   }
+  },
+  "cond7": {
+   "picture_after": {
+    "signature_ok": true,
+    "width": 3600,
+    "height": 6400,
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunk_kinds": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "idat_chunks": 731,
+    "bad_crc": 0,
+    "bytes": 5993084,
+    "trailing_bytes": 0,
+    "first_chunk": "IHDR",
+    "last_chunk": "IEND"
+   },
+   "picture_before": {
+    "signature_ok": true,
+    "width": 3600,
+    "height": 6400,
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunk_kinds": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "idat_chunks": 731,
+    "bad_crc": 0,
+    "bytes": 5993084,
+    "trailing_bytes": 0,
+    "first_chunk": "IHDR",
+    "last_chunk": "IEND"
+   },
+   "masks_after": {
+    "mask": {
+     "signature_ok": true,
+     "width": 3600,
+     "height": 6400,
+     "bit_depth": 8,
+     "colour_type": 0,
+     "interlace": 0,
+     "chunk_kinds": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+     ],
+     "idat_chunks": 30,
+     "bad_crc": 0,
+     "bytes": 238020,
+     "trailing_bytes": 0,
+     "first_chunk": "IHDR",
+     "last_chunk": "IEND"
+    },
+    "mask_closed": {
+     "signature_ok": true,
+     "width": 3600,
+     "height": 6400,
+     "bit_depth": 8,
+     "colour_type": 0,
+     "interlace": 0,
+     "chunk_kinds": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+     ],
+     "idat_chunks": 28,
+     "bad_crc": 0,
+     "bytes": 224470,
+     "trailing_bytes": 0,
+     "first_chunk": "IHDR",
+     "last_chunk": "IEND"
+    }
+   }
+  },
+  "grey_pits": {
+   "changed_px_in_pinholes_of_the_outline_mask": 0,
+   "of_them_pulled_toward_ground_by_over_10": 0,
+   "of_them_exact_ground_now": 0,
+   "dent_px": 0,
+   "dent_groups": 0,
+   "dent_by_closed_mask": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   },
+   "dent_places": [],
+   "pit_px_before": 537,
+   "pit_px_after": 537,
+   "pit_px_new": 0,
+   "pit_px_gone": 0,
+   "pit_px_new_where_the_plain_enlargement_is_12_or_more_off_the_ground": 0,
+   "pit_px_new_where_the_closed_mask_says_weapon": 0,
+   "new_pit_places": []
+  },
+  "places_most_changed": [],
+  "look_boxes": [
+   [
+    1515,
+    5945,
+    1995,
+    6147
+   ],
+   [
+    2262,
+    1108,
+    2298,
+    1146
+   ],
+   [
+    1520,
+    5950,
+    1990,
+    6145
+   ],
+   [
+    2259,
+    1106,
+    2299,
+    1147
+   ]
+  ],
+  "verdicts": [
+   "SW127   changed             0 pixels changed (0 inside the named boxes of mend.json, 0 outside)",
+   "SW127   named a             0 changed in the named boxes: 0 on the weapon side (farthest 0.0 px from the half-cover line), 0 on the ground side (farthest 0.0 px); largest change 0 levels",
+   "SW127   named b       PASS  ends between the old value and the plain enlargement (1 level allowed): outside L4 0 px (largest 0.0), L3 0 (0.0), BC 0 (0.0); counting the ground as a third end: L4 0, L3 0, BC 0",
+   "SW127   named c       PASS  masks inside the boxes: outline mask 0 px changed (largest 0 level), closed mask 0 px (largest 0); pixels crossing half cover: 0 and 0",
+   "SW127   cond 1        PASS  whole picture: 0 changed; on the weapon side (mask 128 or more) outside the named boxes: 0; at mask 0: 0, 1: 0, 2 to 7: 0, 8 to 127: 0; weapon side inside the named boxes: 0 (see the weapon lines)",
+   "SW127   cond 2        PASS  whole picture, ground side: 0 changed pixels; not between ground and the plain enlargement (1 level allowed): L4 0 px (largest 0.0 levels beyond), L3 0 (0.0), BC 0 (0.0); verdict by L4",
+   "SW127   cond 2        PASS  span clamp only (by L4, 1 level allowed): of 0 changed channels, 0 were already inside the span before, 0 do not sit at the span's end now (pixels with such a channel: 0); by the other two: L4 0, L3 0, BC 0 pixels",
+   "SW127   cond 3        PASS  whole picture: outline mask file byte for byte the same (0 px differ), closed mask file byte for byte the same (0 px differ); picture pixels at half cover or more that changed: 0 (by the closed mask: 0)",
+   "SW127   ground        PASS  true outside only: 0 ground-side pixels changed (0 of them in the named boxes); in ground regions of 600 px or less: 0 (regions joined by sides), 0 (joined by corners too); smallest region touched None px; where the closed mask says weapon: 0",
+   "SW127   weapon 1      PASS  0 weapon-side pixels changed, 0 outside the named boxes; farthest inside the half-cover line 0.00 px (0.00 from its centre to the nearest ground-side centre); more than 2.0 px inside: 0 (centre to centre: 0); largest change 0 levels",
+   "SW127   weapon 2      PASS  T = 40.0, by L4 (1 level allowed): pixels ending more than T from the plain enlargement: 0 (largest distance after 0.0); changed channels that were within T before: 0 of 0; changed channels not at T from the plain now: 0; by the other two, ending over T: L4 0, L3 0, BC 0",
+   "SW127   weapon 3      PASS  by L4: not between the old value and the plain enlargement (1 level allowed): 0 px (largest 0.0 beyond); moved toward the ground: 0, of them the plain enlargement does not lie that way: 0; by the other two, not between: L4 0, L3 0, BC 0",
+   "SW127   cond 4        PASS  whole picture: pixels with mask 0 that are not 110,110,112: outline mask 0, closed mask 0 (before: 0 and 0); mask over 0 but exact ground: 526 (before 526)",
+   "SW127   cond 5        LEFT  whole picture, before -> after: noblend's rule more than 10 beyond: 1037 -> 1037 (the plain enlargement itself has 204), more than 30: 86 -> 86; speck4's rule: 82 -> 82 (brighter 40 -> 40, darker 42 -> 42)",
+   "SW127   cond 5        LEFT  at [1515, 5945, 1995, 6147]: noblend more than 10: 190 -> 190, more than 30: 62 -> 62; speck4: 64 -> 64",
+   "SW127   cond 5        LEFT  at [2262, 1108, 2298, 1146]: noblend more than 10: 7 -> 7, more than 30: 3 -> 3; speck4: 3 -> 3",
+   "SW127   cond 5        LEFT  at [1520, 5950, 1990, 6145]: noblend more than 10: 190 -> 190, more than 30: 62 -> 62; speck4: 64 -> 64",
+   "SW127   cond 5        LEFT  at [2259, 1106, 2299, 1147]: noblend more than 10: 7 -> 7, more than 30: 3 -> 3; speck4: 3 -> 3",
+   "SW127   cond 6        PASS  measures.json before -> after: mean 0.1227 -> 0.1227, 99.9th 1.640 -> 1.640, largest 17.92 -> 17.92, px over the limit of 12: 7 -> 7, outline overlap 0.999929 -> 0.999929, farthest outside 0.840 -> 0.840; nothing worse",
+   "SW127   cond 6        PASS  my own measure of the picture after (reduced by area averaging, over the weapon's 1436971 frame px): mean 0.1229 in double precision (0.1227 summed in single precision as the file does), 99.9th 1.640, largest 17.92, px over 12: 7, overlap 0.999929; agrees with the file (my measure before: mean 0.1229, 99.9th 1.640, largest 17.92, px over 12: 7)",
+   "SW127   lock          PASS  my measure, whole weapon (1436971 frame px), before -> after: mean 0.1229 -> 0.1229, 99.9th 1.640 -> 1.640 (limit 2.5), largest 17.92 -> 17.92, px over 12: 7 -> 7; nothing worse",
+   "SW127   lock          PASS  my measure, outside the named boxes (1407611 frame px), before -> after: mean 0.1219 -> 0.1219, 99.9th 1.600 -> 1.600 (limit 2.5), largest 6.92 -> 6.92, px over 12: 0 -> 0; nothing worse",
+   "SW127   lock          FAIL  my measure, inside the named boxes (29360 frame px), before -> after: mean 0.1865 -> 0.1865, 99.9th 7.131 -> 7.131 (limit 2.5), largest 17.92 -> 17.92, px over 12: 7 -> 7; nothing worse",
+   "SW127   cond 7        PASS  picture: PNG 3600 x 6400 (before 3600 x 6400), 8 bit, colour type 2 (2 = RGB, no alpha), chunks IDAT IEND IHDR, 5993084 bytes (before 5993084); masks: colour type 0 and 0 (0 = grey), 8 bit, chunks IDAT IEND IHDR",
+   "SW127   cond 8        PASS  grey pits (a pixel under 12 levels off the ground whose 8 neighbours average over 40 off), whole picture: 537 -> 537 (new 0, gone 0); new ones where the plain enlargement is itself 12 or more off the ground: 0; new ones where the closed mask says weapon: 0",
+   "SW127   grey pits     PASS  more on the same: changed pixels in pinholes of the outline mask (under 128 where the closed mask says weapon): 0, of them pulled toward the ground by over 10 levels: 0 (exact ground now: 0); dents (pulled over 10 toward the ground among neighbours that stay far off it): 0 px in 0 groups; grey pits in the whole picture 537 -> 537 (new 0, gone 0)"
+  ]
+ }
+}

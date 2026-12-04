@@ -1,0 +1,1113 @@
+{
+ "TR94": {
+  "code": "TR94",
+  "run_at": "2026-12-04 03:11:35 AM MST",
+  "before_dir": "/home/user/workspace/mw/hires/second/mendcheck/before/TR94/",
+  "after_dir": "/home/user/workspace/mw/hires/TR94/out/",
+  "boxes_mode": "named",
+  "scheme": "v4",
+  "T": null,
+  "plain_for_verdict": "L4",
+  "files": {
+   "picture": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view at rendered resolution - 3600x6400.png",
+   "mask": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask - 3600x6400.png",
+   "mask_closed": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask closed for tracing - 3600x6400.png"
+  },
+  "sha256": {
+   "before": {
+    "picture": "d0ddff82782843f4e603ba9c85ba00fc419ed2ffbf091c0f2328498e03c9c785",
+    "mask": "baa066e7167f2652577edbd180f08cf1a0b4a8b467023f5f84aa9bb1d0bd74db",
+    "mask_closed": "52a4e51ef5e99d98a54b7dc7cfa8e818417f35ec55d65c887a1362837f25af80"
+   },
+   "after": {
+    "picture": "1bfafb044c5e7d7fa3ee1b1f6c6545c266a9ee68235434666355e73755e622c0",
+    "mask": "baa066e7167f2652577edbd180f08cf1a0b4a8b467023f5f84aa9bb1d0bd74db",
+    "mask_closed": "52a4e51ef5e99d98a54b7dc7cfa8e818417f35ec55d65c887a1362837f25af80",
+    "measures": null
+   }
+  },
+  "changed_px": 8497,
+  "named_boxes_mend_json": [
+   [
+    1500,
+    5890,
+    2160,
+    6165
+   ]
+  ],
+  "mend_json_sha256": "2ded806351398577a68f363a5d29d4e94ee087321eb6fa18c076acca523272ea",
+  "mend_json_boxes_not_in_the_order": [],
+  "order_boxes_not_in_mend_json": [],
+  "approved_picture": {
+   "file": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet final picture - 2160x3840.png",
+   "sha256": "aacf5d91ae6cd0cbc6e6a3294e9afd69946cf27a213bcc312b944494b130cf36",
+   "alpha_file": "/home/user/workspace/mw/TR94/final_alpha.png",
+   "alpha_sha256": "c1ff93ac305344e9ee9f62650e525cdd5b6d61d5caf15778847663c556dc11c6",
+   "alpha_0_but_not_ground_px": 0
+  },
+  "changed_px_in_named_boxes": 8497,
+  "changed_px_outside_named_boxes": 0,
+  "named_places": {
+   "changed_px": 8497,
+   "by_mask_before": {
+    "mask 0": 0,
+    "mask 1": 932,
+    "mask 2 to 7": 167,
+    "mask 8 to 127": 2707,
+    "mask 128 to 255 (weapon side)": 4691
+   },
+   "largest_change_levels": 98,
+   "weapon_side_changed_px": 4691,
+   "weapon_side_farthest_from_half_cover_line_hires_px": 3.1,
+   "ground_side_changed_px": 3806,
+   "ground_side_farthest_from_half_cover_line_hires_px": 3.1,
+   "between_old_and_enlargement": {
+    "L4": {
+     "px_outside": 3885,
+     "largest_outside_levels": 33.0,
+     "px_outside_also_counting_the_ground": 2083,
+     "largest_outside_also_counting_the_ground": 33.0
+    },
+    "L3": {
+     "px_outside": 3218,
+     "largest_outside_levels": 33.0,
+     "px_outside_also_counting_the_ground": 1782,
+     "largest_outside_also_counting_the_ground": 33.0
+    },
+    "BC": {
+     "px_outside": 2704,
+     "largest_outside_levels": 33.0,
+     "px_outside_also_counting_the_ground": 1651,
+     "largest_outside_also_counting_the_ground": 33.0
+    }
+   },
+   "places_outside_L4": [
+    {
+     "px": 753,
+     "box": [
+      1920,
+      6021,
+      2048,
+      6124
+     ]
+    },
+    {
+     "px": 707,
+     "box": [
+      2051,
+      5890,
+      2130,
+      6016
+     ]
+    },
+    {
+     "px": 677,
+     "box": [
+      1664,
+      6089,
+      1792,
+      6143
+     ]
+    }
+   ],
+   "mask": {
+    "px_changed_in_boxes": 0,
+    "px_changed_outside_boxes": 0,
+    "largest_change": 0,
+    "px_crossing_half_cover": 0,
+    "from_to": []
+   },
+   "mask_closed": {
+    "px_changed_in_boxes": 0,
+    "px_changed_outside_boxes": 0,
+    "largest_change": 0,
+    "px_crossing_half_cover": 0,
+    "from_to": []
+   }
+  },
+  "cond1": {
+   "where": "outside the named boxes",
+   "changed_px": 0,
+   "by_mask_before": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   },
+   "weapon_side_changed_px": 0,
+   "by_closed_mask_before": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   }
+  },
+  "cond2": {
+   "where": "outside the named boxes",
+   "allow_levels": 1.0,
+   "verdict_by": "L4",
+   "px": 0,
+   "L4": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0,
+    "channels_changed": 0,
+    "changed_channels_that_were_already_in_the_span": 0,
+    "changed_channels_not_at_the_span_end": 0,
+    "px_with_such_a_channel": 0
+   },
+   "L3": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0,
+    "channels_changed": 0,
+    "changed_channels_that_were_already_in_the_span": 0,
+    "changed_channels_not_at_the_span_end": 0,
+    "px_with_such_a_channel": 0
+   },
+   "BC": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0,
+    "channels_changed": 0,
+    "changed_channels_that_were_already_in_the_span": 0,
+    "changed_channels_not_at_the_span_end": 0,
+    "px_with_such_a_channel": 0
+   }
+  },
+  "cond3": {
+   "where": "outside the named boxes",
+   "mask": {
+    "file_same": true,
+    "px_differ": 0,
+    "px_differ_outside_named_boxes": 0,
+    "px_crossing_half_cover": 0
+   },
+   "mask_closed": {
+    "file_same": true,
+    "px_differ": 0,
+    "px_differ_outside_named_boxes": 0,
+    "px_crossing_half_cover": 0
+   },
+   "picture_px_changed_at_half_cover_or_more": 0,
+   "picture_px_changed_at_half_cover_or_more_closed_mask": 0
+  },
+  "v4": {
+   "held_boxes": [
+    [
+     1500,
+     5890,
+     2160,
+     6165
+    ]
+   ],
+   "ground_rule_boxes": [],
+   "band_px": 10146,
+   "band_px_by_exact_distance": 10146,
+   "changed_in_band": 8497,
+   "changed_in_band_weapon_side": 4691,
+   "changed_in_band_ground_side": 3806,
+   "band_px_not_changed": 1649,
+   "ground_rule_px": 0,
+   "ground_rule_px_by_mask": {
+    "mask 0": 0,
+    "mask 1": 0
+   },
+   "ground_rule_selection_before_px": 0,
+   "others": 0,
+   "others_outside_the_boxes": 0,
+   "others_in_held_box_outside_band": 0,
+   "others_in_ground_box": 0,
+   "others_weapon_side": 0,
+   "farthest_changed_px_from_line_solves_measure": 3.1,
+   "farthest_changed_px_from_line_exact": 3.11,
+   "changed_px_at_3_5_or_more_exact": 0,
+   "largest_change_in_band": 98,
+   "cond2": {
+    "L4": {
+     "ground_rule_px_not_between": 0,
+     "largest": 0.0,
+     "band_ground_side_px_not_between": 1950,
+     "band_largest": 28.4
+    },
+    "L3": {
+     "ground_rule_px_not_between": 0,
+     "largest": 0.0,
+     "band_ground_side_px_not_between": 1734,
+     "band_largest": 29.0
+    },
+    "BC": {
+     "ground_rule_px_not_between": 0,
+     "largest": 0.0,
+     "band_ground_side_px_not_between": 1828,
+     "band_largest": 31.0
+    }
+   },
+   "H2": {
+    "band_px": 10146,
+    "exact_ground_at_mask_0_in_band": 1029,
+    "before": {
+     "outside_range": 3483,
+     "by_over_10": 1107,
+     "by_over_30": 172
+    },
+    "after": {
+     "outside_range": 0,
+     "by_over_10": 0,
+     "by_over_30": 0,
+     "largest": 0
+    }
+   },
+   "H3": {
+    "exact_ground_at_mask_0_before_px": 16289558,
+    "of_them_not_exact_ground_after": 0,
+    "mask_px_that_differ": 0
+   }
+  },
+  "cond4": {
+   "after": {
+    "mask_0_not_ground_px": 0,
+    "closed_mask_0_not_ground_px": 0,
+    "mask_over_0_but_exact_ground_px": 764
+   },
+   "before": {
+    "mask_0_not_ground_px": 0,
+    "closed_mask_0_not_ground_px": 0,
+    "mask_over_0_but_exact_ground_px": 557
+   }
+  },
+  "cond5": {
+   "noblend_rule2": {
+    "before": {
+     "off_ground_px": 7698,
+     "px": 3758,
+     "over_10": 1308,
+     "over_30": 101,
+     "over_10_brighter": 1277,
+     "over_10_darker": 31,
+     "largest": 97.4
+    },
+    "after": {
+     "off_ground_px": 7531,
+     "px": 3151,
+     "over_10": 923,
+     "over_30": 0,
+     "over_10_brighter": 892,
+     "over_10_darker": 31,
+     "largest": 25.0
+    },
+    "plain_enlargement_L4_with_the_mask_after": {
+     "off_ground_px": 11335,
+     "px": 4080,
+     "over_10": 169,
+     "over_30": 0,
+     "over_10_brighter": 168,
+     "over_10_darker": 1,
+     "largest": 23.0
+    }
+   },
+   "speck4": {
+    "before": {
+     "brighter": 43,
+     "darker": 0,
+     "px": 43,
+     "brighter_mask_8_or_less": 42,
+     "darker_mask_8_or_less": 0,
+     "largest_brighter": 69.0,
+     "largest_darker": 0
+    },
+    "after": {
+     "brighter": 0,
+     "darker": 0,
+     "px": 0,
+     "brighter_mask_8_or_less": 0,
+     "darker_mask_8_or_less": 0,
+     "largest_brighter": 0,
+     "largest_darker": 0
+    }
+   },
+   "at_places": [
+    {
+     "box": [
+      1500,
+      5890,
+      2160,
+      6165
+     ],
+     "noblend_over_10": [
+      386,
+      1
+     ],
+     "noblend_over_30": [
+      101,
+      0
+     ],
+     "speck4": [
+      43,
+      0
+     ]
+    }
+   ],
+   "places_left_noblend_over_10": [
+    {
+     "px": 128,
+     "box": [
+      1934,
+      2816,
+      1935,
+      2944
+     ]
+    },
+    {
+     "px": 128,
+     "box": [
+      1934,
+      2688,
+      1935,
+      2816
+     ]
+    },
+    {
+     "px": 109,
+     "box": [
+      1934,
+      2944,
+      1935,
+      3072
+     ]
+    }
+   ],
+   "places_left_speck4": []
+  },
+  "cond5_left": {
+   "hold": {
+    "frame_px_above_max_12_or_before": 71,
+    "outside_named_boxes": 0,
+    "inside_named_boxes": 71,
+    "inside_named_boxes_against_the_state_the_ground_rule_started_from": 0,
+    "largest_rise_outside_named_boxes": 0.0,
+    "frame_px_that_rose_by_over_0_5": 883,
+    "frame_px_that_rose_by_over_0_5_outside_named_boxes": 0,
+    "frame_px_that_fell_by_over_0_5": 242,
+    "places": []
+   },
+   "left": {
+    "the_rules_own_selection": "mask 0 or 1 in the true outside, in the tip box, over 10 outside the span of ground and plain enlargement and over 10 beyond the approved picture's values within one frame pixel",
+    "taken_px_by_my_count": 0,
+    "left_px": 0,
+    "left_px_at_named_boxes": 0,
+    "frame_px_with_a_left_px": 0,
+    "left_px_rightly_left_by_its_own_frame_px": 0,
+    "left_px_rightly_left_by_its_own_or_a_touching_frame_px": 0,
+    "left_px_that_would_have_held_by_that_test": 0,
+    "of_them_left_by_my_own_run_in_rounds_too": 0,
+    "left_px_unexplained": 0,
+    "left_px_unexplained_outside_named_boxes": 0,
+    "my_own_run": {
+     "rounds": 1,
+     "put_back_px": 0,
+     "left_px": 0,
+     "px_where_my_result_differs_from_the_picture": 0,
+     "of_them_outside_named_boxes": 0,
+     "places": []
+    },
+    "unexplained_places": [],
+    "left_at": []
+   },
+   "specks_after": {
+    "over_30": {
+     "px": 0,
+     "not_the_rules_pinholes_slits_or_mask_over_1": 0,
+     "the_rules_ground": 0,
+     "rightly_left": 0,
+     "not_in_the_rules_selection_so_within_10_of_the_span_or_of_the_approved_range": 0,
+     "left_but_not_excused": 0,
+     "left_but_not_excused_at": [],
+     "not_in_selection_at": [],
+     "not_the_rules_at": []
+    },
+    "speck4": {
+     "px": 0,
+     "not_the_rules_pinholes_slits_or_mask_over_1": 0,
+     "the_rules_ground": 0,
+     "rightly_left": 0,
+     "not_in_the_rules_selection_so_within_10_of_the_span_or_of_the_approved_range": 0,
+     "left_but_not_excused": 0,
+     "left_but_not_excused_at": [],
+     "not_in_selection_at": [],
+     "not_the_rules_at": []
+    },
+    "over_10": {
+     "px": 923,
+     "not_the_rules_pinholes_slits_or_mask_over_1": 923,
+     "the_rules_ground": 0,
+     "rightly_left": 0,
+     "not_in_the_rules_selection_so_within_10_of_the_span_or_of_the_approved_range": 0,
+     "left_but_not_excused": 0,
+     "left_but_not_excused_at": [],
+     "not_in_selection_at": [],
+     "not_the_rules_at": [
+      [
+       1854,
+       285
+      ],
+      [
+       1855,
+       285
+      ],
+      [
+       1856,
+       285
+      ],
+      [
+       1860,
+       285
+      ],
+      [
+       1861,
+       285
+      ],
+      [
+       1877,
+       285
+      ],
+      [
+       1912,
+       286
+      ],
+      [
+       1913,
+       286
+      ],
+      [
+       1711,
+       290
+      ],
+      [
+       1713,
+       290
+      ],
+      [
+       1993,
+       290
+      ],
+      [
+       760,
+       292
+      ],
+      [
+       2773,
+       300
+      ],
+      [
+       2775,
+       300
+      ],
+      [
+       525,
+       353
+      ],
+      [
+       525,
+       354
+      ],
+      [
+       525,
+       355
+      ],
+      [
+       525,
+       356
+      ],
+      [
+       712,
+       356
+      ],
+      [
+       525,
+       357
+      ]
+     ]
+    },
+    "plain_enlargement_own_over_10": 0
+   }
+  },
+  "cond6": {
+   "file_before": {
+    "mean": 0.1177,
+    "p999": 0.96,
+    "largest": 17.36,
+    "px_over_largest_limit": 5,
+    "outline_overlap": 0.99997,
+    "farthest_outside_frame_px": 0.84,
+    "lock_pass": false,
+    "lock_flags": {
+     "size_ok": true,
+     "corner_ok": true,
+     "mean_ok": true,
+     "p999_ok": true,
+     "max_ok": false,
+     "iou_ok": true,
+     "outside_ok": true,
+     "not_bitten_ok": true
+    }
+   },
+   "file_after": {
+    "mean": 0.1177,
+    "p999": 0.96,
+    "largest": 17.36,
+    "px_over_largest_limit": 5,
+    "outline_overlap": 0.99997,
+    "farthest_outside_frame_px": 0.84,
+    "lock_pass": false,
+    "lock_flags": {
+     "size_ok": true,
+     "corner_ok": true,
+     "mean_ok": true,
+     "p999_ok": true,
+     "max_ok": false,
+     "iou_ok": true,
+     "outside_ok": true,
+     "not_bitten_ok": true
+    }
+   },
+   "worse_in_file": [],
+   "mine_after": {
+    "mean": [
+     0.1179,
+     0.1176,
+     0.1184
+    ],
+    "p999": [
+     1.04,
+     0.64,
+     0.68
+    ],
+    "largest": [
+     20.32,
+     21.88,
+     25.12
+    ],
+    "mean_worst": 0.1184,
+    "mean_worst_single_precision": 0.1187,
+    "p999_worst": 1.04,
+    "largest_worst": 25.12,
+    "weapon_px": 2425857,
+    "px_over_largest_limit": 74,
+    "outline_overlap": 0.99997
+   },
+   "mine_before": {
+    "mean": [
+     0.1171,
+     0.1167,
+     0.1175
+    ],
+    "p999": [
+     0.96,
+     0.56,
+     0.6
+    ],
+    "largest": [
+     16.96,
+     17.0,
+     17.36
+    ],
+    "mean_worst": 0.1175,
+    "mean_worst_single_precision": 0.1177,
+    "p999_worst": 0.96,
+    "largest_worst": 17.36,
+    "weapon_px": 2425857,
+    "px_over_largest_limit": 5,
+    "outline_overlap": 0.99997
+   },
+   "mine_agrees_with_file_after": {
+    "mean": false,
+    "p999": false,
+    "largest": false,
+    "px_over_largest_limit": false,
+    "outline_overlap": true
+   },
+   "mine_after_over_every_not_ground_frame_px": {
+    "mean": [
+     0.1179,
+     0.1176,
+     0.1184
+    ],
+    "p999": [
+     1.04,
+     0.64,
+     0.68
+    ],
+    "largest": [
+     20.32,
+     21.88,
+     25.12
+    ],
+    "mean_worst": 0.1184,
+    "mean_worst_single_precision": 0.1187,
+    "p999_worst": 1.04,
+    "largest_worst": 25.12,
+    "weapon_px": 2425857,
+    "px_over_largest_limit": 74
+   },
+   "weapon_px_rule": "frame pixels where the approved picture's outline (final_alpha.png) is over 0",
+   "worse_in_my_measure": [
+    "mean",
+    "99.9th",
+    "largest",
+    "px over 12"
+   ]
+  },
+  "lock_by_region": {
+   "before": {
+    "whole weapon": {
+     "frame_px": 2425857,
+     "mean": 0.1175,
+     "p999": 0.96,
+     "largest": 17.36,
+     "px_over_largest_limit": 5
+    },
+    "outside the named boxes": {
+     "frame_px": 2385192,
+     "mean": 0.1169,
+     "p999": 0.8,
+     "largest": 4.0,
+     "px_over_largest_limit": 0
+    },
+    "inside the named boxes": {
+     "frame_px": 40665,
+     "mean": 0.1483,
+     "p999": 5.893,
+     "largest": 17.36,
+     "px_over_largest_limit": 5
+    }
+   },
+   "after": {
+    "whole weapon": {
+     "frame_px": 2425857,
+     "mean": 0.1184,
+     "p999": 1.04,
+     "largest": 25.12,
+     "px_over_largest_limit": 74
+    },
+    "outside the named boxes": {
+     "frame_px": 2385192,
+     "mean": 0.1169,
+     "p999": 0.8,
+     "largest": 4.0,
+     "px_over_largest_limit": 0
+    },
+    "inside the named boxes": {
+     "frame_px": 40665,
+     "mean": 0.2032,
+     "p999": 13.573,
+     "largest": 25.12,
+     "px_over_largest_limit": 74
+    }
+   }
+  },
+  "lead_try": {
+   "stated": {
+    "changed_px": 8497,
+    "mean": 0.1187,
+    "p999": 1.04,
+    "largest": 25.12,
+    "px_over_12": 73
+   },
+   "mine": {
+    "changed_in_band": 8497,
+    "mean_single_precision": 0.1187,
+    "p999": 1.04,
+    "largest": 25.12,
+    "px_over_12": 74
+   },
+   "agrees": {
+    "changed_px": true,
+    "mean": true,
+    "p999": true,
+    "largest": true,
+    "px_over_12": false
+   }
+  },
+  "cond7": {
+   "picture_after": {
+    "signature_ok": true,
+    "width": 3600,
+    "height": 6400,
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunk_kinds": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "idat_chunks": 1209,
+    "bad_crc": 0,
+    "bytes": 9916879,
+    "trailing_bytes": 0,
+    "first_chunk": "IHDR",
+    "last_chunk": "IEND"
+   },
+   "picture_before": {
+    "signature_ok": true,
+    "width": 3600,
+    "height": 6400,
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunk_kinds": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "idat_chunks": 1210,
+    "bad_crc": 0,
+    "bytes": 9919249,
+    "trailing_bytes": 0,
+    "first_chunk": "IHDR",
+    "last_chunk": "IEND"
+   },
+   "masks_after": {
+    "mask": {
+     "signature_ok": true,
+     "width": 3600,
+     "height": 6400,
+     "bit_depth": 8,
+     "colour_type": 0,
+     "interlace": 0,
+     "chunk_kinds": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+     ],
+     "idat_chunks": 27,
+     "bad_crc": 0,
+     "bytes": 215985,
+     "trailing_bytes": 0,
+     "first_chunk": "IHDR",
+     "last_chunk": "IEND"
+    },
+    "mask_closed": {
+     "signature_ok": true,
+     "width": 3600,
+     "height": 6400,
+     "bit_depth": 8,
+     "colour_type": 0,
+     "interlace": 0,
+     "chunk_kinds": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+     ],
+     "idat_chunks": 24,
+     "bad_crc": 0,
+     "bytes": 196555,
+     "trailing_bytes": 0,
+     "first_chunk": "IHDR",
+     "last_chunk": "IEND"
+    }
+   }
+  },
+  "grey_pits": {
+   "changed_px_in_pinholes_of_the_outline_mask": 1043,
+   "of_them_pulled_toward_ground_by_over_10": 32,
+   "of_them_exact_ground_now": 5,
+   "dent_px": 82,
+   "dent_groups": 56,
+   "dent_by_closed_mask": {
+    "mask 0": 0,
+    "mask 1": 40,
+    "mask 2 to 7": 2,
+    "mask 8 to 127": 39,
+    "mask 128 to 255 (weapon side)": 1
+   },
+   "dent_places": [
+    {
+     "px": 38,
+     "box": [
+      1584,
+      6017,
+      1653,
+      6091
+     ]
+    },
+    {
+     "px": 14,
+     "box": [
+      1949,
+      6033,
+      2047,
+      6111
+     ]
+    },
+    {
+     "px": 11,
+     "box": [
+      1704,
+      6112,
+      1791,
+      6141
+     ]
+    }
+   ],
+   "pit_px_before": 163,
+   "pit_px_after": 162,
+   "pit_px_new": 38,
+   "pit_px_gone": 39,
+   "pit_px_new_where_the_plain_enlargement_is_12_or_more_off_the_ground": 35,
+   "pit_px_new_where_the_closed_mask_says_weapon": 1,
+   "new_pit_places": [
+    {
+     "px": 13,
+     "box": [
+      1584,
+      6017,
+      1648,
+      6087
+     ]
+    },
+    {
+     "px": 8,
+     "box": [
+      1783,
+      6140,
+      1791,
+      6141
+     ]
+    },
+    {
+     "px": 6,
+     "box": [
+      2059,
+      5920,
+      2116,
+      6014
+     ]
+    }
+   ],
+   "pit_px_new_on_the_weapon_side": 0,
+   "pit_px_new_that_were_over_40_off_the_ground_before": 1,
+   "pit_px_new_on_the_weapon_side_that_were_over_40_off_before": 0,
+   "new_pits_at": [
+    [
+     1517,
+     5916
+    ],
+    [
+     2115,
+     5920
+    ],
+    [
+     2115,
+     5921
+    ],
+    [
+     1524,
+     5924
+    ],
+    [
+     1526,
+     5927
+    ],
+    [
+     2073,
+     5982
+    ],
+    [
+     1571,
+     5992
+    ],
+    [
+     2069,
+     5993
+    ],
+    [
+     2063,
+     6004
+    ],
+    [
+     2059,
+     6013
+    ],
+    [
+     1584,
+     6017
+    ],
+    [
+     2053,
+     6022
+    ],
+    [
+     1591,
+     6029
+    ],
+    [
+     1594,
+     6034
+    ],
+    [
+     1599,
+     6041
+    ],
+    [
+     2038,
+     6042
+    ],
+    [
+     1602,
+     6045
+    ],
+    [
+     1604,
+     6047
+    ],
+    [
+     1607,
+     6050
+    ],
+    [
+     1611,
+     6054
+    ],
+    [
+     1635,
+     6078
+    ],
+    [
+     1637,
+     6080
+    ],
+    [
+     1639,
+     6082
+    ],
+    [
+     1642,
+     6083
+    ],
+    [
+     1647,
+     6086
+    ],
+    [
+     1990,
+     6088
+    ],
+    [
+     1977,
+     6096
+    ],
+    [
+     1955,
+     6107
+    ],
+    [
+     1854,
+     6138
+    ],
+    [
+     1853,
+     6139
+    ],
+    [
+     1783,
+     6140
+    ],
+    [
+     1784,
+     6140
+    ],
+    [
+     1785,
+     6140
+    ],
+    [
+     1786,
+     6140
+    ],
+    [
+     1787,
+     6140
+    ],
+    [
+     1788,
+     6140
+    ],
+    [
+     1789,
+     6140
+    ],
+    [
+     1790,
+     6140
+    ]
+   ]
+  },
+  "places_most_changed": [
+   {
+    "px": 1719,
+    "box": [
+     1920,
+     6016,
+     2048,
+     6126
+    ]
+   },
+   {
+    "px": 1558,
+    "box": [
+     2048,
+     5890,
+     2130,
+     6016
+    ]
+   },
+   {
+    "px": 1278,
+    "box": [
+     1664,
+     6088,
+     1792,
+     6143
+    ]
+   }
+  ],
+  "look_boxes": [
+   [
+    1500,
+    5890,
+    2160,
+    6165
+   ]
+  ],
+  "verdicts": [
+   "TR94    changed             8497 pixels changed (8497 inside the named boxes of mend.json, 0 outside)",
+   "TR94    named a             8497 changed in the named boxes: 4691 on the weapon side (farthest 3.1 px from the half-cover line), 3806 on the ground side (farthest 3.1 px); largest change 98 levels",
+   "TR94    named b       NOTE  not a condition of the held solve (it is held by the approved picture's own range instead): ends between the old value and the plain enlargement (1 level allowed): outside L4 3885 px (largest 33.0), L3 3218 (33.0), BC 2704 (33.0); counting the ground as a third end: L4 2083, L3 1782, BC 1651",
+   "TR94    named c       PASS  masks inside the boxes: outline mask 0 px changed (largest 0 level), closed mask 0 px (largest 0); pixels crossing half cover: 0 and 0",
+   "TR94    cond 1        PASS  outside the named boxes: 0 changed; on the weapon side (mask 128 or more): 0; at mask 0: 0, 1: 0, 2 to 7: 0, 8 to 127: 0",
+   "TR94    cond 2        PASS  outside the named boxes: 0 changed pixels; not between ground and the plain enlargement (1 level allowed): L4 0 px (largest 0.0 levels beyond), L3 0 (0.0), BC 0 (0.0); verdict by L4",
+   "TR94    cond 3        PASS  outside the named boxes: outline mask file byte for byte the same (0 px differ), closed mask file byte for byte the same (0 px differ); picture pixels at half cover or more that changed: 0 (by the closed mask: 0)",
+   "TR94    H1            PASS  8497 changed: 8497 in the band of the held solve (w over 0, rebuilt by me: 10146 band px, 1649 of them not changed; weapon side 4691, ground side 3806; largest change 98 levels), 0 by the ground-side rule in the tip box (mask 0: 0, mask 1: 0; the rule's selection before: 0 px); others 0 (must be 0): outside the boxes 0, in the held box outside the band 0, in the tip box not the rule's 0; farthest changed pixel from the half-cover line 3.10 px by the solve's own measure of distance, 3.11 measured exactly; changed pixels at 3.5 px or more measured exactly: 0",
+   "TR94    cond 1        PASS  inside the boxes: changed pixels on the weapon side that are not in the band of the held solve: 0 (must be 0); in the band the weapon side changes by design (4691 px)",
+   "TR94    cond 2        PASS  the ground-side rule's 0 pixels: not between ground and the plain enlargement (1 level allowed): L4 0, L3 0, BC 0; verdict by L4. For the record, not a condition of the held solve: of the band's 3806 changed ground-side pixels, not between ground and the plain enlargement: L4 1950 (largest 28.4 beyond), L3 1734, BC 1828",
+   "TR94    cond 3        PASS  inside the boxes too: mask pixels that differ (both masks, whole picture): 0 (must be 0); picture pixels at half cover or more that changed outside the band of the held solve: 0 (must be 0)",
+   "TR94    H2            PASS  in the band (10146 px, not counting 1029 that are exact ground at mask 0): pixels outside the approved picture's lowest and highest within one frame pixel, in any channel: before 3483 (by over 10: 1107, over 30: 172) -> after 0 (over 10: 0, over 30: 0; must be 0)",
+   "TR94    H3            PASS  pixels that were exact ground at mask 0 before and are not exact ground after: 0 (must be 0); masks byte for byte: yes, both (grey pits: see condition 8)",
+   "TR94    cond 4        PASS  whole picture: pixels with mask 0 that are not 110,110,112: outline mask 0, closed mask 0 (before: 0 and 0); mask over 0 but exact ground: 764 (before 557)",
+   "TR94    cond 5        PASS  whole picture, before -> after: noblend's rule more than 10 beyond: 1308 -> 923 (the plain enlargement itself has 169), more than 30: 101 -> 0; speck4's rule: 43 -> 0 (brighter 43 -> 0, darker 0 -> 0)",
+   "TR94    cond 5        PASS  at [1500, 5890, 2160, 6165]: noblend more than 10: 386 -> 1, more than 30: 101 -> 0; speck4: 43 -> 0",
+   "TR94    hold          PASS  weapon frame pixels whose difference from the approved picture now lies above max(12, what it was before): 0 outside the named boxes (must be 0), 71 inside them (0 against the picture the ground-side rule started from); largest rise of one frame pixel outside the boxes 0.00; frame pixels that rose by over 0.5: 883 (outside the boxes 0), that fell by over 0.5: 242",
+   "TR94    cond 6        UNKNOWN measures.json in /home/user/workspace/mw/hires/TR94/out/ is byte for byte the file from before the mend (not written again yet): the file's numbers after cannot be read; the next lines are my own measure only",
+   "TR94    cond 6        PASS  my own measure before -> after: mean 0.1175 -> 0.1184, 99.9th 0.960 -> 1.040, largest 17.36 -> 25.12, px over 12: 5 -> 74; WORSE: mean, 99.9th, largest, px over 12; limits (mean 0.30, 99.9th 2.5) kept after: yes",
+   "TR94    cond 6        UNKNOWN (no file after: compared with the file BEFORE) my own measure of the picture after (reduced by area averaging, over the weapon's 2425857 frame px): mean 0.1184 in double precision (0.1187 summed in single precision as the file does), 99.9th 1.040, largest 25.12, px over 12: 74, overlap 0.999970; DOES NOT AGREE with the file in: mean, p999, largest, px_over_largest_limit (my measure before: mean 0.1175, 99.9th 0.960, largest 17.36, px over 12: 5)",
+   "TR94    lock          PASS  my measure, whole weapon (2425857 frame px), before -> after: mean 0.1175 -> 0.1184, 99.9th 0.960 -> 1.040 (limit 2.5), largest 17.36 -> 25.12, px over 12: 5 -> 74; ROSE: mean, p999, largest, px_over_largest_limit",
+   "TR94    lock          PASS  my measure, outside the named boxes (2385192 frame px), before -> after: mean 0.1169 -> 0.1169, 99.9th 0.800 -> 0.800, largest 4.00 -> 4.00, px over 12: 0 -> 0; nothing rose",
+   "TR94    lock          NOTE  my measure, inside the named boxes (40665 frame px), before -> after: mean 0.1483 -> 0.2032, 99.9th 5.893 -> 13.573, largest 17.36 -> 25.12, px over 12: 5 -> 74; ROSE: mean, p999, largest, px_over_largest_limit",
+   "TR94    H4            NOTE  against the lead's own try of the held solve (STATED by the lead): changed in the band 8497 (lead 8497); whole weapon mean 0.1187 as the file sums it (lead 0.1187), 99.9th 1.040 (lead 1.04), largest 25.12 (lead 25.1), px over 12: 74 (lead 73); differs in: px_over_12",
+   "TR94    cond 7        PASS  picture: PNG 3600 x 6400 (before 3600 x 6400), 8 bit, colour type 2 (2 = RGB, no alpha), chunks IDAT IEND IHDR, 9916879 bytes (before 9919249); masks: colour type 0 and 0 (0 = grey), 8 bit, chunks IDAT IEND IHDR",
+   "TR94    cond 8        PASS  the count does not rise; for the record: new ones on the weapon side 0, new ones that were over 40 off the ground before 1 (on the weapon side 0). grey pits (a pixel under 12 levels off the ground whose 8 neighbours average over 40 off), whole picture: 163 -> 162 (new 38, gone 39); new ones where the plain enlargement is itself 12 or more off the ground: 35; new ones where the closed mask says weapon: 1",
+   "TR94    grey pits     NOTE  more on the same: changed pixels in pinholes of the outline mask (under 128 where the closed mask says weapon): 1043, of them pulled toward the ground by over 10 levels: 32 (exact ground now: 5); dents (pulled over 10 toward the ground among neighbours that stay far off it): 82 px in 56 groups; grey pits in the whole picture 163 -> 162 (new 38, gone 39)"
+  ]
+ }
+}

@@ -100,7 +100,7 @@
   "mask_px_raised_from_0_to_1": 60812,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 2096,
-  "closed_mask_px_raised_from_0_to_1": 50216,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -249,17 +249,193 @@
  "seconds": 49.3,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow front view outline mask closed for tracing - 3600x6400.png",
-  "pinholes_before_after": [
-   639,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   3600,
+   6400
   ],
-  "specks_before_after": [
-   126,
-   4
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 16587,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 3926,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.996983
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 1,
+  "px_added_at_half_cover": 16587,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 4091,
+  "largest_places": [
+   {
+    "box": [
+     3103,
+     2098,
+     3106,
+     2386
+    ],
+    "px": 466
+   },
+   {
+    "box": [
+     2637,
+     5618,
+     2660,
+     5703
+    ],
+    "px": 176
+   },
+   {
+    "box": [
+     3103,
+     2664,
+     3106,
+     2805
+    ],
+    "px": 144
+   },
+   {
+    "box": [
+     3103,
+     2397,
+     3105,
+     2444
+    ],
+    "px": 94
+   },
+   {
+    "box": [
+     2457,
+     1202,
+     2485,
+     1258
+    ],
+    "px": 89
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 119,
+  "raised_clump_widest_px": 4.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 1335,
+   "after": 18,
+   "real_openings_before": 9,
+   "real_openings_after": 9,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 3588895,
+   "real_openings_px_after": 3582444,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": 0.9958,
+   "thin_holes_kept_by_the_rule": [],
+   "slits_before": 1326,
+   "slits_after": 2,
+   "slits_shut": 1325,
+   "slits_shut_in_part": 1,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 0,
+   "slits_over_200_shut_or_now_200_or_under": 0,
+   "slits_over_200_list": [],
+   "small_slits_before": 1326,
+   "small_slits_shut": 1325,
+   "small_slits_shut_px": 4719,
+   "small_slits_shut_in_part": 1,
+   "small_slits_shut_in_part_px_raised": 38,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 1171,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 7,
+   "new_px_in_sum": 177,
+   "new_largest_px": 90,
+   "new_deeper_than_2": 0,
+   "new_deeper_than_2_list": [],
+   "new_five_largest": [
+    {
+     "box": [
+      3103,
+      2634,
+      3106,
+      2664
+     ],
+     "px": 90,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      3103,
+      2386,
+      3106,
+      2397
+     ],
+     "px": 33,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      3233,
+      1857,
+      3236,
+      1861
+     ],
+     "px": 12,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      3103,
+      2094,
+      3106,
+      2098
+     ],
+     "px": 12,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      2635,
+      5610,
+      2638,
+      5614
+     ],
+     "px": 12,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 562,
+   "after": 46,
+   "joined": 516,
+   "specks_6_or_under_before": 498,
+   "specks_6_or_under_after": 41,
+   "under_200_px_before": 558,
+   "under_200_px_after": 44,
+   "largest_px_before": 3121471,
+   "largest_px_after": 3136109
+  },
+  "raised_px_on_exact_ground": 1,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 16587,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 0,
+  "real_openings_guarded_px_put_back": 0,
+  "real_openings_guarded_list": [],
+  "bridges_put_back": 0,
+  "bridges_put_back_px": 0,
+  "largest_bridge_put_back_px": 0,
+  "guard_rounds": 0,
+  "counted_on_the_file_read_back": true,
+  "sha256": "f1cadbb96cc9148f4d5d74ad95e012642ce29bd65982c782fadc770eec9b2ee9",
+  "plain_mask_sha256": "77e9613068ca04c0e4b73cc6a3f754b6c53f74ab53535739f17662d907641522"
  },
  "crops": [
   {
@@ -378,5 +554,9 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 639,
+  "specks_6_or_under": 126
  }
 }

@@ -1,0 +1,125 @@
+{
+ "SW127": {
+  "band_within_3.5_px": {
+   "inside_px": 7679,
+   "inside_before": 27.48,
+   "inside_after": 25.32,
+   "inside_plain": 23.53,
+   "inside_after_over_plain": 1.076,
+   "inside_before_over_plain": 1.168,
+   "outside_px": 13071,
+   "outside_hires": 20.9,
+   "outside_plain": 19.02,
+   "outside_hires_over_plain": 1.099,
+   "outside_unchanged": true
+  },
+  "weapon_side_of_the_band": {
+   "inside_px": 3869,
+   "inside_before": 28.27,
+   "inside_after": 26.17,
+   "inside_plain": 24.34,
+   "inside_after_over_plain": 1.075,
+   "inside_before_over_plain": 1.161,
+   "outside_px": 6450,
+   "outside_hires": 23.85,
+   "outside_plain": 22.05,
+   "outside_hires_over_plain": 1.082,
+   "outside_unchanged": true
+  },
+  "just_inside_the_band_3.5_to_8_px_weapon_side": {
+   "inside_px": 3784,
+   "inside_before": 18.66,
+   "inside_after": 18.54,
+   "inside_plain": 15.78,
+   "inside_after_over_plain": 1.175,
+   "inside_before_over_plain": 1.183,
+   "outside_px": 8027,
+   "outside_hires": 18.59,
+   "outside_plain": 16.97,
+   "outside_hires_over_plain": 1.096,
+   "outside_unchanged": true
+  }
+ },
+ "BD77": {
+  "band_within_3.5_px": {
+   "inside_px": 5133,
+   "inside_before": 13.27,
+   "inside_after": 10.79,
+   "inside_plain": 10.93,
+   "inside_after_over_plain": 0.988,
+   "inside_before_over_plain": 1.215,
+   "outside_px": 7245,
+   "outside_hires": 6.59,
+   "outside_plain": 5.92,
+   "outside_hires_over_plain": 1.114,
+   "outside_unchanged": true
+  },
+  "weapon_side_of_the_band": {
+   "inside_px": 3051,
+   "inside_before": 13.58,
+   "inside_after": 10.41,
+   "inside_plain": 9.61,
+   "inside_after_over_plain": 1.083,
+   "inside_before_over_plain": 1.413,
+   "outside_px": 3698,
+   "outside_hires": 7.48,
+   "outside_plain": 6.84,
+   "outside_hires_over_plain": 1.094,
+   "outside_unchanged": true
+  },
+  "just_inside_the_band_3.5_to_8_px_weapon_side": {
+   "inside_px": 2914,
+   "inside_before": 1.88,
+   "inside_after": 1.77,
+   "inside_plain": 1.57,
+   "inside_after_over_plain": 1.126,
+   "inside_before_over_plain": 1.199,
+   "outside_px": 4207,
+   "outside_hires": 7.22,
+   "outside_plain": 6.57,
+   "outside_hires_over_plain": 1.098,
+   "outside_unchanged": true
+  }
+ },
+ "TR94": {
+  "band_within_3.5_px": {
+   "inside_px": 10051,
+   "inside_before": 13.97,
+   "inside_after": 11.9,
+   "inside_plain": 11.3,
+   "inside_after_over_plain": 1.053,
+   "inside_before_over_plain": 1.236,
+   "outside_px": 5669,
+   "outside_hires": 15.74,
+   "outside_plain": 14.3,
+   "outside_hires_over_plain": 1.101,
+   "outside_unchanged": true
+  },
+  "weapon_side_of_the_band": {
+   "inside_px": 5163,
+   "inside_before": 13.47,
+   "inside_after": 11.35,
+   "inside_plain": 10.47,
+   "inside_after_over_plain": 1.083,
+   "inside_before_over_plain": 1.286,
+   "outside_px": 2943,
+   "outside_hires": 15.22,
+   "outside_plain": 14.34,
+   "outside_hires_over_plain": 1.061,
+   "outside_unchanged": true
+  },
+  "just_inside_the_band_3.5_to_8_px_weapon_side": {
+   "inside_px": 4108,
+   "inside_before": 2.42,
+   "inside_after": 2.38,
+   "inside_plain": 2.13,
+   "inside_after_over_plain": 1.119,
+   "inside_before_over_plain": 1.135,
+   "outside_px": 3699,
+   "outside_hires": 14.16,
+   "outside_plain": 12.92,
+   "outside_hires_over_plain": 1.096,
+   "outside_unchanged": true
+  }
+ }
+}

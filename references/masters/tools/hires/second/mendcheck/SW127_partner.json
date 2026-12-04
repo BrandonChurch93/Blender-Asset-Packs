@@ -1,0 +1,1321 @@
+{
+ "code": "SW127",
+ "files": "the 2:16 AM files (before/)",
+ "plain": "L4 (OpenCV INTER_LANCZOS4 on floating point, rounded to 8 bits)",
+ "boxes": [
+  {
+   "box": [
+    1515,
+    5945,
+    1995,
+    6147
+   ],
+   "partner_within_2px_of_line_over_40": {
+    "partner_px": 67,
+    "frame_px_with_a_partner": 90,
+    "over_30": {
+     "speck_px": 62,
+     "speck_px_with_partner_in_same_frame_px": 14,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 38,
+     "speck_px_alone": 24,
+     "frame_px_with_a_speck": 95,
+     "of_them_with_a_partner_too": 16,
+     "of_them_with_a_partner_in_same_or_touching": 51,
+     "frame_px_alone": 44,
+     "hires_px_to_nearest_partner": {
+      "within_2": 21,
+      "within_3": 31,
+      "within_5": 44,
+      "median": 3.1
+     },
+     "alone_at": [
+      [
+       1530,
+       5973
+      ],
+      [
+       1978,
+       6055
+      ],
+      [
+       1535,
+       6062
+      ],
+      [
+       1964,
+       6085
+      ],
+      [
+       1748,
+       6087
+      ],
+      [
+       1747,
+       6088
+      ],
+      [
+       1743,
+       6093
+      ],
+      [
+       1737,
+       6098
+      ],
+      [
+       1558,
+       6104
+      ],
+      [
+       1944,
+       6107
+      ],
+      [
+       1942,
+       6109
+      ],
+      [
+       1940,
+       6114
+      ],
+      [
+       1939,
+       6115
+      ],
+      [
+       1928,
+       6123
+      ],
+      [
+       1697,
+       6124
+      ],
+      [
+       1698,
+       6124
+      ],
+      [
+       1925,
+       6124
+      ],
+      [
+       1924,
+       6125
+      ],
+      [
+       1920,
+       6127
+      ],
+      [
+       1679,
+       6135
+      ],
+      [
+       1616,
+       6138
+      ],
+      [
+       1619,
+       6139
+      ],
+      [
+       1625,
+       6140
+      ],
+      [
+       1666,
+       6140
+      ]
+     ]
+    },
+    "speck4": {
+     "speck_px": 64,
+     "speck_px_with_partner_in_same_frame_px": 19,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 44,
+     "speck_px_alone": 20,
+     "frame_px_with_a_speck": 90,
+     "of_them_with_a_partner_too": 17,
+     "of_them_with_a_partner_in_same_or_touching": 56,
+     "frame_px_alone": 34,
+     "hires_px_to_nearest_partner": {
+      "within_2": 28,
+      "within_3": 39,
+      "within_5": 50,
+      "median": 2.2
+     },
+     "alone_at": [
+      [
+       1530,
+       5973
+      ],
+      [
+       1534,
+       6037
+      ],
+      [
+       1532,
+       6042
+      ],
+      [
+       1978,
+       6055
+      ],
+      [
+       1535,
+       6062
+      ],
+      [
+       1537,
+       6067
+      ],
+      [
+       1540,
+       6075
+      ],
+      [
+       1962,
+       6084
+      ],
+      [
+       1964,
+       6085
+      ],
+      [
+       1748,
+       6087
+      ],
+      [
+       1747,
+       6088
+      ],
+      [
+       1743,
+       6093
+      ],
+      [
+       1737,
+       6098
+      ],
+      [
+       1944,
+       6107
+      ],
+      [
+       1940,
+       6114
+      ],
+      [
+       1700,
+       6122
+      ],
+      [
+       1579,
+       6124
+      ],
+      [
+       1697,
+       6124
+      ],
+      [
+       1691,
+       6127
+      ],
+      [
+       1619,
+       6139
+      ]
+     ]
+    },
+    "over_10": {
+     "speck_px": 190,
+     "speck_px_with_partner_in_same_frame_px": 23,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 77,
+     "speck_px_alone": 113,
+     "frame_px_with_a_speck": 288,
+     "of_them_with_a_partner_too": 25,
+     "of_them_with_a_partner_in_same_or_touching": 98,
+     "frame_px_alone": 190,
+     "hires_px_to_nearest_partner": {
+      "within_2": 37,
+      "within_3": 62,
+      "within_5": 96,
+      "median": 5.0
+     },
+     "alone_at": [
+      [
+       1978,
+       5954
+      ],
+      [
+       1979,
+       5963
+      ],
+      [
+       1980,
+       5972
+      ],
+      [
+       1529,
+       5973
+      ],
+      [
+       1530,
+       5973
+      ],
+      [
+       1530,
+       5974
+      ],
+      [
+       1983,
+       5974
+      ],
+      [
+       1530,
+       5975
+      ],
+      [
+       1983,
+       5975
+      ],
+      [
+       1530,
+       5976
+      ],
+      [
+       1983,
+       5976
+      ],
+      [
+       1983,
+       5977
+      ],
+      [
+       1983,
+       5978
+      ],
+      [
+       1983,
+       5979
+      ],
+      [
+       1983,
+       5980
+      ],
+      [
+       1983,
+       5981
+      ],
+      [
+       1984,
+       5989
+      ],
+      [
+       1984,
+       5990
+      ],
+      [
+       1528,
+       5991
+      ],
+      [
+       1984,
+       5992
+      ],
+      [
+       1984,
+       5993
+      ],
+      [
+       1984,
+       5994
+      ],
+      [
+       1984,
+       5995
+      ],
+      [
+       1984,
+       5996
+      ],
+      [
+       1984,
+       5997
+      ],
+      [
+       1984,
+       5998
+      ],
+      [
+       1984,
+       5999
+      ],
+      [
+       1984,
+       6000
+      ],
+      [
+       1984,
+       6001
+      ],
+      [
+       1984,
+       6002
+      ],
+      [
+       1528,
+       6019
+      ],
+      [
+       1528,
+       6020
+      ],
+      [
+       1983,
+       6028
+      ],
+      [
+       1983,
+       6030
+      ],
+      [
+       1979,
+       6034
+      ],
+      [
+       1979,
+       6035
+      ],
+      [
+       1534,
+       6036
+      ],
+      [
+       1535,
+       6042
+      ],
+      [
+       1972,
+       6044
+      ],
+      [
+       1973,
+       6044
+      ]
+     ]
+    },
+    "partner_px_with_a_speck_over_30_in_same_or_touching_frame_px": 41
+   },
+   "partner_any_depth_over_40": {
+    "partner_px": 69,
+    "frame_px_with_a_partner": 93,
+    "over_30": {
+     "speck_px": 62,
+     "speck_px_with_partner_in_same_frame_px": 14,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 38,
+     "speck_px_alone": 24,
+     "frame_px_with_a_speck": 95,
+     "of_them_with_a_partner_too": 16,
+     "of_them_with_a_partner_in_same_or_touching": 51,
+     "frame_px_alone": 44,
+     "hires_px_to_nearest_partner": {
+      "within_2": 21,
+      "within_3": 31,
+      "within_5": 44,
+      "median": 3.1
+     },
+     "alone_at": [
+      [
+       1530,
+       5973
+      ],
+      [
+       1978,
+       6055
+      ],
+      [
+       1535,
+       6062
+      ],
+      [
+       1964,
+       6085
+      ],
+      [
+       1748,
+       6087
+      ],
+      [
+       1747,
+       6088
+      ],
+      [
+       1743,
+       6093
+      ],
+      [
+       1737,
+       6098
+      ],
+      [
+       1558,
+       6104
+      ],
+      [
+       1944,
+       6107
+      ],
+      [
+       1942,
+       6109
+      ],
+      [
+       1940,
+       6114
+      ],
+      [
+       1939,
+       6115
+      ],
+      [
+       1928,
+       6123
+      ],
+      [
+       1697,
+       6124
+      ],
+      [
+       1698,
+       6124
+      ],
+      [
+       1925,
+       6124
+      ],
+      [
+       1924,
+       6125
+      ],
+      [
+       1920,
+       6127
+      ],
+      [
+       1679,
+       6135
+      ],
+      [
+       1616,
+       6138
+      ],
+      [
+       1619,
+       6139
+      ],
+      [
+       1625,
+       6140
+      ],
+      [
+       1666,
+       6140
+      ]
+     ]
+    },
+    "speck4": {
+     "speck_px": 64,
+     "speck_px_with_partner_in_same_frame_px": 19,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 44,
+     "speck_px_alone": 20,
+     "frame_px_with_a_speck": 90,
+     "of_them_with_a_partner_too": 17,
+     "of_them_with_a_partner_in_same_or_touching": 56,
+     "frame_px_alone": 34,
+     "hires_px_to_nearest_partner": {
+      "within_2": 28,
+      "within_3": 39,
+      "within_5": 50,
+      "median": 2.2
+     },
+     "alone_at": [
+      [
+       1530,
+       5973
+      ],
+      [
+       1534,
+       6037
+      ],
+      [
+       1532,
+       6042
+      ],
+      [
+       1978,
+       6055
+      ],
+      [
+       1535,
+       6062
+      ],
+      [
+       1537,
+       6067
+      ],
+      [
+       1540,
+       6075
+      ],
+      [
+       1962,
+       6084
+      ],
+      [
+       1964,
+       6085
+      ],
+      [
+       1748,
+       6087
+      ],
+      [
+       1747,
+       6088
+      ],
+      [
+       1743,
+       6093
+      ],
+      [
+       1737,
+       6098
+      ],
+      [
+       1944,
+       6107
+      ],
+      [
+       1940,
+       6114
+      ],
+      [
+       1700,
+       6122
+      ],
+      [
+       1579,
+       6124
+      ],
+      [
+       1697,
+       6124
+      ],
+      [
+       1691,
+       6127
+      ],
+      [
+       1619,
+       6139
+      ]
+     ]
+    },
+    "over_10": {
+     "speck_px": 190,
+     "speck_px_with_partner_in_same_frame_px": 23,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 77,
+     "speck_px_alone": 113,
+     "frame_px_with_a_speck": 288,
+     "of_them_with_a_partner_too": 25,
+     "of_them_with_a_partner_in_same_or_touching": 98,
+     "frame_px_alone": 190,
+     "hires_px_to_nearest_partner": {
+      "within_2": 37,
+      "within_3": 62,
+      "within_5": 96,
+      "median": 5.0
+     },
+     "alone_at": [
+      [
+       1978,
+       5954
+      ],
+      [
+       1979,
+       5963
+      ],
+      [
+       1980,
+       5972
+      ],
+      [
+       1529,
+       5973
+      ],
+      [
+       1530,
+       5973
+      ],
+      [
+       1530,
+       5974
+      ],
+      [
+       1983,
+       5974
+      ],
+      [
+       1530,
+       5975
+      ],
+      [
+       1983,
+       5975
+      ],
+      [
+       1530,
+       5976
+      ],
+      [
+       1983,
+       5976
+      ],
+      [
+       1983,
+       5977
+      ],
+      [
+       1983,
+       5978
+      ],
+      [
+       1983,
+       5979
+      ],
+      [
+       1983,
+       5980
+      ],
+      [
+       1983,
+       5981
+      ],
+      [
+       1984,
+       5989
+      ],
+      [
+       1984,
+       5990
+      ],
+      [
+       1528,
+       5991
+      ],
+      [
+       1984,
+       5992
+      ],
+      [
+       1984,
+       5993
+      ],
+      [
+       1984,
+       5994
+      ],
+      [
+       1984,
+       5995
+      ],
+      [
+       1984,
+       5996
+      ],
+      [
+       1984,
+       5997
+      ],
+      [
+       1984,
+       5998
+      ],
+      [
+       1984,
+       5999
+      ],
+      [
+       1984,
+       6000
+      ],
+      [
+       1984,
+       6001
+      ],
+      [
+       1984,
+       6002
+      ],
+      [
+       1528,
+       6019
+      ],
+      [
+       1528,
+       6020
+      ],
+      [
+       1983,
+       6028
+      ],
+      [
+       1983,
+       6030
+      ],
+      [
+       1979,
+       6034
+      ],
+      [
+       1979,
+       6035
+      ],
+      [
+       1534,
+       6036
+      ],
+      [
+       1535,
+       6042
+      ],
+      [
+       1972,
+       6044
+      ],
+      [
+       1973,
+       6044
+      ]
+     ]
+    },
+    "partner_px_with_a_speck_over_30_in_same_or_touching_frame_px": 41
+   },
+   "partner_within_2px_of_line_over_25": {
+    "partner_px": 316,
+    "frame_px_with_a_partner": 322,
+    "over_30": {
+     "speck_px": 62,
+     "speck_px_with_partner_in_same_frame_px": 26,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 59,
+     "speck_px_alone": 3,
+     "frame_px_with_a_speck": 95,
+     "of_them_with_a_partner_too": 31,
+     "of_them_with_a_partner_in_same_or_touching": 85,
+     "frame_px_alone": 10,
+     "hires_px_to_nearest_partner": {
+      "within_2": 42,
+      "within_3": 56,
+      "within_5": 62,
+      "median": 2.0
+     },
+     "alone_at": [
+      [
+       1748,
+       6087
+      ],
+      [
+       1747,
+       6088
+      ],
+      [
+       1737,
+       6098
+      ]
+     ]
+    },
+    "speck4": {
+     "speck_px": 64,
+     "speck_px_with_partner_in_same_frame_px": 31,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 59,
+     "speck_px_alone": 5,
+     "frame_px_with_a_speck": 90,
+     "of_them_with_a_partner_too": 33,
+     "of_them_with_a_partner_in_same_or_touching": 78,
+     "frame_px_alone": 12,
+     "hires_px_to_nearest_partner": {
+      "within_2": 40,
+      "within_3": 55,
+      "within_5": 64,
+      "median": 2.0
+     },
+     "alone_at": [
+      [
+       1532,
+       6042
+      ],
+      [
+       1748,
+       6087
+      ],
+      [
+       1747,
+       6088
+      ],
+      [
+       1737,
+       6098
+      ],
+      [
+       1700,
+       6122
+      ]
+     ]
+    },
+    "over_10": {
+     "speck_px": 190,
+     "speck_px_with_partner_in_same_frame_px": 55,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 156,
+     "speck_px_alone": 34,
+     "frame_px_with_a_speck": 288,
+     "of_them_with_a_partner_too": 52,
+     "of_them_with_a_partner_in_same_or_touching": 216,
+     "frame_px_alone": 72,
+     "hires_px_to_nearest_partner": {
+      "within_2": 92,
+      "within_3": 142,
+      "within_5": 176,
+      "median": 2.2
+     },
+     "alone_at": [
+      [
+       1980,
+       5972
+      ],
+      [
+       1529,
+       5973
+      ],
+      [
+       1983,
+       5974
+      ],
+      [
+       1530,
+       5975
+      ],
+      [
+       1983,
+       5975
+      ],
+      [
+       1530,
+       5976
+      ],
+      [
+       1983,
+       5976
+      ],
+      [
+       1983,
+       5977
+      ],
+      [
+       1983,
+       5978
+      ],
+      [
+       1983,
+       5979
+      ],
+      [
+       1528,
+       5991
+      ],
+      [
+       1984,
+       5994
+      ],
+      [
+       1984,
+       5995
+      ],
+      [
+       1984,
+       5996
+      ],
+      [
+       1984,
+       5997
+      ],
+      [
+       1528,
+       6019
+      ],
+      [
+       1528,
+       6020
+      ],
+      [
+       1983,
+       6028
+      ],
+      [
+       1983,
+       6030
+      ],
+      [
+       1972,
+       6044
+      ],
+      [
+       1973,
+       6044
+      ],
+      [
+       1979,
+       6053
+      ],
+      [
+       1752,
+       6083
+      ],
+      [
+       1748,
+       6087
+      ],
+      [
+       1747,
+       6088
+      ],
+      [
+       1745,
+       6089
+      ],
+      [
+       1739,
+       6095
+      ],
+      [
+       1549,
+       6096
+      ],
+      [
+       1737,
+       6098
+      ],
+      [
+       1738,
+       6098
+      ],
+      [
+       1585,
+       6117
+      ],
+      [
+       1695,
+       6126
+      ],
+      [
+       1916,
+       6130
+      ],
+      [
+       1915,
+       6131
+      ]
+     ]
+    },
+    "partner_px_with_a_speck_over_30_in_same_or_touching_frame_px": 146
+   },
+   "full_clamp_alone_one_pass": {
+    "ground_side_px_the_clamp_would_change": 3093,
+    "frame_px_pushed_over_max_12_or_old": 98,
+    "over_30": {
+     "speck_px": 62,
+     "under_a_frame_px_the_clamp_would_push_over": 22,
+     "free_to_mend_alone": 40,
+     "of_the_pushed_over_with_partner_in_same_frame_px": 10,
+     "of_the_free_with_partner_in_same_frame_px": 4
+    },
+    "speck4": {
+     "speck_px": 64,
+     "under_a_frame_px_the_clamp_would_push_over": 36,
+     "free_to_mend_alone": 28,
+     "of_the_pushed_over_with_partner_in_same_frame_px": 17,
+     "of_the_free_with_partner_in_same_frame_px": 2
+    },
+    "over_10": {
+     "speck_px": 190,
+     "under_a_frame_px_the_clamp_would_push_over": 36,
+     "free_to_mend_alone": 154,
+     "of_the_pushed_over_with_partner_in_same_frame_px": 13,
+     "of_the_free_with_partner_in_same_frame_px": 10
+    }
+   }
+  },
+  {
+   "box": [
+    2262,
+    1108,
+    2298,
+    1146
+   ],
+   "partner_within_2px_of_line_over_40": {
+    "partner_px": 4,
+    "frame_px_with_a_partner": 4,
+    "over_30": {
+     "speck_px": 3,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 0,
+     "frame_px_with_a_speck": 4,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 0,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 3,
+      "median": 2.0
+     },
+     "alone_at": []
+    },
+    "speck4": {
+     "speck_px": 3,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 0,
+     "frame_px_with_a_speck": 4,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 0,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 3,
+      "median": 2.0
+     },
+     "alone_at": []
+    },
+    "over_10": {
+     "speck_px": 7,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 4,
+     "frame_px_with_a_speck": 12,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 8,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 4,
+      "median": 3.2
+     },
+     "alone_at": [
+      [
+       2274,
+       1108
+      ],
+      [
+       2276,
+       1111
+      ],
+      [
+       2276,
+       1112
+      ],
+      [
+       2280,
+       1126
+      ]
+     ]
+    },
+    "partner_px_with_a_speck_over_30_in_same_or_touching_frame_px": 4
+   },
+   "partner_any_depth_over_40": {
+    "partner_px": 7,
+    "frame_px_with_a_partner": 6,
+    "over_30": {
+     "speck_px": 3,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 0,
+     "frame_px_with_a_speck": 4,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 0,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 3,
+      "median": 2.0
+     },
+     "alone_at": []
+    },
+    "speck4": {
+     "speck_px": 3,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 0,
+     "frame_px_with_a_speck": 4,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 0,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 3,
+      "median": 2.0
+     },
+     "alone_at": []
+    },
+    "over_10": {
+     "speck_px": 7,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 4,
+     "frame_px_with_a_speck": 12,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 8,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 4,
+      "median": 3.2
+     },
+     "alone_at": [
+      [
+       2274,
+       1108
+      ],
+      [
+       2276,
+       1111
+      ],
+      [
+       2276,
+       1112
+      ],
+      [
+       2280,
+       1126
+      ]
+     ]
+    },
+    "partner_px_with_a_speck_over_30_in_same_or_touching_frame_px": 7
+   },
+   "partner_within_2px_of_line_over_25": {
+    "partner_px": 5,
+    "frame_px_with_a_partner": 5,
+    "over_30": {
+     "speck_px": 3,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 0,
+     "frame_px_with_a_speck": 4,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 0,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 3,
+      "median": 2.0
+     },
+     "alone_at": []
+    },
+    "speck4": {
+     "speck_px": 3,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 0,
+     "frame_px_with_a_speck": 4,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 0,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 3,
+      "median": 2.0
+     },
+     "alone_at": []
+    },
+    "over_10": {
+     "speck_px": 7,
+     "speck_px_with_partner_in_same_frame_px": 1,
+     "speck_px_with_partner_in_same_or_touching_frame_px": 3,
+     "speck_px_alone": 4,
+     "frame_px_with_a_speck": 12,
+     "of_them_with_a_partner_too": 2,
+     "of_them_with_a_partner_in_same_or_touching": 4,
+     "frame_px_alone": 8,
+     "hires_px_to_nearest_partner": {
+      "within_2": 2,
+      "within_3": 3,
+      "within_5": 4,
+      "median": 3.2
+     },
+     "alone_at": [
+      [
+       2274,
+       1108
+      ],
+      [
+       2276,
+       1111
+      ],
+      [
+       2276,
+       1112
+      ],
+      [
+       2280,
+       1126
+      ]
+     ]
+    },
+    "partner_px_with_a_speck_over_30_in_same_or_touching_frame_px": 5
+   },
+   "full_clamp_alone_one_pass": {
+    "ground_side_px_the_clamp_would_change": 182,
+    "frame_px_pushed_over_max_12_or_old": 2,
+    "over_30": {
+     "speck_px": 3,
+     "under_a_frame_px_the_clamp_would_push_over": 1,
+     "free_to_mend_alone": 2,
+     "of_the_pushed_over_with_partner_in_same_frame_px": 1,
+     "of_the_free_with_partner_in_same_frame_px": 0
+    },
+    "speck4": {
+     "speck_px": 3,
+     "under_a_frame_px_the_clamp_would_push_over": 1,
+     "free_to_mend_alone": 2,
+     "of_the_pushed_over_with_partner_in_same_frame_px": 1,
+     "of_the_free_with_partner_in_same_frame_px": 0
+    },
+    "over_10": {
+     "speck_px": 7,
+     "under_a_frame_px_the_clamp_would_push_over": 1,
+     "free_to_mend_alone": 6,
+     "of_the_pushed_over_with_partner_in_same_frame_px": 1,
+     "of_the_free_with_partner_in_same_frame_px": 0
+    }
+   }
+  }
+ ],
+ "whole_picture": {
+  "over_30": 86,
+  "speck4": 82,
+  "over_10": 1037,
+  "partner_within_2px_over_40": 78,
+  "partner_any_depth_over_40": 200,
+  "ground_side_px_the_clamp_would_change": 63305,
+  "frame_px_pushed_over_max_12_or_old": 119,
+  "over_30_under_a_frame_px_the_clamp_would_push_over": 28,
+  "over_30_with_partner_in_same_or_touching_frame_px": 45
+ },
+ "run_at": "2026-12-04 02:50:01 AM MST"
+}

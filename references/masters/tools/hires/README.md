@@ -11,7 +11,7 @@ Per weapon, in `mw/hires/<CODE>/out/`:
 
 - `... front view at rendered resolution - 3600x6400.png`: the picture.
 - `... front view outline mask - 3600x6400.png`: the approved outline as it is, at this size (8-bit, white weapon on black, soft edge kept).
-- `... front view outline mask closed for tracing - 3600x6400.png`: extra. The same outline with one-pixel gaps closed; nothing removed.
+- `... front view outline mask closed for tracing - 3600x6400.png`: extra. The plain mask, raised to 255 where a closing at half cover shuts gaps up to 2 px (`closed.py`; see "After the second looks").
 - `... rendered resolution beside the approved picture enlarged, full-size details - WxH.jpg`: six pairs at 100 %.
 - `... front view at rendered resolution - notes.md`, `measures.json`.
 
@@ -39,7 +39,7 @@ Per weapon, in `mw/hires/<CODE>/out/`:
    Reduced by area averaging (cv2 INTER_AREA) the picture then gives the approved picture back. That is true for area averaging only, not for any method: see "The lock".
 5. Ground: exact 110,110,112 wherever the approved outline, enlarged bilinearly, is zero (at most 1 frame pixel outside the approved outline).
 6. Outline mask: the approved alpha enlarged (cubic) and back-projected 8 passes; zero outside the same support.
-7. One rule ties mask and picture, for all 17 and for both masks: **wherever the mask is 0, the picture is exactly 110,110,112.**
+7. One rule ties mask and picture, for all 19 and for both masks: **wherever the mask is 0, the picture is exactly 110,110,112.**
    It is held from the mask's side: a pixel whose mask rounded to 0 but whose colour is off the ground (the faint outer end of the soft edge, pinholes) gets mask value 1 of 255.
    The picture is not touched, so the rule costs the lock nothing. The count "mask 0 but not ground" is in `measures.json` (`mask_rule.mask_0_but_not_ground_px`, must be 0).
    The other way round is allowed: a mask above 0 on a pixel that is exactly ground.
@@ -135,10 +135,55 @@ Result (MEASURED):
 - (d): counting weapon pixels only (as the lock's "largest" does), the outline blocks of SW127, BD77 and TR94 could reach 0.0, by letting the frame pixel just outside the outline go dark instead of exact ground. That is a fringe outside the approved outline, and the reduced picture would no longer be the approved one there; not done and not proposed. It does nothing for the range-alone blocks (SW127 stays at 15.0, BD195 at 16.3).
 - UNKNOWN: nothing in this question; every failing pixel falls in one of the kinds above.
 
+## After the second looks: what is in out/ now, and how it got there
+
+The order that gives the files in `out/`: `hires.py build` (all 19), then `finish.py write SW127 BD77 TR94`, then `mask_mend.py write BD195A BD195B`,
+then `final.py closed`, `final.py measures`, `final.py notes` (all 19). **`hires.py build` alone gives the pictures as they were before the mends; do not run it over `out/`.**
+"Plain enlargement" everywhere below = OpenCV INTER_LANCZOS4 of the 8-bit approved picture, rounded to 8 bits.
+
+What is mended (the places are in `mw/hires/mend.json`; the files before are in `<CODE>/work/before_mend/`):
+
+| Weapon | Box (pixels of the file) | What | Tool |
+|---|---|---|---|
+| SW127 | [1515, 5945, 1995, 6147] | picture: lower edge of the bottom heart crystal | `finish.py` (held solve) |
+| BD77 | [2243, 5901, 2669, 6147] | picture: lower tip of the bow | `finish.py` (held solve) |
+| TR94 | [1500, 5890, 2160, 6165] | picture: lower end, both flanks and the bottom edge | `finish.py` (held solve) |
+| BD195A, BD195B | [2084, 3415, 2096, 3592] | plain outline mask only: a slit one pixel wide beside a brass chime | `mask_mend.py` |
+
+The other 16 pictures and 17 plain masks are byte for byte what the build wrote (`final.py prove`, against the checker's `second/mendcheck/before/SHA256SUMS.txt`).
+
+- `finish.py dry|write CODE`: the held solve. Inside the box, the band along the cut-out line (full to 2.0 px either side of the mask's half-cover line, out at 3.5 px, faded over the last 6 px to the box border)
+  is solved again from the plain enlargement, ten passes toward the approved picture, each pixel held per channel between the lowest and highest value the approved picture has within one frame pixel (3 x 3).
+  Exact ground under mask 0 stays exact ground. Its price: the mended edge no longer gives the approved picture back within 12 levels (SW127 68, BD77 34, TR94 73 frame pixels over 12, all but SW127's 2 at the rose-gold tip inside the box). The limit is not changed; the three stay FAIL on largest.
+  The ground-side rule is kept in the file as a recorded trial; it is in no path that writes into `out/`.
+- `mask_mend.py try|write CODE`: in the named box, wherever the mask and the plainly enlarged cover (bicubic) lie on different sides of half cover, the mask takes the enlarged cover's value. The picture is never written.
+- `closed.py` (trickster_b_worker's; checked independently by bardic_worker): the closed mask from the plain mask alone. `final.py closed` calls `closed_from_plain(plain, ground=ground)` (gap 2, value 255, guard 'cuts')
+  and counts again on the file read back. The same call stands in `hires.py` where the old closed mask was made (not run since; a build is not run over `out/`). The frame-size count of the approved cut-out's own pinholes and specks is kept in `measures.json` under `approved_outline_edge`, not inside `closed_mask`.
+- `final.py measures|closed|closed_trial|notes|prove`: writes no picture and no plain mask. `measures` measures the lock and the other picture numbers of SW127, BD77, TR94 again on the file in `out/` (same code as the build's measure; key `edge_mend`),
+  adds the counted specks (`edge_specks_counted_not_mended`), the named places (`named_not_mended`) and BD195's `mask_mend`; a details sheet is made again only where one of its crops shows a mended box (same six crops).
+- `ab.py counts CODE`: the count table (`mw/hires/ab_counts.json`, table `mw/hires/ab_counts_table.md`). Counts only. The tests are written out in the docstring of `cmd_counts`.
+- `third.py CODE x0 y0 x1 y1`: crops at 500 % and numbers of a place the count names. `noblend.py`, `ground_rule.py`, `mend_try.py`, `mend_look.py`, `mend_check.py`: tools of the trials below; read only or dry.
+
+**The test of record for "of the kind that was mended"** (ruled by the lead): pale ground-side specks over 30 TOGETHER WITH pixels at 0,0,0 that the plain enlargement has not, at the same edge.
+Three places meet it and are mended. Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines (BD77 upper limb, SW187 blade edge, SW190 rim lines: looked at 500 %, not of the kind, named in their notes).
+
+Edge specks, counted, not mended: every weapon has ground-side pixels on mask value 0 or 1 that lie outside both the span ground..plain enlargement and the approved picture's values within one frame pixel. They are counted per weapon and named in the notes with the largest cluster.
+
+Named, not mended: SW127 the rose-gold tip [2262, 1108, 2298, 1146] (taking its 3 pixels moves frame pixel [1367, 676] from 1.68 to 20.04); BD140 the tassel ends [1801, 6021, 1998, 6144] (the lead's held solve there: 99.9th 2.36 to 2.64, largest 7.76 to 13.92);
+BD197 a grey wedge between cord and tassel that is the approved picture's own.
+
+Tried and not taken (MEASURED at the time; lock as mean / 99.9th / largest / frame pixels over 12):
+
+- The first band mend: the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend. SW127 0.1227 / 1.64 / 17.92 / 7 became 0.1334 / 3.12 / 47.44 / 517: the 99.9th limit broke and the cap shifted hue. With no cap: 0.1292 / 2.40 / 43.88 / 246. BD77: 0.1228 / 1.56 / 21.28 / 51. Withdrawn.
+  (In the records of that trial "clamp channel" = each channel cut alone at the mask's blend; "clamp line" = a pixel over that limit pulled toward the ground colour along the straight line ground..pixel, all channels by one factor; "clamp none" = the plain enlargement with no cap.)
+- Weapon-side clamps toward the plain enlargement at 60, 40 and 25 levels: SW127 12, 71, 321 px changed; BD77 0, 11, 153. The saw-tooth stayed by eye. Out.
+- Stretches along the edge: withdrawn by the lead before a picture was made; no numbers.
+- The ground-side rule over all 19 pictures: withdrawn; it would have spent the lock's margin (BD191: largest 9.04 to 11.92, 99.9th 1.48 to 1.68). On SW127 with a put-back at 12: 726 px changed, 70 left. Without the put-back: 63,305 px, 99.9th 5.56.
+
 ## Known limits
 
 - The takes are soft at the pixel level, so the gain is modest (see each notes file).
 - A hard step of one pixel in the approved picture (a near-black weapon pixel straight against the ground, or against a pixel at 255) cannot be met exactly at a 5:3 ratio by values between 0 and 255;
-  where that costs more than 12 levels the weapon FAILS the "largest" number and the places are listed (SW127, BD77, TR94: 3 to 7 pixels each, all on the cut-out's own one-pixel steps).
+  where that costs more than 12 levels the weapon FAILS the "largest" number and the places are listed (SW127, BD77, TR94: 3 to 7 pixels each before the mends, all on the cut-out's own one-pixel steps; after the mends 68, 34 and 73, see above).
   BD195A and BD195B fail the same way (12 and 13 pixels, largest 18.2): single near-white specks of the chased bead lines on the dark disc, and in B one 255 pixel on the rim of an invented mark. No harder clamp is used.
   At twice the frame every frame pixel is the mean of its own 2x2 block, so there the lock can always be met exactly.

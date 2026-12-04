@@ -159,7 +159,7 @@
   "mask_px_raised_from_0_to_1": 23237,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 722,
-  "closed_mask_px_raised_from_0_to_1": 19074,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -263,17 +263,231 @@
  "seconds": 46.0,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword front view outline mask closed for tracing - 3600x6400.png",
-  "pinholes_before_after": [
-   494,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   3600,
+   6400
   ],
-  "specks_before_after": [
-   72,
-   2
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 12049,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 3877,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.995616
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 2,
+  "px_added_at_half_cover": 12049,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 1604,
+  "largest_places": [
+   {
+    "box": [
+     2019,
+     3556,
+     2194,
+     3703
+    ],
+    "px": 398
+   },
+   {
+    "box": [
+     2122,
+     1956,
+     2131,
+     2183
+    ],
+    "px": 310
+   },
+   {
+    "box": [
+     2101,
+     3808,
+     2183,
+     3916
+    ],
+    "px": 276
+   },
+   {
+    "box": [
+     2367,
+     3368,
+     2434,
+     3448
+    ],
+    "px": 184
+   },
+   {
+    "box": [
+     2113,
+     1715,
+     2121,
+     1840
+    ],
+    "px": 178
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 107,
+  "raised_clump_widest_px": 4.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 1270,
+   "after": 26,
+   "real_openings_before": 7,
+   "real_openings_after": 7,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 399309,
+   "real_openings_px_after": 397723,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": 0.9861,
+   "thin_holes_kept_by_the_rule": [],
+   "slits_before": 1263,
+   "slits_after": 5,
+   "slits_shut": 1258,
+   "slits_shut_in_part": 5,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 1,
+   "slits_over_200_shut_or_now_200_or_under": 1,
+   "slits_over_200_list": [
+    {
+     "box": [
+      2113,
+      1665,
+      2119,
+      1797
+     ],
+     "px_before": 215,
+     "px_left": 12,
+     "deepest_px": 2.0,
+     "state": "now 200 px or under"
+    }
+   ],
+   "small_slits_before": 1262,
+   "small_slits_shut": 1258,
+   "small_slits_shut_px": 6471,
+   "small_slits_shut_in_part": 4,
+   "small_slits_shut_in_part_px_raised": 217,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 1067,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 14,
+   "new_px_in_sum": 286,
+   "new_largest_px": 93,
+   "new_deeper_than_2": 0,
+   "new_deeper_than_2_list": [],
+   "new_five_largest": [
+    {
+     "box": [
+      2120,
+      1904,
+      2123,
+      1935
+     ],
+     "px": 93,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1671,
+      2587,
+      1675,
+      2599
+     ],
+     "px": 37,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      2130,
+      2216,
+      2133,
+      2225
+     ],
+     "px": 27,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1229,
+      2482,
+      1238,
+      2488
+     ],
+     "px": 27,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1282,
+      2510,
+      1288,
+      2515
+     ],
+     "px": 18,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 278,
+   "after": 70,
+   "joined": 208,
+   "specks_6_or_under_before": 228,
+   "specks_6_or_under_after": 45,
+   "under_200_px_before": 276,
+   "under_200_px_after": 69,
+   "largest_px_before": 2444040,
+   "largest_px_after": 2457241
+  },
+  "raised_px_on_exact_ground": 2,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 12565,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 2,
+  "real_openings_guarded_px_put_back": 516,
+  "real_openings_guarded_list": [
+   {
+    "box": [
+     1209,
+     2612,
+     1494,
+     3105
+    ],
+    "px": 72162,
+    "deepest_px": 92.66,
+    "holes_it_would_have_become": 3,
+    "px_put_back": 127
+   },
+   {
+    "box": [
+     1577,
+     3330,
+     1833,
+     3980
+    ],
+    "px": 64033,
+    "deepest_px": 54.08,
+    "holes_it_would_have_become": 10,
+    "px_put_back": 389
+   }
+  ],
+  "bridges_put_back": 24,
+  "bridges_put_back_px": 516,
+  "largest_bridge_put_back_px": 153,
+  "guard_rounds": 1,
+  "counted_on_the_file_read_back": true,
+  "sha256": "382554a96c70ed2fd0f8ea2aa7900720137bf80c1f4b35d67ebecdf3cbda5c8c",
+  "plain_mask_sha256": "dfb67eb8d896f61df295fdd4125008cfda704eb5dedd1b6becb92b28b04c02c3"
  },
  "crops": [
   {
@@ -392,5 +606,9 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 494,
+  "specks_6_or_under": 72
  }
 }

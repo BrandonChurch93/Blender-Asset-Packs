@@ -1,0 +1,35 @@
+{
+ "SW127": {
+  "code": "SW127",
+  "before": {
+   "frame_px": 1436971,
+   "mean": 0.1229,
+   "p999": 1.64,
+   "largest": 17.92,
+   "px_over_largest_limit": 7
+  },
+  "full_clamp": {
+   "changed_px": 63305,
+   "frame_px": 1436971,
+   "mean": 0.1569,
+   "p999": 5.56,
+   "largest": 34.36,
+   "px_over_largest_limit": 123
+  },
+  "held_at_12": {
+   "rounds": 3,
+   "put_back_px": 409,
+   "changed_px": 62896,
+   "frame_px_rose_over_0_5": 23718,
+   "frame_px_rose_over_2": 10781,
+   "frame_px_rose_over_5": 1751,
+   "frame_px_fell_over_0_5": 62,
+   "frame_px": 1436971,
+   "mean": 0.1557,
+   "p999": 5.401,
+   "largest": 17.92,
+   "px_over_largest_limit": 7
+  },
+  "run_at": "2026-12-04 02:56:06 AM MST"
+ }
+}

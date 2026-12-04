@@ -170,7 +170,7 @@
   "mask_px_raised_from_0_to_1": 20266,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 526,
-  "closed_mask_px_raised_from_0_to_1": 16404,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -319,17 +319,227 @@
  "seconds": 54.1,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline mask closed for tracing - 3600x6400.png",
-  "pinholes_before_after": [
-   137,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   3600,
+   6400
   ],
-  "specks_before_after": [
-   122,
-   3
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 7945,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 2172,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.998457
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 3,
+  "px_added_at_half_cover": 7945,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 898,
+  "largest_places": [
+   {
+    "box": [
+     2014,
+     1977,
+     2084,
+     2221
+    ],
+    "px": 360
+   },
+   {
+    "box": [
+     1274,
+     5363,
+     1382,
+     5449
+    ],
+    "px": 227
+   },
+   {
+    "box": [
+     1895,
+     3164,
+     1897,
+     3255
+    ],
+    "px": 168
+   },
+   {
+    "box": [
+     1196,
+     5262,
+     1255,
+     5342
+    ],
+    "px": 167
+   },
+   {
+    "box": [
+     2125,
+     5731,
+     2137,
+     5810
+    ],
+    "px": 149
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 83,
+  "raised_clump_widest_px": 4.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 260,
+   "after": 15,
+   "real_openings_before": 1,
+   "real_openings_after": 1,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 302926,
+   "real_openings_px_after": 302217,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": 0.9977,
+   "thin_holes_kept_by_the_rule": [],
+   "slits_before": 259,
+   "slits_after": 1,
+   "slits_shut": 258,
+   "slits_shut_in_part": 1,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 0,
+   "slits_over_200_shut_or_now_200_or_under": 0,
+   "slits_over_200_list": [],
+   "small_slits_before": 259,
+   "small_slits_shut": 258,
+   "small_slits_shut_px": 1396,
+   "small_slits_shut_in_part": 1,
+   "small_slits_shut_in_part_px_raised": 8,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 206,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 13,
+   "new_px_in_sum": 358,
+   "new_largest_px": 150,
+   "new_deeper_than_2": 2,
+   "new_deeper_than_2_list": [
+    {
+     "box": [
+      1890,
+      6119,
+      1926,
+      6136
+     ],
+     "px": 150,
+     "deepest_px": 2.83
+    },
+    {
+     "box": [
+      1655,
+      6135,
+      1661,
+      6140
+     ],
+     "px": 29,
+     "deepest_px": 3.0
+    }
+   ],
+   "new_five_largest": [
+    {
+     "box": [
+      1890,
+      6119,
+      1926,
+      6136
+     ],
+     "px": 150,
+     "deepest_px": 2.83
+    },
+    {
+     "box": [
+      1664,
+      6132,
+      1676,
+      6138
+     ],
+     "px": 45,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1561,
+      6098,
+      1570,
+      6109
+     ],
+     "px": 40,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1655,
+      6135,
+      1661,
+      6140
+     ],
+     "px": 29,
+     "deepest_px": 3.0
+    },
+    {
+     "box": [
+      2425,
+      3912,
+      2430,
+      3916
+     ],
+     "px": 16,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 455,
+   "after": 26,
+   "joined": 429,
+   "specks_6_or_under_before": 363,
+   "specks_6_or_under_after": 23,
+   "under_200_px_before": 454,
+   "under_200_px_after": 25,
+   "largest_px_before": 3904455,
+   "largest_px_after": 3914558
+  },
+  "raised_px_on_exact_ground": 3,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 7989,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 1,
+  "real_openings_guarded_px_put_back": 44,
+  "real_openings_guarded_list": [
+   {
+    "box": [
+     1263,
+     4472,
+     1689,
+     5467
+    ],
+    "px": 302926,
+    "deepest_px": 201.1,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 44
+   }
+  ],
+  "bridges_put_back": 2,
+  "bridges_put_back_px": 44,
+  "largest_bridge_put_back_px": 24,
+  "guard_rounds": 1,
+  "counted_on_the_file_read_back": true,
+  "sha256": "5b884a09b24388405c62bb6211e3fcc5534897bc80a702be26eee1d57b003b1c",
+  "plain_mask_sha256": "770ea523ae06c08c49d6b82f87c98c5652ed3bab3a1ca628d211558ea6c986b7"
  },
  "crops": [
   {
@@ -448,5 +658,9 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 137,
+  "specks_6_or_under": 122
  }
 }

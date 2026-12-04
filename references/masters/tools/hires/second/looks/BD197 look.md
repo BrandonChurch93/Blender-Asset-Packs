@@ -50,3 +50,38 @@ f. Overshoot (maker names BD197 among the worst): it does NOT read as a fault at
 
 - Whether the dark rim on the handle (b.1) should be inside the outline or outside it: the mask and the picture disagree in the approved set already; I cannot judge which is meant.
 - I compared against the approved picture enlarged with Lanczos by look.py; I did not look at the approved picture at its own size.
+
+## Added 03:03 AM Mountain Time, December 4, 2026: speck count and rim table, run at the lead's word so that all 17 have had the same tests
+
+Reads only. Run on the out/ files this look describes (file times MEASURED again at 2:56 AM: unchanged, picture and masks written 1:05 AM). The lead withdrew the rule over all 19 fronts at 2:57 AM, so this picture stays as it is. The verdict above is not changed by this entry. Printouts: extra/speck4.txt, extra/rimtab.txt, extra/far30.txt, extra/speck2.txt, extra/speck3.txt. All numbers MEASURED.
+
+Speck count (BD77/extra/speck4.py). Rule: hi-res px on the ground side of the outline mask (below half cover), more than 30 levels off the ground, AND more than 24 levels beyond everything the approved picture (enlarged 5/3) has within 2 px.
+- Whole picture: brighter 16 px, darker 4 px; of them at mask 8 or less: brighter 3, darker 0. 19 groups of touching px: 18 of one pixel, 1 of 2 to 3, none of 4 or more; largest 2 px. Largest beyond the approved: +41 and -28.
+- 12 cells of 200 px hold any, none holds 10 or more: [1207, 1060, 1286, 1190] 4 px; [375, 2455, 383, 2523] 3; [3208, 5904, 3379, 5920] 3 (all three at mask 8 or less); [470, 2757, 472, 2789] 2; eight cells of 1 px.
+- No place of the BD77 / SW127 kind (pale pixels on mask value 1 beside dark teeth, in a cluster).
+- The simple count (outline mask 8 or less and picture more than 30 off ground, no test against the approved; BD77/extra/speck2.py): 1,018 px (559 brighter, 459 darker), 774 groups (613 of one pixel, 141 of 2 to 3, 20 of 4 or more, largest 11 px); at mask 2 or less: 843; with the closed mask 275 px (131 brighter, 144 darker). The approved at its own size has 0 such px under its own alpha (speck3.py). All but the 3 above are within 24 levels of what the approved has within 2 px: the mask's pinholes and the soft rim, not specks made by the hi-res step.
+
+Rim table (SW187/extra/rimtab.py; outline mask; px on the ground side of the half-cover edge, farther out than D px and more than T levels off the ground; hi-res / approved enlarged 5/3):
+| farther than | T > 4 | T > 12 | T > 20 | T > 30 |
+|---|---|---|---|---|
+| 1 px | 129,536 / 134,620 (-3.8 %) | 91,441 / 88,917 (+2.8 %) | 58,036 / 48,818 (+18.9 %) | 25,941 / 17,963 (+44.4 %) |
+| 2 px | 86,859 / 91,194 (-4.8 %) | 56,162 / 55,393 (+1.4 %) | 31,820 / 26,718 (+19.1 %) | 11,346 / 7,351 (+54.3 %) |
+| 3 px | 48,322 / 52,242 (-7.5 %) | 24,518 / 23,652 (+3.7 %) | 9,418 / 6,779 (+38.9 %) | 1,803 / 928 (+94.3 %) |
+| 4 px | 23,763 / 25,422 (-6.5 %) | 8,761 / 7,455 (+17.5 %) | 1,921 / 683 (+181.3 %) | 133 / 22 |
+| 5 px | 7,433 / 7,844 (-5.2 %) | 1,897 / 1,333 (+42.3 %) | 454 / 95 | 37 / 0 |
+| 6 px | 1,620 / 1,822 | 303 / 250 | 82 / 13 | 7 / 0 |
+
+- The lead's test (a) is the cell "3 px, T > 12": +3.7 % (closed mask, look.py: 25,241 against 24,448, +3.2 %). Under the 10 % line.
+- Summed levels off the ground beyond 3 px: 779,526 hi-res against 802,391 approved enlarged (lower). At T > 12 beyond 3 px: brighter than ground 17,925 against 16,952; darker 6,593 against 6,700.
+- By place: 177 cells of 200 px hold any such px, 83 of them below the approved enlarged; largest excess 91 px ([2400, 2200, 2600, 2400]: 348 against 257), then 73 ([2600, 800, 2800, 1000]), 69, 65, 63, 59, 58, 56, 53, 51; excess summed over the cells above: 1,940.
+- Read straight: the faint end is narrower and the strong end grew, the "edges come out harder" pattern the lead ruled NAMED on SW187 and SW216. The strong end grew about as much as on SW187: beyond 3 px and over 30 levels 1,803 against 928; beyond 5 px and over 30: 37 against 0.
+- The strong end by place (BD197/extra/far30.py, closed mask, more than 30 off ground and more than 3 px out): 1,867 against 937 in 251 places. Largest: [483, 1466, 522, 1655] 128 against 126; [2508, 2102, 2575, 2421] 121 against 72 (largest 60 levels off ground, farthest 5.8 px); [2850, 2602, 2930, 2936] 46 against 0 (largest 42, farthest 6.2 px); [1915, 1663, 1950, 1776] 44 against 14; [2813, 2315, 2855, 2512] 40 against 13; [2910, 2940, 2950, 3051] 37 against 11.
+- Looked at 300 % at the place with 46 against 0 (extra/zoom_far30a.jpg, box [2792, 2614, 2988, 2924], a long straight edge of an orange-brown part with a pale line along it): the same dark outline line beside the pale edge line in both panes, darker and thinner in the hi-res; no second edge, no halo. The other places were not looked at again for this entry.
+
+## Added 03:14 AM Mountain Time, December 4, 2026: one more named thing, the grey wedge between the thin cord and the tassel
+
+- NAMED (found by the package checker, measured by the lead, looked at by me at 300 %, 600 % and, in the approved, 1000 %): between the thin cord and the tassel there is a wedge of neutral grey a little paler than the ground, which the approved cut-out counts as weapon. Box: frame x 231 to 241, y 2080 to 2153; hi-res about x 386 to 402, y 3467 to 3589. The approved picture's own; build it as a gap.
+- By eye: a gap between the two cords, widening downward to a blunt end on the knot; flat grey, paler than the ground, with a pale rim along each cord. Same shape, same tone, same rims in the hi-res front; nothing added, nothing lost. My eye agrees with the lead.
+- MEASURED (BD197/extra/wedge.py): approved, px of neutral grey (channel spread 6 or less, brightness 116 to 140) with cut-out cover 255: 192 in one group, frame x 232 to 240, y 2102 to 2152, brightness 118 to 139, median 125 (ground 110, 110, 112); widest row 9 px. The lead's count by his rule is 220: STATED. Above y 2102 the same strip goes on upward, 2 to 3 px wide and paler (median 146), unbroken by my rule up to frame y 2093. Hi-res, same rule on mask at half or more: 532 px in one group, x 386 to 402, y 3503 to 3589, median 125 (192 frame px x 25/9 = 533).
+- Inside the wedge, near its lower end, the approved has an island of exact ground with cover 0: 12 frame px, x 234 to 236, y 2140 to 2145; it shows as a slightly darker blot in the paler grey. The hi-res has it too: 17 px of exact ground, x 391 to 394, y 3567 to 3575, outline mask 0 there (a hole of 17 px, with 69 px of part cover round it), closed mask 255. The approved's own as well.
+- Pictures: extra/wedge_approved_x10.png (approved at its own size x10 | cut-out cover | the 192 px outlined in red), extra/big_cordwedge.png (600 %, box [364, 3450, 424, 3606]: approved enlarged | hi-res | hi-res marked: no made specks), extra/zoom_cordwedge.jpg and extra/mz_cordwedge.jpg (300 %, box [296, 3373, 492, 3683]).

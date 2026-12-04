@@ -65,3 +65,29 @@ Where they differ:
 ## UNKNOWN
 
 - Nothing left unjudged on this weapon. The two join borders y 105 and y 2400 cross no weapon pixel on the line, so there is nothing to measure on them.
+
+## Added 03:03 AM Mountain Time, December 4, 2026: speck count and rim table, run at the lead's word so that all 17 have had the same tests
+
+Reads only. Run on the out/ files this look describes (file times MEASURED again at 2:56 AM: unchanged, picture and masks written 1:00 AM). The lead withdrew the rule over all 19 fronts at 2:57 AM, so this picture stays as it is. The verdict above is not changed by this entry. Printouts: extra/speck4.txt, extra/rimtab.txt, extra/far30.txt, extra/speck2.txt, extra/speck3.txt. All numbers MEASURED.
+
+Speck count (BD77/extra/speck4.py). Rule: hi-res px on the ground side of the outline mask (below half cover), more than 30 levels off the ground, AND more than 24 levels beyond everything the approved picture (enlarged 5/3) has within 2 px.
+- Whole picture: brighter 16 px, darker 2 px; of them at mask 8 or less: brighter 0, darker 1. 14 groups of touching px: 11 of one pixel, 3 of 2 to 3, none of 4 or more; largest 3 px. Largest beyond the approved: +34 and -29.
+- 8 cells of 200 px hold any, none holds 10 or more: [320, 2564, 326, 2600] 6 px and [320, 2606, 321, 2619] 5 px (both brighter, none at mask 8 or less; close together, x 320 to 326 over 55 rows); [340, 1967, 351, 1982] 2; five cells of 1 px.
+- No place of the BD77 / SW127 kind.
+- The simple count (speck2.py): 1,301 px (933 brighter, 368 darker), 936 groups (732 of one pixel, 178 of 2 to 3, 26 of 4 or more, largest 25 px); at mask 2 or less: 1,089; with the closed mask 91 px (56 brighter, 35 darker). The approved at its own size: 0 (speck3.py). All but 1 px are within 24 levels of what the approved has within 2 px: the outline mask's pinholes (the closed mask has 91 against 1,301).
+
+Rim table (SW187/extra/rimtab.py; outline mask; px on the ground side of the half-cover edge, farther out than D px and more than T levels off the ground; hi-res / approved enlarged 5/3):
+| farther than | T > 4 | T > 12 | T > 20 | T > 30 |
+|---|---|---|---|---|
+| 1 px | 58,275 / 61,629 (-5.4 %) | 33,996 / 34,860 (-2.5 %) | 22,029 / 19,007 (+15.9 %) | 11,508 / 7,570 (+52.0 %) |
+| 2 px | 32,704 / 35,153 (-7.0 %) | 15,775 / 17,750 (-11.1 %) | 9,278 / 9,096 (+2.0 %) | 4,308 / 3,096 (+39.1 %) |
+| 3 px | 12,931 / 14,421 (-10.3 %) | 3,673 / 4,586 (-19.9 %) | 1,174 / 1,313 (-10.6 %) | 273 / 209 (+30.6 %) |
+| 4 px | 4,272 / 4,299 (-0.6 %) | 541 / 580 (-6.7 %) | 55 / 78 | 6 / 1 |
+| 5 px | 806 / 645 (+25.0 %) | 25 / 18 | 1 / 0 | 0 / 0 |
+| 6 px | 90 / 60 | 2 / 0 | 0 / 0 | 0 / 0 |
+
+- The lead's test (a) is the cell "3 px, T > 12": -19.9 % (closed mask, look.py: 3,985 against 5,053, -21.1 %). Under the 10 % line.
+- Summed levels off the ground beyond 3 px: 203,768 hi-res against 238,519 approved enlarged (lower). At T > 12 beyond 3 px: brighter than ground 3,362 against 4,165; darker 311 against 421.
+- By place: 104 cells of 200 px hold any such px, 85 of them below the approved enlarged; largest excess 28 px ([2800, 600, 3000, 800]: 63 against 35), then 21, 16, 11, 9; excess summed over the cells above: 102.
+- Read straight: the rim is narrower than the enlargement's nearly everywhere. The strong end grew a little: beyond 3 px and over 30 levels 273 against 209; beyond 4 px and over 30: 6 against 1. The faint end beyond 5 px is a little wider (more than 4 levels off: 806 against 645; beyond 6 px: 90 against 60); where, I did not find out: UNKNOWN.
+- The strong end by place (far30.py, closed mask): 261 against 176 in 65 places. Largest: [2048, 443, 2073, 512] 22 against 9; [287, 2962, 320, 3066] 18 against 17; [5768, 1450, 5822, 1495] 15 against 12; [240, 1735, 278, 1860] 14 against 8. None looked at again for this entry.

@@ -1,0 +1,43 @@
+{
+ "before": {
+  "changed": 0,
+  "crop_largest": 10.04,
+  "crop_over_12": 0,
+  "crop_mean_in_box": 0.1842,
+  "ground_side_beyond_range_over_10": 65,
+  "over_30": 7,
+  "weapon_side_from_plain_over_40": 0,
+  "over_25": 23,
+  "at_0": 10,
+  "whole_mean": 0.1295,
+  "whole_p999": 1.88,
+  "whole_largest": 10.48,
+  "whole_over_12": 0
+ },
+ "held": {
+  "changed": 1770,
+  "crop_largest": 17.52,
+  "crop_over_12": 13,
+  "crop_mean_in_box": 0.3261,
+  "ground_side_beyond_range_over_10": 1,
+  "over_30": 0,
+  "weapon_side_from_plain_over_40": 0,
+  "over_25": 4,
+  "at_0": 0,
+  "whole_mean": 0.1297,
+  "whole_p999": 1.92,
+  "whole_largest": 17.52,
+  "whole_over_12": 13
+ },
+ "plain enlargement": {
+  "changed": 30234,
+  "crop_largest": 18.08,
+  "crop_over_12": 28,
+  "crop_mean_in_box": 0.9215,
+  "ground_side_beyond_range_over_10": 70,
+  "over_30": 0,
+  "weapon_side_from_plain_over_40": 0,
+  "over_25": 0,
+  "at_0": 0
+ }
+}

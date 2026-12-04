@@ -1,0 +1,70 @@
+{
+ "BD195A": {
+  "mask": "/home/user/workspace/mw/hires/BD195A/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask (shaft as picked) - 3600x6400.png",
+  "sha256": "d1b208e9faf456f93ba87f749b036c9596e21b45e198722613eabe7456e26ae8",
+  "sha256_before": "4f9eb8c7e9f4265a3eedb1c0f8b3cc113a4af6819a8010d776c199a483913834",
+  "changed_px": 181,
+  "changed_outside_boxes_px": 0,
+  "raised_px": 178,
+  "lowered_px": 3,
+  "mask_0_where_picture_is_not_ground_px": 0,
+  "reduced_against_the_cover_before": {
+   "iou": 0.999856,
+   "flips": 49,
+   "bitten": 0,
+   "mean_dev": 0.00094,
+   "largest_dev": 0.2242
+  },
+  "reduced_against_the_cover_after": {
+   "iou": 0.999856,
+   "flips": 49,
+   "bitten": 0,
+   "mean_dev": 0.00095,
+   "largest_dev": 0.2242
+  },
+  "picture_sha256": "7fc3a10bda551bf104bf5e4f6fe5607141011258820e8b34ccd2b0e837af9368",
+  "closed_mask_sha256_not_rewritten": "da7776f34048079dca374e8370b5d0b72243e9ae500ff3361afe719db7f03bba",
+  "boxes": [
+   [
+    2084,
+    3415,
+    2096,
+    3592
+   ]
+  ]
+ },
+ "BD195B": {
+  "mask": "/home/user/workspace/mw/hires/BD195B/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask (shaft with invented marks) - 3600x6400.png",
+  "sha256": "d1b208e9faf456f93ba87f749b036c9596e21b45e198722613eabe7456e26ae8",
+  "sha256_before": "4f9eb8c7e9f4265a3eedb1c0f8b3cc113a4af6819a8010d776c199a483913834",
+  "changed_px": 181,
+  "changed_outside_boxes_px": 0,
+  "raised_px": 178,
+  "lowered_px": 3,
+  "mask_0_where_picture_is_not_ground_px": 0,
+  "reduced_against_the_cover_before": {
+   "iou": 0.999856,
+   "flips": 49,
+   "bitten": 0,
+   "mean_dev": 0.00094,
+   "largest_dev": 0.2242
+  },
+  "reduced_against_the_cover_after": {
+   "iou": 0.999856,
+   "flips": 49,
+   "bitten": 0,
+   "mean_dev": 0.00095,
+   "largest_dev": 0.2242
+  },
+  "picture_sha256": "410690ca1020886682a45ad10f7d4a02bea09b4e43870cb56064b5ddc9687620",
+  "closed_mask_sha256_not_rewritten": "da7776f34048079dca374e8370b5d0b72243e9ae500ff3361afe719db7f03bba",
+  "boxes": [
+   [
+    2084,
+    3415,
+    2096,
+    3592
+   ]
+  ]
+ }
+}

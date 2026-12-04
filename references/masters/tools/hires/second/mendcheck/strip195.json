@@ -1,0 +1,58 @@
+{
+ "BD195A": {
+  "cover_size": [
+   2160,
+   3840
+  ],
+  "mask_size": [
+   3600,
+   6400
+  ],
+  "bicubic (OpenCV), the maker's way": {
+   "px_my_own_mend_changes": 181,
+   "px_where_my_mend_differs_from_the_file": 0,
+   "largest_difference": 0,
+   "px_in_the_box_still_on_the_other_side_of_half_cover_than_the_enlarged_cover": 0
+  },
+  "bicubic (Pillow)": {
+   "px_my_own_mend_changes": 186,
+   "px_where_my_mend_differs_from_the_file": 186,
+   "largest_difference": 8,
+   "px_in_the_box_still_on_the_other_side_of_half_cover_than_the_enlarged_cover": 11
+  },
+  "Lanczos (Pillow)": {
+   "px_my_own_mend_changes": 200,
+   "px_where_my_mend_differs_from_the_file": 201,
+   "largest_difference": 7,
+   "px_in_the_box_still_on_the_other_side_of_half_cover_than_the_enlarged_cover": 25
+  }
+ },
+ "BD195B": {
+  "cover_size": [
+   2160,
+   3840
+  ],
+  "mask_size": [
+   3600,
+   6400
+  ],
+  "bicubic (OpenCV), the maker's way": {
+   "px_my_own_mend_changes": 181,
+   "px_where_my_mend_differs_from_the_file": 0,
+   "largest_difference": 0,
+   "px_in_the_box_still_on_the_other_side_of_half_cover_than_the_enlarged_cover": 0
+  },
+  "bicubic (Pillow)": {
+   "px_my_own_mend_changes": 186,
+   "px_where_my_mend_differs_from_the_file": 186,
+   "largest_difference": 8,
+   "px_in_the_box_still_on_the_other_side_of_half_cover_than_the_enlarged_cover": 11
+  },
+  "Lanczos (Pillow)": {
+   "px_my_own_mend_changes": 200,
+   "px_where_my_mend_differs_from_the_file": 201,
+   "largest_difference": 7,
+   "px_in_the_box_still_on_the_other_side_of_half_cover_than_the_enlarged_cover": 25
+  }
+ }
+}

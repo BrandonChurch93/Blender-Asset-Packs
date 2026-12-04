@@ -1,0 +1,126 @@
+{
+ "SW187 blade": {
+  "window": [
+   1892,
+   860,
+   2012,
+   960
+  ],
+  "specks_over_10": 18,
+  "specks_over_30": 0,
+  "specks_over_30_brighter_than_plain": 0,
+  "speck_brightness_low_high": null,
+  "weapon_side_over_40": 41,
+  "weapon_side_over_60": 0,
+  "weapon_side_over_40_darker_than_plain": 5,
+  "px_at_0_0_0": 0,
+  "px_at_0_0_0_in_plain": 0,
+  "darkest_built": 87,
+  "darkest_plain": 82,
+  "lock_in_window": {
+   "largest": 0.44,
+   "px_over_12": 0
+  }
+ },
+ "SW190 edge": {
+  "window": [
+   767,
+   1522,
+   887,
+   1622
+  ],
+  "specks_over_10": 2,
+  "specks_over_30": 0,
+  "specks_over_30_brighter_than_plain": 0,
+  "speck_brightness_low_high": null,
+  "weapon_side_over_40": 32,
+  "weapon_side_over_60": 0,
+  "weapon_side_over_40_darker_than_plain": 19,
+  "px_at_0_0_0": 0,
+  "px_at_0_0_0_in_plain": 0,
+  "darkest_built": 96,
+  "darkest_plain": 93,
+  "lock_in_window": {
+   "largest": 0.68,
+   "px_over_12": 0
+  }
+ },
+ "TR94 lower_left": {
+  "window": [
+   1562,
+   6003,
+   1682,
+   6103
+  ],
+  "specks_over_10": 97,
+  "specks_over_30": 30,
+  "specks_over_30_brighter_than_plain": 30,
+  "speck_brightness_low_high": [
+   135,
+   180
+  ],
+  "weapon_side_over_40": 16,
+  "weapon_side_over_60": 0,
+  "weapon_side_over_40_darker_than_plain": 15,
+  "px_at_0_0_0": 55,
+  "px_at_0_0_0_in_plain": 0,
+  "darkest_built": 0,
+  "darkest_plain": 11,
+  "lock_in_window": {
+   "largest": 12.6,
+   "px_over_12": 2
+  }
+ },
+ "TR94 lower_right": {
+  "window": [
+   2006,
+   5960,
+   2126,
+   6060
+  ],
+  "specks_over_10": 63,
+  "specks_over_30": 16,
+  "specks_over_30_brighter_than_plain": 16,
+  "speck_brightness_low_high": [
+   138,
+   198
+  ],
+  "weapon_side_over_40": 2,
+  "weapon_side_over_60": 0,
+  "weapon_side_over_40_darker_than_plain": 2,
+  "px_at_0_0_0": 31,
+  "px_at_0_0_0_in_plain": 0,
+  "darkest_built": 0,
+  "darkest_plain": 11,
+  "lock_in_window": {
+   "largest": 11.32,
+   "px_over_12": 0
+  }
+ },
+ "BD77 upper_limb": {
+  "window": [
+   2973,
+   1274,
+   3093,
+   1374
+  ],
+  "specks_over_10": 42,
+  "specks_over_30": 23,
+  "specks_over_30_brighter_than_plain": 0,
+  "speck_brightness_low_high": [
+   28,
+   56
+  ],
+  "weapon_side_over_40": 24,
+  "weapon_side_over_60": 1,
+  "weapon_side_over_40_darker_than_plain": 0,
+  "px_at_0_0_0": 0,
+  "px_at_0_0_0_in_plain": 0,
+  "darkest_built": 19,
+  "darkest_plain": 68,
+  "lock_in_window": {
+   "largest": 1.52,
+   "px_over_12": 0
+  }
+ }
+}

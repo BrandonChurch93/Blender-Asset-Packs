@@ -145,7 +145,7 @@
   "mask_px_raised_from_0_to_1": 28988,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 992,
-  "closed_mask_px_raised_from_0_to_1": 25189,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -279,17 +279,183 @@
  "seconds": 31.8,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer front view outline mask closed for tracing - 3600x6400.png",
-  "pinholes_before_after": [
-   335,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   3600,
+   6400
   ],
-  "specks_before_after": [
-   43,
-   0
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 9874,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 1385,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.999386
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 0,
+  "px_added_at_half_cover": 9874,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 1825,
+  "largest_places": [
+   {
+    "box": [
+     1697,
+     3934,
+     1700,
+     4204
+    ],
+    "px": 541
+   },
+   {
+    "box": [
+     1697,
+     4228,
+     1700,
+     4334
+    ],
+    "px": 214
+   },
+   {
+    "box": [
+     1702,
+     4372,
+     1703,
+     4570
+    ],
+    "px": 198
+   },
+   {
+    "box": [
+     3129,
+     2792,
+     3177,
+     2854
+    ],
+    "px": 124
+   },
+   {
+    "box": [
+     607,
+     3118,
+     622,
+     3168
+    ],
+    "px": 112
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 61,
+  "raised_clump_widest_px": 3.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 1053,
+   "after": 4,
+   "real_openings_before": 0,
+   "real_openings_after": 0,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 0,
+   "real_openings_px_after": 0,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": null,
+   "thin_holes_kept_by_the_rule": [],
+   "slits_before": 1053,
+   "slits_after": 0,
+   "slits_shut": 1053,
+   "slits_shut_in_part": 0,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 0,
+   "slits_over_200_shut_or_now_200_or_under": 0,
+   "slits_over_200_list": [],
+   "small_slits_before": 1053,
+   "small_slits_shut": 1053,
+   "small_slits_shut_px": 2963,
+   "small_slits_shut_in_part": 0,
+   "small_slits_shut_in_part_px_raised": 0,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 983,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 4,
+   "new_px_in_sum": 58,
+   "new_largest_px": 21,
+   "new_deeper_than_2": 0,
+   "new_deeper_than_2_list": [],
+   "new_five_largest": [
+    {
+     "box": [
+      1698,
+      4573,
+      1701,
+      4580
+     ],
+     "px": 21,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1639,
+      6020,
+      1643,
+      6024
+     ],
+     "px": 16,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1941,
+      3665,
+      1944,
+      3669
+     ],
+     "px": 12,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      583,
+      3064,
+      586,
+      3067
+     ],
+     "px": 9,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 573,
+   "after": 28,
+   "joined": 545,
+   "specks_6_or_under_before": 554,
+   "specks_6_or_under_after": 27,
+   "under_200_px_before": 571,
+   "under_200_px_after": 27,
+   "largest_px_before": 6260836,
+   "largest_px_after": 6272179
+  },
+  "raised_px_on_exact_ground": 0,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 9874,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 0,
+  "real_openings_guarded_px_put_back": 0,
+  "real_openings_guarded_list": [],
+  "bridges_put_back": 0,
+  "bridges_put_back_px": 0,
+  "largest_bridge_put_back_px": 0,
+  "guard_rounds": 0,
+  "counted_on_the_file_read_back": true,
+  "sha256": "97416b0e3989995fb82bb905b15ab40386462fa5da5771edb4ca8c4ae50e40c7",
+  "plain_mask_sha256": "85056dd23ec92ac18d0a560ebc840bd9295e19944a365af556bce02279dd1172"
  },
  "crops": [
   {
@@ -408,5 +574,9 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 335,
+  "specks_6_or_under": 43
  }
 }

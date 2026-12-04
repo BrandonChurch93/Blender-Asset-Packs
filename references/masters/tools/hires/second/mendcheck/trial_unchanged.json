@@ -1,0 +1,447 @@
+{
+ "TR94": {
+  "code": "TR94",
+  "run_at": "2026-12-04 02:38:48 AM MST",
+  "before_dir": "/home/user/workspace/mw/hires/second/mendcheck/before/TR94/",
+  "after_dir": "/home/user/workspace/mw/hires/TR94/out/",
+  "boxes_mode": "named",
+  "files": {
+   "picture": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view at rendered resolution - 3600x6400.png",
+   "mask": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask - 3600x6400.png",
+   "mask_closed": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask closed for tracing - 3600x6400.png"
+  },
+  "sha256": {
+   "before": {
+    "picture": "d0ddff82782843f4e603ba9c85ba00fc419ed2ffbf091c0f2328498e03c9c785",
+    "mask": "baa066e7167f2652577edbd180f08cf1a0b4a8b467023f5f84aa9bb1d0bd74db",
+    "mask_closed": "52a4e51ef5e99d98a54b7dc7cfa8e818417f35ec55d65c887a1362837f25af80"
+   },
+   "after": {
+    "picture": "d0ddff82782843f4e603ba9c85ba00fc419ed2ffbf091c0f2328498e03c9c785",
+    "mask": "baa066e7167f2652577edbd180f08cf1a0b4a8b467023f5f84aa9bb1d0bd74db",
+    "mask_closed": "52a4e51ef5e99d98a54b7dc7cfa8e818417f35ec55d65c887a1362837f25af80",
+    "measures": "33d9f26ea151b6cbfc5322a2befbacf138daeba0814c08da3306b0fd2106c629"
+   }
+  },
+  "changed_px": 0,
+  "named_boxes_mend_json": [],
+  "mend_json_sha256": "63fb5ebff83ff718499b228f4a16f1fddeba3930dea2619b8e4477b2bdc1a2cb",
+  "approved_picture": {
+   "file": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet final picture - 2160x3840.png",
+   "sha256": "aacf5d91ae6cd0cbc6e6a3294e9afd69946cf27a213bcc312b944494b130cf36",
+   "alpha_file": "/home/user/workspace/mw/TR94/final_alpha.png",
+   "alpha_sha256": "c1ff93ac305344e9ee9f62650e525cdd5b6d61d5caf15778847663c556dc11c6",
+   "alpha_0_but_not_ground_px": 0
+  },
+  "changed_px_in_named_boxes": 0,
+  "changed_px_outside_named_boxes": 0,
+  "cond1": {
+   "where": "whole picture",
+   "changed_px": 0,
+   "by_mask_before": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   },
+   "weapon_side_changed_px": 0,
+   "by_closed_mask_before": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   }
+  },
+  "cond2": {
+   "where": "whole picture",
+   "allow_levels": 1.0,
+   "verdict_by": "L4",
+   "L4": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0
+   },
+   "L3": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0
+   },
+   "BC": {
+    "px_outside": 0,
+    "largest_outside_levels": 0.0
+   }
+  },
+  "cond3": {
+   "where": "whole picture",
+   "mask": {
+    "file_same": true,
+    "px_differ": 0,
+    "px_differ_outside_named_boxes": 0,
+    "px_crossing_half_cover": 0
+   },
+   "mask_closed": {
+    "file_same": true,
+    "px_differ": 0,
+    "px_differ_outside_named_boxes": 0,
+    "px_crossing_half_cover": 0
+   },
+   "picture_px_changed_at_half_cover_or_more": 0,
+   "picture_px_changed_at_half_cover_or_more_closed_mask": 0
+  },
+  "cond4": {
+   "after": {
+    "mask_0_not_ground_px": 0,
+    "closed_mask_0_not_ground_px": 0,
+    "mask_over_0_but_exact_ground_px": 557
+   },
+   "before": {
+    "mask_0_not_ground_px": 0,
+    "closed_mask_0_not_ground_px": 0,
+    "mask_over_0_but_exact_ground_px": 557
+   }
+  },
+  "cond5": {
+   "noblend_rule2": {
+    "before": {
+     "off_ground_px": 7698,
+     "px": 3758,
+     "over_10": 1308,
+     "over_30": 101,
+     "over_10_brighter": 1277,
+     "over_10_darker": 31,
+     "largest": 97.4
+    },
+    "after": {
+     "off_ground_px": 7698,
+     "px": 3758,
+     "over_10": 1308,
+     "over_30": 101,
+     "over_10_brighter": 1277,
+     "over_10_darker": 31,
+     "largest": 97.4
+    },
+    "plain_enlargement_L4_with_the_mask_after": {
+     "off_ground_px": 11335,
+     "px": 4080,
+     "over_10": 169,
+     "over_30": 0,
+     "over_10_brighter": 168,
+     "over_10_darker": 1,
+     "largest": 23.0
+    }
+   },
+   "speck4": {
+    "before": {
+     "brighter": 43,
+     "darker": 0,
+     "px": 43,
+     "brighter_mask_8_or_less": 42,
+     "darker_mask_8_or_less": 0,
+     "largest_brighter": 69.0,
+     "largest_darker": 0
+    },
+    "after": {
+     "brighter": 43,
+     "darker": 0,
+     "px": 43,
+     "brighter_mask_8_or_less": 42,
+     "darker_mask_8_or_less": 0,
+     "largest_brighter": 69.0,
+     "largest_darker": 0
+    }
+   },
+   "at_places": [],
+   "places_left_noblend_over_10": [
+    {
+     "px": 128,
+     "box": [
+      1934,
+      2816,
+      1935,
+      2944
+     ]
+    },
+    {
+     "px": 128,
+     "box": [
+      1934,
+      2688,
+      1935,
+      2816
+     ]
+    },
+    {
+     "px": 109,
+     "box": [
+      1934,
+      2944,
+      1935,
+      3072
+     ]
+    }
+   ],
+   "places_left_speck4": [
+    {
+     "px": 14,
+     "box": [
+      1581,
+      6016,
+      1633,
+      6079
+     ]
+    },
+    {
+     "px": 10,
+     "box": [
+      2059,
+      5924,
+      2114,
+      6016
+     ]
+    },
+    {
+     "px": 9,
+     "box": [
+      1999,
+      6053,
+      2034,
+      6085
+     ]
+    }
+   ]
+  },
+  "cond6": {
+   "file_before": {
+    "mean": 0.1177,
+    "p999": 0.96,
+    "largest": 17.36,
+    "px_over_largest_limit": 5,
+    "outline_overlap": 0.99997,
+    "farthest_outside_frame_px": 0.84,
+    "lock_pass": false,
+    "lock_flags": {
+     "size_ok": true,
+     "corner_ok": true,
+     "mean_ok": true,
+     "p999_ok": true,
+     "max_ok": false,
+     "iou_ok": true,
+     "outside_ok": true,
+     "not_bitten_ok": true
+    }
+   },
+   "file_after": {
+    "mean": 0.1177,
+    "p999": 0.96,
+    "largest": 17.36,
+    "px_over_largest_limit": 5,
+    "outline_overlap": 0.99997,
+    "farthest_outside_frame_px": 0.84,
+    "lock_pass": false,
+    "lock_flags": {
+     "size_ok": true,
+     "corner_ok": true,
+     "mean_ok": true,
+     "p999_ok": true,
+     "max_ok": false,
+     "iou_ok": true,
+     "outside_ok": true,
+     "not_bitten_ok": true
+    }
+   },
+   "worse_in_file": [],
+   "mine_after": {
+    "mean": [
+     0.1171,
+     0.1167,
+     0.1175
+    ],
+    "p999": [
+     0.96,
+     0.56,
+     0.6
+    ],
+    "largest": [
+     16.96,
+     17.0,
+     17.36
+    ],
+    "mean_worst": 0.1175,
+    "mean_worst_single_precision": 0.1177,
+    "p999_worst": 0.96,
+    "largest_worst": 17.36,
+    "weapon_px": 2425857,
+    "px_over_largest_limit": 5,
+    "outline_overlap": 0.99997
+   },
+   "mine_before": {
+    "mean": [
+     0.1171,
+     0.1167,
+     0.1175
+    ],
+    "p999": [
+     0.96,
+     0.56,
+     0.6
+    ],
+    "largest": [
+     16.96,
+     17.0,
+     17.36
+    ],
+    "mean_worst": 0.1175,
+    "mean_worst_single_precision": 0.1177,
+    "p999_worst": 0.96,
+    "largest_worst": 17.36,
+    "weapon_px": 2425857,
+    "px_over_largest_limit": 5,
+    "outline_overlap": 0.99997
+   },
+   "mine_agrees_with_file_after": {
+    "mean": true,
+    "p999": true,
+    "largest": true,
+    "px_over_largest_limit": true,
+    "outline_overlap": true
+   },
+   "mine_after_over_every_not_ground_frame_px": {
+    "mean": [
+     0.1171,
+     0.1167,
+     0.1175
+    ],
+    "p999": [
+     0.96,
+     0.56,
+     0.6
+    ],
+    "largest": [
+     16.96,
+     17.0,
+     17.36
+    ],
+    "mean_worst": 0.1175,
+    "mean_worst_single_precision": 0.1177,
+    "p999_worst": 0.96,
+    "largest_worst": 17.36,
+    "weapon_px": 2425857,
+    "px_over_largest_limit": 5
+   },
+   "weapon_px_rule": "frame pixels where the approved picture's outline (final_alpha.png) is over 0"
+  },
+  "cond7": {
+   "picture_after": {
+    "signature_ok": true,
+    "width": 3600,
+    "height": 6400,
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunk_kinds": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "idat_chunks": 1210,
+    "bad_crc": 0,
+    "bytes": 9919249,
+    "trailing_bytes": 0,
+    "first_chunk": "IHDR",
+    "last_chunk": "IEND"
+   },
+   "picture_before": {
+    "signature_ok": true,
+    "width": 3600,
+    "height": 6400,
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunk_kinds": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "idat_chunks": 1210,
+    "bad_crc": 0,
+    "bytes": 9919249,
+    "trailing_bytes": 0,
+    "first_chunk": "IHDR",
+    "last_chunk": "IEND"
+   },
+   "masks_after": {
+    "mask": {
+     "signature_ok": true,
+     "width": 3600,
+     "height": 6400,
+     "bit_depth": 8,
+     "colour_type": 0,
+     "interlace": 0,
+     "chunk_kinds": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+     ],
+     "idat_chunks": 27,
+     "bad_crc": 0,
+     "bytes": 215985,
+     "trailing_bytes": 0,
+     "first_chunk": "IHDR",
+     "last_chunk": "IEND"
+    },
+    "mask_closed": {
+     "signature_ok": true,
+     "width": 3600,
+     "height": 6400,
+     "bit_depth": 8,
+     "colour_type": 0,
+     "interlace": 0,
+     "chunk_kinds": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+     ],
+     "idat_chunks": 24,
+     "bad_crc": 0,
+     "bytes": 196555,
+     "trailing_bytes": 0,
+     "first_chunk": "IHDR",
+     "last_chunk": "IEND"
+    }
+   }
+  },
+  "grey_pits": {
+   "changed_px_in_pinholes_of_the_outline_mask": 0,
+   "of_them_pulled_toward_ground_by_over_10": 0,
+   "of_them_exact_ground_now": 0,
+   "dent_px": 0,
+   "dent_groups": 0,
+   "dent_by_closed_mask": {
+    "mask 0": 0,
+    "mask 1": 0,
+    "mask 2 to 7": 0,
+    "mask 8 to 127": 0,
+    "mask 128 to 255 (weapon side)": 0
+   },
+   "dent_places": [],
+   "pit_px_before": 163,
+   "pit_px_after": 163,
+   "pit_px_new": 0,
+   "pit_px_gone": 0
+  },
+  "places_most_changed": [],
+  "look_boxes": [],
+  "verdicts": [
+   "TR94    changed             0 pixels changed",
+   "TR94    cond 1        PASS  whole picture: 0 changed; on the weapon side (mask 128 or more): 0; at mask 0: 0, 1: 0, 2 to 7: 0, 8 to 127: 0",
+   "TR94    cond 2        PASS  whole picture: changed pixels not between ground and the plain enlargement (1 level allowed): L4 0 px (largest 0.0 levels beyond) <- verdict; L3 0 (0.0); BC 0 (0.0)",
+   "TR94    cond 3        PASS  whole picture: outline mask file byte for byte the same (0 px differ), closed mask file byte for byte the same (0 px differ); picture pixels at half cover or more that changed: 0 (by the closed mask: 0)",
+   "TR94    cond 4        PASS  whole picture: pixels with mask 0 that are not 110,110,112: outline mask 0, closed mask 0 (before: 0 and 0); mask over 0 but exact ground: 557 (before 557)",
+   "TR94    cond 5        LEFT  whole picture, before -> after: noblend's rule more than 10 beyond: 1308 -> 1308 (the plain enlargement itself has 169), more than 30: 101 -> 101; speck4's rule: 43 -> 43 (brighter 43 -> 43, darker 0 -> 0)",
+   "TR94    cond 6        PASS  measures.json before -> after: mean 0.1177 -> 0.1177, 99.9th 0.960 -> 0.960, largest 17.36 -> 17.36, px over the limit of 12: 5 -> 5, outline overlap 0.999970 -> 0.999970, farthest outside 0.840 -> 0.840; nothing worse",
+   "TR94    cond 6        PASS  my own measure of the picture after (reduced by area averaging, over the weapon's 2425857 frame px): mean 0.1175 in double precision (0.1177 summed in single precision as the file does), 99.9th 0.960, largest 17.36, px over 12: 5, overlap 0.999970; agrees with the file (my measure before: mean 0.1175, 99.9th 0.960, largest 17.36, px over 12: 5)",
+   "TR94    cond 7        PASS  picture: PNG 3600 x 6400 (before 3600 x 6400), 8 bit, colour type 2 (2 = RGB, no alpha), chunks IDAT IEND IHDR, 9919249 bytes (before 9919249); masks: colour type 0 and 0 (0 = grey), 8 bit, chunks IDAT IEND IHDR",
+   "TR94    grey pits     PASS  added check, not one of the seven: changed pixels in pinholes of the outline mask (under 128 where the closed mask says weapon): 0, of them pulled toward the ground by over 10 levels: 0 (exact ground now: 0); dents (pulled over 10 toward the ground among neighbours that stay far off it): 0 px in 0 groups; grey pits in the whole picture 163 -> 163 (new 0, gone 0)"
+  ]
+ }
+}

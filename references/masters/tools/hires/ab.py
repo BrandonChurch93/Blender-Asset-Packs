@@ -231,7 +231,9 @@ def label(img, text):
 
 
 WINDOWS = dict(SW127=[("left flank of the V", [1690, 6040, 1840, 6140]), ("lower left of the crystal", [1530, 6040, 1680, 6140]), ("rose-gold tip", [2255, 1100, 2305, 1150])],
-               BD77=[("lower tip, right run", [2440, 6050, 2590, 6150]), ("lower tip, left run", [2290, 6050, 2440, 6150])])
+               BD77=[("lower tip, right run", [2440, 6050, 2590, 6150]), ("lower tip, left run", [2290, 6050, 2440, 6150])],
+               TR94=[("lower end, left flank", [1562, 6003, 1682, 6103]), ("lower end, right flank", [2006, 5960, 2126, 6060]), ("bottom edge", [1760, 6060, 1900, 6160]),
+                     ("left rim of the box", [1480, 5870, 1600, 5970]), ("right rim of the box", [2060, 5870, 2180, 5970])])
 
 
 def cmd_try(code):
@@ -510,31 +512,58 @@ def window_max(sel, size=41):
 
 
 def cmd_counts(code):
-    """Edge specks, counted, not mended. Reads only; writes ../ab_counts.json."""
+    """Edge specks, counted, not mended. Reads only; writes ../ab_counts.json.
+    GROUND-SIDE SPECK ("narrow sort"): a pixel of the true outside (ground region at half cover of more than 600 px) with
+    mask 0 or 1 of 255 that is more than N levels outside the span exact ground..plain enlargement at that pixel AND more
+    than N beyond the approved picture's lowest/highest value within one frame pixel (3 x 3), in any channel. N = 10, 30.
+    "any mask value" = the same test on every true-outside pixel under half cover, to give the share by mask value.
+    WEAPON SIDE: a pixel at half cover or more within 2.0 px of the half-cover line whose largest channel difference from
+    the plain enlargement is over 40 (over 60).
+    CLUSTER: counted pixels joined when a 41 x 41 px square around one touches the square around another.
+    "plain enlargement" = INTER_LANCZOS4 of the 8-bit approved picture, rounded to 8 bits."""
     D = load(code); old = D["H8"]; m8 = D["m8"]
     D["outside"], D["small_ground_px"], D["outside_regions"], D["small_regions"] = true_outside(m8)
     Hi = old.astype(np.int16)
     beyond = np.maximum((Hi - D["hi"]).max(axis=2), (D["lo"] - Hi).max(axis=2))
     slo = np.minimum(D["U8"], g8); shi = np.maximum(D["U8"], g8)
     outspan = np.maximum((Hi - shi).max(axis=2), (slo.astype(np.int16) - Hi).max(axis=2))
-    e = np.minimum(beyond, outspan) * (D["outside"] & (m8 <= 1)); del beyond, outspan, Hi
+    ew = np.minimum(beyond, outspan) * (D["outside"] & (m8 < 128)); del beyond, outspan
+    e = ew * (m8 <= 1)
     s10, s30 = e > 10, e > 30
+    paler = Hi.sum(axis=2) > D["U8"].astype(np.int16).sum(axis=2)
+    black = (old == 0).all(axis=2) & ~(D["U8"] == 0).all(axis=2)
     c30, n30 = clusters(s30); w30, wb30 = window_max(s30)
+    c10, n10 = clusters(s10, n=1)
+    for c in c30 + c10:
+        x0, y0, x1, y1 = c["box"]
+        c["paler_than_plain"] = int((s30 if c in c30 else s10)[y0:y1, x0:x1][paler[y0:y1, x0:x1]].sum())
+        c["px_at_0_0_0_that_plain_has_not_within_20_px"] = int(black[max(0, y0 - 20):y1 + 20, max(0, x0 - 20):x1 + 20].sum())
+    wide = dict(over_10=int((ew > 10).sum()), over_30=int((ew > 30).sum()))
+    for T in (10, 30):
+        n = max(1, int((ew > T).sum()))
+        wide[f"over_{T}_share_at_mask_0"] = round(float(((ew > T) & (m8 == 0)).sum()) / n, 4)
+        wide[f"over_{T}_share_at_mask_1_or_less"] = round(float(((ew > T) & (m8 <= 1)).sum()) / n, 4)
+        wide[f"over_{T}_share_at_mask_8_or_less"] = round(float(((ew > T) & (m8 <= 8)).sum()) / n, 4)
     ins = (m8 >= 128).astype(np.uint8)
     band = (ins > 0) & (cv2.distanceTransform(ins, cv2.DIST_L2, 5) - 0.5 <= 2.0)
-    diff = np.abs(old.astype(np.int16) - D["U8"].astype(np.int16)).max(axis=2)
+    diff = np.abs(Hi - D["U8"].astype(np.int16)).max(axis=2)
     b60, b40 = band & (diff > 60), band & (diff > 40)
     c40, n40 = clusters(b40); c60, n60 = clusters(b60); w40, wb40 = window_max(b40)
     mc, _, _ = mask_class(m8, enlarged_alpha(D["alpha8"], (m8.shape[1], m8.shape[0])))
     L0, _ = lock3(old, D)
-    r = dict(ground_side_specks=dict(over_10=int(s10.sum()), over_30=int(s30.sum()), largest=int(e.max()), clusters_over_30=n30, largest_clusters_over_30=c30,
-                                     most_over_30_in_one_41_px_window=w30, that_window=wb30),
+    r = dict(ground_side_specks=dict(over_10=int(s10.sum()), over_30=int(s30.sum()), over_10_at_mask_0=int((s10 & (m8 == 0)).sum()), over_10_at_mask_1=int((s10 & (m8 == 1)).sum()),
+                                     over_10_paler_than_plain=int((s10 & paler).sum()), over_30_paler_than_plain=int((s30 & paler).sum()), largest=int(e.max()),
+                                     clusters_over_10=n10, largest_cluster_over_10=c10[0] if c10 else None, clusters_over_30=n30, largest_clusters_over_30=c30,
+                                     most_over_30_in_one_41_px_window=w30, that_window=wb30, same_test_at_any_mask_value_under_half_cover=wide),
              weapon_side=dict(band_px=int(band.sum()), over_60=int(b60.sum()), over_40=int(b40.sum()), clusters_over_40=n40, largest_clusters_over_40=c40, clusters_over_60=n60, largest_clusters_over_60=c60,
                               most_over_40_in_one_41_px_window=w40, that_window=wb40),
+             px_at_0_0_0_that_plain_has_not=int(black.sum()),
              mask=mc, lock=L0["whole"], true_outside=dict(regions=D["outside_regions"], small_regions_not_outside=D["small_regions"], px_under_half_cover_not_outside=D["small_ground_px"]))
-    print(f"{code}: specks over 10/30: {r['ground_side_specks']['over_10']}/{r['ground_side_specks']['over_30']} (largest {r['ground_side_specks']['largest']}), {n30} clusters over 30, most in one 41 px window {w30} at {wb30}; largest clusters: "
+    g = r["ground_side_specks"]
+    print(f"{code}: specks over 10/30: {g['over_10']}/{g['over_30']} (largest {g['largest']}; over 10 at mask 0: {g['over_10_at_mask_0']}, at mask 1: {g['over_10_at_mask_1']}; any mask value under half: {wide['over_10']}/{wide['over_30']}, share at mask 8 or less {wide['over_10_share_at_mask_8_or_less']}/{wide['over_30_share_at_mask_8_or_less']}), "
+          f"{n30} clusters over 30, most in one 41 px window {w30} at {wb30}; largest clusters: "
           + "; ".join(f"{c['box']} {c['px']}" for c in c30) + f" | weapon side within 2 px: over 60/40: {r['weapon_side']['over_60']}/{r['weapon_side']['over_40']}, {n40} clusters over 40, most in one 41 px window {w40} at {wb40}; largest: "
-          + "; ".join(f"{c['box']} {c['px']}" for c in c40) + f" | mask slits {mc['slit']['px']} px in {mc['slit']['groups']} groups ({mc['slit']['groups_of_10_px_or_more']} of 10+), ridges {mc['ridge']['px']} px in {mc['ridge']['groups']} ({mc['ridge']['groups_of_10_px_or_more']} of 10+); longest slits: "
+          + "; ".join(f"{c['box']} {c['px']}" for c in c40) + f" | at 0,0,0 where plain is not: {r['px_at_0_0_0_that_plain_has_not']} | mask slits {mc['slit']['px']} px in {mc['slit']['groups']} groups ({mc['slit']['groups_of_10_px_or_more']} of 10+), ridges {mc['ridge']['px']} px in {mc['ridge']['groups']} ({mc['ridge']['groups_of_10_px_or_more']} of 10+); longest slits: "
           + "; ".join(f"{c['box']} {c['px']}" for c in mc['slit']['largest'][:3]) + "; longest ridges: " + "; ".join(f"{c['box']} {c['px']}" for c in mc['ridge']['largest'][:3]), flush=True)
     p = os.path.join(h.OUT, "ab_counts.json"); o = json.load(open(p)) if os.path.exists(p) else {}
     o[code] = r; json.dump(o, open(p, "w"), indent=1)

@@ -743,38 +743,25 @@ def write_outputs(code, r, look_dir=None):
                 ox, oy = gap + c * (pw + gap), head + rr * (ch + lab + gap)
                 parts.append(arr[oy:oy + lab + ch, ox:ox + pw])
             Image.fromarray(np.vstack(parts)).save(os.path.join(look_dir, f"{code}_look_{k//2+1}.jpg"), quality=93)
-    # extra: the outline closed for tracing (pinholes and 1-pixel gaps in the approved cut-out's edge filled; nothing removed)
+    # extra: the outline closed for tracing = the plain hi-res mask, raised to 255 where a 2 px closing at half cover adds a pixel
+    # (closed.py, trickster_b_worker; its drop-in, mw/hires/second/closedcheck/DROP_IN.md). The same call is in final.py closed,
+    # which is the path that wrote the 19 closed masks in out/ after the mends (a build would solve the pictures again).
+    from closed import closed_from_plain                      # mw/hires/tools/closed.py
     a8 = r["alpha8"]
-    closed = cv2.morphologyEx(a8, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
-    FHh, FWw = a8.shape
-    ac = closed.astype(np.float32) / 255.0
-    sup = cv2.resize((closed > 0).astype(np.float32), (r["mask8"].shape[1], r["mask8"].shape[0]), interpolation=cv2.INTER_LINEAR) > 0
-    ah = np.clip(cv2.resize(ac, (r["mask8"].shape[1], r["mask8"].shape[0]), interpolation=cv2.INTER_CUBIC), 0, 1)
-    for it in range(MASK_ITERS):
-        ah[~sup] = 0
-        ah += cv2.resize(ac - down(ah, (FWw, FHh)), (ah.shape[1], ah.shape[0]), interpolation=cv2.INTER_CUBIC)
-        np.clip(ah, 0, 1, out=ah)
-    ah[~sup] = 0
-    closed_h = back(np.clip(ah * 255 + 0.5, 0, 255).astype(np.uint8))
-    offg_ = (H8 != G.astype(np.uint8)).any(axis=2)          # the same rule as for the first mask: mask 0 means exactly ground
-    if r.get("offg_raise") is not None:
-        offg_ |= back(r["offg_raise"])                      # as for the first mask: a mend does not change the masks
-    raised_c = int(((closed_h == 0) & offg_).sum())
-    closed_h[(closed_h == 0) & offg_] = 1
-    r["m"]["mask_rule"].update(closed_mask_px_raised_from_0_to_1=raised_c, closed_mask_0_but_not_ground_px=int(((closed_h == 0) & (H8 != G.astype(np.uint8)).any(axis=2)).sum()))
-    del offg_
+    plain_h = mask8                                           # the plain mask EXACTLY as written to the file (= back(r["mask8"]), after its "raised from 0 to 1" step)
+    ground_h = (H8 == G.astype(np.uint8)).all(axis=2)         # file orientation, like plain_h
+    closed_h, cf = closed_from_plain(plain_h, ground=ground_h)   # gap=2, value=255, guard='cuts'; asserts the rule
+    r["m"]["mask_rule"].update(closed_mask_px_raised_from_0_to_1=0,   # the closed mask has no such step of its own: it is the plain mask plus raised pixels
+                               closed_mask_0_but_not_ground_px=cf["closed_0_but_not_ground_px"])
     p_closed = os.path.join(od, f"{stem} front view outline mask closed for tracing{tag} - {W_}x{H_}.png")
     wr(p_closed, closed_h)
+    r["m"]["closed_mask"] = dict(file=os.path.basename(p_closed), **cf)
     def tiny(binary):
         n1, _, st1, _ = cv2.connectedComponentsWithStats(1 - binary, connectivity=4)
         n2, _, st2, _ = cv2.connectedComponentsWithStats(binary, connectivity=8)
         return int((st1[1:, cv2.CC_STAT_AREA] <= 6).sum()), int((st2[1:, cv2.CC_STAT_AREA] <= 6).sum())
-    b0, b1 = (a8 > 127).astype(np.uint8), (closed > 127).astype(np.uint8)
-    r["m"]["closed_mask"] = dict(file=os.path.basename(p_closed), pinholes_before_after=[tiny(b0)[0], tiny(b1)[0]],
-                                 specks_before_after=[tiny(b0)[1], tiny(b1)[1]], frame_px_added_at_half_level=int((b1 & ~b0).sum()),
-                                 frame_px_removed=int((b0 & ~b1).sum()),
-                                 iou_with_approved_outline=round(float((b0 & b1).sum() / max(1, (b0 | b1).sum())), 6))
-    del ah, sup
+    b0 = (a8 > 127).astype(np.uint8)                          # the approved cut-out at frame size, at half cover: its own pinholes and specks
+    r["m"]["approved_outline_edge"] = dict(pinholes_6_or_under=tiny(b0)[0], specks_6_or_under=tiny(b0)[1])
     m = r["m"]
     m["crops"] = crops
     m["files"] = dict(picture=os.path.basename(p_pic), mask=os.path.basename(p_mask), sheet=os.path.basename(p_sheet),
@@ -825,7 +812,7 @@ def why_largest_line(code):
 def mend_lock_line(m):
     """One line for the lock section when a place was mended: where the pixels over the limit for "largest" lie now."""
     e = m.get("edge_mend")
-    if not e:
+    if not e or e.get("rule") == "held solve":
         return []
     return [f"- After the mend (see \"Mended after the second look\" below): {e['px_over_largest_limit_in_mended_boxes']} of the pixels over the limit lie in the mended place, "
             f"largest {e['largest_in_mended_boxes']:.1f}; {e['px_over_largest_limit_elsewhere']} lie elsewhere" + (f", largest {e['largest_elsewhere']:.1f}" if e['px_over_largest_limit_elsewhere'] else f" (largest elsewhere {e['largest_elsewhere']:.1f}, inside the limit)") + ". "
@@ -836,7 +823,7 @@ def mend_lock_line(m):
 def mend_section(code, m):
     """Notes: the places mended after a look, with boxes and pixel counts, and the check that nothing else changed."""
     e = m.get("edge_mend")
-    if not e:
+    if not e or e.get("rule") == "held solve":
         return []
     L = ["", "## Mended after the second look (MEASURED)", ""]
     for n, j in enumerate(e["places"], 1):
@@ -884,6 +871,7 @@ def mend_section(code, m):
 def cmd_notes(code):
     """Write the notes from measures.json, plus seen.md (what was seen at full size) and reasons.json (why an area stayed enlarged-only)."""
     import datetime, zoneinfo
+    import final
     od = os.path.join(OUT, code, "out")
     m = json.load(open(os.path.join(od, "measures.json")))
     name = m["name"]
@@ -921,9 +909,9 @@ def cmd_notes(code):
          f"largest {r['max_worst']:.1f} (limit {LOCK['max']}): {yn(lk['max_ok'])}.",
          *([f"- The {r['px_over_largest_limit']} pixels over the limit for the largest difference sit in {len(r['places_over_largest_limit'])} place(s) (frame boxes): "
             + "; ".join(f"{p_['box']} ({p_['px']} px, up to {p_['largest']}" + (", on the outline" if p_['on_outline'] else ", inside the weapon") + ")" for p_ in r['places_over_largest_limit'])
-            + ". Each is a hard step of one pixel in the approved picture (a near-white or near-black pixel beside its opposite or beside the ground). At a size ratio of 5 to 3 the finer pixels straddle the approved ones, so such a step cannot be met exactly without going below 0 or above 255. The limit is not loosened: this is a FAIL on that one number."] if r.get('px_over_largest_limit') else []),
+            + ". Each is a hard step of one pixel in the approved picture (a near-white or near-black pixel beside its opposite or beside the ground). At a size ratio of 5 to 3 the finer pixels straddle the approved ones, so such a step cannot be met exactly without going below 0 or above 255. The limit is not loosened: this is a FAIL on that one number."] if r.get('px_over_largest_limit') and not final.held(m) else []),
          *mend_lock_line(m),
-         *why_largest_line(code),
+         *(final.lock_lines(code, m) if final.held(m) else why_largest_line(code)),
          f"- Not part of the lock, for the record. Reduced with other filters (Pillow, antialiased; largest channel per pixel, over the same weapon pixels): bicubic mean {of['bicubic']['this_picture']['mean']:.2f}, 99.9th {of['bicubic']['this_picture']['p999']:.0f}, largest {of['bicubic']['this_picture']['max']}; "
          f"Lanczos mean {of['lanczos']['this_picture']['mean']:.2f}, 99.9th {of['lanczos']['this_picture']['p999']:.0f}, largest {of['lanczos']['this_picture']['max']}. "
          f"The approved picture plainly enlarged and reduced the same way: bicubic mean {of['bicubic']['plain_enlargement']['mean']:.2f}, 99.9th {of['bicubic']['plain_enlargement']['p999']:.0f}, largest {of['bicubic']['plain_enlargement']['max']}; "
@@ -950,18 +938,12 @@ def cmd_notes(code):
                  + (f"; detail finer than the approved size (RMS) inside the box {a['fine_detail_rms_inside']:.2f}, round it {a['fine_detail_rms_round_it']:.2f}" if 'fine_detail_rms_inside' in a else "") + "."
                  + (" Seen (MEASURED by eye at 100 % and 300 %): " + area_seen[",".join(str(v) for v in a["box"])] if ",".join(str(v) for v in a["box"]) in area_seen else ""))
     L += mend_section(code, m)
-    cm = m["closed_mask"]
-    L += ["", "## The outline masks", "",
-          f"- One rule ties both masks to the picture: wherever a mask is 0, the picture is exactly 110, 110, 112 (MEASURED: {mr['mask_0_but_not_ground_px']} pixels break it in the first mask, {mr.get('closed_mask_0_but_not_ground_px', 0)} in the second). It is held from the mask's side, so the picture and the lock are not touched: "
-          f"{mr['mask_px_raised_from_0_to_1']:,} pixels whose mask rounded to 0 but whose colour is off the ground (the faint outer end of the soft edge, and pinholes) carry mask value 1 of 255 ({mr.get('closed_mask_px_raised_from_0_to_1', 0):,} in the second mask). The other way round is allowed: {mr['mask_over_0_and_exactly_ground_px']:,} pixels have a mask above 0 and are exactly ground.",
-          "- The first outline mask is the approved outline as it is: the approved picture's own cut-out at this size, soft edge kept. Reduced, it gives the approved outline back (numbers above). The second is for tracing.",
-          f"- The approved cut-out's edge is not clean at the pixel level: at half cover it has {cm['pinholes_before_after'][0]} pinholes and {cm['specks_before_after'][0]} loose specks of 6 pixels or fewer (MEASURED on the approved outline). They come from the cut-out, not from this step.",
-          f"- Extra file, for tracing: the same outline with gaps of one pixel closed (nothing removed, {cm['frame_px_added_at_half_level']:,} frame pixels added at half cover, none more than 1 frame pixel outside; pinholes {cm['pinholes_before_after'][1]}, specks {cm['specks_before_after'][1]}; "
-          f"intersection over union with the approved outline {cm['iou_with_approved_outline']:.4f}). The picture itself is not changed by it.", "",
-          "## What I saw at full size", "", seen, "",
-          "## The details sheet", ""]
+    L += final.mend_lines(code, m)
+    L += final.specks_lines(m)
+    L += final.mask_lines(code, m)
+    L += ["", "## What I saw at full size", "", seen, "", "## The details sheet", ""]
     for c in m["crops"]:
-        L.append(f"{c['n']}. {c['kind']}: frame box {c['frame_box']}.")
+        L.append(f"{c['n']}. {c['kind']}: frame box {c['frame_box']}." + (" " + c["note"] if c.get("note") else ""))
     L += ["", "## Sections used", ""]
     for s_ in m["sections"]:
         bf = s_['box_frame'] if m['size'][1] >= m['size'][0] else [s_['box_frame'][1], s_['box_frame'][0], s_['box_frame'][3], s_['box_frame'][2]]   # measures.json keeps the worked (turned) frame for a lying weapon

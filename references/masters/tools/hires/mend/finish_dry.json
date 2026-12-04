@@ -1,0 +1,537 @@
+{
+ "SW127": {
+  "boxes": [
+   [
+    1515,
+    5945,
+    1995,
+    6147
+   ]
+  ],
+  "lock_before": {
+   "whole": {
+    "px": 1436971,
+    "mean": 0.1227,
+    "p999": 1.64,
+    "largest": 17.92,
+    "px_over_12": 7,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 1408038,
+    "mean": 0.1218,
+    "p999": 1.6,
+    "largest": 16.48,
+    "px_over_12": 2
+   },
+   "inside_boxes": {
+    "px": 28933,
+    "mean": 0.1841,
+    "p999": 7.08,
+    "largest": 17.92,
+    "px_over_12": 5
+   }
+  },
+  "specks_before": {
+   "over_10": 1037,
+   "over_30": 86
+  },
+  "places": [
+   {
+    "box": [
+     1515,
+     5945,
+     1995,
+     6147
+    ],
+    "band_px": 8288,
+    "changed_px": 6919,
+    "changed_outside_box_px": 0,
+    "changed_weapon_side_px": 3873,
+    "changed_ground_side_px": 3046,
+    "largest_change": 92,
+    "before": {
+     "ground_side_beyond_approved_local_range_over_10": 427,
+     "ground_side_beyond_approved_local_range_over_30": 82,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 190,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 62,
+     "weapon_side_within_2_px_from_plain_over_40": 67,
+     "weapon_side_within_2_px_from_plain_over_25": 319,
+     "px_at_0_0_0": 100
+    },
+    "after": {
+     "ground_side_beyond_approved_local_range_over_10": 29,
+     "ground_side_beyond_approved_local_range_over_30": 0,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 1,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 0,
+     "weapon_side_within_2_px_from_plain_over_40": 18,
+     "weapon_side_within_2_px_from_plain_over_25": 139,
+     "px_at_0_0_0": 0
+    },
+    "lock_inside_before": {
+     "px": 28933,
+     "mean": 0.1841,
+     "p999": 7.08,
+     "largest": 17.92,
+     "px_over_12": 5
+    },
+    "lock_inside_after": {
+     "px": 28933,
+     "mean": 0.282,
+     "p999": 15.51,
+     "largest": 25.4,
+     "px_over_12": 66
+    }
+   }
+  ],
+  "lock_after_held_solve": {
+   "whole": {
+    "px": 1436971,
+    "mean": 0.1248,
+    "p999": 1.72,
+    "largest": 25.4,
+    "px_over_12": 68,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 1408038,
+    "mean": 0.1218,
+    "p999": 1.6,
+    "largest": 16.48,
+    "px_over_12": 2
+   },
+   "inside_boxes": {
+    "px": 28933,
+    "mean": 0.282,
+    "p999": 15.51,
+    "largest": 25.4,
+    "px_over_12": 66
+   }
+  },
+  "held_solve_changed_px": 6919,
+  "held_solve_changed_outside_boxes_px": 0,
+  "mask_0_but_not_ground_after_held_solve_px": 0,
+  "changed_outside_all_named_boxes_px": 0,
+  "ground_rule": {
+   "taken_px": 3,
+   "changed_px": 0,
+   "left_px": 3,
+   "rounds": 2,
+   "largest_change": 0,
+   "set_to_exact_ground_px": 0,
+   "changed_at_half_cover_or_more_px": 0,
+   "changed_in_pinholes_and_slits_px": 0,
+   "changed_where_mask_0_px": 0,
+   "mask_0_but_not_ground_px": 0,
+   "outside_regions": 2,
+   "small_regions_not_outside": 259,
+   "px_under_half_cover_not_outside": 1434,
+   "places": 0,
+   "largest_places": [],
+   "changed_px_ending_outside_the_span": 0,
+   "changed_inside_named_boxes_px": 0
+  },
+  "lock_after_both": {
+   "whole": {
+    "px": 1436971,
+    "mean": 0.1248,
+    "p999": 1.72,
+    "largest": 25.4,
+    "px_over_12": 68,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 1408038,
+    "mean": 0.1218,
+    "p999": 1.6,
+    "largest": 16.48,
+    "px_over_12": 2
+   },
+   "inside_boxes": {
+    "px": 28933,
+    "mean": 0.282,
+    "p999": 15.51,
+    "largest": 25.4,
+    "px_over_12": 66
+   }
+  },
+  "specks_after_held_solve": {
+   "over_10": 848,
+   "over_30": 24
+  },
+  "specks_after_both": {
+   "over_10": 848,
+   "over_30": 24
+  },
+  "changed_px_total": 6919,
+  "ground_rule_places": [
+   {
+    "box": [
+     2262,
+     1108,
+     2298,
+     1146
+    ],
+    "changed_by_ground_rule_px": 0,
+    "before": {
+     "ground_side_beyond_approved_local_range_over_10": 11,
+     "ground_side_beyond_approved_local_range_over_30": 5,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 7,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 3,
+     "weapon_side_within_2_px_from_plain_over_40": 4,
+     "weapon_side_within_2_px_from_plain_over_25": 6,
+     "px_at_0_0_0": 0
+    },
+    "after": {
+     "ground_side_beyond_approved_local_range_over_10": 11,
+     "ground_side_beyond_approved_local_range_over_30": 5,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 7,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 3,
+     "weapon_side_within_2_px_from_plain_over_40": 4,
+     "weapon_side_within_2_px_from_plain_over_25": 6,
+     "px_at_0_0_0": 0
+    }
+   }
+  ],
+  "staged": "/home/user/workspace/mw/hires/SW127/work/dry",
+  "right_flank_changed_px": 784
+ },
+ "BD77": {
+  "boxes": [
+   [
+    2243,
+    5901,
+    2669,
+    6147
+   ]
+  ],
+  "lock_before": {
+   "whole": {
+    "px": 1415808,
+    "mean": 0.1214,
+    "p999": 1.48,
+    "largest": 23.48,
+    "px_over_12": 3,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 1385710,
+    "mean": 0.121,
+    "p999": 1.4,
+    "largest": 5.28,
+    "px_over_12": 0
+   },
+   "inside_boxes": {
+    "px": 30098,
+    "mean": 0.1534,
+    "p999": 5.8,
+    "largest": 23.48,
+    "px_over_12": 3
+   }
+  },
+  "specks_before": {
+   "over_10": 905,
+   "over_30": 117
+  },
+  "places": [
+   {
+    "box": [
+     2243,
+     5901,
+     2669,
+     6147
+    ],
+    "band_px": 5603,
+    "changed_px": 4156,
+    "changed_outside_box_px": 0,
+    "changed_weapon_side_px": 3025,
+    "changed_ground_side_px": 1131,
+    "largest_change": 77,
+    "before": {
+     "ground_side_beyond_approved_local_range_over_10": 224,
+     "ground_side_beyond_approved_local_range_over_30": 43,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 206,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 43,
+     "weapon_side_within_2_px_from_plain_over_40": 11,
+     "weapon_side_within_2_px_from_plain_over_25": 156,
+     "px_at_0_0_0": 110
+    },
+    "after": {
+     "ground_side_beyond_approved_local_range_over_10": 0,
+     "ground_side_beyond_approved_local_range_over_30": 0,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 0,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 0,
+     "weapon_side_within_2_px_from_plain_over_40": 1,
+     "weapon_side_within_2_px_from_plain_over_25": 16,
+     "px_at_0_0_0": 0
+    },
+    "lock_inside_before": {
+     "px": 30098,
+     "mean": 0.1534,
+     "p999": 5.8,
+     "largest": 23.48,
+     "px_over_12": 3
+    },
+    "lock_inside_after": {
+     "px": 30098,
+     "mean": 0.1925,
+     "p999": 12.268,
+     "largest": 26.4,
+     "px_over_12": 34
+    }
+   }
+  ],
+  "lock_after_held_solve": {
+   "whole": {
+    "px": 1415808,
+    "mean": 0.1222,
+    "p999": 1.52,
+    "largest": 26.4,
+    "px_over_12": 34,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 1385710,
+    "mean": 0.121,
+    "p999": 1.4,
+    "largest": 5.28,
+    "px_over_12": 0
+   },
+   "inside_boxes": {
+    "px": 30098,
+    "mean": 0.1925,
+    "p999": 12.268,
+    "largest": 26.4,
+    "px_over_12": 34
+   }
+  },
+  "held_solve_changed_px": 4156,
+  "held_solve_changed_outside_boxes_px": 0,
+  "mask_0_but_not_ground_after_held_solve_px": 0,
+  "changed_outside_all_named_boxes_px": 0,
+  "ground_rule": {
+   "taken_px": 0,
+   "changed_px": 0,
+   "left_px": 0,
+   "rounds": 0,
+   "changed_at_half_cover_or_more_px": 0,
+   "changed_in_pinholes_and_slits_px": 0,
+   "changed_where_mask_0_px": 0,
+   "changed_px_ending_outside_the_span": 0,
+   "mask_0_but_not_ground_px": 0,
+   "changed_inside_named_boxes_px": 0
+  },
+  "lock_after_both": {
+   "whole": {
+    "px": 1415808,
+    "mean": 0.1222,
+    "p999": 1.52,
+    "largest": 26.4,
+    "px_over_12": 34,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 1385710,
+    "mean": 0.121,
+    "p999": 1.4,
+    "largest": 5.28,
+    "px_over_12": 0
+   },
+   "inside_boxes": {
+    "px": 30098,
+    "mean": 0.1925,
+    "p999": 12.268,
+    "largest": 26.4,
+    "px_over_12": 34
+   }
+  },
+  "specks_after_held_solve": {
+   "over_10": 699,
+   "over_30": 74
+  },
+  "specks_after_both": {
+   "over_10": 699,
+   "over_30": 74
+  },
+  "changed_px_total": 4156,
+  "staged": "/home/user/workspace/mw/hires/BD77/work/dry"
+ },
+ "TR94": {
+  "boxes": [
+   [
+    1500,
+    5890,
+    2160,
+    6165
+   ]
+  ],
+  "lock_before": {
+   "whole": {
+    "px": 2425857,
+    "mean": 0.1177,
+    "p999": 0.96,
+    "largest": 17.36,
+    "px_over_12": 5,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 2385192,
+    "mean": 0.1172,
+    "p999": 0.8,
+    "largest": 4.0,
+    "px_over_12": 0
+   },
+   "inside_boxes": {
+    "px": 40665,
+    "mean": 0.1483,
+    "p999": 5.893,
+    "largest": 17.36,
+    "px_over_12": 5
+   }
+  },
+  "specks_before": {
+   "over_10": 1308,
+   "over_30": 101
+  },
+  "places": [
+   {
+    "box": [
+     1500,
+     5890,
+     2160,
+     6165
+    ],
+    "band_px": 10146,
+    "changed_px": 8497,
+    "changed_outside_box_px": 0,
+    "changed_weapon_side_px": 4691,
+    "changed_ground_side_px": 3806,
+    "largest_change": 98,
+    "before": {
+     "ground_side_beyond_approved_local_range_over_10": 589,
+     "ground_side_beyond_approved_local_range_over_30": 106,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 386,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 101,
+     "weapon_side_within_2_px_from_plain_over_40": 33,
+     "weapon_side_within_2_px_from_plain_over_25": 227,
+     "px_at_0_0_0": 5795
+    },
+    "after": {
+     "ground_side_beyond_approved_local_range_over_10": 16,
+     "ground_side_beyond_approved_local_range_over_30": 0,
+     "mask_0_or_1_beyond_range_and_off_ground_over_10": 1,
+     "mask_0_or_1_beyond_range_and_off_ground_over_30": 0,
+     "weapon_side_within_2_px_from_plain_over_40": 2,
+     "weapon_side_within_2_px_from_plain_over_25": 19,
+     "px_at_0_0_0": 5651
+    },
+    "lock_inside_before": {
+     "px": 40665,
+     "mean": 0.1483,
+     "p999": 5.893,
+     "largest": 17.36,
+     "px_over_12": 5
+    },
+    "lock_inside_after": {
+     "px": 40665,
+     "mean": 0.2033,
+     "p999": 13.573,
+     "largest": 25.12,
+     "px_over_12": 73
+    }
+   }
+  ],
+  "lock_after_held_solve": {
+   "whole": {
+    "px": 2425857,
+    "mean": 0.1187,
+    "p999": 1.04,
+    "largest": 25.12,
+    "px_over_12": 73,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 2385192,
+    "mean": 0.1172,
+    "p999": 0.8,
+    "largest": 4.0,
+    "px_over_12": 0
+   },
+   "inside_boxes": {
+    "px": 40665,
+    "mean": 0.2033,
+    "p999": 13.573,
+    "largest": 25.12,
+    "px_over_12": 73
+   }
+  },
+  "held_solve_changed_px": 8497,
+  "held_solve_changed_outside_boxes_px": 0,
+  "mask_0_but_not_ground_after_held_solve_px": 0,
+  "changed_outside_all_named_boxes_px": 0,
+  "ground_rule": {
+   "taken_px": 0,
+   "changed_px": 0,
+   "left_px": 0,
+   "rounds": 0,
+   "changed_at_half_cover_or_more_px": 0,
+   "changed_in_pinholes_and_slits_px": 0,
+   "changed_where_mask_0_px": 0,
+   "changed_px_ending_outside_the_span": 0,
+   "mask_0_but_not_ground_px": 0,
+   "changed_inside_named_boxes_px": 0
+  },
+  "lock_after_both": {
+   "whole": {
+    "px": 2425857,
+    "mean": 0.1187,
+    "p999": 1.04,
+    "largest": 25.12,
+    "px_over_12": 73,
+    "p999_ok": true,
+    "mean_ok": true,
+    "largest_ok": false
+   },
+   "outside_boxes": {
+    "px": 2385192,
+    "mean": 0.1172,
+    "p999": 0.8,
+    "largest": 4.0,
+    "px_over_12": 0
+   },
+   "inside_boxes": {
+    "px": 40665,
+    "mean": 0.2033,
+    "p999": 13.573,
+    "largest": 25.12,
+    "px_over_12": 73
+   }
+  },
+  "specks_after_held_solve": {
+   "over_10": 923,
+   "over_30": 0
+  },
+  "specks_after_both": {
+   "over_10": 923,
+   "over_30": 0
+  },
+  "changed_px_total": 8497,
+  "staged": "/home/user/workspace/mw/hires/TR94/work/dry"
+ }
+}

@@ -1,0 +1,902 @@
+{
+ "BD140": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 61,
+  "clusters": [
+   {
+    "box": [
+     1519,
+     2795,
+     1572,
+     2898
+    ],
+    "px": 28
+   },
+   {
+    "box": [
+     1732,
+     3276,
+     1778,
+     3322
+    ],
+    "px": 21
+   },
+   {
+    "box": [
+     2194,
+     3254,
+     2215,
+     3263
+    ],
+    "px": 5
+   },
+   {
+    "box": [
+     2157,
+     3385,
+     2181,
+     3396
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     2172,
+     3312,
+     2183,
+     3328
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     2332,
+     3365,
+     2354,
+     3386
+    ],
+    "px": 2
+   }
+  ]
+ },
+ "BD191": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 4,
+  "clusters": [
+   {
+    "box": [
+     2648,
+     1592,
+     2650,
+     1593
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1437,
+     653,
+     1438,
+     654
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     2242,
+     1084,
+     2243,
+     1085
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "BD195A": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft as picked) - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 5257,
+  "clusters": [
+   {
+    "box": [
+     1129,
+     1147,
+     1914,
+     2476
+    ],
+    "px": 3123
+   },
+   {
+    "box": [
+     859,
+     2440,
+     1278,
+     2908
+    ],
+    "px": 392
+   },
+   {
+    "box": [
+     1077,
+     510,
+     1438,
+     1112
+    ],
+    "px": 295
+   },
+   {
+    "box": [
+     677,
+     1109,
+     1163,
+     1457
+    ],
+    "px": 240
+   },
+   {
+    "box": [
+     1767,
+     2470,
+     1812,
+     2599
+    ],
+    "px": 102
+   },
+   {
+    "box": [
+     1647,
+     5685,
+     1790,
+     6128
+    ],
+    "px": 102
+   },
+   {
+    "box": [
+     1097,
+     1055,
+     1268,
+     1268
+    ],
+    "px": 94
+   },
+   {
+    "box": [
+     1527,
+     746,
+     1598,
+     1011
+    ],
+    "px": 76
+   }
+  ]
+ },
+ "BD195B": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft with invented marks) - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 5266,
+  "clusters": [
+   {
+    "box": [
+     1129,
+     1147,
+     1914,
+     2476
+    ],
+    "px": 3123
+   },
+   {
+    "box": [
+     859,
+     2440,
+     1278,
+     2908
+    ],
+    "px": 392
+   },
+   {
+    "box": [
+     1077,
+     510,
+     1438,
+     1112
+    ],
+    "px": 295
+   },
+   {
+    "box": [
+     677,
+     1109,
+     1163,
+     1457
+    ],
+    "px": 240
+   },
+   {
+    "box": [
+     1767,
+     2470,
+     1812,
+     2599
+    ],
+    "px": 102
+   },
+   {
+    "box": [
+     1647,
+     5685,
+     1790,
+     6128
+    ],
+    "px": 102
+   },
+   {
+    "box": [
+     1097,
+     1055,
+     1268,
+     1268
+    ],
+    "px": 94
+   },
+   {
+    "box": [
+     1527,
+     746,
+     1598,
+     1011
+    ],
+    "px": 76
+   }
+  ]
+ },
+ "BD197": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 12,
+  "clusters": [
+   {
+    "box": [
+     3174,
+     5902,
+     3220,
+     5921
+    ],
+    "px": 8
+   },
+   {
+    "box": [
+     3264,
+     5923,
+     3286,
+     5924
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1771,
+     1838,
+     1772,
+     1839
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     3383,
+     5900,
+     3384,
+     5901
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "BD201": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view at rendered resolution - 6400x3600.png",
+  "px_at_0_0_0_where_plain_is_over_8": 38,
+  "clusters": [
+   {
+    "box": [
+     2239,
+     1477,
+     2303,
+     1528
+    ],
+    "px": 14
+   },
+   {
+    "box": [
+     4752,
+     1616,
+     4833,
+     1696
+    ],
+    "px": 14
+   },
+   {
+    "box": [
+     1412,
+     1329,
+     1423,
+     1349
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     4401,
+     1417,
+     4427,
+     1430
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     2747,
+     1329,
+     2748,
+     1330
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     4132,
+     1419,
+     4133,
+     1420
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     1817,
+     1522,
+     1818,
+     1523
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     547,
+     1831,
+     548,
+     1832
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "BD77": {
+  "picture": "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 22,
+  "clusters": [
+   {
+    "box": [
+     2922,
+     1712,
+     2927,
+     1746
+    ],
+    "px": 19
+   },
+   {
+    "box": [
+     2937,
+     1631,
+     2938,
+     1633
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     2623,
+     937,
+     2624,
+     938
+    ],
+    "px": 1
+   }
+  ],
+  "mended_box": [
+   2243,
+   5901,
+   2669,
+   6147
+  ],
+  "before": {
+   "whole": 103,
+   "inside_box": 81,
+   "outside_box": 22
+  },
+  "now": {
+   "whole": 22,
+   "inside_box": 0,
+   "outside_box": 22
+  },
+  "clusters_outside_box_now": [
+   {
+    "box": [
+     2922,
+     1712,
+     2927,
+     1746
+    ],
+    "px": 19
+   },
+   {
+    "box": [
+     2937,
+     1631,
+     2938,
+     1633
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     2623,
+     937,
+     2624,
+     938
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "SW127": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 0,
+  "clusters": [],
+  "mended_box": [
+   1515,
+   5945,
+   1995,
+   6147
+  ],
+  "before": {
+   "whole": 100,
+   "inside_box": 100,
+   "outside_box": 0
+  },
+  "now": {
+   "whole": 0,
+   "inside_box": 0,
+   "outside_box": 0
+  },
+  "clusters_outside_box_now": []
+ },
+ "SW184": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 0,
+  "clusters": []
+ },
+ "SW187": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 0,
+  "clusters": []
+ },
+ "SW190": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 0,
+  "clusters": []
+ },
+ "SW216": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 0,
+  "clusters": []
+ },
+ "SW218": {
+  "picture": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 3,
+  "clusters": [
+   {
+    "box": [
+     1423,
+     5350,
+     1426,
+     5351
+    ],
+    "px": 3
+   }
+  ]
+ },
+ "TR157": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 190,
+  "clusters": [
+   {
+    "box": [
+     486,
+     3398,
+     733,
+     3573
+    ],
+    "px": 111
+   },
+   {
+    "box": [
+     586,
+     3655,
+     633,
+     3740
+    ],
+    "px": 30
+   },
+   {
+    "box": [
+     2666,
+     5985,
+     2694,
+     5986
+    ],
+    "px": 23
+   },
+   {
+    "box": [
+     767,
+     3267,
+     863,
+     3350
+    ],
+    "px": 14
+   },
+   {
+    "box": [
+     919,
+     5980,
+     934,
+     5983
+    ],
+    "px": 6
+   },
+   {
+    "box": [
+     852,
+     5897,
+     854,
+     5898
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     784,
+     1457,
+     785,
+     1458
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     2737,
+     1472,
+     2738,
+     1473
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "TR251": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 18,
+  "clusters": [
+   {
+    "box": [
+     1807,
+     6096,
+     1836,
+     6123
+    ],
+    "px": 11
+   },
+   {
+    "box": [
+     1879,
+     6040,
+     1903,
+     6061
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     1642,
+     6110,
+     1645,
+     6113
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1212,
+     3628,
+     1213,
+     3629
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     1152,
+     3657,
+     1153,
+     3658
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "TR284": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 72,
+  "clusters": [
+   {
+    "box": [
+     1731,
+     4737,
+     1930,
+     4921
+    ],
+    "px": 52
+   },
+   {
+    "box": [
+     1863,
+     5157,
+     1889,
+     5198
+    ],
+    "px": 7
+   },
+   {
+    "box": [
+     1663,
+     4717,
+     1673,
+     4748
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1864,
+     5102,
+     1872,
+     5105
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1822,
+     6135,
+     1824,
+     6136
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1530,
+     1062,
+     1531,
+     1063
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     2142,
+     1652,
+     2143,
+     1653
+    ],
+    "px": 1
+   },
+   {
+    "box": [
+     1809,
+     5240,
+     1810,
+     5241
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "TR287": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 104,
+  "clusters": [
+   {
+    "box": [
+     1879,
+     5336,
+     1952,
+     5515
+    ],
+    "px": 35
+   },
+   {
+    "box": [
+     1896,
+     6028,
+     1949,
+     6118
+    ],
+    "px": 34
+   },
+   {
+    "box": [
+     1892,
+     4969,
+     1944,
+     5135
+    ],
+    "px": 32
+   },
+   {
+    "box": [
+     1930,
+     4703,
+     1946,
+     4755
+    ],
+    "px": 3
+   }
+  ]
+ },
+ "TR54": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 4,
+  "clusters": [
+   {
+    "box": [
+     1388,
+     1012,
+     1416,
+     1023
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     1674,
+     1027,
+     1675,
+     1028
+    ],
+    "px": 1
+   }
+  ]
+ },
+ "TR94": {
+  "picture": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view at rendered resolution - 3600x6400.png",
+  "px_at_0_0_0_where_plain_is_over_8": 20,
+  "clusters": [
+   {
+    "box": [
+     805,
+     1421,
+     811,
+     1461
+    ],
+    "px": 5
+   },
+   {
+    "box": [
+     820,
+     1521,
+     841,
+     1619
+    ],
+    "px": 5
+   },
+   {
+    "box": [
+     1177,
+     1509,
+     1187,
+     1513
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     1854,
+     6136,
+     1857,
+     6138
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     1545,
+     1172,
+     1578,
+     1203
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1580,
+     1523,
+     1588,
+     1529
+    ],
+    "px": 2
+   }
+  ],
+  "mended_box": [
+   1500,
+   5890,
+   2160,
+   6165
+  ],
+  "before": {
+   "whole": 142,
+   "inside_box": 125,
+   "outside_box": 17
+  },
+  "now": {
+   "whole": 20,
+   "inside_box": 3,
+   "outside_box": 17
+  },
+  "clusters_outside_box_now": [
+   {
+    "box": [
+     805,
+     1421,
+     811,
+     1461
+    ],
+    "px": 5
+   },
+   {
+    "box": [
+     820,
+     1521,
+     841,
+     1619
+    ],
+    "px": 5
+   },
+   {
+    "box": [
+     1177,
+     1509,
+     1187,
+     1513
+    ],
+    "px": 3
+   },
+   {
+    "box": [
+     1545,
+     1172,
+     1578,
+     1203
+    ],
+    "px": 2
+   },
+   {
+    "box": [
+     1580,
+     1523,
+     1588,
+     1529
+    ],
+    "px": 2
+   }
+  ]
+ }
+}

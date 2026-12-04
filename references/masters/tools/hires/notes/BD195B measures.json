@@ -321,7 +321,7 @@
   "mask_px_raised_from_0_to_1": 63681,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 3081,
-  "closed_mask_px_raised_from_0_to_1": 46840,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -470,17 +470,230 @@
  "seconds": 53.2,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask closed for tracing (shaft with invented marks) - 3600x6400.png",
-  "pinholes_before_after": [
-   884,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   3600,
+   6400
   ],
-  "specks_before_after": [
-   46,
-   0
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 19559,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 4064,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.997624
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 4,
+  "px_added_at_half_cover": 19559,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 2602,
+  "largest_places": [
+   {
+    "box": [
+     1157,
+     594,
+     1499,
+     1070
+    ],
+    "px": 971
+   },
+   {
+    "box": [
+     2164,
+     3122,
+     2168,
+     3592
+    ],
+    "px": 949
+   },
+   {
+    "box": [
+     2510,
+     3110,
+     2515,
+     3625
+    ],
+    "px": 743
+   },
+   {
+    "box": [
+     2643,
+     2759,
+     2646,
+     2993
+    ],
+    "px": 442
+   },
+   {
+    "box": [
+     2402,
+     3526,
+     2404,
+     3693
+    ],
+    "px": 334
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 154,
+  "raised_clump_widest_px": 4.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 1718,
+   "after": 25,
+   "real_openings_before": 10,
+   "real_openings_after": 10,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 448808,
+   "real_openings_px_after": 447248,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": 0.9916,
+   "thin_holes_kept_by_the_rule": [],
+   "slits_before": 1708,
+   "slits_after": 3,
+   "slits_shut": 1705,
+   "slits_shut_in_part": 3,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 3,
+   "slits_over_200_shut_or_now_200_or_under": 3,
+   "slits_over_200_list": [
+    {
+     "box": [
+      1818,
+      422,
+      1840,
+      591
+     ],
+     "px_before": 295,
+     "px_left": 12,
+     "deepest_px": 2.0,
+     "state": "now 200 px or under"
+    },
+    {
+     "box": [
+      1140,
+      572,
+      1254,
+      725
+     ],
+     "px_before": 391,
+     "px_left": 9,
+     "deepest_px": 2.0,
+     "state": "now 200 px or under"
+    },
+    {
+     "box": [
+      1292,
+      778,
+      1373,
+      891
+     ],
+     "px_before": 221,
+     "px_left": 0,
+     "deepest_px": 1.41,
+     "state": "shut"
+    }
+   ],
+   "small_slits_before": 1705,
+   "small_slits_shut": 1704,
+   "small_slits_shut_px": 6755,
+   "small_slits_shut_in_part": 1,
+   "small_slits_shut_in_part_px_raised": 41,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 1494,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 12,
+   "new_px_in_sum": 204,
+   "new_largest_px": 66,
+   "new_deeper_than_2": 0,
+   "new_deeper_than_2_list": [],
+   "new_five_largest": [
+    {
+     "box": [
+      2510,
+      3076,
+      2513,
+      3098
+     ],
+     "px": 66,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      2510,
+      3100,
+      2513,
+      3110
+     ],
+     "px": 30,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      2612,
+      3187,
+      2615,
+      3196
+     ],
+     "px": 27,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1080,
+      493,
+      1083,
+      496
+     ],
+     "px": 9,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1085,
+      500,
+      1088,
+      503
+     ],
+     "px": 9,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 908,
+   "after": 43,
+   "joined": 865,
+   "specks_6_or_under_before": 860,
+   "specks_6_or_under_after": 35,
+   "under_200_px_before": 904,
+   "under_200_px_after": 42,
+   "largest_px_before": 4736606,
+   "largest_px_after": 4759979
+  },
+  "raised_px_on_exact_ground": 4,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 19559,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 0,
+  "real_openings_guarded_px_put_back": 0,
+  "real_openings_guarded_list": [],
+  "bridges_put_back": 0,
+  "bridges_put_back_px": 0,
+  "largest_bridge_put_back_px": 0,
+  "guard_rounds": 0,
+  "counted_on_the_file_read_back": true,
+  "sha256": "922c4e4aaa21f900deaf9fc939f4231c7413e36ecb3fdb7978ca63ebda82462b",
+  "plain_mask_sha256": "d1b208e9faf456f93ba87f749b036c9596e21b45e198722613eabe7456e26ae8"
  },
  "crops": [
   {
@@ -599,5 +812,9 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 884,
+  "specks_6_or_under": 46
  }
 }

@@ -3,6 +3,8 @@ The picture is never read for writing and never written.
 
   python3 mask_mend.py try CODE...    numbers, crops at 300 % in ../tries/, and the mended masks as files in ../CODE/work/mask_mend/
                                       (nothing in out/ is written)
+  python3 mask_mend.py write CODE...  the plain outline mask into ../CODE/out/ (mask before kept in ../CODE/work/before_mend/);
+                                      picture and closed mask are not written
 
 The fault: the hi-res outline mask is the approved cover enlarged (bicubic) and then pushed, in 8 passes, until reducing
 it gives the approved cover back. At a step of the cover from about half to full that push overshoots: it digs a slit of
@@ -81,6 +83,46 @@ def cmd_try(code):
     o[code] = res; json.dump(o, open(p, "w"), indent=1)
 
 
+def sha(p):
+    import hashlib
+    return hashlib.sha256(open(p, "rb").read()).hexdigest()
+
+
+def cmd_write(code):
+    """The plain outline mask only, into ../CODE/out/ (the closed mask is not written here; it is built from the plain
+    mask by closed.py). The mask before is kept in ../CODE/work/before_mend/. Picture and all other files stay."""
+    jobs = [j for j in json.load(open(h.MEND_P)).get(code, []) if j.get("mend") == "masks only"]
+    if not jobs:
+        raise SystemExit(code + ": no masks-only box in mend.json; nothing is written")
+    pic, msk, cls = nb.files(code)
+    _, alpha8, tall = h.load_weapon(code)
+    if not tall:
+        alpha8 = np.ascontiguousarray(alpha8.T)
+    keep = os.path.join(h.OUT, code, "work", "before_mend"); os.makedirs(keep, exist_ok=True)
+    kp = os.path.join(keep, os.path.basename(msk))
+    if not os.path.exists(kp):
+        shutil.copy2(msk, kp)
+    m8 = cv2.imread(kp, cv2.IMREAD_GRAYSCALE)
+    E8 = ab.enlarged_alpha(alpha8, (m8.shape[1], m8.shape[0]))
+    new = m8
+    for j in jobs:
+        new = mend_mask(new, E8, j["box"])
+    ch = new != m8; inb = ab.hires_boxes(dict(m8=m8), [j["box"] for j in jobs])
+    H8 = h.rd(pic); m0 = int(((new == 0) & (H8 != h.G.astype(np.uint8)).any(axis=2)).sum()); del H8
+    t0, _ = tell_mask(m8, alpha8); t1, _ = tell_mask(new, alpha8)
+    if (ch & ~inb).any() or m0 or t1["bitten"] or t1["iou"] < 0.999:
+        raise SystemExit(f"{code}: not clean ({int((ch & ~inb).sum())} px outside the box, {m0} at mask 0 not ground, {t1}); nothing is written")
+    sp, sc = sha(pic), sha(cls)
+    h.wr(msk, new)
+    assert (cv2.imread(msk, cv2.IMREAD_GRAYSCALE) == new).all() and sha(pic) == sp and sha(cls) == sc
+    r = dict(mask=msk, sha256=sha(msk), sha256_before=sha(kp), changed_px=int(ch.sum()), changed_outside_boxes_px=0, raised_px=int((new > m8).sum()), lowered_px=int((new < m8).sum()),
+             mask_0_where_picture_is_not_ground_px=m0, reduced_against_the_cover_before=t0, reduced_against_the_cover_after=t1,
+             picture_sha256=sp, closed_mask_sha256_not_rewritten=sc, boxes=[j["box"] for j in jobs])
+    print(code, json.dumps(r), flush=True)
+    p = os.path.join(h.OUT, "mask_mend_written.json"); o = json.load(open(p)) if os.path.exists(p) else {}
+    o[code] = r; json.dump(o, open(p, "w"), indent=1)
+
+
 if __name__ == "__main__":
     for code in sys.argv[2:]:
-        cmd_try(code)
+        {"try": cmd_try, "write": cmd_write}[sys.argv[1]](code)

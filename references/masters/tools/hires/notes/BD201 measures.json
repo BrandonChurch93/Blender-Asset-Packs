@@ -161,7 +161,7 @@
   "mask_px_raised_from_0_to_1": 36613,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 1005,
-  "closed_mask_px_raised_from_0_to_1": 29203,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -285,17 +285,193 @@
  "seconds": 59.1,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view outline mask closed for tracing - 6400x3600.png",
-  "pinholes_before_after": [
-   838,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   6400,
+   3600
   ],
-  "specks_before_after": [
-   79,
-   1
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 16284,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 3316,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.998497
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 4,
+  "px_added_at_half_cover": 16284,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 2099,
+  "largest_places": [
+   {
+    "box": [
+     2150,
+     604,
+     2153,
+     708
+    ],
+    "px": 197
+   },
+   {
+    "box": [
+     5375,
+     1600,
+     5469,
+     1689
+    ],
+    "px": 171
+   },
+   {
+    "box": [
+     4759,
+     1619,
+     4833,
+     1692
+    ],
+    "px": 170
+   },
+   {
+    "box": [
+     2800,
+     1355,
+     2864,
+     1396
+    ],
+    "px": 147
+   },
+   {
+    "box": [
+     1691,
+     1512,
+     1748,
+     1575
+    ],
+    "px": 143
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 104,
+  "raised_clump_widest_px": 3.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 1271,
+   "after": 18,
+   "real_openings_before": 9,
+   "real_openings_after": 9,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 287828,
+   "real_openings_px_after": 285437,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": 0.9464,
+   "thin_holes_kept_by_the_rule": [],
+   "slits_before": 1262,
+   "slits_after": 4,
+   "slits_shut": 1259,
+   "slits_shut_in_part": 3,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 0,
+   "slits_over_200_shut_or_now_200_or_under": 0,
+   "slits_over_200_list": [],
+   "small_slits_before": 1262,
+   "small_slits_shut": 1259,
+   "small_slits_shut_px": 5008,
+   "small_slits_shut_in_part": 3,
+   "small_slits_shut_in_part_px_raised": 63,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 1090,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 5,
+   "new_px_in_sum": 70,
+   "new_largest_px": 19,
+   "new_deeper_than_2": 0,
+   "new_deeper_than_2_list": [],
+   "new_five_largest": [
+    {
+     "box": [
+      2396,
+      1869,
+      2400,
+      1875
+     ],
+     "px": 19,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      4267,
+      1927,
+      4273,
+      1930
+     ],
+     "px": 18,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      350,
+      3367,
+      354,
+      3371
+     ],
+     "px": 15,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      5412,
+      367,
+      5415,
+      370
+     ],
+     "px": 9,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      3733,
+      1889,
+      3736,
+      1892
+     ],
+     "px": 9,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 956,
+   "after": 25,
+   "joined": 931,
+   "specks_6_or_under_before": 901,
+   "specks_6_or_under_after": 22,
+   "under_200_px_before": 955,
+   "under_200_px_after": 24,
+   "largest_px_before": 6115819,
+   "largest_px_after": 6134371
+  },
+  "raised_px_on_exact_ground": 4,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 16284,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 0,
+  "real_openings_guarded_px_put_back": 0,
+  "real_openings_guarded_list": [],
+  "bridges_put_back": 0,
+  "bridges_put_back_px": 0,
+  "largest_bridge_put_back_px": 0,
+  "guard_rounds": 0,
+  "counted_on_the_file_read_back": true,
+  "sha256": "7bc7887b1e9a8fe56f47b35f4ef59dbcfed9ed8053fe0be4189a73a6cde9321e",
+  "plain_mask_sha256": "550b238ca61c9cee34b9127593543c395578589dba1920cb65c43f3f6303ab0f"
  },
  "crops": [
   {
@@ -414,5 +590,9 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 838,
+  "specks_6_or_under": 79
  }
 }

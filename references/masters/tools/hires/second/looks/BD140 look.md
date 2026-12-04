@@ -57,3 +57,42 @@ f. Overshoot on the glow lines (maker names BD140): it does NOT read as a fault 
 
 - Whether the three long slits and the one long strip of the outline mask are in the approved alpha.
 - I compared against the approved picture enlarged with Lanczos by look.py; I did not look at the approved picture at its own size.
+
+## Added 03:03 AM Mountain Time, December 4, 2026: speck count and rim table, run at the lead's word so that all 17 have had the same tests
+
+Reads only. Run on the out/ files this look describes (file times MEASURED again at 2:56 AM: unchanged, picture and masks written 1:07 AM). The lead withdrew the rule over all 19 fronts at 2:57 AM, so this picture stays as it is. The verdict above is not changed by this entry by me; one place is with the lead for a ruling (below). Printouts: extra/speck4.txt, extra/rimtab.txt, extra/far30.txt, extra/speck2.txt, extra/speck3.txt. All numbers MEASURED.
+
+Speck count (BD77/extra/speck4.py). Rule: hi-res px on the ground side of the outline mask (below half cover), more than 30 levels off the ground, AND more than 24 levels beyond everything the approved picture (enlarged 5/3) has within 2 px.
+- Whole picture: brighter 32 px, darker 13 px; of them at mask 8 or less: brighter 19, darker 1. 40 groups of touching px: 37 of one pixel, 2 of 2 to 3, 1 of 4 or more; largest 4 px. Largest beyond the approved: +38 and -31.
+- 14 cells of 200 px hold any; 1 holds 10 or more: [1801, 6021, 1998, 6144] 13 px (12 brighter, 1 darker; 12 at mask 8 or less). Then [1289, 2892, 1365, 2993] 6 (5 darker); [1427, 2621, 1473, 2675] 5; [1978, 5548, 1979, 5554] 5 (darker); [1822, 3763, 1828, 3770] 3 (all at mask 8 or less); [2050, 3947, 2056, 3951] 3; two cells of 2 px, six of 1 px.
+- The simple count (speck2.py): 216 px (163 brighter, 53 darker), 178 groups (147 of one pixel, 29 of 2 to 3, 2 of 4 or more, largest 4 px); at mask 2 or less: 192; with the closed mask 76 px (76 brighter, 0 darker). The approved at its own size: 0 (speck3.py).
+
+A place of the BD77 / SW127 kind, smaller: the ends of the tassel strands, box [1801, 6021, 1998, 6144]. Sent to the lead at 3:01 AM; not ruled yet when this was written.
+- The 12 brighter px of the speck count all carry mask value 1. One by one (hi-res against approved enlarged): [1987, 6021] 140,146,152 against 120,116,116; [1989, 6033] 143,146,149 against 115,111,111; [1993, 6056] 134,146,153 against 112,115,119; [1993, 6057] 134,144,150 against 113,115,118; [1997, 6091] 146,156,161 against 120,118,117; [1985, 6119] 144,150,155 against 121,122,125; [1962, 6123] 147,164,167 against 124,125,127; [1841, 6128] 147,158,161 against 128,126,127; [1872, 6138] 153,163,166 against 126,122,123; [1876, 6142] 151,162,163 against 127,126,126; [1877, 6143] 153,163,164 against 130,131,130; [1937, 6143] 156,162,166 against 130,129,130. Each lies beside dark outline px (the approved's darkest within 2 px: 32 to 57).
+- Box count (SW127/extra/boxspeck.py, printout extra/boxspeck_bottom.txt; outside the outline mask and more than 30 brighter than ground, no test against the approved): 47 px in 34 groups (25 of one pixel, largest 4), brightness 141 to 161 (mean of the three channels); 24 of them on mask value 0 or 1, 23 on mask 9 to 127. The approved enlarged, same test: 5 px, none at mask 8 or less. The approved at its own size, frame box [1080, 3612, 1199, 3687]: 0 brighter. For scale, the same count on BD77's lower tip box: 30 px, all on mask 1 (140 to 178), approved enlarged 0; on SW127's bottom crystal box: 96 on mask 0 or 1. The rest of the tassel above it, box [1700, 5300, 2100, 6021]: 18 px, 2 on mask 0 or 1.
+- By eye (PLACE_tassel_ends_300.jpg, PLACE_tassel_ends_300_mask.jpg, box [1821, 5927, 2017, 6237]; PLACE_tassel_ends_100.jpg, box [1620, 5300, 2210, 6230]): at 300 % a thin pale rim with a few brighter dots outside the dark outline of the strand ends and of the right strand's right edge, where the approved has a soft pale rim. At 100 % I do not see it. Weaker than BD77's tip.
+- My reading: the same kind as BD77 by the test that made BD77 a FAULT (12 px against 13 by the speck count), smaller in brightness. The lead's line "a cluster of more than 20" is met by the box count (24) and not by the speck count (12). The first line of this file stays as it is until the lead rules; a dated line will be added below.
+
+Rim table (SW187/extra/rimtab.py; outline mask; px on the ground side of the half-cover edge, farther out than D px and more than T levels off the ground; hi-res / approved enlarged 5/3):
+| farther than | T > 4 | T > 12 | T > 20 | T > 30 |
+|---|---|---|---|---|
+| 1 px | 39,398 / 41,292 (-4.6 %) | 20,977 / 18,864 (+11.2 %) | 12,301 / 8,745 (+40.7 %) | 5,229 / 3,612 (+44.8 %) |
+| 2 px | 21,621 / 22,834 (-5.3 %) | 9,109 / 9,252 (-1.5 %) | 5,338 / 4,393 (+21.5 %) | 2,223 / 1,423 (+56.2 %) |
+| 3 px | 9,077 / 9,105 (-0.3 %) | 3,711 / 3,721 (-0.3 %) | 2,001 / 1,460 (+37.1 %) | 653 / 240 (+172.1 %) |
+| 4 px | 4,249 / 4,280 (-0.7 %) | 1,173 / 1,168 (+0.4 %) | 392 / 226 (+73.5 %) | 82 / 16 |
+| 5 px | 1,569 / 1,362 (+15.2 %) | 135 / 84 | 25 / 5 | 6 / 3 |
+| 6 px | 353 / 256 | 22 / 7 | 4 / 0 | 0 / 0 |
+
+- The lead's test (a) is the cell "3 px, T > 12": -0.3 % (closed mask, look.py: 3,838 against 3,880, -1.1 %). Under the 10 % line.
+- Summed levels off the ground beyond 3 px: 157,422 hi-res against 161,610 approved enlarged (lower). At T > 12 beyond 3 px: brighter than ground 2,898 against 2,872; darker 813 against 849.
+- By place: 55 cells of 200 px hold any such px, 26 of them below the approved enlarged; largest excess 98 px ([2200, 4200, 2400, 4400]: 526 against 428), then 39 ([1000, 2400, 1200, 2600]), 30, 29, 14, 10; excess summed over the cells above: 287.
+- Read straight: the count at the lead's line did not grow; the strong end did: beyond 3 px and over 30 levels 653 against 240; beyond 4 px and over 30: 82 against 16. Different from the other weapons in one cell: the faint end beyond 5 px is wider here (more than 4 levels off and beyond 5 px: 1,569 against 1,362; beyond 6 px: 353 against 256). Small counts; where they lie I did not find out: UNKNOWN.
+- The strong end by place (far30.py, closed mask): 707 against 259 in 44 places. Largest: [2182, 4247, 2330, 4423] 150 against 37 (largest 55 levels off ground, farthest 5.4 px); [1650, 3444, 1715, 3643] 70 against 18; [1050, 2612, 1138, 2820] 57 against 0 (the left loop's outer edge, beside the weak ringing named in b.1 above); [1389, 3565, 1415, 3677] 50 against 45; [1745, 368, 1833, 548] 43 against 1 (the blade's left edge near the tip); [1698, 4600, 1834, 4782] 34 against 18.
+- Looked at 300 % at the largest (extra/zoom_far30a.jpg, box [2158, 4180, 2354, 4490], the outer edge of a curved gold band): the same soft dark outline in both panes, darker in the hi-res; no second edge, no halo. The other places were not looked at again for this entry.
+
+## Added 03:14 AM Mountain Time, December 4, 2026: the tassel ends, ruled
+
+- RULED by the lead (mail of 3:05 AM): the tassel ends [1801, 6021, 1998, 6144] are NOT a third box. NAMED, not mended. This settles the "not ruled yet" in the section above. The first line stays CLEAN, THINGS NAMED.
+- The place goes in as the largest cluster of counted specks. My numbers, MEASURED at 3:00 AM on the out/ files: speck count in the cell 13 px, 12 of them brighter, all 12 on mask value 1; box count 47 px more than 30 brighter than the ground on the ground side, 24 of them on mask value 0 or 1, brightness 141 to 167; approved enlarged 5; approved at its own size 0. Not seen at 100 %; at 300 % pale dots only, no black teeth.
+- The lead's reasons, STATED by the lead as measured by him, not measured by me: the held solve tried there clears the ground side (beyond the approved's range by more than 10 / more than 30: 243 / 17 -> 1 / 0) but costs BD140 its lock: 99.9th 2.36 -> 2.64 (limit 2.5), largest 7.76 -> 13.92 (limit 12), 5 px over 12; BD140 passes today. Not of BD77's kind: weapon side more than 40 from the plain enlargement 0 px, pixels at 0: 0 (BD77's box had 11 and 110, SW127's 67 and 100). The lead looked at my 300 % crop: a crisper outline with a faint pale fringe the enlargement has too.
+- Crops kept beside this file: PLACE_tassel_ends_100.jpg, PLACE_tassel_ends_300.jpg, PLACE_tassel_ends_300_mask.jpg.

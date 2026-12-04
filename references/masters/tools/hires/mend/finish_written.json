@@ -1,0 +1,56 @@
+{
+ "SW127": {
+  "picture": "/home/user/workspace/mw/hires/SW127/out/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view at rendered resolution - 3600x6400.png",
+  "sha256": "f7538a748b10f906ec5546c4b649e95366643d661b4a0d8f67f000f76ddf8b7d",
+  "sha256_before": "365fa4b0968936f8e181118716e00ad59061f95d8be823d8d2b767a05faca90e",
+  "changed_px": 6919,
+  "changed_outside_boxes_px": 0,
+  "mask_0_but_not_ground_px": 0,
+  "outline_mask_sha256": "770ea523ae06c08c49d6b82f87c98c5652ed3bab3a1ca628d211558ea6c986b7",
+  "closed_mask_sha256": "f62e1934e31c36a584d879a9593470696e04369a1229c1aae386ce4f5ea78d43",
+  "boxes": [
+   [
+    1515,
+    5945,
+    1995,
+    6147
+   ]
+  ]
+ },
+ "BD77": {
+  "picture": "/home/user/workspace/mw/hires/BD77/out/Fantasy RPG Weapon Pack 2 - BD77 Harp great bow front view at rendered resolution - 3600x6400.png",
+  "sha256": "c3387b9eaac4db0d4b241528319df5a50747cf5d037a0791ac107b78e9a6de53",
+  "sha256_before": "c72441f064bd11e4a72053239cf482e070a564e723f459521505fc18fb839221",
+  "changed_px": 4156,
+  "changed_outside_boxes_px": 0,
+  "mask_0_but_not_ground_px": 0,
+  "outline_mask_sha256": "77e9613068ca04c0e4b73cc6a3f754b6c53f74ab53535739f17662d907641522",
+  "closed_mask_sha256": "a6ee5805e88933bb22b42c5c83518573ee0373477b9015d3a5bb7546f75057f9",
+  "boxes": [
+   [
+    2243,
+    5901,
+    2669,
+    6147
+   ]
+  ]
+ },
+ "TR94": {
+  "picture": "/home/user/workspace/mw/hires/TR94/out/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view at rendered resolution - 3600x6400.png",
+  "sha256": "1bfafb044c5e7d7fa3ee1b1f6c6545c266a9ee68235434666355e73755e622c0",
+  "sha256_before": "d0ddff82782843f4e603ba9c85ba00fc419ed2ffbf091c0f2328498e03c9c785",
+  "changed_px": 8497,
+  "changed_outside_boxes_px": 0,
+  "mask_0_but_not_ground_px": 0,
+  "outline_mask_sha256": "baa066e7167f2652577edbd180f08cf1a0b4a8b467023f5f84aa9bb1d0bd74db",
+  "closed_mask_sha256": "52a4e51ef5e99d98a54b7dc7cfa8e818417f35ec55d65c887a1362837f25af80",
+  "boxes": [
+   [
+    1500,
+    5890,
+    2160,
+    6165
+   ]
+  ]
+ }
+}

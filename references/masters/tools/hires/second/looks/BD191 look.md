@@ -59,3 +59,31 @@ f. Overshoot: does not read as a fault at 100 %. Densest places over 24 levels a
 
 - Where the 2 closed-mask regions at 0 of 25 px or more are.
 - I compared against the approved picture enlarged with Lanczos by look.py; the approved at its own size was read only at the handle's left edge (b.1).
+
+## Added 03:03 AM Mountain Time, December 4, 2026: speck count and rim table, run at the lead's word so that all 17 have had the same tests
+
+Reads only. Run on the out/ files this look describes (file times MEASURED again at 2:56 AM: unchanged, picture and masks written 1:05 AM). The lead withdrew the rule over all 19 fronts at 2:57 AM, so this picture stays as it is. The verdict above is not changed by this entry. Printouts: extra/speck4.txt, extra/rimtab.txt, extra/far30.txt, extra/speck2.txt, extra/speck3.txt. All numbers MEASURED.
+
+Speck count (BD77/extra/speck4.py). Rule: hi-res px on the ground side of the outline mask (below half cover), more than 30 levels off the ground, AND more than 24 levels beyond everything the approved picture (enlarged 5/3) has within 2 px.
+- Whole picture: brighter 181 px, darker 13 px; of them at mask 8 or less: brighter 1, darker 3. 31 groups of touching px: 16 of one pixel, 7 of 2 to 3, 8 of 4 or more; largest 66 px. Largest beyond the approved: +32 and -33.
+- 11 cells of 200 px hold any; 2 hold 10 or more, and they are one line: [1698, 4000, 1699, 4190] 115 px and [1698, 3932, 1699, 4000] 63 px, all brighter, none at mask 8 or less. That is the pale line on the handle's left edge named in b.1 above (in the approved picture, drawn thinner and brighter by the hi-res). Row 4070 (BD197/extra/probe.py): x 1697 reads 146 (red) at mask 180, x 1698 reads 171 at mask 61, x 1699 reads 93 at mask 23; approved enlarged 142, 145, 117. So the line is 2 px wide, its outer px is covered by the mask's strip and its brighter px at x 1698 sits in the mask's 2 px slit between the strip and the handle, both named in Step 3 above. So the count says of that line: over 258 rows, 178 px in column x 1698 are more than 24 levels brighter than anything the approved enlarged has within 2 px. A line the approved has, made brighter; not loose dots on mask value 1.
+- The rest: [2372, 1217, 2393, 1237] 5 (darker); [2259, 1402, 2268, 1411] 4 (darker); seven cells of 1 px.
+- No place of the BD77 / SW127 kind.
+- The simple count (speck2.py): 578 px (369 brighter, 209 darker), 375 groups (295 of one pixel, 65 of 2 to 3, 15 of 4 or more, largest 46 px); at mask 2 or less: 398; with the closed mask 100 px (60 brighter, 40 darker). The approved at its own size: 0 (speck3.py).
+
+Rim table (SW187/extra/rimtab.py; outline mask; px on the ground side of the half-cover edge, farther out than D px and more than T levels off the ground; hi-res / approved enlarged 5/3):
+| farther than | T > 4 | T > 12 | T > 20 | T > 30 |
+|---|---|---|---|---|
+| 1 px | 72,864 / 78,336 (-7.0 %) | 50,523 / 49,186 (+2.7 %) | 32,723 / 25,072 (+30.5 %) | 15,260 / 8,745 (+74.5 %) |
+| 2 px | 43,731 / 48,826 (-10.4 %) | 25,776 / 26,810 (-3.9 %) | 15,173 / 12,828 (+18.3 %) | 6,307 / 3,568 (+76.8 %) |
+| 3 px | 18,298 / 21,724 (-15.8 %) | 7,381 / 8,111 (-9.0 %) | 2,998 / 2,375 (+26.2 %) | 710 / 243 (+192.2 %) |
+| 4 px | 6,825 / 7,165 (-4.7 %) | 1,708 / 1,634 (+4.5 %) | 419 / 214 (+95.8 %) | 51 / 12 |
+| 5 px | 1,324 / 1,179 (+12.3 %) | 126 / 117 | 27 / 22 | 4 / 0 |
+| 6 px | 117 / 103 | 3 / 10 | 0 / 0 | 0 / 0 |
+
+- The lead's test (a) is the cell "3 px, T > 12": -9.0 % (closed mask, look.py: 7,528 against 8,194, -8.1 %). Under the 10 % line.
+- Summed levels off the ground beyond 3 px: 305,405 hi-res against 349,969 approved enlarged (lower). At T > 12 beyond 3 px: brighter than ground 6,311 against 6,932; darker 1,070 against 1,179.
+- By place: 110 cells of 200 px hold any such px, 63 of them below the approved enlarged; largest excess 86 px ([1000, 1200, 1200, 1400]: 393 against 307), then 42, 36, 31, 29, 28, 26; excess summed over the cells above: 535.
+- Read straight: the rim is narrower at the lead's line; the strong end grew: beyond 3 px and over 30 levels 710 against 243; beyond 4 px and over 30: 51 against 12.
+- The strong end by place (far30.py, closed mask): 722 against 239 in 99 places. Largest: [2670, 4298, 2710, 4435] 48 against 1 (largest 39 levels off ground, farthest 4.0 px); [865, 1636, 923, 1690] 36 against 20; [2943, 2018, 2984, 2168] 34 against 7; [1075, 4288, 1157, 4407] 32 against 8; [1412, 636, 1529, 725] 31 against 20; [1947, 822, 1997, 912] 28 against 4.
+- Looked at 300 % at the largest (extra/zoom_far30a.jpg, box [2592, 4211, 2788, 4521], the right tassel's outer edge and lower end): the same edge in both panes, a darker outline in the hi-res where the approved has a soft pale-red rim; no second edge, no halo, no loose dots. The other places were not looked at again for this entry.

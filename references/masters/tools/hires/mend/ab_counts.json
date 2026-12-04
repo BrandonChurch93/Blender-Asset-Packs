@@ -1,0 +1,4720 @@
+{
+ "SW127": {
+  "ground_side_specks": {
+   "over_10": 617,
+   "over_30": 11,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 617,
+   "over_10_paler_than_plain": 19,
+   "over_30_paler_than_plain": 2,
+   "largest": 51,
+   "clusters_over_10": 30,
+   "largest_cluster_over_10": {
+    "box": [
+     1287,
+     3317,
+     1553,
+     4203
+    ],
+    "px": 172,
+    "paler_than_plain": 2,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 8,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      2278,
+      1126,
+      2280,
+      1128
+     ],
+     "px": 3,
+     "paler_than_plain": 2,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1295,
+      1489,
+      1303,
+      1515
+     ],
+     "px": 2,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1232,
+      2801,
+      1233,
+      2802
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1263,
+      3102,
+      1264,
+      3103
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1337,
+      3731,
+      1338,
+      3732
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    2239,
+    1087,
+    2280,
+    1128
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 1037,
+    "over_30": 13,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.595,
+    "over_10_share_at_mask_8_or_less": 0.6133,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.8462,
+    "over_30_share_at_mask_8_or_less": 0.8462
+   }
+  },
+  "weapon_side": {
+   "band_px": 48659,
+   "over_60": 1,
+   "over_40": 29,
+   "clusters_over_40": 10,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1682,
+      6082,
+      1789,
+      6133
+     ],
+     "px": 9
+    },
+    {
+     "box": [
+      1532,
+      6050,
+      1577,
+      6118
+     ],
+     "px": 6
+    },
+    {
+     "box": [
+      2276,
+      1125,
+      2278,
+      1128
+     ],
+     "px": 4
+    },
+    {
+     "box": [
+      1948,
+      6087,
+      1961,
+      6103
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      1976,
+      311,
+      1978,
+      313
+     ],
+     "px": 2
+    }
+   ],
+   "clusters_over_60": 1,
+   "largest_clusters_over_60": [
+    {
+     "box": [
+      2276,
+      1127,
+      2277,
+      1128
+     ],
+     "px": 1
+    }
+   ],
+   "most_over_40_in_one_41_px_window": 4,
+   "that_window": [
+    2237,
+    1087,
+    2278,
+    1128
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 0,
+  "mask": {
+   "slit": {
+    "px": 1154,
+    "groups": 671,
+    "groups_of_10_px_or_more": 5,
+    "largest": [
+     {
+      "box": [
+       1670,
+       4931,
+       1671,
+       4998
+      ],
+      "px": 67
+     },
+     {
+      "box": [
+       1668,
+       4899,
+       1670,
+       4912
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       1920,
+       3851,
+       1922,
+       3859
+      ],
+      "px": 12
+     },
+     {
+      "box": [
+       1925,
+       3921,
+       1927,
+       3931
+      ],
+      "px": 12
+     },
+     {
+      "box": [
+       1656,
+       5230,
+       1658,
+       5239
+      ],
+      "px": 10
+     }
+    ]
+   },
+   "ridge": {
+    "px": 2291,
+    "groups": 1007,
+    "groups_of_10_px_or_more": 28,
+    "largest": [
+     {
+      "box": [
+       1929,
+       3944,
+       1930,
+       3973
+      ],
+      "px": 29
+     },
+     {
+      "box": [
+       1266,
+       4903,
+       1268,
+       4925
+      ],
+      "px": 24
+     },
+     {
+      "box": [
+       2097,
+       4364,
+       2119,
+       4365
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       1909,
+       3642,
+       1910,
+       3662
+      ],
+      "px": 20
+     },
+     {
+      "box": [
+       1265,
+       4978,
+       1267,
+       4992
+      ],
+      "px": 19
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 4416
+  },
+  "lock": {
+   "px": 1436971,
+   "mean": 0.1248,
+   "p999": 1.72,
+   "largest": 25.4,
+   "px_over_12": 68,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": false
+  },
+  "true_outside": {
+   "regions": 2,
+   "small_regions_not_outside": 259,
+   "px_under_half_cover_not_outside": 1434
+  }
+ },
+ "BD77": {
+  "ground_side_specks": {
+   "over_10": 533,
+   "over_30": 67,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 533,
+   "over_10_paler_than_plain": 277,
+   "over_30_paler_than_plain": 4,
+   "largest": 62,
+   "clusters_over_10": 87,
+   "largest_cluster_over_10": {
+    "box": [
+     2910,
+     1274,
+     3082,
+     1863
+    ],
+    "px": 171,
+    "paler_than_plain": 32,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 21
+   },
+   "clusters_over_30": 6,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      2940,
+      1278,
+      3068,
+      1615
+     ],
+     "px": 62,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 2
+    },
+    {
+     "box": [
+      2629,
+      1411,
+      2630,
+      1412
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2628,
+      1620,
+      2629,
+      1621
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2911,
+      1833,
+      2912,
+      1834
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1280,
+      2781,
+      1281,
+      2782
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 13,
+   "that_window": [
+    2968,
+    1381,
+    3009,
+    1422
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3389,
+    "over_30": 172,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.1573,
+    "over_10_share_at_mask_8_or_less": 0.1992,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.3895,
+    "over_30_share_at_mask_8_or_less": 0.4477
+   }
+  },
+  "weapon_side": {
+   "band_px": 165574,
+   "over_60": 3,
+   "over_40": 187,
+   "clusters_over_40": 30,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      2913,
+      1281,
+      3067,
+      1819
+     ],
+     "px": 99
+    },
+    {
+     "box": [
+      2196,
+      1636,
+      2234,
+      1783
+     ],
+     "px": 18
+    },
+    {
+     "box": [
+      2428,
+      1300,
+      2444,
+      1362
+     ],
+     "px": 9
+    },
+    {
+     "box": [
+      3188,
+      1543,
+      3201,
+      1599
+     ],
+     "px": 6
+    },
+    {
+     "box": [
+      2626,
+      1558,
+      2631,
+      1623
+     ],
+     "px": 6
+    }
+   ],
+   "clusters_over_60": 3,
+   "largest_clusters_over_60": [
+    {
+     "box": [
+      3056,
+      1298,
+      3057,
+      1299
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      3011,
+      1378,
+      3012,
+      1379
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      3038,
+      5026,
+      3039,
+      5027
+     ],
+     "px": 1
+    }
+   ],
+   "most_over_40_in_one_41_px_window": 14,
+   "that_window": [
+    3013,
+    1303,
+    3054,
+    1344
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 37,
+  "mask": {
+   "slit": {
+    "px": 4845,
+    "groups": 3027,
+    "groups_of_10_px_or_more": 14,
+    "largest": [
+     {
+      "box": [
+       2440,
+       6134,
+       2479,
+       6136
+      ],
+      "px": 39
+     },
+     {
+      "box": [
+       3232,
+       4879,
+       3233,
+       4916
+      ],
+      "px": 37
+     },
+     {
+      "box": [
+       2629,
+       4764,
+       2630,
+       4795
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       2629,
+       3269,
+       2630,
+       3283
+      ],
+      "px": 14
+     },
+     {
+      "box": [
+       1974,
+       4670,
+       1981,
+       4679
+      ],
+      "px": 13
+     }
+    ]
+   },
+   "ridge": {
+    "px": 4189,
+    "groups": 2564,
+    "groups_of_10_px_or_more": 14,
+    "largest": [
+     {
+      "box": [
+       2630,
+       1089,
+       2632,
+       1120
+      ],
+      "px": 32
+     },
+     {
+      "box": [
+       3106,
+       2808,
+       3107,
+       2839
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       3106,
+       2642,
+       3107,
+       2664
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       3106,
+       3020,
+       3107,
+       3041
+      ],
+      "px": 21
+     },
+     {
+      "box": [
+       2634,
+       1147,
+       2636,
+       1164
+      ],
+      "px": 18
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 13183
+  },
+  "lock": {
+   "px": 1415808,
+   "mean": 0.1222,
+   "p999": 1.52,
+   "largest": 26.4,
+   "px_over_12": 34,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": false
+  },
+  "true_outside": {
+   "regions": 10,
+   "small_regions_not_outside": 1326,
+   "px_under_half_cover_not_outside": 4790
+  }
+ },
+ "BD195A": {
+  "ground_side_specks": {
+   "over_10": 4897,
+   "over_30": 19,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 4897,
+   "over_10_paler_than_plain": 4676,
+   "over_30_paler_than_plain": 19,
+   "largest": 68,
+   "clusters_over_10": 152,
+   "largest_cluster_over_10": {
+    "box": [
+     487,
+     2132,
+     1113,
+     3028
+    ],
+    "px": 485,
+    "paler_than_plain": 844,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 662
+   },
+   "clusters_over_30": 13,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1012,
+      1392,
+      1033,
+      1407
+     ],
+     "px": 3,
+     "paler_than_plain": 3,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1690,
+      5772,
+      1701,
+      5797
+     ],
+     "px": 3,
+     "paler_than_plain": 3,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 42
+    },
+    {
+     "box": [
+      1786,
+      6127,
+      1787,
+      6129
+     ],
+     "px": 2,
+     "paler_than_plain": 2,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 5
+    },
+    {
+     "box": [
+      1639,
+      2482,
+      1650,
+      2510
+     ],
+     "px": 2,
+     "paler_than_plain": 2,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 37
+    },
+    {
+     "box": [
+      1700,
+      3097,
+      1701,
+      3098
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 12
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    992,
+    1366,
+    1033,
+    1407
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 17226,
+    "over_30": 63,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2843,
+    "over_10_share_at_mask_8_or_less": 0.3233,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.3016,
+    "over_30_share_at_mask_8_or_less": 0.3492
+   }
+  },
+  "weapon_side": {
+   "band_px": 176253,
+   "over_60": 1,
+   "over_40": 61,
+   "clusters_over_40": 19,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      2976,
+      1011,
+      3074,
+      1052
+     ],
+     "px": 15
+    },
+    {
+     "box": [
+      2442,
+      1019,
+      2508,
+      1067
+     ],
+     "px": 9
+    },
+    {
+     "box": [
+      2105,
+      2970,
+      2151,
+      3003
+     ],
+     "px": 7
+    },
+    {
+     "box": [
+      2579,
+      2786,
+      2582,
+      2802
+     ],
+     "px": 5
+    },
+    {
+     "box": [
+      1199,
+      2852,
+      1225,
+      2867
+     ],
+     "px": 4
+    }
+   ],
+   "clusters_over_60": 1,
+   "largest_clusters_over_60": [
+    {
+     "box": [
+      917,
+      2600,
+      918,
+      2601
+     ],
+     "px": 1
+    }
+   ],
+   "most_over_40_in_one_41_px_window": 8,
+   "that_window": [
+    3033,
+    986,
+    3074,
+    1027
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 9724,
+  "mask": {
+   "slit": {
+    "px": 4444,
+    "groups": 2338,
+    "groups_of_10_px_or_more": 30,
+    "largest": [
+     {
+      "box": [
+       2280,
+       3039,
+       2282,
+       3117
+      ],
+      "px": 106
+     },
+     {
+      "box": [
+       2092,
+       3616,
+       2093,
+       3704
+      ],
+      "px": 88
+     },
+     {
+      "box": [
+       2440,
+       3304,
+       2441,
+       3367
+      ],
+      "px": 63
+     },
+     {
+      "box": [
+       2440,
+       3377,
+       2441,
+       3429
+      ],
+      "px": 52
+     },
+     {
+      "box": [
+       2399,
+       3114,
+       2400,
+       3161
+      ],
+      "px": 47
+     }
+    ]
+   },
+   "ridge": {
+    "px": 4438,
+    "groups": 1880,
+    "groups_of_10_px_or_more": 52,
+    "largest": [
+     {
+      "box": [
+       2287,
+       3697,
+       2288,
+       3799
+      ],
+      "px": 102
+     },
+     {
+      "box": [
+       2404,
+       3595,
+       2405,
+       3693
+      ],
+      "px": 98
+     },
+     {
+      "box": [
+       2404,
+       3526,
+       2405,
+       3593
+      ],
+      "px": 67
+     },
+     {
+      "box": [
+       2642,
+       2989,
+       2644,
+       3040
+      ],
+      "px": 67
+     },
+     {
+      "box": [
+       2167,
+       3183,
+       2169,
+       3237
+      ],
+      "px": 58
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 13110
+  },
+  "lock": {
+   "px": 1800083,
+   "mean": 0.1421,
+   "p999": 1.96,
+   "largest": 18.2,
+   "px_over_12": 12,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": false
+  },
+  "true_outside": {
+   "regions": 11,
+   "small_regions_not_outside": 1708,
+   "px_under_half_cover_not_outside": 7712
+  }
+ },
+ "TR94": {
+  "ground_side_specks": {
+   "over_10": 658,
+   "over_30": 0,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 658,
+   "over_10_paler_than_plain": 643,
+   "over_30_paler_than_plain": 0,
+   "largest": 20,
+   "clusters_over_10": 40,
+   "largest_cluster_over_10": {
+    "box": [
+     1934,
+     2688,
+     1935,
+     3162
+    ],
+    "px": 429,
+    "paler_than_plain": 429,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 0,
+   "largest_clusters_over_30": [],
+   "most_over_30_in_one_41_px_window": 0,
+   "that_window": null,
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 1236,
+    "over_30": 0,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.5324,
+    "over_10_share_at_mask_8_or_less": 0.5809,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.0,
+    "over_30_share_at_mask_8_or_less": 0.0
+   }
+  },
+  "weapon_side": {
+   "band_px": 50228,
+   "over_60": 0,
+   "over_40": 2,
+   "clusters_over_40": 1,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1856,
+      6135,
+      1858,
+      6138
+     ],
+     "px": 2
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 2,
+   "that_window": [
+    1817,
+    6097,
+    1858,
+    6138
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 734,
+  "mask": {
+   "slit": {
+    "px": 1959,
+    "groups": 1031,
+    "groups_of_10_px_or_more": 12,
+    "largest": [
+     {
+      "box": [
+       1669,
+       5303,
+       1670,
+       5325
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       1990,
+       6074,
+       2006,
+       6086
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       1415,
+       267,
+       1435,
+       268
+      ],
+      "px": 20
+     },
+     {
+      "box": [
+       1882,
+       289,
+       1897,
+       290
+      ],
+      "px": 15
+     },
+     {
+      "box": [
+       2987,
+       2092,
+       2988,
+       2107
+      ],
+      "px": 15
+     }
+    ]
+   },
+   "ridge": {
+    "px": 860,
+    "groups": 435,
+    "groups_of_10_px_or_more": 10,
+    "largest": [
+     {
+      "box": [
+       200,
+       1129,
+       201,
+       1168
+      ],
+      "px": 39
+     },
+     {
+      "box": [
+       1667,
+       5295,
+       1668,
+       5326
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       846,
+       362,
+       863,
+       363
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       864,
+       363,
+       877,
+       365
+      ],
+      "px": 14
+     },
+     {
+      "box": [
+       1662,
+       4574,
+       1663,
+       4586
+      ],
+      "px": 12
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 4071
+  },
+  "lock": {
+   "px": 2425857,
+   "mean": 0.1187,
+   "p999": 1.04,
+   "largest": 25.12,
+   "px_over_12": 73,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": false
+  },
+  "true_outside": {
+   "regions": 1,
+   "small_regions_not_outside": 905,
+   "px_under_half_cover_not_outside": 2913
+  }
+ },
+ "BD195B": {
+  "ground_side_specks": {
+   "over_10": 4897,
+   "over_30": 19,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 4897,
+   "over_10_paler_than_plain": 4676,
+   "over_30_paler_than_plain": 19,
+   "largest": 68,
+   "clusters_over_10": 152,
+   "largest_cluster_over_10": {
+    "box": [
+     487,
+     2132,
+     1113,
+     3028
+    ],
+    "px": 485,
+    "paler_than_plain": 844,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 662
+   },
+   "clusters_over_30": 13,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1012,
+      1392,
+      1033,
+      1407
+     ],
+     "px": 3,
+     "paler_than_plain": 3,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1690,
+      5772,
+      1701,
+      5797
+     ],
+     "px": 3,
+     "paler_than_plain": 3,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 42
+    },
+    {
+     "box": [
+      1786,
+      6127,
+      1787,
+      6129
+     ],
+     "px": 2,
+     "paler_than_plain": 2,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 5
+    },
+    {
+     "box": [
+      1639,
+      2482,
+      1650,
+      2510
+     ],
+     "px": 2,
+     "paler_than_plain": 2,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 37
+    },
+    {
+     "box": [
+      1700,
+      3097,
+      1701,
+      3098
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 12
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    992,
+    1366,
+    1033,
+    1407
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 17226,
+    "over_30": 63,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2843,
+    "over_10_share_at_mask_8_or_less": 0.3233,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.3016,
+    "over_30_share_at_mask_8_or_less": 0.3492
+   }
+  },
+  "weapon_side": {
+   "band_px": 176253,
+   "over_60": 1,
+   "over_40": 61,
+   "clusters_over_40": 19,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      2976,
+      1011,
+      3074,
+      1052
+     ],
+     "px": 15
+    },
+    {
+     "box": [
+      2442,
+      1019,
+      2508,
+      1067
+     ],
+     "px": 9
+    },
+    {
+     "box": [
+      2105,
+      2970,
+      2151,
+      3003
+     ],
+     "px": 7
+    },
+    {
+     "box": [
+      2579,
+      2786,
+      2582,
+      2802
+     ],
+     "px": 5
+    },
+    {
+     "box": [
+      1199,
+      2852,
+      1225,
+      2867
+     ],
+     "px": 4
+    }
+   ],
+   "clusters_over_60": 1,
+   "largest_clusters_over_60": [
+    {
+     "box": [
+      917,
+      2600,
+      918,
+      2601
+     ],
+     "px": 1
+    }
+   ],
+   "most_over_40_in_one_41_px_window": 8,
+   "that_window": [
+    3033,
+    986,
+    3074,
+    1027
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 9733,
+  "mask": {
+   "slit": {
+    "px": 4444,
+    "groups": 2338,
+    "groups_of_10_px_or_more": 30,
+    "largest": [
+     {
+      "box": [
+       2280,
+       3039,
+       2282,
+       3117
+      ],
+      "px": 106
+     },
+     {
+      "box": [
+       2092,
+       3616,
+       2093,
+       3704
+      ],
+      "px": 88
+     },
+     {
+      "box": [
+       2440,
+       3304,
+       2441,
+       3367
+      ],
+      "px": 63
+     },
+     {
+      "box": [
+       2440,
+       3377,
+       2441,
+       3429
+      ],
+      "px": 52
+     },
+     {
+      "box": [
+       2399,
+       3114,
+       2400,
+       3161
+      ],
+      "px": 47
+     }
+    ]
+   },
+   "ridge": {
+    "px": 4438,
+    "groups": 1880,
+    "groups_of_10_px_or_more": 52,
+    "largest": [
+     {
+      "box": [
+       2287,
+       3697,
+       2288,
+       3799
+      ],
+      "px": 102
+     },
+     {
+      "box": [
+       2404,
+       3595,
+       2405,
+       3693
+      ],
+      "px": 98
+     },
+     {
+      "box": [
+       2404,
+       3526,
+       2405,
+       3593
+      ],
+      "px": 67
+     },
+     {
+      "box": [
+       2642,
+       2989,
+       2644,
+       3040
+      ],
+      "px": 67
+     },
+     {
+      "box": [
+       2167,
+       3183,
+       2169,
+       3237
+      ],
+      "px": 58
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 13110
+  },
+  "lock": {
+   "px": 1800083,
+   "mean": 0.1429,
+   "p999": 2.08,
+   "largest": 18.2,
+   "px_over_12": 13,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": false
+  },
+  "true_outside": {
+   "regions": 11,
+   "small_regions_not_outside": 1708,
+   "px_under_half_cover_not_outside": 7712
+  }
+ },
+ "BD140": {
+  "ground_side_specks": {
+   "over_10": 934,
+   "over_30": 16,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 934,
+   "over_10_paler_than_plain": 880,
+   "over_30_paler_than_plain": 15,
+   "largest": 44,
+   "clusters_over_10": 59,
+   "largest_cluster_over_10": {
+    "box": [
+     2102,
+     3426,
+     2421,
+     3826
+    ],
+    "px": 149,
+    "paler_than_plain": 170,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 6,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1936,
+      6021,
+      1998,
+      6144
+     ],
+     "px": 8,
+     "paler_than_plain": 8,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1841,
+      6128,
+      1878,
+      6144
+     ],
+     "px": 4,
+     "paler_than_plain": 4,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1457,
+      2838,
+      1458,
+      2839
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1294,
+      2900,
+      1295,
+      2901
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2050,
+      3950,
+      2051,
+      3951
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 4,
+   "that_window": [
+    1953,
+    6017,
+    1994,
+    6058
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3403,
+    "over_30": 22,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2745,
+    "over_10_share_at_mask_8_or_less": 0.3156,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.7273,
+    "over_30_share_at_mask_8_or_less": 0.7273
+   }
+  },
+  "weapon_side": {
+   "band_px": 74039,
+   "over_60": 0,
+   "over_40": 21,
+   "clusters_over_40": 2,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1437,
+      2632,
+      1572,
+      2836
+     ],
+     "px": 20
+    },
+    {
+     "box": [
+      1441,
+      2789,
+      1442,
+      2790
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 8,
+   "that_window": [
+    1503,
+    2743,
+    1544,
+    2784
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 64,
+  "mask": {
+   "slit": {
+    "px": 3926,
+    "groups": 1689,
+    "groups_of_10_px_or_more": 60,
+    "largest": [
+     {
+      "box": [
+       1802,
+       5603,
+       1803,
+       5637
+      ],
+      "px": 34
+     },
+     {
+      "box": [
+       1660,
+       2920,
+       1661,
+       2953
+      ],
+      "px": 33
+     },
+     {
+      "box": [
+       1702,
+       1364,
+       1703,
+       1396
+      ],
+      "px": 32
+     },
+     {
+      "box": [
+       2289,
+       4417,
+       2306,
+       4433
+      ],
+      "px": 28
+     },
+     {
+      "box": [
+       1685,
+       2115,
+       1686,
+       2143
+      ],
+      "px": 28
+     }
+    ]
+   },
+   "ridge": {
+    "px": 1967,
+    "groups": 1099,
+    "groups_of_10_px_or_more": 17,
+    "largest": [
+     {
+      "box": [
+       2139,
+       2426,
+       2141,
+       2459
+      ],
+      "px": 45
+     },
+     {
+      "box": [
+       2131,
+       2174,
+       2132,
+       2197
+      ],
+      "px": 23
+     },
+     {
+      "box": [
+       2339,
+       4090,
+       2342,
+       4107
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       1662,
+       2812,
+       1664,
+       2827
+      ],
+      "px": 15
+     },
+     {
+      "box": [
+       1682,
+       2169,
+       1683,
+       2183
+      ],
+      "px": 14
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 7365
+  },
+  "lock": {
+   "px": 913414,
+   "mean": 0.1463,
+   "p999": 2.36,
+   "largest": 7.76,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 8,
+   "small_regions_not_outside": 1263,
+   "px_under_half_cover_not_outside": 6956
+  }
+ },
+ "BD191": {
+  "ground_side_specks": {
+   "over_10": 636,
+   "over_30": 2,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 636,
+   "over_10_paler_than_plain": 543,
+   "over_30_paler_than_plain": 2,
+   "largest": 34,
+   "clusters_over_10": 110,
+   "largest_cluster_over_10": {
+    "box": [
+     1698,
+     4350,
+     1699,
+     4484
+    ],
+    "px": 72,
+    "paler_than_plain": 72,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 2,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      2069,
+      4283,
+      2070,
+      4284
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1963,
+      6073,
+      1964,
+      6074
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 1,
+   "that_window": [
+    2029,
+    4243,
+    2070,
+    4284
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3658,
+    "over_30": 6,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.1739,
+    "over_10_share_at_mask_8_or_less": 0.2214,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.3333,
+    "over_30_share_at_mask_8_or_less": 0.5
+   }
+  },
+  "weapon_side": {
+   "band_px": 86130,
+   "over_60": 0,
+   "over_40": 2,
+   "clusters_over_40": 2,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1427,
+      642,
+      1428,
+      643
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      1982,
+      829,
+      1983,
+      830
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 1,
+   "that_window": [
+    1387,
+    602,
+    1428,
+    643
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 23,
+  "mask": {
+   "slit": {
+    "px": 3152,
+    "groups": 1682,
+    "groups_of_10_px_or_more": 22,
+    "largest": [
+     {
+      "box": [
+       1702,
+       4372,
+       1703,
+       4565
+      ],
+      "px": 193
+     },
+     {
+      "box": [
+       2759,
+       3276,
+       2771,
+       3291
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       1475,
+       798,
+       1478,
+       813
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       1099,
+       1385,
+       1100,
+       1401
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       1079,
+       3522,
+       1095,
+       3524
+      ],
+      "px": 16
+     }
+    ]
+   },
+   "ridge": {
+    "px": 2506,
+    "groups": 1379,
+    "groups_of_10_px_or_more": 9,
+    "largest": [
+     {
+      "box": [
+       1697,
+       4228,
+       1698,
+       4322
+      ],
+      "px": 94
+     },
+     {
+      "box": [
+       1697,
+       4125,
+       1698,
+       4204
+      ],
+      "px": 79
+     },
+     {
+      "box": [
+       1697,
+       3936,
+       1698,
+       4015
+      ],
+      "px": 79
+     },
+     {
+      "box": [
+       1697,
+       4054,
+       1698,
+       4109
+      ],
+      "px": 55
+     },
+     {
+      "box": [
+       1697,
+       4568,
+       1698,
+       4585
+      ],
+      "px": 17
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 7928
+  },
+  "lock": {
+   "px": 2304172,
+   "mean": 0.1225,
+   "p999": 1.48,
+   "largest": 9.04,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 1,
+   "small_regions_not_outside": 1053,
+   "px_under_half_cover_not_outside": 2963
+  }
+ },
+ "BD197": {
+  "ground_side_specks": {
+   "over_10": 649,
+   "over_30": 1,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 649,
+   "over_10_paler_than_plain": 200,
+   "over_30_paler_than_plain": 1,
+   "largest": 45,
+   "clusters_over_10": 126,
+   "largest_cluster_over_10": {
+    "box": [
+     3131,
+     5708,
+     3455,
+     5925
+    ],
+    "px": 115,
+    "paler_than_plain": 117,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 11
+   },
+   "clusters_over_30": 1,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      3211,
+      5919,
+      3212,
+      5920
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 6
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 1,
+   "that_window": [
+    3171,
+    5879,
+    3212,
+    5920
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3903,
+    "over_30": 2,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.1663,
+    "over_10_share_at_mask_8_or_less": 0.2032,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.5,
+    "over_30_share_at_mask_8_or_less": 0.5
+   }
+  },
+  "weapon_side": {
+   "band_px": 122146,
+   "over_60": 0,
+   "over_40": 2,
+   "clusters_over_40": 2,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      410,
+      3074,
+      411,
+      3075
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      2068,
+      4275,
+      2069,
+      4276
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 1,
+   "that_window": [
+    370,
+    3034,
+    411,
+    3075
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 41,
+  "mask": {
+   "slit": {
+    "px": 3219,
+    "groups": 2115,
+    "groups_of_10_px_or_more": 3,
+    "largest": [
+     {
+      "box": [
+       1591,
+       3869,
+       1615,
+       3870
+      ],
+      "px": 24
+     },
+     {
+      "box": [
+       505,
+       1797,
+       506,
+       1808
+      ],
+      "px": 11
+     },
+     {
+      "box": [
+       2907,
+       4427,
+       2908,
+       4438
+      ],
+      "px": 11
+     },
+     {
+      "box": [
+       3347,
+       5282,
+       3349,
+       5290
+      ],
+      "px": 9
+     },
+     {
+      "box": [
+       1448,
+       1196,
+       1455,
+       1198
+      ],
+      "px": 9
+     }
+    ]
+   },
+   "ridge": {
+    "px": 5030,
+    "groups": 2905,
+    "groups_of_10_px_or_more": 14,
+    "largest": [
+     {
+      "box": [
+       1677,
+       1792,
+       1679,
+       1809
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       1759,
+       1855,
+       1761,
+       1871
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       627,
+       1480,
+       644,
+       1481
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       3031,
+       2049,
+       3042,
+       2060
+      ],
+      "px": 14
+     },
+     {
+      "box": [
+       2812,
+       3797,
+       2815,
+       3808
+      ],
+      "px": 13
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 10907
+  },
+  "lock": {
+   "px": 2372828,
+   "mean": 0.1295,
+   "p999": 1.88,
+   "largest": 10.48,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 15,
+   "small_regions_not_outside": 893,
+   "px_under_half_cover_not_outside": 4486
+  }
+ },
+ "BD201": {
+  "ground_side_specks": {
+   "over_10": 545,
+   "over_30": 2,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 545,
+   "over_10_paler_than_plain": 264,
+   "over_30_paler_than_plain": 0,
+   "largest": 35,
+   "clusters_over_10": 97,
+   "largest_cluster_over_10": {
+    "box": [
+     4954,
+     351,
+     5146,
+     421
+    ],
+    "px": 39,
+    "paler_than_plain": 0,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 2,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      5489,
+      385,
+      5490,
+      386
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      5662,
+      535,
+      5663,
+      536
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 1,
+   "that_window": [
+    5449,
+    345,
+    5490,
+    386
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3250,
+    "over_30": 4,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.1677,
+    "over_10_share_at_mask_8_or_less": 0.2003,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.5,
+    "over_30_share_at_mask_8_or_less": 0.5
+   }
+  },
+  "weapon_side": {
+   "band_px": 88562,
+   "over_60": 0,
+   "over_40": 4,
+   "clusters_over_40": 2,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1249,
+      790,
+      1272,
+      797
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      5517,
+      393,
+      5518,
+      394
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 3,
+   "that_window": [
+    1231,
+    756,
+    1272,
+    797
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 90,
+  "mask": {
+   "slit": {
+    "px": 3324,
+    "groups": 1870,
+    "groups_of_10_px_or_more": 21,
+    "largest": [
+     {
+      "box": [
+       2570,
+       412,
+       2571,
+       464
+      ],
+      "px": 52
+     },
+     {
+      "box": [
+       3977,
+       1459,
+       3998,
+       1460
+      ],
+      "px": 21
+     },
+     {
+      "box": [
+       3079,
+       1432,
+       3097,
+       1433
+      ],
+      "px": 18
+     },
+     {
+      "box": [
+       3021,
+       1271,
+       3023,
+       1286
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       3853,
+       1454,
+       3870,
+       1455
+      ],
+      "px": 17
+     }
+    ]
+   },
+   "ridge": {
+    "px": 3909,
+    "groups": 2126,
+    "groups_of_10_px_or_more": 20,
+    "largest": [
+     {
+      "box": [
+       307,
+       2940,
+       308,
+       2966
+      ],
+      "px": 26
+     },
+     {
+      "box": [
+       1639,
+       1274,
+       1657,
+       1275
+      ],
+      "px": 18
+     },
+     {
+      "box": [
+       1714,
+       1542,
+       1726,
+       1554
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       1902,
+       628,
+       1903,
+       644
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       4024,
+       1441,
+       4033,
+       1443
+      ],
+      "px": 14
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 8896
+  },
+  "lock": {
+   "px": 2250696,
+   "mean": 0.1201,
+   "p999": 1.04,
+   "largest": 8.04,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 10,
+   "small_regions_not_outside": 1262,
+   "px_under_half_cover_not_outside": 5137
+  }
+ },
+ "SW184": {
+  "ground_side_specks": {
+   "over_10": 1609,
+   "over_30": 9,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 1609,
+   "over_10_paler_than_plain": 208,
+   "over_30_paler_than_plain": 0,
+   "largest": 37,
+   "clusters_over_10": 126,
+   "largest_cluster_over_10": {
+    "box": [
+     2160,
+     3912,
+     2545,
+     4570
+    ],
+    "px": 237,
+    "paler_than_plain": 0,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 5,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      2182,
+      4537,
+      2202,
+      4555
+     ],
+     "px": 3,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1152,
+      4514,
+      1185,
+      4545
+     ],
+     "px": 3,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      949,
+      1470,
+      950,
+      1471
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1410,
+      1679,
+      1411,
+      1680
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1869,
+      1699,
+      1870,
+      1700
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    1144,
+    4504,
+    1185,
+    4545
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 5494,
+    "over_30": 19,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2929,
+    "over_10_share_at_mask_8_or_less": 0.3646,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.4737,
+    "over_30_share_at_mask_8_or_less": 0.5789
+   }
+  },
+  "weapon_side": {
+   "band_px": 119804,
+   "over_60": 0,
+   "over_40": 10,
+   "clusters_over_40": 6,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      2161,
+      4552,
+      2172,
+      4570
+     ],
+     "px": 2
+    },
+    {
+     "box": [
+      1761,
+      4497,
+      1763,
+      4500
+     ],
+     "px": 2
+    },
+    {
+     "box": [
+      1771,
+      4606,
+      1772,
+      4608
+     ],
+     "px": 2
+    },
+    {
+     "box": [
+      1211,
+      4565,
+      1216,
+      4571
+     ],
+     "px": 2
+    },
+    {
+     "box": [
+      1776,
+      4666,
+      1777,
+      4667
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 2,
+   "that_window": [
+    1722,
+    4459,
+    1763,
+    4500
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 0,
+  "mask": {
+   "slit": {
+    "px": 4252,
+    "groups": 2515,
+    "groups_of_10_px_or_more": 21,
+    "largest": [
+     {
+      "box": [
+       1755,
+       3254,
+       1756,
+       3341
+      ],
+      "px": 87
+     },
+     {
+      "box": [
+       487,
+       2287,
+       510,
+       2289
+      ],
+      "px": 24
+     },
+     {
+      "box": [
+       1633,
+       4171,
+       1635,
+       4193
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       530,
+       1009,
+       531,
+       1030
+      ],
+      "px": 21
+     },
+     {
+      "box": [
+       1942,
+       3051,
+       1943,
+       3064
+      ],
+      "px": 13
+     }
+    ]
+   },
+   "ridge": {
+    "px": 3306,
+    "groups": 2141,
+    "groups_of_10_px_or_more": 8,
+    "largest": [
+     {
+      "box": [
+       2849,
+       1013,
+       2850,
+       1030
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       2095,
+       1812,
+       2098,
+       1827
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       1633,
+       3919,
+       1634,
+       3935
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       2339,
+       2614,
+       2348,
+       2624
+      ],
+      "px": 15
+     },
+     {
+      "box": [
+       2095,
+       1777,
+       2096,
+       1792
+      ],
+      "px": 15
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 10096
+  },
+  "lock": {
+   "px": 1616219,
+   "mean": 0.1258,
+   "p999": 1.68,
+   "largest": 8.24,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 10,
+   "small_regions_not_outside": 1624,
+   "px_under_half_cover_not_outside": 4284
+  }
+ },
+ "SW187": {
+  "ground_side_specks": {
+   "over_10": 865,
+   "over_30": 3,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 865,
+   "over_10_paler_than_plain": 69,
+   "over_30_paler_than_plain": 1,
+   "largest": 37,
+   "clusters_over_10": 90,
+   "largest_cluster_over_10": {
+    "box": [
+     1647,
+     634,
+     1697,
+     1038
+    ],
+    "px": 111,
+    "paler_than_plain": 0,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 2,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1261,
+      4602,
+      1277,
+      4623
+     ],
+     "px": 2,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      699,
+      3580,
+      700,
+      3581
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 2,
+   "that_window": [
+    1236,
+    4582,
+    1277,
+    4623
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3696,
+    "over_30": 50,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.234,
+    "over_10_share_at_mask_8_or_less": 0.2873,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.06,
+    "over_30_share_at_mask_8_or_less": 0.06
+   }
+  },
+  "weapon_side": {
+   "band_px": 114027,
+   "over_60": 0,
+   "over_40": 137,
+   "clusters_over_40": 14,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1944,
+      784,
+      1971,
+      1062
+     ],
+     "px": 93
+    },
+    {
+     "box": [
+      1671,
+      738,
+      1679,
+      794
+     ],
+     "px": 9
+    },
+    {
+     "box": [
+      812,
+      3903,
+      884,
+      3945
+     ],
+     "px": 9
+    },
+    {
+     "box": [
+      732,
+      3856,
+      766,
+      3876
+     ],
+     "px": 8
+    },
+    {
+     "box": [
+      1973,
+      1105,
+      1974,
+      1111
+     ],
+     "px": 5
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 22,
+   "that_window": [
+    1921,
+    890,
+    1962,
+    931
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 0,
+  "mask": {
+   "slit": {
+    "px": 4096,
+    "groups": 2157,
+    "groups_of_10_px_or_more": 40,
+    "largest": [
+     {
+      "box": [
+       1839,
+       3509,
+       1840,
+       3549
+      ],
+      "px": 40
+     },
+     {
+      "box": [
+       1507,
+       3057,
+       1531,
+       3058
+      ],
+      "px": 24
+     },
+     {
+      "box": [
+       1644,
+       1198,
+       1645,
+       1221
+      ],
+      "px": 23
+     },
+     {
+      "box": [
+       2142,
+       3055,
+       2160,
+       3057
+      ],
+      "px": 21
+     },
+     {
+      "box": [
+       2744,
+       2677,
+       2745,
+       2697
+      ],
+      "px": 20
+     }
+    ]
+   },
+   "ridge": {
+    "px": 3147,
+    "groups": 1888,
+    "groups_of_10_px_or_more": 15,
+    "largest": [
+     {
+      "box": [
+       973,
+       4270,
+       990,
+       4271
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       1697,
+       5475,
+       1698,
+       5491
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       1796,
+       3211,
+       1805,
+       3221
+      ],
+      "px": 14
+     },
+     {
+      "box": [
+       2116,
+       3061,
+       2129,
+       3063
+      ],
+      "px": 13
+     },
+     {
+      "box": [
+       991,
+       4269,
+       1004,
+       4270
+      ],
+      "px": 13
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 9278
+  },
+  "lock": {
+   "px": 1333354,
+   "mean": 0.118,
+   "p999": 0.72,
+   "largest": 5.92,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 13,
+   "small_regions_not_outside": 1583,
+   "px_under_half_cover_not_outside": 6841
+  }
+ },
+ "SW190": {
+  "ground_side_specks": {
+   "over_10": 991,
+   "over_30": 7,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 991,
+   "over_10_paler_than_plain": 194,
+   "over_30_paler_than_plain": 0,
+   "largest": 46,
+   "clusters_over_10": 129,
+   "largest_cluster_over_10": {
+    "box": [
+     2055,
+     4457,
+     2304,
+     4763
+    ],
+    "px": 67,
+    "paler_than_plain": 22,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 4,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1055,
+      5352,
+      1086,
+      5398
+     ],
+     "px": 3,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1527,
+      1244,
+      1568,
+      1278
+     ],
+     "px": 2,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2262,
+      4507,
+      2263,
+      4508
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1882,
+      5927,
+      1883,
+      5928
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 2,
+   "that_window": [
+    1527,
+    1237,
+    1568,
+    1278
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 5863,
+    "over_30": 20,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.169,
+    "over_10_share_at_mask_8_or_less": 0.2086,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.35,
+    "over_30_share_at_mask_8_or_less": 0.35
+   }
+  },
+  "weapon_side": {
+   "band_px": 175864,
+   "over_60": 0,
+   "over_40": 62,
+   "clusters_over_40": 11,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      813,
+      1468,
+      877,
+      1612
+     ],
+     "px": 35
+    },
+    {
+     "box": [
+      2229,
+      1016,
+      2347,
+      1080
+     ],
+     "px": 11
+    },
+    {
+     "box": [
+      1266,
+      1041,
+      1319,
+      1071
+     ],
+     "px": 4
+    },
+    {
+     "box": [
+      2718,
+      1464,
+      2734,
+      1493
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      2686,
+      1414,
+      2692,
+      1423
+     ],
+     "px": 2
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 20,
+   "that_window": [
+    796,
+    1551,
+    837,
+    1592
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 0,
+  "mask": {
+   "slit": {
+    "px": 4694,
+    "groups": 2926,
+    "groups_of_10_px_or_more": 16,
+    "largest": [
+     {
+      "box": [
+       1710,
+       3487,
+       1711,
+       3527
+      ],
+      "px": 40
+     },
+     {
+      "box": [
+       1866,
+       2535,
+       1885,
+       2537
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       1730,
+       2535,
+       1745,
+       2537
+      ],
+      "px": 21
+     },
+     {
+      "box": [
+       1887,
+       2535,
+       1896,
+       2537
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       947,
+       2056,
+       949,
+       2070
+      ],
+      "px": 16
+     }
+    ]
+   },
+   "ridge": {
+    "px": 8372,
+    "groups": 4854,
+    "groups_of_10_px_or_more": 22,
+    "largest": [
+     {
+      "box": [
+       1892,
+       3860,
+       1894,
+       3926
+      ],
+      "px": 97
+     },
+     {
+      "box": [
+       1892,
+       3792,
+       1894,
+       3847
+      ],
+      "px": 60
+     },
+     {
+      "box": [
+       1894,
+       3164,
+       1896,
+       3193
+      ],
+      "px": 34
+     },
+     {
+      "box": [
+       2002,
+       1931,
+       2003,
+       1962
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       1893,
+       4016,
+       1894,
+       4037
+      ],
+      "px": 21
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 17016
+  },
+  "lock": {
+   "px": 2264040,
+   "mean": 0.1315,
+   "p999": 2.04,
+   "largest": 8.8,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 25,
+   "small_regions_not_outside": 1189,
+   "px_under_half_cover_not_outside": 5769
+  }
+ },
+ "SW216": {
+  "ground_side_specks": {
+   "over_10": 506,
+   "over_30": 0,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 506,
+   "over_10_paler_than_plain": 10,
+   "over_30_paler_than_plain": 0,
+   "largest": 30,
+   "clusters_over_10": 54,
+   "largest_cluster_over_10": {
+    "box": [
+     242,
+     1342,
+     416,
+     1856
+    ],
+    "px": 79,
+    "paler_than_plain": 0,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 0,
+   "largest_clusters_over_30": [],
+   "most_over_30_in_one_41_px_window": 0,
+   "that_window": null,
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 1676,
+    "over_30": 3,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.3019,
+    "over_10_share_at_mask_8_or_less": 0.3729,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.0,
+    "over_30_share_at_mask_8_or_less": 0.0
+   }
+  },
+  "weapon_side": {
+   "band_px": 86411,
+   "over_60": 0,
+   "over_40": 11,
+   "clusters_over_40": 6,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1572,
+      4262,
+      1583,
+      4271
+     ],
+     "px": 5
+    },
+    {
+     "box": [
+      1724,
+      1060,
+      1726,
+      1061
+     ],
+     "px": 2
+    },
+    {
+     "box": [
+      2490,
+      1027,
+      2491,
+      1028
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      1414,
+      1030,
+      1415,
+      1031
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      1682,
+      1482,
+      1683,
+      1483
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 5,
+   "that_window": [
+    1542,
+    4230,
+    1583,
+    4271
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 0,
+  "mask": {
+   "slit": {
+    "px": 3100,
+    "groups": 1645,
+    "groups_of_10_px_or_more": 18,
+    "largest": [
+     {
+      "box": [
+       1722,
+       3600,
+       1723,
+       3627
+      ],
+      "px": 27
+     },
+     {
+      "box": [
+       1722,
+       3525,
+       1723,
+       3547
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       482,
+       1251,
+       493,
+       1263
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       1722,
+       3651,
+       1723,
+       3667
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       1722,
+       3555,
+       1723,
+       3569
+      ],
+      "px": 14
+     }
+    ]
+   },
+   "ridge": {
+    "px": 2104,
+    "groups": 1297,
+    "groups_of_10_px_or_more": 4,
+    "largest": [
+     {
+      "box": [
+       2403,
+       777,
+       2405,
+       792
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       1802,
+       1360,
+       1803,
+       1375
+      ],
+      "px": 15
+     },
+     {
+      "box": [
+       1682,
+       4316,
+       1684,
+       4323
+      ],
+      "px": 10
+     },
+     {
+      "box": [
+       3212,
+       2386,
+       3218,
+       2393
+      ],
+      "px": 10
+     },
+     {
+      "box": [
+       1941,
+       5772,
+       1943,
+       5778
+      ],
+      "px": 9
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 7192
+  },
+  "lock": {
+   "px": 1999426,
+   "mean": 0.1221,
+   "p999": 1.36,
+   "largest": 6.44,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 5,
+   "small_regions_not_outside": 1228,
+   "px_under_half_cover_not_outside": 3267
+  }
+ },
+ "SW218": {
+  "ground_side_specks": {
+   "over_10": 654,
+   "over_30": 2,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 654,
+   "over_10_paler_than_plain": 51,
+   "over_30_paler_than_plain": 0,
+   "largest": 38,
+   "clusters_over_10": 108,
+   "largest_cluster_over_10": {
+    "box": [
+     3409,
+     3683,
+     3410,
+     3771
+    ],
+    "px": 82,
+    "paler_than_plain": 0,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 2,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1569,
+      3367,
+      1570,
+      3368
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1822,
+      5682,
+      1823,
+      5683
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 1,
+   "that_window": [
+    1529,
+    3327,
+    1570,
+    3368
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 2399,
+    "over_30": 8,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2726,
+    "over_10_share_at_mask_8_or_less": 0.3368,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.25,
+    "over_30_share_at_mask_8_or_less": 0.25
+   }
+  },
+  "weapon_side": {
+   "band_px": 171018,
+   "over_60": 0,
+   "over_40": 8,
+   "clusters_over_40": 6,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1701,
+      3368,
+      1741,
+      3437
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      1508,
+      1991,
+      1509,
+      1992
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      2316,
+      3808,
+      2317,
+      3809
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      1816,
+      5350,
+      1817,
+      5351
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      1670,
+      5777,
+      1671,
+      5778
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 2,
+   "that_window": [
+    1695,
+    3366,
+    1736,
+    3407
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 3,
+  "mask": {
+   "slit": {
+    "px": 3731,
+    "groups": 2446,
+    "groups_of_10_px_or_more": 10,
+    "largest": [
+     {
+      "box": [
+       1564,
+       2162,
+       1625,
+       2164
+      ],
+      "px": 119
+     },
+     {
+      "box": [
+       1538,
+       2162,
+       1551,
+       2164
+      ],
+      "px": 25
+     },
+     {
+      "box": [
+       2325,
+       872,
+       2335,
+       874
+      ],
+      "px": 14
+     },
+     {
+      "box": [
+       1082,
+       2951,
+       1083,
+       2964
+      ],
+      "px": 13
+     },
+     {
+      "box": [
+       3166,
+       3186,
+       3168,
+       3195
+      ],
+      "px": 12
+     }
+    ]
+   },
+   "ridge": {
+    "px": 7843,
+    "groups": 3994,
+    "groups_of_10_px_or_more": 49,
+    "largest": [
+     {
+      "box": [
+       1587,
+       1532,
+       1588,
+       1567
+      ],
+      "px": 35
+     },
+     {
+      "box": [
+       3375,
+       3049,
+       3376,
+       3082
+      ],
+      "px": 33
+     },
+     {
+      "box": [
+       3273,
+       2452,
+       3275,
+       2472
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       3036,
+       1052,
+       3038,
+       1079
+      ],
+      "px": 28
+     },
+     {
+      "box": [
+       2025,
+       2634,
+       2026,
+       2662
+      ],
+      "px": 28
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 15558
+  },
+  "lock": {
+   "px": 1553625,
+   "mean": 0.1278,
+   "p999": 1.88,
+   "largest": 9.12,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 38,
+   "small_regions_not_outside": 1164,
+   "px_under_half_cover_not_outside": 6892
+  }
+ },
+ "TR157": {
+  "ground_side_specks": {
+   "over_10": 333,
+   "over_30": 0,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 333,
+   "over_10_paler_than_plain": 260,
+   "over_30_paler_than_plain": 0,
+   "largest": 27,
+   "clusters_over_10": 27,
+   "largest_cluster_over_10": {
+    "box": [
+     696,
+     5786,
+     1125,
+     5985
+    ],
+    "px": 130,
+    "paler_than_plain": 130,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 11
+   },
+   "clusters_over_30": 0,
+   "largest_clusters_over_30": [],
+   "most_over_30_in_one_41_px_window": 0,
+   "that_window": null,
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 679,
+    "over_30": 0,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.4904,
+    "over_10_share_at_mask_8_or_less": 0.5066,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.0,
+    "over_30_share_at_mask_8_or_less": 0.0
+   }
+  },
+  "weapon_side": {
+   "band_px": 66684,
+   "over_60": 0,
+   "over_40": 0,
+   "clusters_over_40": 0,
+   "largest_clusters_over_40": [],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 0,
+   "that_window": null
+  },
+  "px_at_0_0_0_that_plain_has_not": 419,
+  "mask": {
+   "slit": {
+    "px": 1517,
+    "groups": 845,
+    "groups_of_10_px_or_more": 10,
+    "largest": [
+     {
+      "box": [
+       2207,
+       2709,
+       2208,
+       2739
+      ],
+      "px": 30
+     },
+     {
+      "box": [
+       3065,
+       2249,
+       3066,
+       2267
+      ],
+      "px": 18
+     },
+     {
+      "box": [
+       3212,
+       3403,
+       3214,
+       3412
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       2220,
+       2492,
+       2221,
+       2505
+      ],
+      "px": 13
+     },
+     {
+      "box": [
+       3067,
+       2120,
+       3068,
+       2132
+      ],
+      "px": 12
+     }
+    ]
+   },
+   "ridge": {
+    "px": 1433,
+    "groups": 793,
+    "groups_of_10_px_or_more": 7,
+    "largest": [
+     {
+      "box": [
+       2880,
+       4109,
+       2900,
+       4110
+      ],
+      "px": 20
+     },
+     {
+      "box": [
+       3077,
+       1932,
+       3078,
+       1949
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       3074,
+       1978,
+       3076,
+       1990
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       1464,
+       3755,
+       1465,
+       3771
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       1462,
+       3716,
+       1464,
+       3728
+      ],
+      "px": 13
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 4390
+  },
+  "lock": {
+   "px": 2580445,
+   "mean": 0.1175,
+   "p999": 0.64,
+   "largest": 10.84,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 1,
+   "small_regions_not_outside": 531,
+   "px_under_half_cover_not_outside": 2140
+  }
+ },
+ "TR251": {
+  "ground_side_specks": {
+   "over_10": 750,
+   "over_30": 7,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 750,
+   "over_10_paler_than_plain": 473,
+   "over_30_paler_than_plain": 7,
+   "largest": 38,
+   "clusters_over_10": 107,
+   "largest_cluster_over_10": {
+    "box": [
+     549,
+     2729,
+     738,
+     2907
+    ],
+    "px": 65,
+    "paler_than_plain": 62,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 3,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1832,
+      6093,
+      1840,
+      6105
+     ],
+     "px": 3,
+     "paler_than_plain": 3,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 10
+    },
+    {
+     "box": [
+      1902,
+      6063,
+      1911,
+      6069
+     ],
+     "px": 3,
+     "paler_than_plain": 3,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 2
+    },
+    {
+     "box": [
+      2083,
+      6039,
+      2084,
+      6040
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    1870,
+    6028,
+    1911,
+    6069
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 2999,
+    "over_30": 7,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2501,
+    "over_10_share_at_mask_8_or_less": 0.2824,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 1.0,
+    "over_30_share_at_mask_8_or_less": 1.0
+   }
+  },
+  "weapon_side": {
+   "band_px": 115555,
+   "over_60": 0,
+   "over_40": 5,
+   "clusters_over_40": 3,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      3207,
+      579,
+      3212,
+      583
+     ],
+     "px": 2
+    },
+    {
+     "box": [
+      589,
+      2858,
+      591,
+      2859
+     ],
+     "px": 2
+    },
+    {
+     "box": [
+      640,
+      2500,
+      641,
+      2501
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 2,
+   "that_window": [
+    3171,
+    542,
+    3212,
+    583
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 19,
+  "mask": {
+   "slit": {
+    "px": 4259,
+    "groups": 2475,
+    "groups_of_10_px_or_more": 19,
+    "largest": [
+     {
+      "box": [
+       1486,
+       4222,
+       1513,
+       4223
+      ],
+      "px": 27
+     },
+     {
+      "box": [
+       3004,
+       3792,
+       3016,
+       3803
+      ],
+      "px": 20
+     },
+     {
+      "box": [
+       3032,
+       3767,
+       3044,
+       3779
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       2734,
+       852,
+       2735,
+       870
+      ],
+      "px": 18
+     },
+     {
+      "box": [
+       1844,
+       3020,
+       1860,
+       3021
+      ],
+      "px": 16
+     }
+    ]
+   },
+   "ridge": {
+    "px": 3909,
+    "groups": 2353,
+    "groups_of_10_px_or_more": 18,
+    "largest": [
+     {
+      "box": [
+       2760,
+       1018,
+       2761,
+       1044
+      ],
+      "px": 26
+     },
+     {
+      "box": [
+       2187,
+       5841,
+       2188,
+       5866
+      ],
+      "px": 25
+     },
+     {
+      "box": [
+       2545,
+       675,
+       2546,
+       700
+      ],
+      "px": 25
+     },
+     {
+      "box": [
+       1795,
+       2797,
+       1796,
+       2816
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       270,
+       2326,
+       271,
+       2344
+      ],
+      "px": 18
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 10373
+  },
+  "lock": {
+   "px": 2397322,
+   "mean": 0.1182,
+   "p999": 0.68,
+   "largest": 9.2,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 33,
+   "small_regions_not_outside": 1790,
+   "px_under_half_cover_not_outside": 6987
+  }
+ },
+ "TR284": {
+  "ground_side_specks": {
+   "over_10": 971,
+   "over_30": 7,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 971,
+   "over_10_paler_than_plain": 517,
+   "over_30_paler_than_plain": 3,
+   "largest": 37,
+   "clusters_over_10": 122,
+   "largest_cluster_over_10": {
+    "box": [
+     1673,
+     4098,
+     1676,
+     4246
+    ],
+    "px": 118,
+    "paler_than_plain": 116,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 4,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      2278,
+      951,
+      2279,
+      954
+     ],
+     "px": 3,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1822,
+      6138,
+      1824,
+      6139
+     ],
+     "px": 2,
+     "paler_than_plain": 2,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 2
+    },
+    {
+     "box": [
+      1868,
+      6118,
+      1869,
+      6119
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      713,
+      2072,
+      714,
+      2073
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    2238,
+    913,
+    2279,
+    954
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3788,
+    "over_30": 7,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2563,
+    "over_10_share_at_mask_8_or_less": 0.2928,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 1.0,
+    "over_30_share_at_mask_8_or_less": 1.0
+   }
+  },
+  "weapon_side": {
+   "band_px": 97761,
+   "over_60": 0,
+   "over_40": 1,
+   "clusters_over_40": 1,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1624,
+      5301,
+      1625,
+      5302
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 1,
+   "that_window": [
+    1584,
+    5261,
+    1625,
+    5302
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 133,
+  "mask": {
+   "slit": {
+    "px": 3672,
+    "groups": 2064,
+    "groups_of_10_px_or_more": 18,
+    "largest": [
+     {
+      "box": [
+       1676,
+       3121,
+       1678,
+       3170
+      ],
+      "px": 53
+     },
+     {
+      "box": [
+       908,
+       2002,
+       910,
+       2044
+      ],
+      "px": 43
+     },
+     {
+      "box": [
+       2227,
+       2500,
+       2229,
+       2522
+      ],
+      "px": 24
+     },
+     {
+      "box": [
+       1885,
+       4936,
+       1887,
+       4956
+      ],
+      "px": 23
+     },
+     {
+      "box": [
+       1271,
+       2832,
+       1273,
+       2848
+      ],
+      "px": 22
+     }
+    ]
+   },
+   "ridge": {
+    "px": 3237,
+    "groups": 1922,
+    "groups_of_10_px_or_more": 11,
+    "largest": [
+     {
+      "box": [
+       1269,
+       2716,
+       1270,
+       2773
+      ],
+      "px": 57
+     },
+     {
+      "box": [
+       1675,
+       3109,
+       1676,
+       3128
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       1105,
+       2368,
+       1106,
+       2384
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       1321,
+       3281,
+       1333,
+       3283
+      ],
+      "px": 14
+     },
+     {
+      "box": [
+       1073,
+       2002,
+       1074,
+       2014
+      ],
+      "px": 12
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 8836
+  },
+  "lock": {
+   "px": 1503934,
+   "mean": 0.1189,
+   "p999": 0.92,
+   "largest": 8.08,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 17,
+   "small_regions_not_outside": 1258,
+   "px_under_half_cover_not_outside": 4941
+  }
+ },
+ "TR287": {
+  "ground_side_specks": {
+   "over_10": 580,
+   "over_30": 5,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 580,
+   "over_10_paler_than_plain": 359,
+   "over_30_paler_than_plain": 1,
+   "largest": 35,
+   "clusters_over_10": 64,
+   "largest_cluster_over_10": {
+    "box": [
+     260,
+     2014,
+     563,
+     2864
+    ],
+    "px": 121,
+    "paler_than_plain": 48,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 3,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      370,
+      2315,
+      386,
+      2353
+     ],
+     "px": 3,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2627,
+      2907,
+      2628,
+      2908
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      957,
+      4196,
+      958,
+      4197
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    345,
+    2312,
+    386,
+    2353
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 2450,
+    "over_30": 9,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2367,
+    "over_10_share_at_mask_8_or_less": 0.2735,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.5556,
+    "over_30_share_at_mask_8_or_less": 0.6667
+   }
+  },
+  "weapon_side": {
+   "band_px": 116983,
+   "over_60": 0,
+   "over_40": 8,
+   "clusters_over_40": 4,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      477,
+      2100,
+      504,
+      2142
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      953,
+      4194,
+      964,
+      4215
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      332,
+      2489,
+      333,
+      2490
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      372,
+      2351,
+      373,
+      2352
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 3,
+   "that_window": [
+    923,
+    4174,
+    964,
+    4215
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 1002,
+  "mask": {
+   "slit": {
+    "px": 5039,
+    "groups": 2729,
+    "groups_of_10_px_or_more": 37,
+    "largest": [
+     {
+      "box": [
+       1446,
+       3490,
+       1448,
+       3532
+      ],
+      "px": 42
+     },
+     {
+      "box": [
+       917,
+       1876,
+       921,
+       1901
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       706,
+       4039,
+       726,
+       4058
+      ],
+      "px": 30
+     },
+     {
+      "box": [
+       917,
+       3984,
+       919,
+       4000
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       1831,
+       4289,
+       1832,
+       4308
+      ],
+      "px": 19
+     }
+    ]
+   },
+   "ridge": {
+    "px": 5599,
+    "groups": 2929,
+    "groups_of_10_px_or_more": 28,
+    "largest": [
+     {
+      "box": [
+       2032,
+       4009,
+       2033,
+       4236
+      ],
+      "px": 227
+     },
+     {
+      "box": [
+       2420,
+       3488,
+       2422,
+       3530
+      ],
+      "px": 42
+     },
+     {
+      "box": [
+       2545,
+       2969,
+       2567,
+       2990
+      ],
+      "px": 28
+     },
+     {
+      "box": [
+       1362,
+       4060,
+       1363,
+       4086
+      ],
+      "px": 26
+     },
+     {
+      "box": [
+       1830,
+       4233,
+       1831,
+       4252
+      ],
+      "px": 19
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 12838
+  },
+  "lock": {
+   "px": 2228672,
+   "mean": 0.1275,
+   "p999": 1.88,
+   "largest": 10.64,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 9,
+   "small_regions_not_outside": 1997,
+   "px_under_half_cover_not_outside": 7320
+  }
+ },
+ "TR54": {
+  "ground_side_specks": {
+   "over_10": 418,
+   "over_30": 2,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 418,
+   "over_10_paler_than_plain": 136,
+   "over_30_paler_than_plain": 2,
+   "largest": 38,
+   "clusters_over_10": 96,
+   "largest_cluster_over_10": {
+    "box": [
+     2634,
+     1370,
+     2665,
+     1697
+    ],
+    "px": 87,
+    "paler_than_plain": 0,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 1,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1161,
+      1424,
+      1163,
+      1426
+     ],
+     "px": 2,
+     "paler_than_plain": 2,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 2,
+   "that_window": [
+    1122,
+    1385,
+    1163,
+    1426
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 2330,
+    "over_30": 23,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.1794,
+    "over_10_share_at_mask_8_or_less": 0.2155,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.087,
+    "over_30_share_at_mask_8_or_less": 0.1304
+   }
+  },
+  "weapon_side": {
+   "band_px": 102805,
+   "over_60": 1,
+   "over_40": 68,
+   "clusters_over_40": 27,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      2653,
+      1551,
+      2659,
+      1614
+     ],
+     "px": 9
+    },
+    {
+     "box": [
+      1356,
+      1439,
+      1379,
+      1475
+     ],
+     "px": 8
+    },
+    {
+     "box": [
+      1111,
+      980,
+      1115,
+      993
+     ],
+     "px": 7
+    },
+    {
+     "box": [
+      943,
+      3668,
+      977,
+      3729
+     ],
+     "px": 6
+    },
+    {
+     "box": [
+      1248,
+      1207,
+      1252,
+      1224
+     ],
+     "px": 5
+    }
+   ],
+   "clusters_over_60": 1,
+   "largest_clusters_over_60": [
+    {
+     "box": [
+      1290,
+      1777,
+      1291,
+      1778
+     ],
+     "px": 1
+    }
+   ],
+   "most_over_40_in_one_41_px_window": 8,
+   "that_window": [
+    1338,
+    1434,
+    1379,
+    1475
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 47,
+  "mask": {
+   "slit": {
+    "px": 4182,
+    "groups": 2312,
+    "groups_of_10_px_or_more": 15,
+    "largest": [
+     {
+      "box": [
+       2591,
+       4090,
+       2606,
+       4110
+      ],
+      "px": 25
+     },
+     {
+      "box": [
+       2659,
+       1809,
+       2662,
+       1830
+      ],
+      "px": 23
+     },
+     {
+      "box": [
+       2403,
+       3428,
+       2422,
+       3430
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       2362,
+       2004,
+       2363,
+       2018
+      ],
+      "px": 14
+     },
+     {
+      "box": [
+       2356,
+       1804,
+       2358,
+       1813
+      ],
+      "px": 14
+     }
+    ]
+   },
+   "ridge": {
+    "px": 2237,
+    "groups": 1369,
+    "groups_of_10_px_or_more": 4,
+    "largest": [
+     {
+      "box": [
+       2355,
+       1806,
+       2356,
+       1824
+      ],
+      "px": 18
+     },
+     {
+      "box": [
+       2107,
+       2278,
+       2108,
+       2291
+      ],
+      "px": 13
+     },
+     {
+      "box": [
+       1525,
+       688,
+       1536,
+       695
+      ],
+      "px": 13
+     },
+     {
+      "box": [
+       1126,
+       3444,
+       1133,
+       3449
+      ],
+      "px": 11
+     },
+     {
+      "box": [
+       2107,
+       2256,
+       2108,
+       2265
+      ],
+      "px": 9
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 8552
+  },
+  "lock": {
+   "px": 1902283,
+   "mean": 0.1224,
+   "p999": 0.84,
+   "largest": 9.44,
+   "px_over_12": 0,
+   "p999_ok": true,
+   "mean_ok": true,
+   "largest_ok": true
+  },
+  "true_outside": {
+   "regions": 4,
+   "small_regions_not_outside": 1672,
+   "px_under_half_cover_not_outside": 5441
+  }
+ }
+}

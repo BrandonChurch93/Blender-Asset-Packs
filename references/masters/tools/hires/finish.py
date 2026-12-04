@@ -1,6 +1,9 @@
 """The rules that finish a built front after the lock step, as ruled by the lead on December 4, 2026 (about 2:55 AM
-Mountain Time). Three rules, kept apart; hires.py build calls them in this order, and `dry` runs them on the files
-in ../CODE/out/ without writing there.
+Mountain Time). Three rules, kept apart. hires.py build does NOT call them: `dry` runs them on the files in ../CODE/out/ without
+writing there, `write` puts rule 1 into the picture in out/ (a build of that weapon must be followed by `write`).
+RULING OF THE LEAD AFTER THE DRY RUN: only rule 1 writes a final picture (`write`). Rule 2 is kept here as a recorded
+trial and is in no path that writes a file in out/: in its one named box (SW127, the rose-gold tip) it took 3 pixels
+and the put-back gave all 3 back, so that place is "named, not mended".
 
 1. HELD SOLVE (named boxes of ../mend.json with "mend": "held solve" only).
    Inside the box, the band along the cut-out line is solved again from the plain enlargement by back-projection,
@@ -13,7 +16,8 @@ in ../CODE/out/ without writing there.
      approved's lowest and highest value within one frame pixel (3 x 3), per channel, no margin; 0..255; a pixel that
      was exact ground under mask 0 is put back to exact ground.
    - Rounded to 8 bits. The masks are not touched.
-2. GROUND-SIDE RULE (named boxes with "mend": "ground-side rule" only; a rule over every whole picture was tried and not taken).
+2. GROUND-SIDE RULE (a recorded trial, not in use; `dry` still runs it on boxes with "mend": "ground-side rule", of
+   which mend.json now has none; a rule over every whole picture was tried and not taken).
    Taken: a pixel of the true outside (a ground region at half cover of more than 600 hi-res pixels, joined edge to
    edge) with mask 0 or 1 of 255, that is more than 10 levels outside the span between exact ground and the plain
    enlargement at that pixel AND more than 10 beyond the approved picture's own values within one frame pixel.
@@ -25,6 +29,7 @@ in ../CODE/out/ without writing there.
 
 "plain enlargement" everywhere = OpenCV INTER_LANCZOS4 (8 x 8 taps, 4 lobes) of the 8-bit approved picture, rounded to 8 bits.
 
+  python3 finish.py write CODE...  the held solve of the last dry run into ../CODE/out/ (picture only), numbers into ../finish_written.json
   python3 finish.py dry CODE...   numbers into ../finish_dry.json, pictures into ../CODE/work/dry/, crops at 500 % into ../tries/
 """
 import sys, os, json, glob
@@ -187,6 +192,43 @@ def cmd_dry(code):
     o[code] = res; json.dump(o, open(p, "w"), indent=1)
 
 
+def sha(p):
+    import hashlib
+    return hashlib.sha256(open(p, "rb").read()).hexdigest()
+
+
+def cmd_write(code):
+    """Puts the held solve of the last dry run into ../CODE/out/: the picture only. The ground-side rule is not in this
+    path. Checked before the write: the picture in out/ is the one the dry run started from; the staged picture differs
+    from it only inside the held-solve boxes, by the pixel count the dry run printed. Masks and all other files stay."""
+    jobs = named(code, "held solve")
+    if not jobs:
+        raise SystemExit(code + ": no held-solve box in mend.json; nothing is written")
+    pic, msk, cls = nb.files(code)
+    staged = os.path.join(h.OUT, code, "work", "dry", "after the held solve only - " + os.path.basename(pic))
+    dry = json.load(open(os.path.join(h.OUT, "finish_dry.json")))[code]
+    keep = os.path.join(h.OUT, code, "work", "before_mend"); os.makedirs(keep, exist_ok=True)
+    kp = os.path.join(keep, os.path.basename(pic))
+    if not os.path.exists(kp):
+        import shutil; shutil.copy2(pic, kp)
+    old = h.rd(pic); new = h.rd(staged); m8 = cv2.imread(msk, cv2.IMREAD_GRAYSCALE)
+    if sha(pic) != sha(kp):
+        raise SystemExit(code + ": the picture in out/ is not the picture kept in work/before_mend/; nothing is written")
+    ch = (new != old).any(axis=2); inb = ab.hires_boxes(dict(m8=m8), [j["box"] for j in jobs])
+    out_px = int((ch & ~inb).sum()); n = int(ch.sum()); m0 = int(((m8 == 0) & (new != g8).any(axis=2)).sum())
+    if out_px or n != dry["held_solve_changed_px"] or m0:
+        raise SystemExit(f"{code}: staged picture is not the dry run's ({n} px changed, {out_px} outside the boxes, {m0} at mask 0 not ground); nothing is written")
+    sm, sc = sha(msk), sha(cls)
+    import shutil; shutil.copyfile(staged, pic)
+    back = h.rd(pic)
+    assert (back == new).all() and sha(msk) == sm and sha(cls) == sc
+    r = dict(picture=pic, sha256=sha(pic), sha256_before=sha(kp), changed_px=n, changed_outside_boxes_px=out_px, mask_0_but_not_ground_px=m0,
+             outline_mask_sha256=sm, closed_mask_sha256=sc, boxes=[j["box"] for j in jobs])
+    print(code, json.dumps(r), flush=True)
+    p = os.path.join(h.OUT, "finish_written.json"); o = json.load(open(p)) if os.path.exists(p) else {}
+    o[code] = r; json.dump(o, open(p, "w"), indent=1)
+
+
 if __name__ == "__main__":
     for code in sys.argv[2:]:
-        cmd_dry(code)
+        {"dry": cmd_dry, "write": cmd_write}[sys.argv[1]](code)

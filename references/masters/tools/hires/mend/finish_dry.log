@@ -1,0 +1,20 @@
+Fri Dec  4 09:58:40 UTC 2026
+SW127 before: whole mean 0.1227, 99.9th 1.640, largest 17.92, over 12: 7 px | outside the boxes largest 16.48, over 12: 2 | inside mean 0.1841, largest 17.92, over 12: 5
+SW127 after the held solve: whole mean 0.1248, 99.9th 1.720, largest 25.40, over 12: 68 px | outside the boxes largest 16.48, over 12: 2 | inside mean 0.2820, largest 25.40, over 12: 66
+SW127 after the held solve and the ground-side rule: whole mean 0.1248, 99.9th 1.720, largest 25.40, over 12: 68 px | outside the boxes largest 16.48, over 12: 2 | inside mean 0.2820, largest 25.40, over 12: 66
+SW127 held solve [1515, 5945, 1995, 6147]: band 8288 px, changed 6919 (3873 weapon side, 3046 ground side; outside the box 0), largest change 92; ground side beyond range over 10/30: 427/82 -> 29/0; weapon side over 40: 67 -> 18; at 0: 100 -> 0
+SW127 ground-side rule: taken 3, changed 0 (0 inside the named boxes), left 3, 2 rounds; half cover or more 0, pinholes and slits 0, mask 0 0, ending outside the span 0; mask 0 but not ground 0; specks over 10/30: {'over_10': 1037, 'over_30': 86} -> {'over_10': 848, 'over_30': 24} -> {'over_10': 848, 'over_30': 24}
+SW127: pixels differing from the picture before, outside all named boxes: 0
+SW127 ground-side rule box [2262, 1108, 2298, 1146]: ground rule changed 0 px; mask 0 or 1 beyond range over 10/30: 7/3 -> 7/3
+SW127 crops 1 (left flank of the V) box [1690, 6040, 1840, 6140]: tries/SW127_dry_1_*_500.png
+SW127 crops 2 (lower left of the crystal) box [1530, 6040, 1680, 6140]: tries/SW127_dry_2_*_500.png
+SW127 crops 3 (rose-gold tip) box [2255, 1100, 2305, 1150]: tries/SW127_dry_3_*_500.png
+BD77 before: whole mean 0.1214, 99.9th 1.480, largest 23.48, over 12: 3 px | outside the boxes largest 5.28, over 12: 0 | inside mean 0.1534, largest 23.48, over 12: 3
+BD77 after the held solve: whole mean 0.1222, 99.9th 1.520, largest 26.40, over 12: 34 px | outside the boxes largest 5.28, over 12: 0 | inside mean 0.1925, largest 26.40, over 12: 34
+BD77 after the held solve and the ground-side rule: whole mean 0.1222, 99.9th 1.520, largest 26.40, over 12: 34 px | outside the boxes largest 5.28, over 12: 0 | inside mean 0.1925, largest 26.40, over 12: 34
+BD77 held solve [2243, 5901, 2669, 6147]: band 5603 px, changed 4156 (3025 weapon side, 1131 ground side; outside the box 0), largest change 77; ground side beyond range over 10/30: 224/43 -> 0/0; weapon side over 40: 11 -> 1; at 0: 110 -> 0
+BD77 ground-side rule: taken 0, changed 0 (0 inside the named boxes), left 0, 0 rounds; half cover or more 0, pinholes and slits 0, mask 0 0, ending outside the span 0; mask 0 but not ground 0; specks over 10/30: {'over_10': 905, 'over_30': 117} -> {'over_10': 699, 'over_30': 74} -> {'over_10': 699, 'over_30': 74}
+BD77: pixels differing from the picture before, outside all named boxes: 0
+BD77 crops 1 (lower tip, right run) box [2440, 6050, 2590, 6150]: tries/BD77_dry_1_*_500.png
+BD77 crops 2 (lower tip, left run) box [2290, 6050, 2440, 6150]: tries/BD77_dry_2_*_500.png
+Fri Dec  4 10:00:20 UTC 2026
