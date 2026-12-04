@@ -1,11 +1,11 @@
 Fantasy RPG Weapon Pack 2 - S5 SW87 Rose bouquet mace - prompt for the final picture
 
-Written December 3, 2026, 5:09 PM Mountain Time by masters.py.
+Written December 3, 2026, 5:14 PM Mountain Time by masters.py.
 
 Picture model: nano_banana_pro (the model the close-ups were made with).
 Source: references/drafts/round-5/clean/SW87 - Rose bouquet mace close-up sheet.jpg
 Base: the source cut from its ground, set on flat grey RGB [110, 110, 112], enlarged 1.377 times to fill 92% of the 2160x3840 frame. No picture model in this step.
-Sections: 6, each 1440x1080 px of the frame, rendered at 2400x1792 with the one prompt below and joined.
+Sections: 7, all rendered with the one prompt below and joined. section 1: 1440x1080 px of the frame, rendered at 2400x1792; section 2: 1440x1080 px of the frame, rendered at 2400x1792; section 3: 1440x1080 px of the frame, rendered at 2400x1792; section 4: 1440x1080 px of the frame, rendered at 2400x1792; section 5: 1440x1080 px of the frame, rendered at 2400x1792; section 6: 1440x1080 px of the frame, rendered at 2400x1792; section 7: 720x540 px of the frame, rendered at 2400x1792.
 
 Prompt, the same for every section (image 1 is the section cut from the base):
 
@@ -25,5 +25,6 @@ Sections used (the truest take of each; MEASURED against the base):
   section 4: row 2, column 2, at x 544 y 951; SW87_s4_t1.png, 1 take(s) rendered; fit 0.998, colour drift 5.7, changed 0.00%
   section 5: row 3, column 1, at x 360 y 1808; SW87_s5_t2.png, 2 take(s) rendered; fit 0.995, colour drift 4.1, changed 0.00%
   section 6: row 4, column 1, at x 342 y 2666; SW87_s6_t1.png, 4 take(s) rendered; fit 0.964, colour drift 9.4, changed 3.29%; base pixels kept where it changed
+  section 7: row 5, column 1, at x 720 y 3290; SW87_s7_t1.png, 1 take(s) rendered; fit 0.999, colour drift 3.3, changed 0.00%
 
-Joined picture (MEASURED): outline match with the close-up 99.4%, sharpness 1.48 times the enlarged close-up, ground exactly flat: True.
+Joined picture (MEASURED): outline match with the close-up 99.4%, sharpness 1.49 times the enlarged close-up, ground exactly flat: True.
