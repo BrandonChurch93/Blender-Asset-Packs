@@ -26,6 +26,7 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 ## Fault left
 
 - A small step in both edges of the white shaft where section 6 takes over, near x 1025 to 1137, y 2756 to 2764 of the full picture: each edge steps in by 2 px, and the shaft is 108 px wide below the step against 112 px above it (close-up enlarged: 111 to 113 px) (MEASURED). It can be seen only when enlarged. Section 6 has had its three takes, so it stays.
+- The same place, measured again at the last look (MEASURED): the step in the shaft's outline is 2 px on each side and lies at y 2749 to 2761. Above it the shaft's outermost pixels are at x 1025 and x 1136, below it at x 1027 and x 1134. On the right the dark outline line moves from x 1134 to x 1132 over y 2749 to 2752. On the left the dark line stays at x 1029; what ends there is a pale line 1 px wide at x 1025, about 14 to 20 levels lighter than the ground, that runs down the shaft's left edge and stops at y 2756 (the first row without it is y 2757). A fainter pale line of the same kind lies outside the right edge at x 1136 and stops near y 2749. `base.png` has this pale line too, as a rest of the cut-out. Neither the step nor the pale line can be seen at full size; the end of the pale line shows faintly enlarged twice, both show enlarged four times. The close-up's own edges are straight there (by eye, enlarged four times).
 
 ## Marks that read as real writing, runes or emblems
 
