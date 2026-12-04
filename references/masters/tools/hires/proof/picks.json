@@ -115,7 +115,6 @@
     "code": "BD195",
     "name": "Eclipse staff",
     "dir": "BD195B",
-    "note": "not approved: waiting for Brandon's pick of the shaft marks",
     "places": [
      {
       "x": 1250,
@@ -127,9 +126,7 @@
       "y": 3950,
       "what": "shaft with the invented marks, edges against the grey ground"
      }
-    ],
-    "base": "/home/user/workspace/wap2/references/masters/full/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
-    "base_label": "picture not yet approved, enlarged"
+    ]
    },
    {
     "n": "B2",

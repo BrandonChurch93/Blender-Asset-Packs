@@ -1,9 +1,9 @@
 VERDICT: CLEAN, THINGS NAMED
 
-Until the mask strip was mended this read: "The fault is in both masks only, the same files as A's (one strip made by the hi-res step, Masks item 1)." That strip is mended (see the dated section at the end). The picture itself is clean, things named. The front is not approved.
+Until the mask strip was mended this read: "The fault is in both masks only, the same files as A's (one strip made by the hi-res step, Masks item 1)." That strip is mended (see the dated section at the end). The picture itself is clean, things named. When this was written the front was not approved; Brandon approved it, version B, on December 4, 2026, 1:42 PM Mountain Time (STATED by the lead; this sentence and one in the next paragraph changed at 2:05 PM the same day by the same worker, nothing else).
 
 BD195 Eclipse staff, high-resolution front view, version B (shaft with invented marks), second look. Written 02:26 AM MT, Dec 4, 2026, by trickster_a_worker. Nothing in mw/hires/BD195A/out/, mw/hires/BD195B/out/, mw/hires/tools/ or mw/hires/second/tools/ was changed. No picture calls.
-The left pane of every pair is the FINAL picture (not approved) enlarged by 5/3; the label on the pairs says "approved" because the shared tiler (second/tools/look.py, not edited) prints that word. BD195A/run_look.py wraps it and only gives it the two BD195 pictures.
+The left pane of every pair is the FINAL picture (not approved at the time of the look; approved since) enlarged by 5/3; the label on the pairs says "approved" because the shared tiler (second/tools/look.py, not edited) prints that word. BD195A/run_look.py wraps it and only gives it the two BD195 pictures.
 
 ## Tiles
 

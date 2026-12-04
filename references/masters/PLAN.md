@@ -95,7 +95,7 @@ The prompt: the one wording held. Eight weapons carry one extra sentence (SW218,
 
 Known limit: ten pictures were published before the join was mended at 5:02 PM and have not been joined again (BD195, BD191, BD197, SW190, SW187, TR251, TR287, TR284, TR157, TR54). Joined again in a scratch folder with the mended join, each differs from its published picture in 1 to 111 pixels (MEASURED, 5:04 to 5:07 PM), so they were left as published.
 
-A second version of B1 BD195 Eclipse staff exists beside the picked one, at the manager's word: the same picture with four invented marks on the shaft in place of the four that read as runes. Brandon chooses; the picked one is not replaced.
+A second version of B1 BD195 Eclipse staff exists beside the picked one, at the manager's word: the same picture with four invented marks on the shaft in place of the four that read as runes. Brandon chooses; the picked one is not replaced. (He chose the second version, B, on December 4, 2026, 1:42 PM Mountain Time: "Go with version B for the eclipse staff". It is the approved picture; the picked one stays in `full/`, not approved.)
 
 ## Per weapon
 

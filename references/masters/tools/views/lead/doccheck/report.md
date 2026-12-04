@@ -1,8 +1,8 @@
 # Words against files: the published side views
 
-Made by `doccheck.py` (trickster_a_worker). Clock at the run: **Dec 4 2:34 AM, 2026, Mountain Time** (MEASURED, the machine's clock in America/Boise).
+Made by `doccheck.py` (trickster_a_worker). Clock at the run: **Dec 4 2:18 PM, 2026, Mountain Time** (MEASURED, the machine's clock in America/Boise).
 
-Scope: `wap2/references/masters/views/README.md` and the 18 weapon folders, against `mw/views/lead/status.json`, `mw/views/landmarks/<CODE>.json`, `<CODE>/work/landmarks_out.json` (and `landmarks_strict_out.json`), `<CODE>/out/`, `<CODE>/work/`, `profiles/out/<CODE>/`, `outlines/out/<CODE>/`. Left out: `outlines/README.md`, `mw/hires/`, `pilot/`. Nothing was changed; no view tool was run. In scope under its label: BD195, whose front is NOT APPROVED (front and label from `mw/views/fronts_not_approved.json`); the script asks that the notes, the published landmarks.json and the README say so, flags "approved" said of it, and flags any file of it in `references/approved/`.
+Scope: `wap2/references/masters/views/README.md` and the 18 weapon folders, against `mw/views/lead/status.json`, `mw/views/landmarks/<CODE>.json`, `<CODE>/work/landmarks_out.json` (and `landmarks_strict_out.json`), `<CODE>/out/`, `<CODE>/work/`, `profiles/out/<CODE>/`, `outlines/out/<CODE>/`. Left out: `outlines/README.md`, `mw/hires/`, `pilot/`. Nothing was changed; no view tool was run.
 
 Everything in the tables below is MEASURED by the script unless a line says "for reading" (the script found the place, a person must judge it). My own reading is in the part "Read by hand" and is labelled STATED.
 
@@ -12,29 +12,29 @@ Weights: **3** a file, a take or a verdict is wrong; **2** a number or a named f
 
 | weapon | files | same bytes as source | kept take | gate files | 1 bytes | 2 take | 3 gate | 4 names | 5 times | 6 stale | 7 rules |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BD140 | 11 | 11 | `side_t2` | side FAIL, 1 of 7 failed | OK | OK | OK | OK | OK | OK (+1 to read) | OK |
-| BD191 | 14 | 14 | `side_t1`, strict `front_t2` | side PASS, 0 of 7 failed; strict PASS | OK | OK | OK | OK | OK | OK | OK |
-| BD195 | 11 | 11 | `side_t9` | side FAIL, 1 of 9 failed | OK | OK | OK (+1 to read) | OK (+4 to read) | OK | OK (+3 to read) | OK (+3 to read) |
-| BD197 | 11 | 11 | `side_t2` | side PASS, 0 of 7 failed | OK | OK | OK | OK | OK | OK | OK |
-| BD201 | 11 | 11 | `top_t3` | side FAIL, 3 of 6 failed | OK | OK | OK | OK | OK | OK | OK |
-| BD77 | 11 | 11 | `side_t3` | side FAIL, 1 of 9 failed | OK | OK | OK | OK | OK | OK | OK |
-| SW127 | 11 | 11 | `side_t5` | side PASS, 0 of 7 failed | OK | OK | OK | OK | OK | OK | OK |
-| SW184 | 11 | 11 | `side_t4` | side PASS, 0 of 6 failed | OK | OK | OK | OK | OK | OK | OK |
-| SW187 | 11 | 11 | `side_t1m` | side PASS, 0 of 6 failed | OK | OK | OK | OK | OK | OK | OK |
-| SW190 | 11 | 11 | `side_t8` | side PASS, 0 of 9 failed | OK | OK | OK (+2 to read) | OK | OK | OK (+2 to read) | OK |
-| SW216 | 11 | 11 | `side_t3mf` | side FAIL, 2 of 5 failed | OK | OK | OK | OK | OK | OK | OK |
-| SW218 | 11 | 11 | `side_t3s` | side PASS, 0 of 7 failed | OK | OK | OK | OK | OK | OK | OK |
-| TR157 | 11 | 11 | `side_t1f` | side PASS, 0 of 18 failed | OK | OK | OK | OK | OK | OK (+2 to read) | OK |
-| TR251 | 11 | 11 | `side_t5m` | side PASS, 0 of 9 failed | OK | OK | OK | OK | OK | OK | OK |
-| TR284 | 11 | 11 | `side_t1f` | side FAIL, 2 of 11 failed | OK | OK | OK | OK | OK | OK (+1 to read) | OK |
-| TR287 | 11 | 11 | `side_t4` | side PASS, 0 of 10 failed | OK | OK | OK | OK | OK | OK | OK |
-| TR54 | 11 | 11 | `side_t3` | side PASS, 0 of 9 failed | OK | OK | OK | OK | OK | OK | OK |
-| TR94 | 14 | 14 | `side_t2`, strict `front_t1` | side PASS, 0 of 10 failed; strict PASS | OK | OK | OK (+1 to read) | OK | OK | OK | OK |
-| README | - | - | - | - | OK | OK | OK | OK (+1 to read) | OK | OK (+1 to read) | OK (+1 to read) |
+| BD140 | 11 | 11 | `side_t2` | side FAIL, 1 of 7 failed | OK | OK | OK | OK | **2** | OK (+1 to read) | OK |
+| BD191 | 14 | 14 | `side_t1`, strict `front_t2` | side PASS, 0 of 7 failed; strict PASS | OK | OK | OK | OK | **3** | OK | OK |
+| BD195 | 11 | 11 | `side_t9` | side FAIL, 1 of 9 failed | OK | OK | OK (+1 to read) | OK (+1 to read) | **2** | OK (+3 to read) | OK |
+| BD197 | 11 | 11 | `side_t2` | side PASS, 0 of 7 failed | OK | OK | OK | OK | **2** | OK | OK |
+| BD201 | 11 | 11 | `top_t3` | side FAIL, 3 of 6 failed | OK | OK | OK | OK | **2** | OK | OK |
+| BD77 | 11 | 11 | `side_t3` | side FAIL, 1 of 9 failed | OK | OK | OK | OK | **2** | OK | OK |
+| SW127 | 11 | 11 | `side_t5` | side PASS, 0 of 7 failed | OK | OK | OK | OK | **2** | OK | OK |
+| SW184 | 11 | 11 | `side_t4` | side PASS, 0 of 6 failed | OK | OK | OK | OK | **2** | OK | OK |
+| SW187 | 11 | 11 | `side_t1m` | side PASS, 0 of 6 failed | OK | OK | OK | OK | **2** | OK | OK |
+| SW190 | 11 | 11 | `side_t8` | side PASS, 0 of 9 failed | OK | OK | OK (+2 to read) | OK | **2** | OK (+2 to read) | OK |
+| SW216 | 11 | 11 | `side_t3mf` | side FAIL, 2 of 5 failed | OK | OK | OK | OK | **2** | OK | OK |
+| SW218 | 11 | 11 | `side_t3s` | side PASS, 0 of 7 failed | OK | OK | OK | OK | **2** | OK | OK |
+| TR157 | 11 | 11 | `side_t1f` | side PASS, 0 of 18 failed | OK | OK | OK | OK | **2** | OK (+2 to read) | OK |
+| TR251 | 11 | 11 | `side_t5m` | side PASS, 0 of 9 failed | OK | OK | OK | OK | **2** | OK | OK |
+| TR284 | 11 | 11 | `side_t1f` | side FAIL, 2 of 11 failed | OK | OK | OK | OK | **2** | OK (+1 to read) | OK |
+| TR287 | 11 | 11 | `side_t4` | side PASS, 0 of 10 failed | OK | OK | OK | OK | **2** | OK | OK |
+| TR54 | 11 | 11 | `side_t3` | side PASS, 0 of 9 failed | OK | OK | OK | OK | **2** | OK | OK |
+| TR94 | 14 | 14 | `side_t2`, strict `front_t1` | side PASS, 0 of 10 failed; strict PASS | OK | OK | OK (+1 to read) | OK | **3** | OK | OK |
+| README | - | - | - | - | OK | OK | OK | **1** | OK | OK (+1 to read) | OK |
 
-Read by the script: 208 lines of the notes' gate tables and 208 landmarks of the published landmarks.json files against the gate files; 0 sentences with the word Blender and 47 with BD195 in the 18 folders.
+Read by the script: 208 lines of the notes' gate tables and 208 landmarks of the published landmarks.json files against the gate files; 0 sentences with the word Blender and 43 with BD195 in the 18 folders.
 
-Counts: 0 findings with a weight, 23 places for reading. Weapons with nothing weighted: BD140, BD191, BD195, BD197, BD201, BD77, SW127, SW184, SW187, SW190, SW216, SW218, TR157, TR251, TR284, TR287, TR54, TR94.
+Counts: 39 findings with a weight, 15 places for reading. Weapons with nothing weighted: none.
 
 ## BD140 Treble-clef great sword
 
@@ -42,67 +42,87 @@ MEASURED: 11 files published, 11 the same bytes as their source (notes: the part
 
 | check | weight | where | finding |
 |---|---|---|---|
+| 5 times | 1 | status.json BD140 published | "published December 4, 2:32 AM" but Treble-clef great sword front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json BD140 published | "published December 4, 2:32 AM" but Treble-clef great sword side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 | 6 stale words | 0 | BD140 notes:150 | for reading: "367 px at rows 2991 to 3012, cols 1118 to 1144": the published picture now holds 305 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 
 ## BD191 Pride of lions hammer
 
 MEASURED: 14 files published, 14 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.23 %, largest round-width offset 2.7 %; strict front gate PASS. Stamps with a date read: 3; bare times: 3. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.8 levels, 999 in 1000 px within 15 levels. CSV lines compared with the kept take's mask: 3546. Outline curves, area of the rings against the mask's px: side view 1380298 / 1379845 (+0.033 %); strict front view 2229190 / 2228882 (+0.014 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json BD191 published | "published December 4, 2:32 AM" but Pride of lions hammer front, side and back views - 4750x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json BD191 published | "published December 4, 2:32 AM" but Pride of lions hammer side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json BD191 published | "published December 4, 2:32 AM" but Pride of lions hammer strict front view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## BD195 Eclipse staff
 
-MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 9 landmarks besides the ends, 1 failed, largest row offset of the parts -0.59 %, largest round-width offset 2.3 %. Stamps with a date read: 4; bare times: 9. Exact-ground boxes measured again: 3. Sheet's panel against the kept take reduced: mean difference 0.34 levels, 999 in 1000 px within 11 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 307260 / 307194 (+0.021 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 9 landmarks besides the ends, 1 failed, largest row offset of the parts -0.59 %, largest round-width offset 2.3 %. Stamps with a date read: 6; bare times: 15. Exact-ground boxes measured again: 3. Sheet's panel against the kept take reduced: mean difference 0.34 levels, 999 in 1000 px within 11 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 307260 / 307194 (+0.021 %).
 
 | check | weight | where | finding |
 |---|---|---|---|
+| 5 times | 1 | status.json BD195 published | "published December 4, 2:32 AM" but Eclipse staff front, side and back views - 3670x2076.jpg carries the time Dec 4 2:00 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json BD195 published | "published December 4, 2:32 AM" but Eclipse staff side view - 2160x3840.png carries the time Dec 4 2:00 PM: copied in later without a new line in status.json? |
 | 3 gate | 0 | status.json BD195 cautions | for reading: "100 %" is not an offset of the kept take's gate table (history, or stale?): "...97 to 3311) can look like a stamp or two or three small characters at 100 %, nothing readable, ..." |
-| 4 names, sizes | 0 | BD195 notes:12 | for reading: names "BD195 Eclipse staff final picture with invented marks - 2160x3840.png", found only in /home/user/workspace/mw/BD195 |
-| 4 names, sizes | 0 | BD195 notes:21 | for reading: names "BD195 Eclipse staff final picture with invented marks - 2160x3840.png", found only in /home/user/workspace/mw/BD195 |
-| 4 names, sizes | 0 | BD195 notes:52 | for reading: names "BD195 Eclipse staff final picture with invented marks - 2160x3840.png", found only in /home/user/workspace/mw/BD195 |
-| 4 names, sizes | 0 | BD195 notes:308 | for reading: names "BD195 Eclipse staff final picture - notes.md", found only in /home/user/workspace/wap2/references/masters |
-| 6 stale words | 0 | BD195 notes:287 | for reading: "6,257 px of exact ground are shut inside the weapon, rows 705 to 1142, cols 1104 to 1123": the published picture now holds 6260 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
-| 6 stale words | 0 | BD195 notes:306 | for reading: "6,255 px of exact ground in one patch, rows 705 to 1141, cols 1104 to 1123": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
-| 6 stale words | 0 | BD195 notes:310 | for reading: "6,255 px of exact ground joined edge to edge, rows 705 to 1141, cols 1104 to 1123": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
-| 7 house rules | 0 | views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json:1 | for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): "approved" in a sentence with BD195: "Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway" |
-| 7 house rules | 0 | views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff landmarks.json:83 | for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): "approved" in a sentence with BD195: "Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway" |
-| 7 house rules | 0 | views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md:201 | for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): "approved" in a sentence with BD195: "Whichever he picks, once the picked picture is in `approved/`, the BD195 entry is to be taken out of `fronts_not_approved" |
+| 4 names, sizes | 0 | BD195 notes:298 | for reading: names "BD195 Eclipse staff final picture - notes.md", found only in /home/user/workspace/wap2/references/masters |
+| 6 stale words | 0 | BD195 notes:277 | for reading: "6,257 px of exact ground are shut inside the weapon, rows 705 to 1142, cols 1104 to 1123": the published picture now holds 6260 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
+| 6 stale words | 0 | BD195 notes:296 | for reading: "6,255 px of exact ground in one patch, rows 705 to 1141, cols 1104 to 1123": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
+| 6 stale words | 0 | BD195 notes:300 | for reading: "6,255 px of exact ground joined edge to edge, rows 705 to 1141, cols 1104 to 1123": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 
 ## BD197 Cathedral bell flail
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts 0.49 %, largest round-width offset -0.2 %. Stamps with a date read: 4; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 1.16 levels, 999 in 1000 px within 17 levels. CSV lines compared with the kept take's mask: 3276. Outline curves, area of the rings against the mask's px: side view 1684737 / 1684509 (+0.014 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json BD197 published | "published December 4, 2:32 AM" but Cathedral bell flail front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json BD197 published | "published December 4, 2:32 AM" but Cathedral bell flail side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## BD201 Lion's fanfare hand cannon
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 6 landmarks besides the ends, 3 failed, largest row offset of the parts -0.9 %, largest round-width offset None %. Stamps with a date read: 3; bare times: 2. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.9 levels, 999 in 1000 px within 16 levels. CSV lines compared with the kept take's mask: 3540. Outline curves, area of the rings against the mask's px: top view 1419726 / 1419677 (+0.003 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json BD201 published | "published December 4, 12:40 AM" but Lion's fanfare hand cannon front, top and back views - 1920x3772.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json BD201 published | "published December 4, 12:40 AM" but Lion's fanfare hand cannon top view - 3840x2160.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## BD77 Harp great bow
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 9 landmarks besides the ends, 1 failed, largest row offset of the parts -1.5 %, largest round-width offset 2.1 %. Stamps with a date read: 3; bare times: 5. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.46 levels, 999 in 1000 px within 11 levels. CSV lines compared with the kept take's mask: 3534. Outline curves, area of the rings against the mask's px: side view 593934 / 593936 (-0.000 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json BD77 published | "published December 4, 12:41 AM" but Harp great bow front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json BD77 published | "published December 4, 12:41 AM" but Harp great bow side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## SW127 Prism scimitar
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.31 %, largest round-width offset 3.6 %. Stamps with a date read: 4; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.35 levels, 999 in 1000 px within 12 levels. CSV lines compared with the kept take's mask: 3536. Outline curves, area of the rings against the mask's px: side view 406243 / 406121 (+0.030 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json SW127 published | "published December 4, 2:32 AM" but Prism scimitar front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json SW127 published | "published December 4, 2:32 AM" but Prism scimitar side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## SW184 Archangel scythe
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 6 landmarks besides the ends, 0 failed, largest row offset of the parts 0.3 %, largest round-width offset -5.0 %. Stamps with a date read: 3; bare times: 5. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.34 levels, 999 in 1000 px within 13 levels. CSV lines compared with the kept take's mask: 2668. Outline curves, area of the rings against the mask's px: side view 365972 / 365898 (+0.020 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json SW184 published | "published December 4, 2:32 AM" but Archangel scythe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json SW184 published | "published December 4, 2:32 AM" but Archangel scythe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## SW187 Seraph's oath long sword
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 6 landmarks besides the ends, 0 failed, largest row offset of the parts -0.08 %, largest round-width offset 1.3 %. Stamps with a date read: 4; bare times: 6. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.41 levels, 999 in 1000 px within 13 levels. CSV lines compared with the kept take's mask: 3544. Outline curves, area of the rings against the mask's px: side view 485629 / 485445 (+0.038 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json SW187 published | "published December 4, 12:26 AM" but Seraph's oath long sword front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json SW187 published | "published December 4, 12:26 AM" but Seraph's oath long sword side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## SW190 Armillary staff
 
@@ -110,6 +130,8 @@ MEASURED: 11 files published, 11 the same bytes as their source (notes: the part
 
 | check | weight | where | finding |
 |---|---|---|---|
+| 5 times | 1 | status.json SW190 published | "published December 4, 1:31 AM" but Armillary staff front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json SW190 published | "published December 4, 1:31 AM" but Armillary staff side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 | 3 gate | 0 | status.json SW190 gate | for reading: "+8.77 %" is not an offset of the kept take's gate table (history, or stale?): "... edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)..." |
 | 3 gate | 0 | status.json SW190 gate | for reading: "-8.94 %" is not an offset of the kept take's gate table (history, or stale?): "... the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)..." |
 | 6 stale words | 0 | SW190 notes:221 | for reading: the lead's lines name `side_t5`; the kept take is `side_t8`: "...able in the side view. - The second look below was made on the earlier drawing (side_t5). Its lines about the ringed cross and the level bar are an..." |
@@ -119,13 +141,19 @@ MEASURED: 11 files published, 11 the same bytes as their source (notes: the part
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 5 landmarks besides the ends, 2 failed, largest row offset of the parts 1.07 %, largest round-width offset -1.4 %. Stamps with a date read: 3; bare times: 12. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.42 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3538. Outline curves, area of the rings against the mask's px: side view 543332 / 543327 (+0.001 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json SW216 published | "published December 4, 1:00 AM" but Rose in bloom great axe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json SW216 published | "published December 4, 1:00 AM" but Rose in bloom great axe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## SW218 Triple heart flail
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.19 %, largest round-width offset 2.3 %. Stamps with a date read: 4; bare times: 8. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 1.13 levels, 999 in 1000 px within 25 levels. CSV lines compared with the kept take's mask: 3195. Outline curves, area of the rings against the mask's px: side view 1042870 / 1042440 (+0.041 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json SW218 published | "published December 4, 2:32 AM" but Triple heart flail front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json SW218 published | "published December 4, 2:32 AM" but Triple heart flail side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## TR157 Mirror-shard daggers
 
@@ -133,6 +161,8 @@ MEASURED: 11 files published, 11 the same bytes as their source (notes: the part
 
 | check | weight | where | finding |
 |---|---|---|---|
+| 5 times | 1 | status.json TR157 published | "published December 4, 2:32 AM" but Mirror-shard daggers front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json TR157 published | "published December 4, 2:32 AM" but Mirror-shard daggers side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 | 6 stale words | 0 | TR157 notes:98 | for reading: "260 px of exact ground at rows 2118 to 2184, cols 581 to 587": the published picture now holds 0 px of exact ground in that box |
 | 6 stale words | 0 | TR157 notes:158 | for reading: "260 px of exact ground at rows 2118 to 2184, cols 581 to 587": the published picture now holds 0 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 
@@ -140,7 +170,10 @@ MEASURED: 11 files published, 11 the same bytes as their source (notes: the part
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 9 landmarks besides the ends, 0 failed, largest row offset of the parts 0.42 %, largest round-width offset 0.5 %. Stamps with a date read: 4; bare times: 3. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.64 levels, 999 in 1000 px within 15 levels. CSV lines compared with the kept take's mask: 3534. Outline curves, area of the rings against the mask's px: side view 937469 / 937428 (+0.004 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json TR251 published | "published December 4, 2:32 AM" but Harvest moon sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json TR251 published | "published December 4, 2:32 AM" but Harvest moon sabre side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## TR284 Spring trap great maul
 
@@ -148,19 +181,27 @@ MEASURED: 11 files published, 11 the same bytes as their source (notes: the part
 
 | check | weight | where | finding |
 |---|---|---|---|
+| 5 times | 1 | status.json TR284 published | "published December 4, 2:32 AM" but Spring trap great maul front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json TR284 published | "published December 4, 2:32 AM" but Spring trap great maul side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 | 6 stale words | 0 | TR284 notes:168 | for reading: "1,279 px lies there, rows 856 to 949, cols 1301 to 1339": the published picture now holds 1045 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 
 ## TR287 Carousel charger war axe
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 10 landmarks besides the ends, 0 failed, largest row offset of the parts -0.17 %, largest round-width offset 4.0 %. Stamps with a date read: 4; bare times: 0. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.89 levels, 999 in 1000 px within 16 levels. CSV lines compared with the kept take's mask: 3536. Outline curves, area of the rings against the mask's px: side view 1194270 / 1193816 (+0.038 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json TR287 published | "published December 4, 2:32 AM" but Carousel charger war axe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json TR287 published | "published December 4, 2:32 AM" but Carousel charger war axe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## TR54 Masked sabre
 
 MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 9 landmarks besides the ends, 0 failed, largest row offset of the parts -0.28 %, largest round-width offset 2.0 %. Stamps with a date read: 4; bare times: 3. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.56 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 711816 / 711522 (+0.041 %).
 
-OK: nothing found.
+| check | weight | where | finding |
+|---|---|---|---|
+| 5 times | 1 | status.json TR54 published | "published December 4, 2:32 AM" but Masked sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json TR54 published | "published December 4, 2:32 AM" but Masked sabre side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 
 ## TR94 Strongman's great mallet
 
@@ -168,21 +209,61 @@ MEASURED: 14 files published, 14 the same bytes as their source (notes: the part
 
 | check | weight | where | finding |
 |---|---|---|---|
+| 5 times | 1 | status.json TR94 published | "published December 4, 2:32 AM" but Strongman's great mallet front, side and back views - 4750x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json TR94 published | "published December 4, 2:32 AM" but Strongman's great mallet side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
+| 5 times | 1 | status.json TR94 published | "published December 4, 2:32 AM" but Strongman's great mallet strict front view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json? |
 | 3 gate | 0 | status.json TR94 gate | for reading: "+4.7 %" is not an offset of the kept take's gate table (history, or stale?): "... stud tips in the side view against 1143 px tall in the strict front (+4.7 %, a hand measure, ju..." |
 
 ## README
 
 | check | weight | where | finding |
 |---|---|---|---|
-| 4 names, sizes | 0 | README.md:10 | for reading: path `references/approved/` is there from the repo root, not from the README's folder |
-| 6 stale words | 0 | README.md:27 | for reading: names `side_t5` (kept take of SW190 is `side_t8`): "...; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %) /..." |
-| 7 house rules | 0 | README.md:10 | for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): "approved" in a sentence with BD195: "Nothing of BD195 is in `references/approved/`" |
+| 4 names, sizes | 1 | README.md:24 | path `references/build-aids/` is not there (looked from the README's folder and from the repo root) |
+| 6 stale words | 0 | README.md:29 | for reading: names `side_t5` (kept take of SW190 is `side_t8`): "...; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %) /..." |
 
 ## Weighted findings of the script in one list (heaviest first)
 
 The list the lead must fix, script and reading together, is further down.
 
-Nothing.
+1. [1] README, README.md:24: path `references/build-aids/` is not there (looked from the README's folder and from the repo root)
+2. [1] BD140, status.json BD140 published: "published December 4, 2:32 AM" but Treble-clef great sword front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+3. [1] BD140, status.json BD140 published: "published December 4, 2:32 AM" but Treble-clef great sword side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+4. [1] BD191, status.json BD191 published: "published December 4, 2:32 AM" but Pride of lions hammer front, side and back views - 4750x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+5. [1] BD191, status.json BD191 published: "published December 4, 2:32 AM" but Pride of lions hammer side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+6. [1] BD191, status.json BD191 published: "published December 4, 2:32 AM" but Pride of lions hammer strict front view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+7. [1] BD195, status.json BD195 published: "published December 4, 2:32 AM" but Eclipse staff front, side and back views - 3670x2076.jpg carries the time Dec 4 2:00 PM: copied in later without a new line in status.json?
+8. [1] BD195, status.json BD195 published: "published December 4, 2:32 AM" but Eclipse staff side view - 2160x3840.png carries the time Dec 4 2:00 PM: copied in later without a new line in status.json?
+9. [1] BD197, status.json BD197 published: "published December 4, 2:32 AM" but Cathedral bell flail front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+10. [1] BD197, status.json BD197 published: "published December 4, 2:32 AM" but Cathedral bell flail side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+11. [1] BD201, status.json BD201 published: "published December 4, 12:40 AM" but Lion's fanfare hand cannon front, top and back views - 1920x3772.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+12. [1] BD201, status.json BD201 published: "published December 4, 12:40 AM" but Lion's fanfare hand cannon top view - 3840x2160.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+13. [1] BD77, status.json BD77 published: "published December 4, 12:41 AM" but Harp great bow front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+14. [1] BD77, status.json BD77 published: "published December 4, 12:41 AM" but Harp great bow side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+15. [1] SW127, status.json SW127 published: "published December 4, 2:32 AM" but Prism scimitar front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+16. [1] SW127, status.json SW127 published: "published December 4, 2:32 AM" but Prism scimitar side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+17. [1] SW184, status.json SW184 published: "published December 4, 2:32 AM" but Archangel scythe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+18. [1] SW184, status.json SW184 published: "published December 4, 2:32 AM" but Archangel scythe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+19. [1] SW187, status.json SW187 published: "published December 4, 12:26 AM" but Seraph's oath long sword front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+20. [1] SW187, status.json SW187 published: "published December 4, 12:26 AM" but Seraph's oath long sword side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+21. [1] SW190, status.json SW190 published: "published December 4, 1:31 AM" but Armillary staff front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+22. [1] SW190, status.json SW190 published: "published December 4, 1:31 AM" but Armillary staff side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+23. [1] SW216, status.json SW216 published: "published December 4, 1:00 AM" but Rose in bloom great axe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+24. [1] SW216, status.json SW216 published: "published December 4, 1:00 AM" but Rose in bloom great axe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+25. [1] SW218, status.json SW218 published: "published December 4, 2:32 AM" but Triple heart flail front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+26. [1] SW218, status.json SW218 published: "published December 4, 2:32 AM" but Triple heart flail side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+27. [1] TR157, status.json TR157 published: "published December 4, 2:32 AM" but Mirror-shard daggers front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+28. [1] TR157, status.json TR157 published: "published December 4, 2:32 AM" but Mirror-shard daggers side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+29. [1] TR251, status.json TR251 published: "published December 4, 2:32 AM" but Harvest moon sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+30. [1] TR251, status.json TR251 published: "published December 4, 2:32 AM" but Harvest moon sabre side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+31. [1] TR284, status.json TR284 published: "published December 4, 2:32 AM" but Spring trap great maul front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+32. [1] TR284, status.json TR284 published: "published December 4, 2:32 AM" but Spring trap great maul side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+33. [1] TR287, status.json TR287 published: "published December 4, 2:32 AM" but Carousel charger war axe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+34. [1] TR287, status.json TR287 published: "published December 4, 2:32 AM" but Carousel charger war axe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+35. [1] TR54, status.json TR54 published: "published December 4, 2:32 AM" but Masked sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+36. [1] TR54, status.json TR54 published: "published December 4, 2:32 AM" but Masked sabre side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+37. [1] TR94, status.json TR94 published: "published December 4, 2:32 AM" but Strongman's great mallet front, side and back views - 4750x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+38. [1] TR94, status.json TR94 published: "published December 4, 2:32 AM" but Strongman's great mallet side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
+39. [1] TR94, status.json TR94 published: "published December 4, 2:32 AM" but Strongman's great mallet strict front view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?
 
 ## Read by hand
 

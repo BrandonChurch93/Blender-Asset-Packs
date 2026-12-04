@@ -1,4 +1,6 @@
-# Outlines of the 17 weapons, and of BD195 (front NOT APPROVED), as curves (SVG and JSON), for the Blender build
+# Outlines of the 17 weapons, and of BD195 (approved since December 4, 1:42 PM; see the note), as curves (SVG and JSON), for the Blender build
+
+**Note of December 4, 2026, 2:17 PM Mountain Time, by trickster_a_worker on the lead's order.** BD195 Eclipse staff is approved with shaft version B (Brandon, 1:42 PM: "Go with version B for the eclipse staff"; STATED by the lead). Its entry left `fronts_not_approved.json`, and `profiles.py BD195` and `outlines.py BD195` were run again at 2:01 PM: the front's files are now named `front view`, the keys `front_not_approved*` are gone, and every number for BD195 came out as before (MEASURED: pieces, slivers, holes, thin slits, points, overlaps; `numbers.json` and `table.md` beside this page are from that run). The rest of this page was written while BD195's front was not approved and is left as written: where it says `front view (not approved)` or NOT APPROVED for BD195, the view is the same one and it is approved now. `thin_parts.json`, `thin_parts.md`, `slits/` and `slivers/` were not made again and still carry the old view name.
 
 Made Dec 4, 2026 by sweetheart_a_worker. Folder: `/home/user/workspace/mw/views/outlines/`.
 Slivers named by sweetheart_b_worker at 1:58 AM Mountain Time, Dec 4, 2026 (see "Slivers").
@@ -159,7 +161,7 @@ Reads only; writes only `outlines/out/` (or `--out`). `thin_parts.py` is skipped
 - Totals (run of 2:15 AM, 18 weapons, 38 views): 132 pieces and 517 holes kept in the JSON; 241 of the 517 holes are thin slit holes and are
   not in the SVG, 276 are. Of the 132 pieces 87 are under 200 px; 87 are slivers (85 of those under 200 px and two long strips of 224.7 and
   264.3 px); 45 are real pieces, two of them under 200 px. 7,310 pieces and 11,237 holes under 12 px dropped; 932,130 traced nodes, 238,809 kept.
-  Of that, BD195 (NOT APPROVED front): 6 pieces (2 real, 4 slivers), 26 holes (15 thin slits), 182 pieces and 808 holes dropped.
+  Of that, BD195 (front not approved at that run): 6 pieces (2 real, 4 slivers), 26 holes (15 thin slits), 182 pieces and 808 holes dropped.
   The 17 weapons alone are as at 1:58 AM: 126 pieces, 491 holes (226 thin slits), 83 slivers; 7,128 and 10,429 dropped; 870,142 and 230,467 nodes.
   (Run of 1:19 AM: 486 holes, 7,108 and 10,387 dropped, 868,206 and 229,514 nodes; the side-view masks of SW190, TR284 and TR157 changed in between.)
 
@@ -167,7 +169,7 @@ Reads only; writes only `outlines/out/` (or `--out`). `thin_parts.py` is skipped
 
 "px" in the dropped columns is traced area; "differ" counts pixels; "% of mask" is the share of the mask's own pixels (not of the frame).
 "differ at mask size", "of them specks", "% of mask", "IoU" and the two enlarged columns are for ALL rings of the JSON (slit holes in);
-"the SVG as written differs, px" is for the rings the SVG holds (slit holes left out). Run of 2:15 AM. BD195's front is NOT APPROVED.
+"the SVG as written differs, px" is for the rings the SVG holds (slit holes left out). Run of 2:15 AM. BD195's front was not approved then.
 
 | weapon | view | pieces | of them under 200 px | of them slivers | holes | of them thin slits | slits left out of the SVG (px) | dropped: pieces (px) | dropped: holes (px) | nodes traced | nodes kept | largest distance, px | differ at mask size, px | of them specks | % of mask | IoU | the SVG as written differs, px | differ enlarged, % of mask | IoU enlarged |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -351,7 +353,9 @@ the files differ only in the comment line. What differs by design in the default
 the JSON the keys `holes_slit`, `slit` in the list, the new check keys and the `what` text; on the check picture the slit holes are magenta
 and the head line counts them. The file `same_rings.py` as it was for the sliver proof: `work/same_rings_before_slits.py`.
 
-## BD195 Eclipse staff: the front is NOT APPROVED (added Dec 4, 2026, 2:08 AM Mountain Time, by sweetheart_b_worker)
+## BD195 Eclipse staff: how its front was handled while it was not approved (added Dec 4, 2026, 2:08 AM Mountain Time, by sweetheart_b_worker)
+
+No longer so: approved with version B on December 4, 1:42 PM; see the note at the top of this page. Left as written:
 
 STATED from `mw/views/fronts_not_approved.json` and `lead/status.json`: Brandon has not picked BD195's shaft; the front used here is version B,
 made ahead of his pick; the side view is side_t9, gate NOT PASSED. `profiles.py` marks this in its `landmarks.json` (`front_not_approved`),
@@ -442,6 +446,6 @@ where the mask has at least one eighth cover; "pixels in parts under 2 px wide, 
 - Import into Blender is NOT tested (Blender stays closed until Brandon gives the word). Scale and y direction on import are STATED from the importer's source near the top of this file, not measured.
 - The curve follows the masks. Where a mask is wrong, the curve is wrong with it; this job did not judge the masks.
 - The default SVG is not the mask's line at the 241 thin slit holes: it is filled there (6,817 pixels in the 38 views). That is meant; the JSON and `--keep-slits` give the line as traced.
-- BD195's front is NOT APPROVED and can change with Brandon's pick; its curves, counts and table rows are of version B.
+- BD195's front was not approved when this was written. Brandon has since approved version B (December 4, 1:42 PM), which its curves, counts and table rows are of.
 - The tables above are from the run of 2:15 AM, Dec 4, 2026, on the masks at frame size (`thin_parts.py` at 2:18 AM). A later run writes fresh `out/table.md` and
   `out/numbers.json`; this README's tables do not change by themselves.

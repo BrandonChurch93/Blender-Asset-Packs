@@ -1,6 +1,6 @@
 # BD195 Eclipse staff (shaft with invented marks): front view at rendered resolution, 3600x6400
 
-Made ahead of Brandon's pick. Not approved.
+Made ahead of Brandon's pick; not approved when these notes were written. Approved since: Brandon chose this version, B, on December 4, 2026, 1:42 PM Mountain Time ("Go with version B for the eclipse staff", STATED by the lead). This copy keeps the notes as the maker's tool wrote them, with the file names of that time; in the build repo the files stand under the plain names in `references/build-aids/BD195/`, and the notes there have a changed head. (This paragraph changed December 4, 2026, 2:17 PM, by trickster_a_worker.)
 
 - This is version B of two: shaft with invented marks. The other is in `mw/hires/BD195A/out/`.
 - Source picture, given to the tool by path and not moved or renamed: `mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png`.

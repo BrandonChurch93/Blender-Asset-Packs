@@ -15,14 +15,14 @@ for c in ORDER:
     else:
         rows.append(f"| {c} {NAMES[c]} | not yet | in work | |")
 if 'BD195' in st:
-    s=st['BD195']; rows.append(f"| BD195 B1 Eclipse staff (NOT APPROVED, shaft not picked) | `BD195/` | {s['gate']} | {s['cautions']} |")
+    s=st['BD195']; rows.append(f"| BD195 B1 Eclipse staff (approved with shaft version B) | `BD195/` | {s['gate']} | {s['cautions']} |")
 head=[now+' Mountain Time.','',
-f"- All {len(done)} approved weapons have their second view here, each in its own folder with the sheet of the three views and the notes: 16 side views and, for BD201, a top view (it lies along the frame). 12 passed the measure against the front; 5 did not and are kept and named (BD201, BD77, BD140, TR284, SW216). The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).",
-("- B1 BD195 Eclipse staff is NOT APPROVED (Brandon has not chosen its shaft, version A or B). Its side view was made ahead of the pick, from version B with the shaft band made plain, and is in `BD195/` under that label; it did not pass and tells little (last row of the table). Nothing of BD195 is in `references/approved/`." if 'BD195' in st else "- B1 BD195 Eclipse staff is not approved yet (Brandon has not chosen its shaft) and has no views."),
+f"- All {len(done)+('BD195' in st)} approved weapons have their second view here, each in its own folder with the sheet of the three views and the notes: 17 side views and, for BD201, a top view (it lies along the frame). 12 passed the measure against the front; 6 did not and are kept and named (BD201, BD77, BD140, TR284, SW216, BD195). The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet of the first 17 and measured each of those pictures again (size, ground colour, top and bottom rows, nothing floating beside the weapon).",
+("- B1 BD195 Eclipse staff was approved last, with shaft version B (the four invented marks). Brandon, December 4, 2026, 1:42 PM Mountain Time, in the Building chat: \"Go with version B for the eclipse staff\" (STATED by the lead). Its side view had been made before he chose, from version B with the shaft band made plain; it did not pass (1 gate line of 11) and tells little (last row of the table). After the approval, on December 4, 2:00 to 2:01 PM, trickster_a_worker ran the view tools again on the approved picture: the same rows, widths, gate, outline numbers and curves came out (MEASURED), and the sheet, the notes and the outline files in `BD195/` no longer carry the label \"not approved\". Version A, which he did not choose, is not approved; its picture stays in `../full/`." if 'BD195' in st else "- B1 BD195 Eclipse staff is not approved yet (Brandon has not chosen its shaft) and has no views."),
 "- The two-weapon pilot is in `pilot/`, unchanged. SW187 and TR287 were made again in the final format without new picture calls."]
 head+=extra.get('lines',[])
 body='\n'.join(head)+'\n\n'+'\n'.join(rows)+'\n\n'
 p=R+'/README.md'; s=open(p).read()
 a=s.index('## Where it stands'); b=s.index('## What the pilot found')
 s=s[:a]+'## Where it stands\n\n'+body+s[b:]
-open(p,'w').write(s); print('README: ',len(done),'of 17,',now)
+open(p,'w').write(s); print('README: ',len(done)+('BD195' in st),'of 18,',now)

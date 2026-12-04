@@ -33,7 +33,7 @@ These are options to pick from. They are not final pictures and none is approved
 
 - Picture model `nano_banana_pro`, 16:9, one take each. One call failed (BDBG14, a transport error) and was sent again once; that is the only repeat.
 - Each picture starts from a picture made in code: the six Bardic weapons in slot order B1 to B6 on a dark stage for the set pictures, one weapon for the others. The prompt asks the model to keep the weapons and replace only the stage around them.
-- B1 BD195 Eclipse staff is not approved. It stands in the line-up, and alone in BDBG15, in shaft version B.
+- B1 BD195 Eclipse staff was not approved when this round was made, and the table above says so. It has been approved since, with shaft version B (Brandon, December 4, 2026, 1:42 PM Mountain Time). It stands in the line-up, and alone in BDBG15, in shaft version B.
 - The one-weapon pictures use different weapons because Brandon has not named the Bardic stand-out. BDBG13 and BDBG16 both use the hammer, BDBG11 and BDBG18 both the bell flail.
 - BDBG13 came back with hard bright hoops where soft rings were asked for. It was kept as it came (one take). The set picture BDBG3 was made after it with the softer wording that is in `prompts.py`.
 

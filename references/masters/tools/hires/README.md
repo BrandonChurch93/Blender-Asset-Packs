@@ -68,8 +68,9 @@ SW127 (`sw127.py`): takes of `mw/SW127` (picture as delivered) and of `mw/SW127A
 - `patch.py CODE ...`: each enlarged-only area at 100 % (corner ticks) and its middle at 300 %, `look/area_<n>.jpg`. What was seen goes in `mw/hires/<CODE>/area_seen.json` (box -> words) and from there into the notes.
 - `hires_v1_backup.py`: the tool as it was before the changes of 12:52 AM (mask rule, other filters, overshoot, more narrow passes). Not used.
 
-## BD195 Eclipse staff, both versions (made ahead of Brandon's pick, not approved)
+## BD195 Eclipse staff, both versions (made ahead of Brandon's pick; B approved since, A not)
 
+- Status, December 4, 2026, 2:17 PM Mountain Time (added by trickster_a_worker on the lead's order): Brandon chose version B at 1:42 PM ("Go with version B for the eclipse staff", STATED by the lead). Nothing was made again. In the build repo the files of `BD195B` now stand under the plain names in `references/build-aids/BD195/` (renamed, byte for byte; the notes, `measures.json` and the second look with their file names and head changed, no number), and those of `BD195A` stay in `references/build-aids/not-approved/BD195/`, not to be built from. On this machine `mw/hires/BD195A/out/` and `mw/hires/BD195B/out/` are as they were. The rest of this section is as written before he chose.
 - `bd195.py` gives `hires.py` the two pictures by path (they are not in `references/approved` and are not moved or renamed), as `sw127.py` does for its two take sets:
   `BD195A` = `mw/BD195/... final picture - 2160x3840.png` (shaft as picked), `BD195B` = `... final picture with invented marks - 2160x3840.png`.
   Outputs: `mw/hires/BD195A/out/`, `mw/hires/BD195B/out/`; the version is in each file name; the notes are headed "Made ahead of Brandon's pick. Not approved." and say "final picture" where the other notes say "approved picture".

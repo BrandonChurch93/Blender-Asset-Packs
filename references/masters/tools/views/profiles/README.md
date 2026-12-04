@@ -112,7 +112,7 @@ read from the list. Every output then says so in plain words:
 - `landmarks.json` holds `"front_not_approved": true`, `front_not_approved_label` and `front_not_approved_why` (the entry's why);
 - the check picture's title ends with FRONT NOT APPROVED (...) in orange and the front panel is headed FRONT (NOT APPROVED).
 
-File names do not change. Today this is BD195 Eclipse staff only (version B; side view side_t9, gate NOT PASSED, STATED from lead/status.json).
+File names do not change. When this was written it was BD195 Eclipse staff only (version B; side view side_t9, gate NOT PASSED, STATED from lead/status.json). Since December 4, 2:00 PM no weapon is handled this way: BD195 was approved with version B at 1:42 PM and taken off the list, and `profiles.py BD195` run again at 2:01 PM wrote the usual files, every number in the CSV the same (MEASURED by trickster_a_worker; note added 2:17 PM).
 MEASURED: SW216, TR94 and BD201 were run before and after the change; all 9 files have the same sha256 (byte for byte).
 When the entry leaves the list and the picture is in approved/, the tool runs the usual way; nothing to undo.
 `profiles_before_not_approved.py` is the tool as it was.

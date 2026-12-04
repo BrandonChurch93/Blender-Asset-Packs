@@ -1,8 +1,6 @@
 # B1 BD195 Eclipse staff: side view NOT PASSED (side_t9 kept; one line of eleven fails; gate not changed)
 
-(made ahead of the pick, from version B, not approved)
-
-Front used: version B (invented marks). NOT APPROVED: Brandon has not picked the shaft. Versions A and B differ only in the shaft band; the side view was made with that band plain.
+Front used: version B (invented marks), the approved picture. Brandon chose it on December 4, 2026, 1:42 PM Mountain Time (STATED by the lead, his words: "Go with version B for the eclipse staff"). The side view was made earlier that day, 1:22 to 2:00 AM, from the same picture, with the shaft band made plain; versions A and B differ only in that band. These lines and the lines marked "added 2:00 PM" below were put in by trickster_a_worker on December 4, 2026, 2:00 PM Mountain Time, on the lead's order; nothing measured was changed.
 
 **The side view did NOT pass the gate.** `side_t9` is kept and named as not passed, on the lead's word of 1:58 AM (the same way as BD140): a true redraw that misses one landmark of eleven, the disc rim's lower edge, by 21 px where 17.7 px are allowed (-0.59 % against 0.5 %; MEASURED, my pixel count). The gate was not changed. Twelve picture calls in two rounds: round 1 (calls 1 to 8) gave the front view again each time; round 2 (calls 9 to 12, the lead's order of 1:46 AM) gave real redraws with the head seen edge-on and no disc face, and all four fail the gate. Written December 4, 2026, 2:00 AM Mountain Time, by bardic_worker.
 
@@ -13,7 +11,7 @@ The tool's "Method" list above this text describes the usual way (the front as t
 - Method of round 2: a squeezed guide in place of the front. A script (`BD195/make_guide.py`, no picture call) made `BD195/guide_k010.png` (2160x3840, ground 110,110,112) from version B: every row keeps its height; what is round about the axis stays as it is; everything farther from the axis is pulled in to k = 0.10 of its distance; the shaft's marked band is covered with plain wood from the same shaft (353 rows covered; pale pixels in the band before 5,723, after 0; MEASURED). Each call was an edit of the guide with ONE reference, `BD195/guide_ref.jpg` (the guide at 1152x2048). The front was not given.
 - The head's thickness in these takes is our choice of k and the picture model's drawing, not knowledge. The thickness of the disc, the rays, the moon plate and the arm stays UNKNOWN and is set in the build. (STATED from geometry: squeezing a flat plate to 0.10 of its width is the same as turning it about 84 degrees, not 90. No better guess for k can be measured from the front: the rim's drawn width there is its face, not its thickness.)
 - Calls: 12 of 12 (MEASURED), all nano_banana_pro, 9:16. Round 1: 8 (4 plain, 2 edit calls on my own take, 2 with a worked example). Round 2: 4.
-- Front used: `/home/user/workspace/mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png` (version B, the lead's pick to recommend; not approved; made ahead of Brandon's pick). The tools reach it through `mw/views/fronts_not_approved.json` (set up by the tools' owner at 1:29 AM). Nothing was put into `approved/`.
+- Front used: `/home/user/workspace/mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png` (version B). At that time Brandon had not chosen yet and the tools reached the picture through `mw/views/fronts_not_approved.json` (set up by the tools' owner at 1:29 AM). Added 2:00 PM: he has chosen B; the same picture is now `wap2/references/approved/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png` (same sha256, starts f25eaa6f9e3d98a6, MEASURED), the entry is out of `fronts_not_approved.json`, and `landmarks.py` run again on the approved file gives the same rows, widths and gate (MEASURED).
 
 ## Version A against version B (MEASURED)
 
@@ -136,11 +134,11 @@ The side view did not pass and its head is not knowledge. Open for the builder:
 - The back of the disc: UNKNOWN.
 - Depth of the spike: UNKNOWN.
 
-## If Brandon picks version A
+## If Brandon had picked version A (he picked B; kept for the record)
 
-Asked by the lead: what would have to be redone.
+Asked by the lead before the choice: what would have to be redone. Added 2:00 PM: Brandon chose version B, so nothing here has to be redone.
 
-- What hangs on B: the sheet's front and back columns, the notes' "Front used" lines, `BD195/ref_front.jpg` and the guide. The kept side view itself shows no shaft mark. Whichever he picks, once the picked picture is in `approved/`, the BD195 entry is to be taken out of `fronts_not_approved.json` (README, "A front that is not approved yet"; the tools' owner's file, not mine).
+- What hangs on B: the sheet's front and back columns, the notes' "Front used" lines, `BD195/ref_front.jpg` and the guide. The kept side view itself shows no shaft mark. Whichever he picks, once the picked picture is in `approved/`, the BD195 entry is to be taken out of `fronts_not_approved.json` (the tools' README says so; the tools' owner's file, not mine).
 - With the round-1 method (the front as the reference) the lead's guess "nothing but the note" did not hold: in seven of eight takes the picture model carried the front's marks onto the shaft, and A's second mark reads as the othala rune.
 - With the round-2 method the guess holds. The script covers the band with plain wood before any call, and the band came back as plain wood in all four takes (t9 at 300 %, t10 to t12 at 135 %, by eye). The outline of A and B is the same (2 px of 1.75 million) and the marks lie inside rows 2219 to 2694, cols 1038 to 1119, away from every edge, so a guide made from A would be the same picture as the guide from B outside the band, and placing and landmarks would not change. If he picks A, to be remade: the sheet (its front column and flipped back column show the front's marks) and the notes' "Front used" lines. The side view PNG, the placing and the landmarks stay as they are.
 
@@ -155,4 +153,4 @@ NOT PASSED. `side_t9` is kept as a record and named as not passed; the gate was 
 ## Cost
 
 - Picture calls: 12 of 12 (MEASURED; round 1: 8; round 2: 4). None left.
-- Time: first command 1:22 AM, sheet and notes 2:00 AM Mountain Time (MEASURED from the clock), 38 minutes, of which about 6 were the wait for the tools to find a front that is not approved, about 4 the wait for the lead's order for round 2 and about 2 the wait for the lead's word on side_t9.
+- Time: first command 1:22 AM, sheet and notes 2:00 AM Mountain Time (MEASURED from the clock), 38 minutes, of which about 6 were the wait for the tools to take a front from outside `approved/`, about 4 the wait for the lead's order for round 2 and about 2 the wait for the lead's word on side_t9.

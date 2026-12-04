@@ -1,12 +1,47 @@
 {
- "run": "Dec 4 2:34 AM",
+ "run": "Dec 4 2:18 PM",
  "findings": [
+  {
+   "code": "BD140",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD140 published",
+   "text": "\"published December 4, 2:32 AM\" but Treble-clef great sword front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "BD140",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD140 published",
+   "text": "\"published December 4, 2:32 AM\" but Treble-clef great sword side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
   {
    "code": "BD140",
    "check": 6,
    "weight": 0,
    "where": "BD140 notes:150",
    "text": "for reading: \"367 px at rows 2991 to 3012, cols 1118 to 1144\": the published picture now holds 305 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
+  },
+  {
+   "code": "BD191",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD191 published",
+   "text": "\"published December 4, 2:32 AM\" but Pride of lions hammer front, side and back views - 4750x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "BD191",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD191 published",
+   "text": "\"published December 4, 2:32 AM\" but Pride of lions hammer side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "BD191",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD191 published",
+   "text": "\"published December 4, 2:32 AM\" but Pride of lions hammer strict front view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
   },
   {
    "code": "BD195",
@@ -19,71 +54,127 @@
    "code": "BD195",
    "check": 4,
    "weight": 0,
-   "where": "BD195 notes:12",
-   "text": "for reading: names \"BD195 Eclipse staff final picture with invented marks - 2160x3840.png\", found only in /home/user/workspace/mw/BD195"
-  },
-  {
-   "code": "BD195",
-   "check": 4,
-   "weight": 0,
-   "where": "BD195 notes:21",
-   "text": "for reading: names \"BD195 Eclipse staff final picture with invented marks - 2160x3840.png\", found only in /home/user/workspace/mw/BD195"
-  },
-  {
-   "code": "BD195",
-   "check": 4,
-   "weight": 0,
-   "where": "BD195 notes:52",
-   "text": "for reading: names \"BD195 Eclipse staff final picture with invented marks - 2160x3840.png\", found only in /home/user/workspace/mw/BD195"
-  },
-  {
-   "code": "BD195",
-   "check": 4,
-   "weight": 0,
-   "where": "BD195 notes:308",
+   "where": "BD195 notes:298",
    "text": "for reading: names \"BD195 Eclipse staff final picture - notes.md\", found only in /home/user/workspace/wap2/references/masters"
+  },
+  {
+   "code": "BD195",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD195 published",
+   "text": "\"published December 4, 2:32 AM\" but Eclipse staff front, side and back views - 3670x2076.jpg carries the time Dec 4 2:00 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "BD195",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD195 published",
+   "text": "\"published December 4, 2:32 AM\" but Eclipse staff side view - 2160x3840.png carries the time Dec 4 2:00 PM: copied in later without a new line in status.json?"
   },
   {
    "code": "BD195",
    "check": 6,
    "weight": 0,
-   "where": "BD195 notes:287",
+   "where": "BD195 notes:277",
    "text": "for reading: \"6,257 px of exact ground are shut inside the weapon, rows 705 to 1142, cols 1104 to 1123\": the published picture now holds 6260 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
   },
   {
    "code": "BD195",
    "check": 6,
    "weight": 0,
-   "where": "BD195 notes:306",
+   "where": "BD195 notes:296",
    "text": "for reading: \"6,255 px of exact ground in one patch, rows 705 to 1141, cols 1104 to 1123\": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
   },
   {
    "code": "BD195",
    "check": 6,
    "weight": 0,
-   "where": "BD195 notes:310",
+   "where": "BD195 notes:300",
    "text": "for reading: \"6,255 px of exact ground joined edge to edge, rows 705 to 1141, cols 1104 to 1123\": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
   },
   {
-   "code": "BD195",
-   "check": 7,
-   "weight": 0,
-   "where": "views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json:1",
-   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway\""
+   "code": "BD197",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD197 published",
+   "text": "\"published December 4, 2:32 AM\" but Cathedral bell flail front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
   },
   {
-   "code": "BD195",
-   "check": 7,
-   "weight": 0,
-   "where": "views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff landmarks.json:83",
-   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway\""
+   "code": "BD197",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD197 published",
+   "text": "\"published December 4, 2:32 AM\" but Cathedral bell flail side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
   },
   {
-   "code": "BD195",
-   "check": 7,
-   "weight": 0,
-   "where": "views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md:201",
-   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Whichever he picks, once the picked picture is in `approved/`, the BD195 entry is to be taken out of `fronts_not_approved\""
+   "code": "BD201",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD201 published",
+   "text": "\"published December 4, 12:40 AM\" but Lion's fanfare hand cannon front, top and back views - 1920x3772.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "BD201",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD201 published",
+   "text": "\"published December 4, 12:40 AM\" but Lion's fanfare hand cannon top view - 3840x2160.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "BD77",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD77 published",
+   "text": "\"published December 4, 12:41 AM\" but Harp great bow front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "BD77",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json BD77 published",
+   "text": "\"published December 4, 12:41 AM\" but Harp great bow side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW127",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW127 published",
+   "text": "\"published December 4, 2:32 AM\" but Prism scimitar front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW127",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW127 published",
+   "text": "\"published December 4, 2:32 AM\" but Prism scimitar side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW184",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW184 published",
+   "text": "\"published December 4, 2:32 AM\" but Archangel scythe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW184",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW184 published",
+   "text": "\"published December 4, 2:32 AM\" but Archangel scythe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW187",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW187 published",
+   "text": "\"published December 4, 12:26 AM\" but Seraph's oath long sword front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW187",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW187 published",
+   "text": "\"published December 4, 12:26 AM\" but Seraph's oath long sword side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
   },
   {
    "code": "SW190",
@@ -101,6 +192,20 @@
   },
   {
    "code": "SW190",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW190 published",
+   "text": "\"published December 4, 1:31 AM\" but Armillary staff front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW190",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW190 published",
+   "text": "\"published December 4, 1:31 AM\" but Armillary staff side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW190",
    "check": 6,
    "weight": 0,
    "where": "SW190 notes:221",
@@ -112,6 +217,48 @@
    "weight": 0,
    "where": "status.json SW190 gate",
    "text": "for reading: names `side_t5`; the kept take is `side_t8`: \"...; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %)...\""
+  },
+  {
+   "code": "SW216",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW216 published",
+   "text": "\"published December 4, 1:00 AM\" but Rose in bloom great axe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW216",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW216 published",
+   "text": "\"published December 4, 1:00 AM\" but Rose in bloom great axe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW218",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW218 published",
+   "text": "\"published December 4, 2:32 AM\" but Triple heart flail front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "SW218",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json SW218 published",
+   "text": "\"published December 4, 2:32 AM\" but Triple heart flail side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR157",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR157 published",
+   "text": "\"published December 4, 2:32 AM\" but Mirror-shard daggers front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR157",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR157 published",
+   "text": "\"published December 4, 2:32 AM\" but Mirror-shard daggers side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
   },
   {
    "code": "TR157",
@@ -128,11 +275,67 @@
    "text": "for reading: \"260 px of exact ground at rows 2118 to 2184, cols 581 to 587\": the published picture now holds 0 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
   },
   {
+   "code": "TR251",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR251 published",
+   "text": "\"published December 4, 2:32 AM\" but Harvest moon sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR251",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR251 published",
+   "text": "\"published December 4, 2:32 AM\" but Harvest moon sabre side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR284",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR284 published",
+   "text": "\"published December 4, 2:32 AM\" but Spring trap great maul front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR284",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR284 published",
+   "text": "\"published December 4, 2:32 AM\" but Spring trap great maul side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
    "code": "TR284",
    "check": 6,
    "weight": 0,
    "where": "TR284 notes:168",
    "text": "for reading: \"1,279 px lies there, rows 856 to 949, cols 1301 to 1339\": the published picture now holds 1045 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
+  },
+  {
+   "code": "TR287",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR287 published",
+   "text": "\"published December 4, 2:32 AM\" but Carousel charger war axe front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR287",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR287 published",
+   "text": "\"published December 4, 2:32 AM\" but Carousel charger war axe side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR54",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR54 published",
+   "text": "\"published December 4, 2:32 AM\" but Masked sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR54",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR54 published",
+   "text": "\"published December 4, 2:32 AM\" but Masked sabre side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
   },
   {
    "code": "TR94",
@@ -142,24 +345,38 @@
    "text": "for reading: \"+4.7 %\" is not an offset of the kept take's gate table (history, or stale?): \"... stud tips in the side view against 1143 px tall in the strict front (+4.7 %, a hand measure, ju...\""
   },
   {
-   "code": "README",
-   "check": 4,
-   "weight": 0,
-   "where": "README.md:10",
-   "text": "for reading: path `references/approved/` is there from the repo root, not from the README's folder"
+   "code": "TR94",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR94 published",
+   "text": "\"published December 4, 2:32 AM\" but Strongman's great mallet front, side and back views - 4750x2076.jpg carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR94",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR94 published",
+   "text": "\"published December 4, 2:32 AM\" but Strongman's great mallet side view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
+  },
+  {
+   "code": "TR94",
+   "check": 5,
+   "weight": 1,
+   "where": "status.json TR94 published",
+   "text": "\"published December 4, 2:32 AM\" but Strongman's great mallet strict front view - 2160x3840.png carries the time Dec 4 1:55 PM: copied in later without a new line in status.json?"
   },
   {
    "code": "README",
-   "check": 7,
-   "weight": 0,
-   "where": "README.md:10",
-   "text": "for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): \"approved\" in a sentence with BD195: \"Nothing of BD195 is in `references/approved/`\""
+   "check": 4,
+   "weight": 1,
+   "where": "README.md:24",
+   "text": "path `references/build-aids/` is not there (looked from the README's folder and from the repo root)"
   },
   {
    "code": "README",
    "check": 6,
    "weight": 0,
-   "where": "README.md:27",
+   "where": "README.md:29",
    "text": "for reading: names `side_t5` (kept take of SW190 is `side_t8`): \"...; the line is 5 %). Kept take side_t8 of round 2 (three edit calls; the earlier side_t5 failed the two new ring landmarks by +8.77 % and -8.94 %) |...\""
   }
  ],
@@ -254,8 +471,8 @@
    "strict": "-",
    "word": "NOT PASSED",
    "stamps": [
-    4,
-    9
+    6,
+    15
    ],
    "published": "December 4, 2:32 AM",
    "boxes": 3

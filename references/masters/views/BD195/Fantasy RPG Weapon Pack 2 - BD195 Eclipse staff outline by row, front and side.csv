@@ -1,5 +1,4 @@
 # Weapon pixels come from the cut-out masks (half cover or more). Side-view widths of flat parts (blades, wings, plates) are the picture model's guess, not a measure; widths of round parts agree with the front as far as landmarks.json says.
-# FRONT NOT APPROVED (version B, made ahead of Brandon's pick): the front columns come from a picture Brandon has not approved; they can change with his pick.
 row,front_left,front_right,front_width,front_spans,front_runs,side_left,side_right,side_width,side_spans,side_runs
 151,,,,,,1079,1080,2,1,1079-1080
 152,,,,,,1079,1080,2,1,1079-1080

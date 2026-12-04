@@ -1,13 +1,1 @@
-{
- "BD195": {
-  "picture": "/home/user/workspace/mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
-  "mask": "/home/user/workspace/mw/BD195/final_alpha.png",
-  "why": "B1 BD195 Eclipse staff is not approved yet; the lead ordered its side view ahead of Brandon's pick (the lead's message of Dec 4, stamped 1:31 AM MT by the lead). The picture is version B (invented shaft marks). The mask final_alpha.png is the cut-out alpha of version A's join; it serves both versions: A and B have the same exact-ground pixels (0 px differ between the two ground maps, 6,494,318 px of exact ground each, MEASURED by trickster_a_worker Dec 4; bardic_worker measured the same outline). Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway.",
-  "line": "Front used: version B (invented marks). NOT APPROVED: Brandon has not picked the shaft. Versions A and B differ only in the shaft band; the side view was made with that band plain.",
-  "notes_head": [
-   "(made ahead of the pick, from version B, not approved)",
-   "Front used: version B (invented marks). NOT APPROVED: Brandon has not picked the shaft. Versions A and B differ only in the shaft band; the side view was made with that band plain.",
-   "**Side view: NOT PASSED** (one landmark of eleven fails; the gate was not changed; kept and named as not passed on the lead's word)."
-  ]
- }
-}
+{}

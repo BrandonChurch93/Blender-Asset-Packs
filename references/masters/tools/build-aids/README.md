@@ -6,7 +6,7 @@ The build aids themselves (high-resolution fronts, side views, masks, outline nu
 
 ## What is here
 
-- `collect.py`: copies every aid of the 17 approved weapons into the build repo's `references/build-aids/<CODE>/`, writes `index.json` and `MANIFEST.sha256`, and keeps the Eclipse staff (BD195, shaft not chosen) apart in `not-approved/BD195/`.
+- `collect.py`: copies every aid of the 17 approved weapons into the build repo's `references/build-aids/<CODE>/`, writes `index.json` and `MANIFEST.sha256`, and keeps the Eclipse staff (BD195, shaft not chosen when this was written; approved since, see the last section of this page) apart in `not-approved/BD195/`.
 - `readme_aids.py` and `readme_extra.json`: write the package's README. Every count in it is computed from the files at the moment of writing; the sentences that are judgement are in `readme_extra.json`.
 - `masters_readme.py`: writes the high-resolution part of this repo's `references/masters/` notes.
 - `record_hires_tools.sh`, `record_aids_tools.sh`: copy the records into this repo (no pictures over 400 KB).
@@ -58,5 +58,21 @@ The edge mend of three high-resolution fronts (SW127, BD77, TR94; one box each) 
 
 ## Not done yet
 
+(Written December 4, 4:19 AM. What changed when the Eclipse staff was approved is in the last section of this page.)
+
 - A third pass over the five mends of the second pass. They are words and one box, counted by the lead and by the maker (below), not by the checker.
 - UNKNOWN: how Blender's own importer reads the outline files. Blender has not been opened; it stays closed until Brandon gives the word to build.
+
+## December 4, 2026, 2:17 PM Mountain Time: the Eclipse staff approved with shaft version B (added by trickster_a_worker on the lead's order)
+
+- Brandon, December 4, 2026, 1:42 PM Mountain Time, in the Building chat: "Go with version B for the eclipse staff" (STATED by the lead). Main repo commit `ba949fe` moved the version B picture to `references/approved/` (18 lines in its `MANIFEST.sha256`).
+- `bd195_approved/` holds what brought the package to 18, run once each in this order (MEASURED):
+  - `move.py`: in the build repo, the version B picture to `references/approved/` (18 of 18 checksums OK) and version B's 20 aids from `not-approved/BD195/` to `BD195/` with `git mv`, under the names the other 17 use; the files of the views put in again from the view tools' run of 2:00 to 2:01 PM on the approved picture.
+  - `text.py`: the head, the file names and the sentences that said "not approved" in the high-resolution notes, `measures.json` and the second look of version B. No number changed; `measures.json` still gives its `code` as `BD195B`.
+  - `index.py`: `index.json` (BD195 under `weapons`, shaped like the others; `not_approved.BD195` is version A only) and `MANIFEST.sha256` from the files on disk; it checks that the lines of the other 17 weapons did not change.
+  - `readme.py`: the package README from 17 to 18 by exact replacements. Counts measured over the 17 before this are left as measured and the page says so.
+  - `main_repo_text.py`: the words in this repo and in the tool sources that still said the staff was not approved.
+- After it (MEASURED): 18 weapon folders, 368 files, 279.0 MB; `not-approved/BD195/` 11 files (version A's 10 and a README that says it is the version not chosen, kept, not to be built from); 381 lines in `MANIFEST.sha256`, `sha256sum -c` 381 OK. Build repo commit `75212c7`. Nothing was deleted from the package but the four view files that the tools wrote again (sheet, front polygons, the two check pictures); their earlier state is in the build repo's history.
+- Not made again: the high-resolution picture, its two masks and its details sheet are the `BD195B` files renamed, byte for byte. The details sheet's own title still says "(shaft with invented marks)" and "final picture".
+- **Do not run `collect.py`, `readme_aids.py` or `masters_readme.py` as they are.** They and `readme_extra.json` are kept here as they were when BD195 was not approved and were neither changed nor run for this. STATED from reading the code, not tried: `collect.py` rebuilds the weapon folders of the 17 codes in its list and writes BD195, both versions, under `not-approved/BD195/` again; `readme_aids.py` writes "17" and the not-approved section. They need BD195 in their lists before the package is packed again.
+- Not checked by a second worker: this change. The independent checks named above were of the package of the 17 and of `not-approved/BD195/` as it was.

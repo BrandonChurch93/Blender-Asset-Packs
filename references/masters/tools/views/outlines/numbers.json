@@ -9050,7 +9050,7 @@
    3840
   ],
   "views": {
-   "front view (not approved)": {
+   "front view": {
     "mask_file": "/home/user/workspace/mw/BD195/final_alpha.png",
     "mask_size": [
      2160,
@@ -9369,7 +9369,7 @@
      },
      "words": "filled_back_at_mask_size above compares ALL rings of the JSON (slit holes and slivers in) with the mask; this one compares the rings the SVG holds. The pixels that differ more are the pixels of the slit holes left out (and of slivers, if they were left out)."
     },
-    "seconds": 1.7
+    "seconds": 1.5
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/BD195/work/side_t9_mask.png",
@@ -9576,10 +9576,9 @@
      },
      "words": "filled_back_at_mask_size above compares ALL rings of the JSON (slit holes and slivers in) with the mask; this one compares the rings the SVG holds. The pixels that differ more are the pixels of the slit holes left out (and of slivers, if they were left out)."
     },
-    "seconds": 1.7
+    "seconds": 1.2
    }
   },
-  "front_not_approved": "FRONT NOT APPROVED (version B, made ahead of Brandon's pick)",
   "check_picture": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff outline curves drawn on the pictures - 2212x2000.jpg",
   "check_picture_scale": 0.512
  }

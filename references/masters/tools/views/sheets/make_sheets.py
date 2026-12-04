@@ -25,7 +25,7 @@ MARGIN = 40                              # px of ground kept round the weapon, i
 SETS = {
     'Sweetheart': [('S1', 'SW184'), ('S2', 'SW190'), ('S3', 'SW218'), ('S4', 'SW127'), ('S6', 'SW187'), ('S7', 'SW216')],
     'Bardic':     [('B2', 'BD191'), ('B3', 'BD197'), ('B4', 'BD201'), ('B5', 'BD77'), ('B6', 'BD140'),
-                   ('B1', 'BD195', 'Eclipse staff', "waits for Brandon's shaft choice")],
+                   ('B1', 'BD195')],      # approved with shaft version B, Dec 4, 2026, 1:42 PM MT (Brandon, STATED by the lead); until then this entry said it waited for his choice
     'Trickster':  [('T1', 'TR251'), ('T2', 'TR287'), ('T3', 'TR284'), ('T4', 'TR157'), ('T5', 'TR94'), ('T6', 'TR54')],
 }
 STRICT = {'BD191', 'TR94'}               # shown as approved | strict front | side

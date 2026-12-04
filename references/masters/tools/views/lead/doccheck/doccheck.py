@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Consistency check of the WORDS of the published side views against the files. READ ONLY outside its own folder.
   python3 doccheck.py        -> findings.json and report.md in this folder (report.md = the script's findings + hand_read.md if it is there)
-Scope: wap2/references/masters/views/ (README.md, the 17 approved weapons' folders and the folders of fronts named in mw/views/fronts_not_approved.json, today BD195) against mw/views/lead/status.json, mw/views/landmarks/<CODE>.json,
+Scope: wap2/references/masters/views/ (README.md, the approved weapons' folders, 18 since BD195 was approved on Dec 4, 2026, 1:42 PM, and the folders of fronts named in mw/views/fronts_not_approved.json, none now) against mw/views/lead/status.json, mw/views/landmarks/<CODE>.json,
 mw/views/<CODE>/work/landmarks_out.json (and landmarks_strict_out.json), mw/views/<CODE>/out/ and work/, profiles/out/<CODE>/, outlines/out/<CODE>/.
 Left out: outlines/README.md, mw/hires/, pilot/. Runs no tool of the views, writes nothing but its own folder.
 Weights: 3 = a file, a take or a verdict is wrong; 2 = a number or a named file differs; 1 = a time or a word; 0 = for reading (the script cannot judge it).
@@ -32,7 +32,11 @@ folders = sorted(d for d in os.listdir(R) if os.path.isdir(R + '/' + d) and d !=
 # Fronts that are not approved (mw/views/fronts_not_approved.json): in scope, under their label. An entry counts only while nothing of the code is in approved/.
 NAF = json.load(open(V + '/fronts_not_approved.json')) if os.path.exists(V + '/fronts_not_approved.json') else {}
 NA = {c: e for c, e in NAF.items() if not glob.glob(AP + '/*' + c + ' *')}
-N_APPROVED = 17
+N_APPROVED = 18      # 17 until BD195 was approved with shaft version B, December 4, 2026, 1:42 PM
+BD195_APPROVED = 'BD195' not in NAF and bool(glob.glob(AP + '/*BD195 *'))      # approved with shaft version B, Dec 4, 2026, 1:42 PM
+def stale_na(sentence):
+    """a sentence with BD195 that still says not approved / made ahead of the pick, and is not about version A, the label or the time before"""
+    return bool(re.search(r'not (yet )?approved|ahead of', sentence, re.I)) and not re.search(r'version A|label|no longer|was not|were not|had not|until then|before he chose|when this', sentence, re.I)
 def approved_word(sentence):
     """'approved' in a sentence with a not-approved code. Returns 3 = said of it without a 'not'; 0 = for reading (only the folder approved/, or a when/once/if sentence); None = no such word."""
     if not re.search(r'\bapproved\b', sentence): return None
@@ -465,7 +469,8 @@ def weapon(code):
                 add(code, 7, 3, '%s:%d' % (rel(p), lineno(t, m.start())), 'speaks of Blender with a word of testing and no "not": "%s"' % s.strip()[:200])
         for m in re.finditer(r'[^.\n|]*\bBD195\b[^.\n|]*', t):
             CNT['bd195'] += 1
-            w_ = approved_word(m.group(0))
+            w_ = approved_word(m.group(0)) if 'BD195' in NAF else None      # only while BD195 is on the not-approved list (it left it Dec 4, 2:00 PM)
+            if BD195_APPROVED and stale_na(m.group(0)): add(code, 7, 3, '%s:%d' % (rel(p), lineno(t, m.start())), 'BD195 is approved, but: "%s"' % m.group(0).strip()[:200])
             if w_ is not None: add(code, 7, w_, '%s:%d' % (rel(p), lineno(t, m.start())), '%s"approved" in a sentence with BD195: "%s"' % ('' if w_ else 'for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): ', m.group(0).strip()[:200]))
     SUM[code] = info
 
@@ -482,7 +487,7 @@ rp = R + '/README.md'; RT = open(rp).read(); RL = RT.split('\n')
 if folders != CODES: add('README', 6, 3, 'views/', 'folders %s; status.json has %s' % (sorted(set(folders) - set(CODES)), sorted(set(CODES) - set(folders))))
 na_in = sorted(c for c in NA if c in CODES); n_appr = len(CODES) - len(na_in)
 if len(folders) != N_APPROVED + len(na_in): add('README', 6, 3, 'views/', '%d weapon folders, not %d (%d approved%s)' % (len(folders), N_APPROVED + len(na_in), N_APPROVED, ''.join(' + %s not approved' % c for c in na_in)))
-m = re.search(r'^- (?:(\d+) of the|(All)) 17 approved weapons', RT, re.M)
+m = re.search(r'^- (?:(\d+) of the|(All)) %d approved weapons' % N_APPROVED, RT, re.M)
 if not m or (N_APPROVED if m.group(2) else int(m.group(1))) != n_appr: add('README', 6, 2, 'README.md', '"%s": status.json has %d approved weapons%s' % (m.group(0) if m else 'no count line', n_appr, ''.join(' and %s (not approved)' % c for c in na_in)))
 # a not-approved front must carry its label wherever it is published
 for c in na_in:
@@ -539,14 +544,15 @@ for m in re.finditer(r'[^.\n|]*\bBlender\b[^.\n|]*', RT):
     if re.search(r'\b(tested|tried|imported|opened|loaded|verified|checked|works|worked|ran|proved|proven|confirmed)\b', s, re.I) and not re.search(r'\b(not|never|no one|nobody|nothing|untested)\b', s, re.I):
         add('README', 7, 3, 'README.md:%d' % lineno(RT, m.start()), 'speaks of Blender with a word of testing and no "not": "%s"' % s.strip()[:200])
 for m in re.finditer(r'[^.\n|]*\bBD195\b[^.\n|]*', RT):
-    w_ = approved_word(m.group(0))
+    w_ = approved_word(m.group(0)) if 'BD195' in NAF else None
+    if BD195_APPROVED and stale_na(m.group(0)): add('README', 7, 3, 'README.md:%d' % lineno(RT, m.start()), 'BD195 is approved, but: "%s"' % m.group(0).strip()[:200])
     if w_ is not None: add('README', 7, w_, 'README.md:%d' % lineno(RT, m.start()), '%s"approved" in a sentence with BD195: "%s"' % ('' if w_ else 'for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): ', m.group(0).strip()[:200]))
 for m in re.finditer(r'\b(?:side|top|front|back)_t\d+\w*', RT):
     ln = lineno(RT, m.start()); c = next((k for k in rows if rows[k][0] == ln), None)
     kept_c = json.load(open('%s/landmarks/%s.json' % (V, c)))['side'] if c else None
     if c is None or m.group(0) != kept_c: add('README', 6, 0, 'README.md:%d' % ln, 'for reading: names `%s`%s: "...%s..."' % (m.group(0), (' (kept take of %s is `%s`)' % (c, kept_c)) if c else '', RT[max(0, m.start() - 80):m.end() + 60].replace('\n', ' ')))
 bd = glob.glob(AP + '/*BD195*')
-if bd: add('RULES', 7, 3, 'references/approved/', 'BD195 files in approved/: %s' % ', '.join(os.path.basename(b) for b in bd))
+if bd and 'BD195' in NAF: add('RULES', 7, 3, 'references/approved/', 'BD195 files in approved/: %s' % ', '.join(os.path.basename(b) for b in bd))
 st_times = check_times('status', V + '/lead/status.json', json.dumps({k: [v['gate'], v['cautions']] for k, v in status.items()}), NOW, 'status.json gate and cautions lines')
 
 json.dump(dict(run=hm(NOW), findings=F, summary=SUM), open(HERE + '/findings.json', 'w'), indent=1, default=str)

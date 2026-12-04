@@ -1,6 +1,6 @@
 # BD195 Eclipse staff (shaft as picked): front view at rendered resolution, 3600x6400
 
-Made ahead of Brandon's pick. Not approved.
+Made ahead of Brandon's pick. Not approved. Brandon chose the other version, B, on December 4, 2026, 1:42 PM Mountain Time ("Go with version B for the eclipse staff", STATED by the lead); this version, A, stays not approved and is kept in `references/build-aids/not-approved/BD195/` of the build repo, not to be built from. (The sentences from "Brandon chose" on were added December 4, 2026, 2:17 PM, by trickster_a_worker.)
 
 - This is version A of two: shaft as picked. The other is in `mw/hires/BD195B/out/`.
 - Source picture, given to the tool by path and not moved or renamed: `mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - 2160x3840.png`.

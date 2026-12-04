@@ -11,7 +11,7 @@
   112
  ],
  "length_runs_along": "rows",
- "gate": "NOT PASSED: 1 of the 11 gate lines fails (9 landmarks and the two ends): the disc rim's lower edge, front row 1478, side row 1457 (-0.59 %, 3.3 px over the line of 0.5 % of the length; read by eye). The other ten lines are within 0.17 %, round widths within +2.3 %. Best of 12 takes (side_t9, of round 2: the front squeezed to a tenth of its width as the only guide); kept by the lead and named as failed, the gate not changed. FRONT NOT APPROVED: made from version B (invented marks) with the shaft band made plain; versions A and B differ only in that band",
+ "gate": "NOT PASSED: 1 of the 11 gate lines fails (9 landmarks and the two ends): the disc rim's lower edge, front row 1478, side row 1457 (-0.59 %, 3.3 px over the line of 0.5 % of the length; read by eye). The other ten lines are within 0.17 %, round widths within +2.3 %. Best of 12 takes (side_t9, of round 2: the front squeezed to a tenth of its width as the only guide); kept by the lead and named as failed, the gate not changed. Front: the approved picture, version B (invented marks); the side view was made from it with the shaft band made plain",
  "cautions": "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width our guide squeezed the disc to and not knowledge: the thickness of the disc, the rays, the plate and the arm is UNKNOWN and is set in the build. The arm and the crescent are not shown. The chimes are drawn as three thin rods lying on the shaft, not tubes on hooks. A closed slot of bare ground is drawn in the head's right side, rows 705 to 1141 (6,255 px, MEASURED; the outline curve holds it as a hole): the model's drawing, not a slot in the weapon. The spike is the front's spike again. Use it for nothing but the rows of block, collars and shaft, which the front gives as well. Named: the left of the two brass rivet rings on the foot spike of the front has a short tail and can read as a capital Q (versions A and B alike); a tiny pale mark on the lower collar's brass band in the side view (rows about 3297 to 3311) can look like a stamp or two or three small characters at 100 %, nothing readable, not in the front, do not copy",
  "side_view_take": "side_t9",
  "strict_front_take": null,
@@ -70,7 +70,7 @@
  ],
  "files": {
   "front": {
-   "picture": "/home/user/workspace/mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
+   "picture": "/home/user/workspace/wap2/references/approved/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
    "mask": "/home/user/workspace/mw/BD195/final_alpha.png"
   },
   "side": {
@@ -78,9 +78,6 @@
    "mask": "/home/user/workspace/mw/views/BD195/work/side_t9_mask.png"
   }
  },
- "front_not_approved": true,
- "front_not_approved_label": "FRONT NOT APPROVED (version B, made ahead of Brandon's pick)",
- "front_not_approved_why": "B1 BD195 Eclipse staff is not approved yet; the lead ordered its side view ahead of Brandon's pick (the lead's message of Dec 4, stamped 1:31 AM MT by the lead). The picture is version B (invented shaft marks). The mask final_alpha.png is the cut-out alpha of version A's join; it serves both versions: A and B have the same exact-ground pixels (0 px differ between the two ground maps, 6,494,318 px of exact ground each, MEASURED by trickster_a_worker Dec 4; bardic_worker measured the same outline). Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway.",
  "landmarks_front_against_side": {
   "take": "side_t9",
   "measured_on": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",

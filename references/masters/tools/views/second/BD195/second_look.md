@@ -1,5 +1,5 @@
 # BD195 Eclipse staff: second look
-By trickster_a_worker, Friday Dec 4, 2026, 2:15 AM Mountain Time. The front is version B (invented marks), NOT APPROVED; the side view (take side_t9) is NOT PASSED.
+By trickster_a_worker, Friday Dec 4, 2026, 2:15 AM Mountain Time. The front is version B (invented marks); the side view (take side_t9) is NOT PASSED. Changed in this line only, 2:03 PM the same day, by the same worker: when this was written Brandon had not yet chosen between versions A and B; he chose B at 1:42 PM (STATED by the lead), so the front looked at here is the approved picture.
 Looked at: the side view PNG (2160x3840) in 9 overlapping pieces, rows 131 to 3709, each at 100 % and at 200 % beside the same rows of the front at 100 % (cols 830 to 1330); 6 places again at 500 and 800 %; the sheet at full size; the notes. Files: `pieces.py`, `p1` to `p9`, `x_collar_mark.png`, `x_edges.png` in this folder.
 
 ## Marks

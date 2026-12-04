@@ -51,7 +51,7 @@ How it is read:
 
 | Where it plays | Brandon's pick | What the picture shows | Standing |
 |---|---|---|---|
-| Bardic, main weapon B1 BD195 Eclipse staff | BDBG15 | The staff's head sits inside a black disc with a gold corona and long fine rays; the corona is mirrored in the floor | Picked. The staff itself is not approved until he picks its shaft |
+| Bardic, main weapon B1 BD195 Eclipse staff | BDBG15 | The staff's head sits inside a black disc with a gold corona and long fine rays; the corona is mirrored in the floor | Picked. The staff itself was approved with shaft version B on December 4, 2026, 1:42 PM Mountain Time ("Go with version B for the eclipse staff"); when he picked this background it was not yet |
 | Bardic, the six revealed together | BDBG4 ("BDBG for" is read as BDBG four; he names it: Aurora of song) | Five ribbons of light with small notes across a starry sky, a faint aurora, a mirroring floor | Picked, with one change asked: a cooler-looking aurora, the floor reflections kept. Two strengths of that change are in `bardic-round-2/` (BDBG4A, BDBG4B); which one, or BDBG4 as it is, is open |
 
 - "cooler" is read as better looking, not as colder in colour.
