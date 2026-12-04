@@ -16,6 +16,7 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 5. A few edges of the dark diamonds near the top of the band carry a fine dotted line. Reading: small stitch-like dots, kept; they are not writing.
 6. The band round the bell is engraved with a scroll and small dots. Reading: plain ornament, kept; not writing.
 7. The soft floor shadow came off with the ground.
+8. Both outer edges of the purple grip carry a pale lilac fringe outside a thin dark outline. Reading: the close-up's own edge light, kept; the close-up has it in the same place and the enlarged close-up measures the same widths within 1 px. The grip runs from y 2675 to y 3225, and the fringe runs its whole length on both edges: 2 to 3 px wide from y 2680 to y 2800, 3 to 5 px (4 on average) from y 2800 to y 3200; colour about 157,126,166; brightest part 140 to 168 against the ground's 110 from y 2720 down on the left edge and from y 2800 down on the right edge (enlarged close-up 134 to 158), and 122 to 127 above that (enlarged close-up 133 to 140) (MEASURED). Below the grip, on the gold collar and the bell from y 3225 to y 3520, the edge has only a pale grey-pink line 1 to 2 px wide, brightness 114 to 135, not lilac (MEASURED). The lilac fringe is faint at 1 times size and plain at 4 times (MEASURED by eye, beside the close-up).
 
 ## Same as the close-up
 
