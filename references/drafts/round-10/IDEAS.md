@@ -54,7 +54,7 @@ Factual check of the sheet (not a taste judgment): Six in one row, no writing. T
 
 The legends of a round table of knights; each weapon comes from a different knight or tale of that court.
 
-1. Sword-in-the-stone great sword: sword, stone and anvil
+1. Sword in the stone (great sword): sword, stone and anvil
 2. Grail mace: jewelled chalice
 3. Green knight great axe: antlered green helm and holly
 4. Lady-of-the-lake rapier: hand rising from the water
@@ -67,7 +67,7 @@ Factual check of the sheet (not a taste judgment): Six in one row, no writing. T
 
 A fortune teller's deck of fate cards; each weapon is a different card come to life.
 
-1. Wheel-of-fortune throwing ring: wheel of fortune
+1. Wheel-of-fortune ring (thrown): wheel of fortune
 2. Justice great sword: scales of justice
 3. Reaper's scythe: hourglass and white rose
 4. Chariot halberd: black and white sphinxes
