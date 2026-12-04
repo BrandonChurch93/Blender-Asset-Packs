@@ -293,6 +293,29 @@ def cmd_join(code, sigma=28.0, feather=4.0):
         for cx, cy, r in kc.get("not", []):
             cv2.circle(kc_where, (int(round(cx)), int(round(cy))) if tall else (int(round(cy)), int(round(cx))), int(r), 0.0, -1)
         kc_where = cv2.GaussianBlur(kc_where, (0, 0), 4.0)
+    # `tone_soft` (px): the weapon's `tone_sigma` fades out over this much at the boxes' borders, so that a border
+    # which crosses a plain facet shows no step in tone; the round parts in `not` stay sharply out of it.
+    # `edge` (px): neither `keep_crisp` nor the weapon's `tone_sigma` works this close to the weapon's outline, so the
+    # close-up's dark drawn outline never comes back in pieces and the section keeps its own crisp rim line there
+    kc_tone = kc_where
+    if kc_part and kc.get("boxes") and kc.get("tone_soft"):
+        kc_tone = np.zeros(base.shape[:2], np.float32)
+        for bx in kc["boxes"]:
+            bx = bx if tall else [bx[1], bx[0], bx[3], bx[2]]
+            kc_tone[int(bx[1]):int(bx[3]), int(bx[0]):int(bx[2])] = 1.0
+        kc_tone = cv2.GaussianBlur(kc_tone, (0, 0), float(kc["tone_soft"]))
+        notm = np.zeros(base.shape[:2], np.float32)
+        for cx, cy, r in kc.get("not", []):
+            cv2.circle(notm, (int(round(cx)), int(round(cy))) if tall else (int(round(cy)), int(round(cx))), int(r), 1.0, -1)
+        kc_tone = kc_tone * (1.0 - cv2.GaussianBlur(notm, (0, 0), 4.0))
+    kc_crisp, kc_inner = kc_where, None
+    if isinstance(kc, dict) and kc.get("edge"):
+        e = int(kc["edge"])
+        inner = cv2.erode((balpha > 0.5).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * e + 1, 2 * e + 1)))
+        inner = cv2.GaussianBlur(inner.astype(np.float32), (0, 0), 2.0)
+        kc_crisp = kc_where * inner
+        kc_tone = kc_tone * inner         # beside the outline the section is joined as the plain recipe joins it
+        kc_inner = inner
     merged, report = {}, []
     for t in tiles:
         x, y, tw, th = (t["x"], t["y"], t["w"], t["h"]) if tall else (t["y"], t["x"], t["h"], t["w"])
@@ -322,9 +345,21 @@ def cmd_join(code, sigma=28.0, feather=4.0):
         # so such a weapon may carry its own, wider limit for tone alone (`drift_max`); changed parts and fit stay as they are
         info["fails"] = bool(drift > w.get("drift_max", DRIFT_MAX) or changed > CHANGED_MAX or info["ecc"] < FIT_MIN)
         badf = cv2.GaussianBlur(cv2.dilate(bad, np.ones((21, 21), np.uint8)).astype(np.float32), (0, 0), 8)
+        if kc_inner is not None and "agree" in w:
+            # beside the outline the plain limit holds (60), not the weapon's own `agree`: where the plain recipe
+            # keeps the base's rim line, it stays
+            bad0 = cv2.morphologyEx((dlow > 60.0).astype(np.uint8), cv2.MORPH_OPEN,
+                                    cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15)))
+            badf0 = cv2.GaussianBlur(cv2.dilate(bad0, np.ones((21, 21), np.uint8)).astype(np.float32), (0, 0), 8)
+            it = kc_inner[y:y + th, x:x + tw]
+            badf = badf * it + badf0 * (1 - it)
         # the base's colour, the section's detail. `tone_sigma` (a weapon's own, smaller value) makes thin coloured
         # parts, such as a glowing inlaid line, keep the base's tone too
         m = al + cv2.GaussianBlur(ref - al, (0, 0), float(w.get("tone_sigma", sigma)))
+        if kc_part:
+            # outside the boxes and on the parts named in `not`, the tone stays as the plain recipe joins it
+            wt = kc_tone[y:y + th, x:x + tw][..., None]
+            m = m * wt + (al + cv2.GaussianBlur(ref - al, (0, 0), sigma)) * (1 - wt)
         if kc_k:
             # never less crisp than the base: where a section lost a fine line or a facet's edge that the base has
             # (the base's fine detail is `k` times the section's there), the base's own pixels stay
@@ -332,13 +367,9 @@ def cmd_join(code, sigma=28.0, feather=4.0):
             hm = np.abs(m - cv2.GaussianBlur(m, (0, 0), 2.0)).sum(axis=2)
             eb, em = cv2.GaussianBlur(hb, (0, 0), 5.0), cv2.GaussianBlur(hm, (0, 0), 5.0)
             kc = np.clip((eb - kc_k * em - 1.0) / (0.25 * eb + 1.0), 0.0, 1.0)
-            kc = cv2.GaussianBlur(kc, (0, 0), 3.0) * kc_where[y:y + th, x:x + tw]
+            kc = cv2.GaussianBlur(kc, (0, 0), 3.0) * kc_crisp[y:y + th, x:x + tw]
             m = m * (1 - kc[..., None]) + ref * kc[..., None]
             info["kept_crisp_of_weapon"] = float(((kc > 0.5) & am).sum() / max(1, am.sum()))
-            if kc_part:
-                # outside the boxes and on the parts named in `not`, the section stays as the plain recipe joins it
-                wh = kc_where[y:y + th, x:x + tw][..., None]
-                m = m * wh + (al + cv2.GaussianBlur(ref - al, (0, 0), sigma)) * (1 - wh)
         m = m * (1 - badf[..., None]) + ref * badf[..., None]
         info.update(section=t["n"], file=os.path.basename(outp), takes=len(takes_of(d, code, t["n"])),
                     changed_px=int(bad.sum()), changed_of_weapon=changed, colour_drift=drift)
@@ -412,6 +443,15 @@ def cmd_join(code, sigma=28.0, feather=4.0):
         reg = out[y:y + th, x:x + tw]
         reg[:] = reg * (1 - mask[..., None]) + m * mask[..., None]
         info["used"] = True
+    # `keep_base` (a weapon's own): boxes (x0, y0, x1, y1) in full-frame pixels in which the close-up's own pixels
+    # stay. For a part too narrow for the measure to see that the sections left it out: a stem's 10 px centre that
+    # was given back to the cut-out after the sections had been rendered
+    for bx in w.get("keep_base", []):
+        bx = bx if tall else [bx[1], bx[0], bx[3], bx[2]]
+        mk = np.zeros(base.shape[:2], np.float32)
+        mk[int(bx[1]):int(bx[3]), int(bx[0]):int(bx[2])] = 1.0
+        mk = cv2.GaussianBlur(mk, (0, 0), 1.5)[..., None]
+        out = out * (1 - mk) + base * mk
     if not tall:
         out = np.ascontiguousarray(out.transpose(1, 0, 2)); balpha = np.ascontiguousarray(balpha.T)
         base = np.ascontiguousarray(base.transpose(1, 0, 2))

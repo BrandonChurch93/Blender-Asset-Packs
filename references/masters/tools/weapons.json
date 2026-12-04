@@ -1538,7 +1538,9 @@
       843,
       42
      ]
-    ]
+    ],
+    "tone_soft": 40,
+    "edge": 8
    }
   },
   "SW87": {
@@ -2494,9 +2496,56 @@
     2160
    ],
    "desc": "a hand cannon built as a brass horn: the bell muzzle is a roaring lion's head in engraved brass, the bore glowing gold deep in its open jaws, its mane sweeping back over the brass coil; three glowing valves with mother-of-pearl buttons; the hammer is a small brass treble clef; a broad blade under the barrel; an ebony grip inlaid with mother-of-pearl, and a red and gold tassel at the butt",
-   "cut": {},
+   "cut": {
+    "keep_boxes": [
+     [
+      874,
+      387,
+      883,
+      435
+     ],
+     [
+      1117,
+      392,
+      1126,
+      439
+     ]
+    ]
+   },
    "tiles": null,
-   "extra": "The two tall windows in the brass valves glow with a plain, soft, even yellow-orange light, as in image 1: no flames, no liquid and no glass tube inside them. The broad steel blade under the barrel is smooth, clean steel with soft cloudy reflections, as in image 1: no scratches, stains, pitting or wear. "
+   "extra": "The two tall windows in the brass valves glow with a plain, soft, even yellow-orange light, as in image 1: no flames, no liquid and no glass tube inside them. The broad steel blade under the barrel is smooth, clean steel with soft cloudy reflections, as in image 1: no scratches, stains, pitting or wear. ",
+   "place": [
+    [
+     1.4097366333007812,
+     0.0,
+     -19.797605514526367
+    ],
+    [
+     0.0,
+     1.4097366333007812,
+     -307.18084716796875
+    ]
+   ],
+   "keep_base": [
+    [
+     1204,
+     231,
+     1233,
+     314
+    ],
+    [
+     1547,
+     238,
+     1579,
+     319
+    ],
+    [
+     1198,
+     239,
+     1205,
+     247
+    ]
+   ]
   },
   "BD77": {
    "no": "B5",
@@ -2509,9 +2558,37 @@
    ],
    "desc": "a great war bow built as a harp: a stave of flamed maple with gilded scrollwork and a carved scroll at each tip, a single thick bowstring, and a fan of seven fine harp strings glowing gold inside the curve, shown with its arrow, which has a broad steel head and gold fletching",
    "cut": {
-    "k_hole": 80
+    "k_hole": 80,
+    "keep_boxes": [
+     [
+      1354,
+      751,
+      1362,
+      769
+     ]
+    ]
    },
-   "tiles": null
+   "tiles": null,
+   "place": [
+    [
+     1.3619121313095093,
+     0.0,
+     62.65165710449219
+    ],
+    [
+     0.0,
+     1.3619121313095093,
+     35.1136474609375
+    ]
+   ],
+   "keep_base": [
+    [
+     1899,
+     1050,
+     1925,
+     1090
+    ]
+   ]
   },
   "BD140": {
    "no": "B6",
