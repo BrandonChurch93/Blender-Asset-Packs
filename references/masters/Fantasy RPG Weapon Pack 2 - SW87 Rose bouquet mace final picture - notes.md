@@ -26,6 +26,11 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 ## Faults left
 
 - None found at full size. The heart crystal, looked at four times the size beside the close-up, is as pale and as faceted as in the close-up, with no stronger pink rim; the notch under it is open and as wide as in the close-up, with no pale rim in it (MEASURED by eye).
+- Seen at the last look, small, left as they are (places MEASURED on the picture unless marked):
+  - A grey notch in the outer edge of the rose-gold ring, just above a thorn on the left side, at x 441 to 449, y 1137 to 1147: the edge sits 6 to 9 px further in on four rows there, where the close-up's edge runs smooth. Not seen at full size; a faint nick enlarged twice; clear enlarged six times.
+  - Under the white petal of the upper left rose, along the lower rim of its grey underside, a thin dark line broken into short dashes, at x about 551 to 618, y about 837 to 841 (by eye, enlarged six times). The close-up has no dashes there. At full size it reads as a thin edge line; the dashes show enlarged twice. Beside it a pale speck of about 3 by 2 px at x 556 to 558, y 843 to 844, about 14 to 23 levels lighter than the ground, in the narrow gap between the petal and the leaf below; seen only enlarged six times.
+  - Under the white petal of the lower left rose, along its lower left rim, a row of small dots like beading, at x about 571 to 658, y about 1235 to 1283 (by eye, enlarged six times). The close-up has no dots there. At full size it reads as a slightly rough rim; the dots show enlarged twice.
+  - On the pommel's left edge, a duller strip about 6 px wide at x 935 to 941, y about 3585 to 3640, 3 to 25 levels lighter than the ground, with a thin darker line at its inner side; the close-up has one soft edge there. Not seen at full size; faint enlarged twice; clear enlarged six times.
 
 ## Mended since the first version
 
