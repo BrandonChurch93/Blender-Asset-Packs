@@ -8,6 +8,13 @@ Amended December 3, 2026, 7:58 PM Mountain Time (repos, on Brandon's word of 7:5
 - This repo is now the main repo for the whole line and was renamed: https://github.com/BrandonChurch93/Blender-Asset-Packs (was `Weapon-Asset-Pack2-Blender-`; the old address redirects). No path moved.
 - Pack 2 has its own private build repo: https://github.com/BrandonChurch93/Fantasy-RPG-Weapon-Pack-2. Stages 2 to 5 live there. Stage 1 stays here.
 
+Note of December 3, 2026, 11:49 PM Mountain Time, by the 3d Asset Manager. This is a record of a change, not an order to this chat:
+
+- Brandon's words to the manager chat, December 3, 2026, 11:05 PM: "I think I'm gonna take a different approach from now on the managers our planners you guys will essentially help me come up with an idea and then fine-tune that idea and then write the master bill doc and give me an opening prompt, and I will do the work in a chat and then I will come back here to build the next idea".
+- Since then the manager plans packs and sends no directions, feedback, nudges or answers to this chat. Its read of this chat every 30 minutes stopped at 11:31 PM. Brandon directs this chat himself, in the chat.
+- The lines below that give the manager a say ("Who speaks for Brandon here", the manager's checks and storage calls, "mail the manager") were written before this change and are out of date. Nothing else in this file was changed. The manager's mails up to 11:05 PM stand as the record of what was agreed until then.
+- Brandon had not seen this note when it was written. His own words in the chat win over it.
+
 Read this whole file before you do anything. Brandon's words are quoted with the date. Everything not quoted is the manager's call, made for him. Where his own words to you differ from this file, his words win; tell the manager.
 
 ## Who speaks for Brandon here
