@@ -1,6 +1,6 @@
 # Build-aid package: how it is put together and how it was checked
 
-Written by the Building chat, December 4, 2026, 3:39 AM Mountain Time. Words on the numbers: MEASURED = run or looked at here; STATED = taken from a file or a source, not run; UNKNOWN = not known.
+Written by the Building chat, December 4, 2026, 4:01 AM Mountain Time. Words on the numbers: MEASURED = run or looked at here; STATED = taken from a file or a source, not run; UNKNOWN = not known.
 
 The build aids themselves (high-resolution fronts, side views, masks, outline numbers and curves) are in the build repo, `references/build-aids/` (private). This folder holds no picture: only the tools that pack them and the record of the independent check.
 
@@ -10,7 +10,8 @@ The build aids themselves (high-resolution fronts, side views, masks, outline nu
 - `readme_aids.py` and `readme_extra.json`: write the package's README. Every count in it is computed from the files at the moment of writing; the sentences that are judgement are in `readme_extra.json`.
 - `masters_readme.py`: writes the high-resolution part of this repo's `references/masters/` notes.
 - `record_hires_tools.sh`, `record_aids_tools.sh`: copy the records into this repo (no pictures over 400 KB).
-- `check/`: the independent check of the package by a second worker who built none of it, with its scripts, logs and results: `report.md` (the package as first packed), `report_AB.md` (the outline files), `report_closed.md` (the rule that makes the mask closed for tracing; `report_closed_0252.md` is its first run on an earlier form of the rule), and `report_C.md` when it is written (the whole package after the last repack).
+- `looks_closed_line.py`: wrote the lead's dated line at the end of each of the 19 second looks (their lines on the closed mask describe the earlier closed mask).
+- `check/`: the independent check of the package by a second worker who built none of it, with its scripts, logs and results: `report.md` (the package as first packed), `report_AB.md` (the outline files), `report_closed.md` (the rule that makes the mask closed for tracing; `report_closed_0252.md` is its first run on an earlier form of the rule), and `report_C.md` (the whole package as packed at 3:35 AM).
 
 ## What the check found (MEASURED by the checker, read by the lead)
 
@@ -31,9 +32,20 @@ Third check, the rule for the mask closed for tracing (`check/report_closed.md`,
 - Weight 1: 2. The notes named two thin holes kept by the rule where the rule's own facts have four (TR94, TR287, BD197, TR284): the notes and the README name four now. 66 of 76 put-back groups are not needed one by one, because a second group holds the same pieces together: the rule is kept as written, so more is put back than the least possible.
 - The 19 masks as written are byte for byte the files of the dry run that was checked (MEASURED by the lead: 19 of 19, by sha256).
 
+Fourth check, the whole package as packed and pushed at 3:35 AM (`check/report_C.md`; read only, the checker's own code, no picture calls):
+
+- Weight 3: 0. The manifest has 381 lines and all 381 hashes are right; `index.json` names 379 files with their true sizes; every picture, mask and sheet is byte for byte its source; the 17 approved pictures are byte for byte those of this repo; the three mended pictures differ from their before files only inside their boxes (SW127 6,919 px, BD77 4,156, TR94 8,497; 0 outside) and the 14 others not at all; all 19 closed masks are pixel for pixel the arrays that passed the third check; 70 mask and picture pairs fit (lowest overlap 0.9288, SW218 side; smallest lead over a mirrored, turned or moved mask 0.0012, TR94 side); the mapping from high resolution to frame holds.
+- Weight 2: 3, all numbers and words, no file. (1) The mean of the lock was one off in the last digit in 5 of 17 rows (SW190, BD197, BD140, TR287, TR94): the tool summed a column in single precision. (2) The README gave the rim test on SW216 as +11.0 %, which was the reading of the earlier closed mask; with the closed mask as it is now it reads +10.6 %. (3) The second looks give numbers for the closed mask as it was before it was made again, and no line said so.
+- Weight 1: 6. `index.json` does not name the README and itself (the README says 379 now); "one-pixel gaps" where the rule also shuts gaps of two pixels between parts of one piece; "pale pixels" that are in part darker than the ground (SW127 57 paler, 25 darker; TR94 102 and 4; BD77 43 and 0); "the other approved weapons have 0 to 2.93 %" where that is the range of the eleven outside the six; the Eclipse staff's role texts in `index.json` called its picture approved; the notes name files by `mw/` paths of the making machine and the README did not say where those lead.
+- Could not be counted by the checker and so STATED in the README: the split of the 15 failing pixels and the best reachable "largest" (they need the lead's block solve, `../hires/why_largest.json`); the mends tried on copies of BD197 and TR251 (the copies are not in the package; the numbers are in `../hires/lead/`); everything seen by eye.
+
+What was done with the nine: in work as this is written. The maker is summing the means again in double precision and rewording the notes; the README maker, the role texts in the collector and the paragraph on the second looks are reworded; each of the 19 second looks carries a dated line of the lead. The package in the build repo is still the one packed at 3:35 AM until the repack.
+
+A read of the README by the worker who checked the edge mend (`../hires/second/mendcheck/readme_read_message.md`, his message word for word and what the lead did with each finding): counts right throughout; eight word findings, three of weight 2 (pale pixels that are in part darker; a cause sentence that said more than the count; who found TR94's place). All eight taken: the cause sentence is out, and the README and the notes say "a link, not a proven cause; the cause is UNKNOWN".
+
 The edge mend of three high-resolution fronts (SW127, BD77, TR94; one box each) was checked by a different worker, who made none of it. Its record is under `../hires/second/mendcheck/`, the maker's under `../hires/mend/`, the lead's own counts and trials under `../hires/lead/`.
 
 ## Not done yet
 
-- The check of the whole package once more after the last repack (packed and pushed to the build repo at 3:39 AM with 381 of 381 checksums OK): running as this is written; its result goes into `check/report_C.md`.
+- A second pass of the checker over the package after the nine findings of the fourth check were mended: not run yet.
 - UNKNOWN: how Blender's own importer reads the outline files. Blender has not been opened; it stays closed until Brandon gives the word to build.

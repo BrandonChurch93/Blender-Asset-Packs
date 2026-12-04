@@ -1,0 +1,182 @@
+{
+ "SW127": {
+  "before": {
+   "px_over_12": 7,
+   "with_a_px_under_half_cover_in_its_3x3": 6,
+   "with_a_px_of_mask_0_in_its_3x3": 5,
+   "with_a_px_under_255_in_its_3x3": 7,
+   "frame_rows": [
+    676,
+    3682
+   ],
+   "px": [
+    [
+     1365,
+     676,
+     16.48,
+     255,
+     20
+    ],
+    [
+     1365,
+     677,
+     12.04,
+     255,
+     254
+    ],
+    [
+     1033,
+     3664,
+     13.32,
+     172,
+     0
+    ],
+    [
+     1156,
+     3673,
+     16.28,
+     183,
+     0
+    ],
+    [
+     955,
+     3676,
+     17.92,
+     178,
+     0
+    ],
+    [
+     970,
+     3682,
+     12.16,
+     242,
+     0
+    ],
+    [
+     1003,
+     3682,
+     17.16,
+     254,
+     0
+    ]
+   ]
+  },
+  "after": {
+   "px_over_12": 67,
+   "with_a_px_under_half_cover_in_its_3x3": 66,
+   "with_a_px_of_mask_0_in_its_3x3": 61,
+   "with_a_px_under_255_in_its_3x3": 67,
+   "frame_rows": [
+    676,
+    3685
+   ],
+   "px": null
+  }
+ },
+ "BD77": {
+  "before": {
+   "px_over_12": 3,
+   "with_a_px_under_half_cover_in_its_3x3": 3,
+   "with_a_px_of_mask_0_in_its_3x3": 3,
+   "with_a_px_under_255_in_its_3x3": 3,
+   "frame_rows": [
+    3655,
+    3664
+   ],
+   "px": [
+    [
+     1540,
+     3655,
+     23.48,
+     255,
+     0
+    ],
+    [
+     1537,
+     3658,
+     18.96,
+     245,
+     0
+    ],
+    [
+     1528,
+     3664,
+     13.08,
+     243,
+     0
+    ]
+   ]
+  },
+  "after": {
+   "px_over_12": 34,
+   "with_a_px_under_half_cover_in_its_3x3": 34,
+   "with_a_px_of_mask_0_in_its_3x3": 34,
+   "with_a_px_under_255_in_its_3x3": 34,
+   "frame_rows": [
+    3628,
+    3684
+   ],
+   "px": null
+  }
+ },
+ "TR94": {
+  "before": {
+   "px_over_12": 5,
+   "with_a_px_under_half_cover_in_its_3x3": 5,
+   "with_a_px_of_mask_0_in_its_3x3": 5,
+   "with_a_px_under_255_in_its_3x3": 5,
+   "frame_rows": [
+    3618,
+    3683
+   ],
+   "px": [
+    [
+     955,
+     3618,
+     12.08,
+     232,
+     0
+    ],
+    [
+     958,
+     3622,
+     12.6,
+     239,
+     0
+    ],
+    [
+     1112,
+     3682,
+     14.88,
+     253,
+     0
+    ],
+    [
+     1113,
+     3682,
+     17.36,
+     255,
+     0
+    ],
+    [
+     1111,
+     3683,
+     15.48,
+     253,
+     0
+    ]
+   ]
+  },
+  "after": {
+   "px_over_12": 72,
+   "with_a_px_under_half_cover_in_its_3x3": 72,
+   "with_a_px_of_mask_0_in_its_3x3": 70,
+   "with_a_px_under_255_in_its_3x3": 72,
+   "frame_rows": [
+    3547,
+    3683
+   ],
+   "px": null
+  }
+ }
+}

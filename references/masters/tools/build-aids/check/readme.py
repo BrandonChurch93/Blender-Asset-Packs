@@ -38,8 +38,11 @@ for l in L:
     lockw = m.group(6); want = 'pass' if j['lock']['pass'] else 'FAIL'
     if not lockw.startswith(want): bad.append(('lock', lockw, want))
     if not j['lock']['pass']:
-        mm = re.search(r'\((\d+) px\)', lockw)
+        mm = re.search(r'\((\d+) px(?:: (\d+) in the mended box, (\d+) outside it)?\)', lockw)
         if not mm or int(mm.group(1)) != r['px_over_largest_limit']: bad.append(('px over', lockw, r['px_over_largest_limit']))
+        if mm and mm.group(2):
+            la = j['edge_mend']['lock_after']
+            if [int(mm.group(2)), int(mm.group(3))] != [la['inside_the_box']['px_over_12'], la['outside_the_box']['px_over_12']]: bad.append(('in / outside the box', lockw, la['inside_the_box']['px_over_12'], la['outside_the_box']['px_over_12']))
         if [k for k in ('size_ok', 'corner_ok', 'mean_ok', 'p999_ok', 'iou_ok', 'outside_ok', 'not_bitten_ok') if not j['lock'][k]]: bad.append(('fails more than largest', lockw))
     sl = glob.glob(B + '/' + c + '/*second look.md'); v = open(sl[0]).readline().strip().replace('VERDICT: ', '') if sl else 'Not looked at yet'
     if m.group(11) != v: bad.append(('second look', m.group(11), v))
@@ -61,7 +64,7 @@ for l in L:
 o = json.load(open('res_outline.json'))['results']; s = {'views': 0, 'pieces': 0, 'slivers': 0, 'holes': 0}
 for c in o:
     for v in o[c].values(): s['views'] += 1; s['pieces'] += v['pieces']; s['slivers'] += v['slivers']; s['holes'] += v['holes']
-m = re.search(r'over the (\d+) views of the 17 weapons: (\d+) real pieces and (\d+) slivers, (\d+) holes', T); out['outline_sums'] = {'readme': [int(x) for x in m.groups()], 'measured': [s['views'], s['pieces'], s['slivers'], s['holes']]}
+m = re.search(r'over the (\d+) views of the 17 weapons: (\d+) real pieces and (\d+) slivers[;,] (\d+) holes', T); out['outline_sums'] = {'readme': [int(x) for x in m.groups()], 'measured': [s['views'], s['pieces'], s['slivers'], s['holes']]}
 if out['outline_sums']['readme'] != out['outline_sums']['measured']: F(2, 'outline sums', **out['outline_sums'])
 # 6 BD195 table
 for l in L:

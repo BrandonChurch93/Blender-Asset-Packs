@@ -1,0 +1,46 @@
+{
+ "SW216": {
+  "second_look_says_hires_and_approved_enlarged": {
+   "plain": [
+    12876,
+    11653
+   ],
+   "old_closed": [
+    13155,
+    11850
+   ]
+  },
+  "plain": {
+   "hires": 12876,
+   "approved_enlarged": 11653,
+   "more_percent": 10.5
+  },
+  "closed_now": {
+   "hires": 12736,
+   "approved_enlarged": 11512,
+   "more_percent": 10.63
+  }
+ },
+ "SW187": {
+  "second_look_says_hires_and_approved_enlarged": {
+   "plain": [
+    15456,
+    13800
+   ],
+   "old_closed": [
+    15919,
+    14219
+   ]
+  },
+  "plain": {
+   "hires": 15456,
+   "approved_enlarged": 13800,
+   "more_percent": 12.0
+  },
+  "closed_now": {
+   "hires": 15268,
+   "approved_enlarged": 13615,
+   "more_percent": 12.14
+  }
+ }
+}

@@ -313,10 +313,10 @@
    ],
    "rows_cols_same": true,
    "picture": {
-    "mean_abs_diff_inside_mask": 0.12,
-    "mean_abs_diff_outside_mask": 0.0016,
-    "largest_diff_inside_mask_mean_of_3_channels": 13.4,
-    "share_inside_within_8_levels_pct": 100.0
+    "mean_abs_diff_inside_mask": 0.121,
+    "mean_abs_diff_outside_mask": 0.0019,
+    "largest_diff_inside_mask_mean_of_3_channels": 22.7,
+    "share_inside_within_8_levels_pct": 99.99
    },
    "axis": {
     "front": 1052.5,
@@ -807,10 +807,10 @@
    ],
    "rows_cols_same": true,
    "picture": {
-    "mean_abs_diff_inside_mask": 0.12,
-    "mean_abs_diff_outside_mask": 0.003,
-    "largest_diff_inside_mask_mean_of_3_channels": 20.1,
-    "share_inside_within_8_levels_pct": 100.0
+    "mean_abs_diff_inside_mask": 0.121,
+    "mean_abs_diff_outside_mask": 0.0032,
+    "largest_diff_inside_mask_mean_of_3_channels": 24.9,
+    "share_inside_within_8_levels_pct": 99.99
    },
    "axis": {
     "front": 1472.5,
@@ -1299,9 +1299,9 @@
    ],
    "rows_cols_same": true,
    "picture": {
-    "mean_abs_diff_inside_mask": 0.117,
-    "mean_abs_diff_outside_mask": 0.0012,
-    "largest_diff_inside_mask_mean_of_3_channels": 17.1,
+    "mean_abs_diff_inside_mask": 0.118,
+    "mean_abs_diff_outside_mask": 0.0015,
+    "largest_diff_inside_mask_mean_of_3_channels": 22.1,
     "share_inside_within_8_levels_pct": 100.0
    },
    "axis": {

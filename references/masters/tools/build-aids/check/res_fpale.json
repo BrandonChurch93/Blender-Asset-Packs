@@ -1,0 +1,99 @@
+{
+ "TR251": {
+  "box": [
+   1630,
+   6030,
+   2040,
+   6135
+  ],
+  "picture": "as it is",
+  "px": 12,
+  "paler_than_ground": 11,
+  "darker_than_ground": 1,
+  "same_sum": 0,
+  "mask_values": [
+   1,
+   78
+  ]
+ },
+ "BD197": {
+  "box": [
+   3160,
+   5880,
+   3520,
+   5940
+  ],
+  "picture": "as it is",
+  "px": 10,
+  "paler_than_ground": 10,
+  "darker_than_ground": 0,
+  "same_sum": 0,
+  "mask_values": [
+   1
+  ]
+ },
+ "SW127": {
+  "box": [
+   1515,
+   5945,
+   1995,
+   6147
+  ],
+  "picture": "before the mend",
+  "px": 82,
+  "paler_than_ground": 57,
+  "darker_than_ground": 25,
+  "same_sum": 0,
+  "mask_values": [
+   1,
+   5,
+   9,
+   16,
+   26,
+   49,
+   54,
+   67,
+   68,
+   73,
+   87,
+   88
+  ]
+ },
+ "BD77": {
+  "box": [
+   2243,
+   5901,
+   2669,
+   6147
+  ],
+  "picture": "before the mend",
+  "px": 43,
+  "paler_than_ground": 43,
+  "darker_than_ground": 0,
+  "same_sum": 0,
+  "mask_values": [
+   1
+  ]
+ },
+ "TR94": {
+  "box": [
+   1500,
+   5890,
+   2160,
+   6165
+  ],
+  "picture": "before the mend",
+  "px": 106,
+  "paler_than_ground": 102,
+  "darker_than_ground": 4,
+  "same_sum": 0,
+  "mask_values": [
+   1,
+   25,
+   26,
+   37,
+   60,
+   61
+  ]
+ }
+}

@@ -3,25 +3,25 @@
   "folders_files_MB": {
    "readme": [
     "17",
-    "345",
-    "265"
+    "348",
+    "266"
    ],
    "measured": [
     17,
-    345,
-    264.6,
-    252.4
+    348,
+    265.6,
+    253.3
    ]
   },
   "bd195_files_MB": {
    "readme": [
-    "29",
-    "30.3"
+    "31",
+    "30.6"
    ],
    "measured": [
-    29,
-    30.3,
-    28.9
+    31,
+    30.6,
+    29.1
    ]
   },
   "name_table": [
@@ -63,13 +63,9 @@
    },
    {
     "name": "front view at rendered resolution - second look.md",
-    "readme": 14,
-    "folders_with_exactly_that_name": 14,
-    "without": [
-     "SW127",
-     "SW187",
-     "SW216"
-    ]
+    "readme": 17,
+    "folders_with_exactly_that_name": 17,
+    "without": []
    },
    {
     "name": "approved picture outline mask - WxH.png",
@@ -118,53 +114,7 @@
     "without": 16
    },
    {
-    "name": "front, side and back views - WxH.jpg",
-    "readme": 17,
-    "folders_with_exactly_that_name": 16,
-    "without": [
-     "BD201"
-    ]
-   },
-   {
-    "name": "side and back views - notes.md",
-    "readme": 17,
-    "folders_with_exactly_that_name": 16,
-    "without": [
-     "BD201"
-    ]
-   },
-   {
     "name": "landmarks.json",
-    "readme": 17,
-    "folders_with_exactly_that_name": 17,
-    "without": []
-   },
-   {
-    "name": "outline by row, front and side.csv",
-    "readme": 17,
-    "folders_with_exactly_that_name": 14,
-    "without": [
-     "BD191",
-     "BD201",
-     "TR94"
-    ]
-   },
-   {
-    "name": "outline by row drawn back on the pictures - WxH.jpg",
-    "readme": 17,
-    "folders_with_exactly_that_name": 16,
-    "without": [
-     "BD201"
-    ]
-   },
-   {
-    "name": "front view outline for Blender.svg",
-    "readme": 17,
-    "folders_with_exactly_that_name": 17,
-    "without": []
-   },
-   {
-    "name": "front view outline polygons.json",
     "readme": 17,
     "folders_with_exactly_that_name": 17,
     "without": []
@@ -179,12 +129,34 @@
   "file_endings_in_no_row_of_the_name_table": [
    "approved picture outline for Blender.svg",
    "approved picture outline polygons.json",
+   "front view outline for Blender.svg",
+   "front view outline polygons.json",
+   "front, side and back views - 3670x2076.jpg",
+   "front, side and back views - 4750x2076.jpg",
    "front, top and back views - 1920x3772.jpg",
    "outline by column drawn back on the pictures - 2373x2000.jpg",
    "outline by column, front and top.csv",
+   "outline by row drawn back on the pictures - 1072x2000.jpg",
+   "outline by row drawn back on the pictures - 1265x2000.jpg",
+   "outline by row drawn back on the pictures - 1275x2000.jpg",
+   "outline by row drawn back on the pictures - 1292x2000.jpg",
+   "outline by row drawn back on the pictures - 1391x2000.jpg",
+   "outline by row drawn back on the pictures - 1436x2000.jpg",
+   "outline by row drawn back on the pictures - 1449x2000.jpg",
+   "outline by row drawn back on the pictures - 1535x2000.jpg",
+   "outline by row drawn back on the pictures - 1903x2000.jpg",
+   "outline by row drawn back on the pictures - 1971x2000.jpg",
+   "outline by row drawn back on the pictures - 2095x2000.jpg",
+   "outline by row drawn back on the pictures - 2210x2000.jpg",
+   "outline by row drawn back on the pictures - 2677x2000.jpg",
+   "outline by row drawn back on the pictures - 2726x2000.jpg",
    "outline by row, approved, strict front and side.csv",
+   "outline by row, front and side.csv",
+   "side and back views - notes.md",
    "side view outline for Blender.svg",
    "side view outline polygons.json",
+   "strict front view outline for Blender.svg",
+   "strict front view outline polygons.json",
    "top and back views - notes.md",
    "top view outline for Blender.svg",
    "top view outline polygons.json"
@@ -244,48 +216,5 @@
   "bd195_table_A": [],
   "bd195_table_B": []
  },
- "findings": [
-  {
-   "w": 1,
-   "what": "name table: the count is not the count of folders that hold exactly that name",
-   "name": "front, side and back views - WxH.jpg",
-   "readme": 17,
-   "measured": 16,
-   "without": [
-    "BD201"
-   ]
-  },
-  {
-   "w": 1,
-   "what": "name table: the count is not the count of folders that hold exactly that name",
-   "name": "side and back views - notes.md",
-   "readme": 17,
-   "measured": 16,
-   "without": [
-    "BD201"
-   ]
-  },
-  {
-   "w": 1,
-   "what": "name table: the count is not the count of folders that hold exactly that name",
-   "name": "outline by row, front and side.csv",
-   "readme": 17,
-   "measured": 14,
-   "without": [
-    "BD191",
-    "BD201",
-    "TR94"
-   ]
-  },
-  {
-   "w": 1,
-   "what": "name table: the count is not the count of folders that hold exactly that name",
-   "name": "outline by row drawn back on the pictures - WxH.jpg",
-   "readme": 17,
-   "measured": 16,
-   "without": [
-    "BD201"
-   ]
-  }
- ]
+ "findings": []
 }

@@ -64,7 +64,7 @@ A('- **Nothing here was tested in Blender.** Blender stays closed until Brandon 
 A('- B1 BD195 Eclipse staff is in the pack but its picture is not approved (Brandon has not chosen the shaft). %s' % extra['bd195'])
 A('- Words on the numbers: MEASURED = a script or a person measured it here. STATED = copied from somewhere else, not measured here. UNKNOWN = not known.\n')
 A('## What is here\n')
-A('- `index.json`: every weapon, every view and every file, with what it is and how the views fit together. **Read file names from here**: paths beginning `/home/user/workspace/` are those of the machine that made the files and lead nowhere in this repo. They stand inside the other JSON files (`landmarks.json` and the outline polygons: `picture`, `mask_file`, `files`) and in one or two lines of each weapon\'s views notes ("Front the side view is placed on: ...").')
+A('- `index.json`: every weapon, every view and every file in the weapon folders and in `not-approved/BD195/` (%d files; not itself, this README or the checksum list), with what it is and how the views fit together. **Read file names from here**: paths beginning `/home/user/workspace/` are those of the machine that made the files and lead nowhere in this repo. They stand inside the other JSON files (`landmarks.json` and the outline polygons: `picture`, `mask_file`, `files`) and in one or two lines of each weapon\'s views notes ("Front the side view is placed on: ..."). Paths beginning `mw/` in the notes of the high-resolution fronts and in the second looks are work folders on that same machine. Their scripts, tables and reports are kept in the main repo under `references/masters/tools/`: `mw/hires/tools/` as `hires/`, `mw/hires/lead_try/` as `hires/lead/`, `mw/hires/second/` as `hires/second/` (the looks in `looks/`, each `results/` folder merged into its parent), `mw/build_aids/` as `build-aids/`. The crops and tiles that the looks name, more than a thousand small pictures, are on that machine only.' % (sum(len(w['files']) for w in ix['weapons'].values()) + sum(len(v['files']) for v in ix.get('not_approved', {}).values())))
 A('- `MANIFEST.sha256`: a checksum for every file in this folder but itself (this README and `index.json` included). Check with `cd references/build-aids && sha256sum -c MANIFEST.sha256`.')
 A('- One folder per weapon, named by its code: %d folders, %d files, %.0f MB (MEASURED).' % (len(ix['weapons']), tot_files, tot_bytes / 1e6))
 if ix.get('not_approved'):
@@ -124,7 +124,7 @@ c_th = [(c, t) for c, cm in cms.items() for t in cm['holes']['thin_holes_kept_by
 c_nd = [(c, t) for c, cm in cms.items() for t in cm['holes']['new_deeper_than_2_list']]
 assert sorted(set(c for c, _ in c_th)) == sorted(extra['thin_holes']), 'the thin holes in the facts are not the ones the lead has words for'
 c_raised = sorted(cm['px_raised'] for cm in cms.values()); c_u200 = sorted((cm['pieces']['under_200_px_after'], c) for c, cm in cms.items())
-A('- **The mask "closed for tracing"** is the plain mask with pixels raised to 255 only where a closing at half cover shuts gaps of up to 2 px: thin slits just inside an edge and one-pixel gaps between parts of one piece. Nothing is lowered. MEASURED on the %d files, and counted again by a worker who did not write the rule, with code of his own: '
+A('- **The mask "closed for tracing"** is the plain mask with pixels raised to 255 only where a closing at half cover shuts gaps of up to 2 px: thin slits just inside an edge and gaps of one or two pixels between parts of one piece. Nothing is lowered. MEASURED on the %d files, and counted again by a worker who did not write the rule, with code of his own: '
   '%s pixels raised in all (%s to %s a mask), none farther than %.2f px from the plain mask at half cover; all %d real openings (holes with a point deeper than 2.0 px: string gaps, rings, cages, chain links) are still one hole each; slits %s before, %d after. Of the raised pixels %d lie on exact ground (single notches in a rim, %d to %d a mask).' % (
       len(cms), format(sum(c_raised), ','), format(c_raised[0], ','), format(c_raised[-1], ','), max(cm['farthest_raised_from_plain_half_cover_px'] for cm in cms.values()),
       sum(cm['holes']['real_openings_after'] for cm in cms.values()), format(sum(cm['holes']['slits_before'] for cm in cms.values()), ','), sum(cm['holes']['slits_after'] for cm in cms.values()),
@@ -151,7 +151,10 @@ ab = json.load(open(HR + '/ab_counts.json'))
 w30 = sorted((ab[c]['ground_side_specks']['same_test_at_any_mask_value_under_half_cover']['over_30'], c) for c in ix['weapons'])
 n30 = sorted(ab[c]['ground_side_specks']['over_30'] for c in ix['weapons'])
 for c in ix['weapons']: assert ab[c]['ground_side_specks']['over_10_at_mask_0'] == 0, c + ': a stray pixel on mask value 0'
-A('- **Single stray pixels at the edge.** %s' % (extra['specks'] % dict(lo30=w30[0][0], hi30=w30[-1][0], most30=', '.join('%s %d' % (c, n) for n, c in w30[::-1][:3]), n_lo=n30[0], n_hi=n30[-1])))
+bd195_30 = {ab[c]['ground_side_specks']['same_test_at_any_mask_value_under_half_cover']['over_30'] for c in ('BD195A', 'BD195B')}
+assert len(bd195_30) == 1 and w30[-2][0] < min(bd195_30) < w30[-1][0], 'BD195 stray pixels: the sentence (second after the most) is not true'
+bd195_30 = bd195_30.pop()
+A('- **Single stray pixels at the edge.** %s' % (extra['specks'] % dict(lo30=w30[0][0], hi30=w30[-1][0], most30=', '.join('%s %d' % (c, n) for n, c in w30[::-1][:3]), n_lo=n30[0], n_hi=n30[-1], bd195_30=bd195_30)))
 A('- **Places that are enlarged only** (no rendered section showed them as approved: mends, kept base pixels) are listed with their boxes in each weapon\'s notes; their share of the weapon is in the table.')
 A('- Limits of the lock, set on the pilot and not loosened: mean 0.30, 99.9th percentile 2.5, largest 12 levels (worst channel, over weapon pixels); outline overlap 0.999 at half cover.\n')
 A('| Weapon | Size | Reduced against the approved picture: mean / 99.9th / largest | Lock | Outline overlap | Fine detail against the plain enlargement (from the sections alone) | Enlarged only | Independent look at 100 % |')
@@ -183,11 +186,17 @@ if nfail:
     pl = {c: [q for q in fdry[c]['places'] if q['box'] == mbox(c)][0] for c in MENDED}
     mm = {c: json.load(open(f'{HR}/{c}/out/measures.json')) for c in MENDED}
     for c in MENDED: assert mm[c]['edge_mend']['box'] == mbox(c) and mm[c]['edge_mend']['sha256_after'] == fwr[c]['sha256'], c + ': measures.json speaks of another mend'
+    # the checker's own counts (sweetheart_b_worker's read of this page, December 4; mw/hires/second/mendcheck/results/readme_nums.json, paler12.json): STATED here, asserted against the counts this script reads
+    CK_PALE = {'SW127': (57, 25), 'BD77': (43, 0), 'TR94': (102, 4)}      # ground side over 30 beyond the approved's range, before the mend: paler / darker than the ground
+    CK_PALER = {'SW127': 56, 'BD77': 34, 'TR94': 70}                      # of the frame px over 12 (exact count), those where the reduced picture is paler than the approved
+    for c in MENDED: assert sum(CK_PALE[c]) == pl[c]['before']['ground_side_beyond_approved_local_range_over_30'], c + ': paler + darker is not the count'
     A('**Edge mend, three places (MEASURED).** %s\n' % (extra['edge_mend'] % dict(
         boxes='; '.join('%s %s, box %s' % (c, extra['edge_mend_where'][c], ', '.join(str(v) for v in mbox(c))) for c in MENDED),
         changed='; '.join('%s %s' % (c, format(fwr[c]['changed_px'], ',')) for c in MENDED),
         black='; '.join('%s %d to %d' % (c, mn[c]['before']['inside_box'], mn[c]['now']['inside_box']) for c in MENDED),
         pale='; '.join('%s %d to %d' % (c, pl[c]['before']['ground_side_beyond_approved_local_range_over_30'], pl[c]['after']['ground_side_beyond_approved_local_range_over_30']) for c in MENDED),
+        pale_dark=', '.join('%s %d / %d' % (c, CK_PALE[c][0], CK_PALE[c][1]) for c in MENDED),
+        paler_of=', '.join('%d of %d' % (CK_PALER[c], mm[c]['edge_mend']['px_over_12_counted_exactly']) for c in MENDED),
         lock_in='; '.join('%s %.2f to %.2f' % (c, pl[c]['lock_inside_before']['mean'], pl[c]['lock_inside_after']['mean']) for c in MENDED),
         exact=', '.join('%s %d' % (c, mm[c]['edge_mend']['px_over_12_counted_exactly']) for c in MENDED),
         at12=', '.join('%d' % mm[c]['edge_mend']['px_at_exactly_12'] for c in MENDED),
@@ -197,8 +206,13 @@ if nfail:
     k197 = c4['BD197 out [3160, 5880, 3520, 5940]']; k251 = c4['TR251 out [1630, 6030, 2040, 6135]']
     yard = [c4[k] for k in c4 if ' before ' in k and any(k.startswith(c + ' before ' + str(mbox(c))) for c in MENDED)]
     assert len(yard) == 3 and t197['before']['whole_over_12'] == 0 and t251['before']['whole_over_12'] == 0
-    for k in (k197, k251):   # 'about a third as many per length of outline' must be true of both counts
-        assert k['over_30_per_100_line_px'] < 0.45 * min(y['over_30_per_100_line_px'] for y in yard) and k['black_per_100_line_px'] < 0.45 * min(y['black_per_100_line_px'] for y in yard), 'not about a third'
+    # 'a quarter to a third as many pale dots, a fifth to a third as many black pixels, per 100 px of outline in the box' must be true of both places against all three mended boxes
+    yp = sorted(y['over_30_per_100_line_px'] for y in yard); yb = sorted(y['black_per_100_line_px'] for y in yard)
+    for k in (k197, k251):
+        assert all(0.24 <= k['over_30_per_100_line_px'] / y <= 0.36 for y in yp), 'pale dots: not a quarter to a third'
+        assert all(0.19 <= k['black_per_100_line_px'] / y <= 0.34 for y in yb), 'black pixels: not a fifth to a third'
+    KY = dict(k_pale='%.2f and %.2f' % (k197['over_30_per_100_line_px'], k251['over_30_per_100_line_px']), y_pale='%.2f to %.2f' % (yp[0], yp[-1]),
+              k_black='%.2f and %.2f' % (k197['black_per_100_line_px'], k251['black_per_100_line_px']), y_black='%.2f to %.2f' % (yb[0], yb[-1]))
     def kn(k): return '%d pale dots over 30 and %d black pixels, lock largest there %.2f' % (k['ground_side_over_30'], k['black_px_the_plain_has_not_near_the_line'], k['lock_largest'])
     def kt(t): return 'largest %.2f to %.2f, %d px over 12' % (t['before']['whole_largest'], t['held']['whole_largest'], t['held']['whole_over_12'])
     hl = json.load(open(HR + '/lead_try/hard_low.json'))      # full cover straight against none, by band of rows, on the approved cut-outs
@@ -206,9 +220,25 @@ if nfail:
     def nl(c): return (hl[c]['very_top'][0] + hl[c]['very_rest'][0]) / (hl[c]['very_top'][1] + hl[c]['very_rest'][1])
     s6 = sorted(hl[c]['very_low'][2] for c in six); so = sorted(hl[c]['very_low'][2] for c in hl if c not in six)
     assert s6[0] > so[-1] and max(nl(c) for c in hl) < 0.0025, 'the lower ends of the six are not the hardest: the sentence is not true'
-    why_low = extra['why_low'] % dict(lo='%.1f' % (100 * s6[0]), hi='%.1f' % (100 * s6[-1]), six=', '.join(six), other='%.1f' % (100 * so[-1]), elsewhere='%.2f' % (100 * max(nl(c) for c in hl)), sw127='%.1f' % (100 * hl['SW127']['very_low'][2]))
+    # the checker's count of teeth at such steps (mendcheck/results/hardlow.json and his message): black px on or beside a full-to-none px, of all black px in the place; share of the place's outline px on or beside one
+    ck = json.load(open(HR + '/second/mendcheck/results/hardlow.json'))
+    for c in hl: assert ck[c]['low']['full_to_none'] == hl[c]['very_low'][0] and ck[c]['low']['outline_px'] == hl[c]['very_low'][1], c + ': the checker and the lead count differently'
+    CK_TEETH = []
+    for c in ('BD77', 'TR94', 'BD197', 'TR251'):
+        q = ck[c]['place']; bp = q['black_px']; sh = 100 * q['outline_px_on_or_beside_a_full_to_none_px'] / q['outline_px_in_the_place']
+        assert 2.0 <= (100 * bp['on_or_beside_one'] / bp['px']) / sh <= 3.6, c + ': not two to three times'
+        assert q['full_to_none_px_with_a_black_px_on_them'] * 2 < q['full_to_none_in_the_place'], c + ': most such steps carry a tooth'
+        assert 0.25 <= 1 - bp['on_or_beside_one'] / bp['px'] <= 0.60, c + ': not a third to a half of the teeth away from a step'
+        CK_TEETH.append((c, bp['on_or_beside_one'], bp['px'], round(sh)))
+    b218 = ck['SW218']['band_of_171_rows_with_the_highest_share']; assert b218['rows'] == [3306, 3476] and b218['rows'][1] > ck['SW218']['weapon_rows'][1] - 171
+    SW218_BAND = '%.1f' % b218['percent']
+    bb = ck['BD195A']['band_of_171_rows_with_the_highest_share']; assert bb['percent'] == 11.4 and bb['full_to_none'] == 39 and bb['outline_px'] == 342
+    assert max(hl['TR157']['very_low'][2], hl['TR284']['very_low'][2]) == s6[-1] and min(hl['TR157']['very_low'][2], hl['TR284']['very_low'][2]) == s6[-2], 'the faint ones do not have the highest shares'
+    why_low = extra['why_low'] % dict(lo='%.1f' % (100 * s6[0]), hi='%.1f' % (100 * s6[-1]), six=', '.join(six), other='%.1f' % (100 * so[-1]), elsewhere='%.2f' % (100 * max(nl(c) for c in hl)), sw127='%.1f' % (100 * hl['SW127']['very_low'][2]),
+        top127='%d of %d, %.1f %%' % (hl['SW127']['very_top'][0], hl['SW127']['very_top'][1], 100 * hl['SW127']['very_top'][2]), bd201='%d of %d' % (hl['BD201']['very_low'][0], hl['BD201']['very_low'][1]),
+        teeth=', '.join('%s %d of %d' % (c, a, b) for c, a, b, sh in CK_TEETH), share=', '.join(str(sh) for c, a, b, sh in CK_TEETH), sw218=SW218_BAND)
     A('**Other places of the kind, counted and not mended (MEASURED).** %s\n' % (extra['other_places'] % dict(
-        bd197_box='3160,5880-3520,5940', bd197_n=kn(k197), tr251_box='1630,6030-2040,6135', tr251_n=kn(k251), bd197_try=kt(t197), tr251_try=kt(t251), why_low=why_low)))
+        bd197_box='3160,5880-3520,5940', bd197_n=kn(k197), tr251_box='1630,6030-2040,6135', tr251_n=kn(k251), bd197_try=kt(t197), tr251_try=kt(t251), why_low=why_low, **KY)))
 cnt = {}
 for c, v in looks.items(): cnt[v] = cnt.get(v, 0) + 1
 lead_in = 'A second worker, who did not make the file, looked at each high-resolution front at 100 %% beside the approved picture and at its masks. Verdicts (first line of each `second look.md`): %s.' % '; '.join(
