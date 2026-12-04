@@ -8,8 +8,8 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 - `tools/views/`, `tools/hires/`, `tools/build-aids/`: how the build aids were made and checked (side views; high-resolution fronts with the edge mend and the masks; the package in the build repo and its independent check). Scripts, settings, counts and reports; no picture over 400 KB. Each has its own README.
 - `tools/backgrounds-review/`: the source of the backgrounds review page Brandon asked for on December 3, 2026, 10:56 PM Mountain Time: a picking tool for the film's backgrounds, read from `references/drafts/` without changing it. It is not part of the final pictures and decides nothing; see its README.
 - `backgrounds/`: Brandon's background picks for the film (his word of December 4, 2026, 10:30 AM Mountain Time) and the new Bardic background options, round 1: 16 pictures, four sheets, the prompts and the checks. Options for the film, not final pictures; none is approved. See its README.
-- `backgrounds/bardic-round-2/`: BDBG4 Aurora of song, which Brandon picked for the Bardic set on December 4, 2026, 12:53 PM Mountain Time, with the stronger aurora he asked for in two strengths (BDBG4A, BDBG4B), the measured drift and the sheet. Options, not final pictures; his pick is open.
-- `Fantasy RPG Weapon Pack 2 - B1 BD195 Eclipse staff shaft version A and version B - 3854x2068.jpg`: the two shaft versions of the Eclipse staff whole and enlarged, every mark named, for his pick. Made in code by `tools/staff-ab/` from the two existing pictures; nothing was generated. The staff is not approved until he picks.
+- `backgrounds/bardic-round-2/`: BDBG4 Aurora of song, which Brandon picked for the Bardic set on December 4, 2026, 12:53 PM Mountain Time, with the stronger aurora he asked for in two strengths (BDBG4A, BDBG4B), the measured drift and the sheet. Options, not final pictures. He picked BDBG4B on December 4, 2026, 1:41 PM Mountain Time.
+- `Fantasy RPG Weapon Pack 2 - B1 BD195 Eclipse staff shaft version A and version B - 3854x2068.jpg`: the two shaft versions of the Eclipse staff whole and enlarged, every mark named, for his pick. Made in code by `tools/staff-ab/` from the two existing pictures; nothing was generated. He picked version B on December 4, 2026, 1:42 PM Mountain Time.
 - `Fantasy RPG Weapon Pack 2 - Approved weapons of all three sets - 3910x2100.jpg`: the sheet Brandon asked for on December 4: the three sets side by side with what is approved in each, made in code by `tools/three-packs/` from the approved pictures. Remade December 4, 2026, 1:10 PM Mountain Time, after his word of 12:53 PM: B1 BD195 Eclipse staff stands first in the Bardic set as its main weapon (still not approved), with BDBG4 and BDBG15 named; the pictures are 671 px tall instead of 684 to make room for its second badge.
 - `full/`: the full-size PNGs that are not approved (2160x3840). The approved ones are in `../approved/`, with `MANIFEST.sha256`.
 - Beside this file, per weapon: a reduced JPG, the prompt with its section record, and notes (what was unclear and my reading; what is hard to build in Blender).
@@ -18,7 +18,7 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 
 ## Where it stands
 
-December 4, 2026, 10:57 AM Mountain Time.
+December 4, 2026, 1:46 PM Mountain Time. Stage 1 is closed: all 18 final pictures are approved. Stage 2 (plan and kit) is open, in the build repo.
 
 Brandon's word, December 3, 2026, 10:56 PM Mountain Time, in the Building chat (voice-typed, as written):
 
@@ -34,11 +34,39 @@ Read as: the Prism scimitar with recut blade A is approved; his background picks
 
 Brandon's word, December 4, 2026, 10:30 AM Mountain Time, in the Building chat: his background picks for Sweetheart and Trickster, new Bardic background options asked for, and one sheet of all three sets with what is approved. His words and how they are read: `backgrounds/README.md`. It changes no final picture. He did not say which shaft the Eclipse staff gets, and it is not read as the word to start the Blender build.
 
+Brandon's word, December 4, 2026, 12:53 PM Mountain Time, in the Building chat: the Eclipse staff is the main weapon of the Bardic set, with BDBG15 behind it; BDBG4 behind the whole set, with a better-looking aurora asked for. His words and how they are read: `backgrounds/README.md`.
+
+Brandon's word, December 4, 2026, 1:41 PM Mountain Time, in the Building chat (voice-typed, as written):
+
+> "Yes, let's use the same music track but obviously we need to make a slightly different trailer or product video because this one is structured a bit differently. They should still move on, but we need to make our own custom video for it. I like the idea of showing things get built that was arguably the most boring part of the last video though so we need to make it more exciting maybe even faster? We should show each of the main weapons with its particle in the background the full set reveal, and then the backgrounds of the full set.
+>
+> I think we're all set though right we have six weapons for each pack?
+>
+> Here is the background effect I like for the bar set BDBG4B
+>
+> If we're all good, you're welcome to go ahead and start writing the plan! Once the plan and the video have fully been thawed out you're welcome to go ahead and start working from starting until finish building the assets and blender and then making the rest of the video however you think it would be best whether it's in blender or using code doesn't matter to me as long as the quality is super high and looks amazing
+>
+> The video itself needs to be super cinematic. We need two versions of it one that ends with made with perplexity.
+>
+> And then a second one for my portfolio similar to the first video that shows like the name of the pack the different ways you can download it and whatever else was there that will essentially go on FAB let's just follow the same format. I don't remember what it was."
+
+Brandon's word, December 4, 2026, 1:42 PM Mountain Time, in the Building chat (as written):
+
+> "Go with version B for the eclipse staff"
+
+Read as:
+
+- B1 BD195 Eclipse staff is approved with shaft version B, the four invented marks. With it every one of the 18 has an approved final picture: six Sweetheart, six Bardic, six Trickster. That answers his question "we have six weapons for each pack?" with yes.
+- The background behind the whole Bardic set is BDBG4B ("the bar set" is the Bardic set): `backgrounds/README.md`.
+- The film uses Pack 1's music track and gets a structure of its own. It shows the weapons being built, more exciting and maybe faster than in Pack 1's film; each set's main weapon with its background effect; each set revealed whole; and the set's background behind the whole set. "They should still move on" is not clear as typed; it is read as: the picture still moves with the track.
+- Two versions: one that ends with "Made with Perplexity", and one for his portfolio and for Fab that ends as Pack 1's film did (the pack's name, the ways to download it, and what else stood there).
+- "thawed out" is read as thought out. It is the word to write the plan now, and the word to start the Blender build, and after it the film, once the plan and the film are fully thought out, without asking again. How the film is made (Blender or code) is left to the Building chat; the quality has to be very high.
+- Still his alone and not said: the film's resolution, the licence, and anything published or sold.
+
 | | Weapons | Where the full-size picture is |
 |---|---|---|
-| Approved, 17 | Sweetheart: SW184 Archangel scythe, SW190 Armillary staff, SW218 Triple heart flail, SW127 Prism scimitar with recut blade A (approved December 4, 12:16 AM), SW187 Seraph's oath long sword, SW216 Rose in bloom great axe. Bardic: BD191 Pride of lions hammer, BD197 Cathedral bell flail, BD201 Lion's fanfare hand cannon, BD77 Harp great bow, BD140 Treble-clef great sword. Trickster: TR251 Harvest moon sabre, TR287 Carousel charger war axe, TR284 Spring trap great maul, TR157 Mirror-shard daggers, TR94 Strongman's great mallet, TR54 Masked sabre | `references/approved/`, moved with `git mv`, unchanged since delivery (each checksum equals the one taken at delivery, MEASURED); `MANIFEST.sha256` lists them |
-| In the pack, shaft still open, 1 | BD195 Eclipse staff: A as picked (its marks read as real runes) or B with four invented marks. Asked again in the Building chat | `full/`, both versions |
-| Not approved, kept, 2 | SW127 Prism scimitar as first delivered, and with recut blade B. Brandon chose recut A. Notes: `Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar recut blade A and B - notes.md` | `full/` |
+| Approved, 18 | Sweetheart: SW184 Archangel scythe, SW190 Armillary staff, SW218 Triple heart flail, SW127 Prism scimitar with recut blade A (approved December 4, 12:16 AM), SW187 Seraph's oath long sword, SW216 Rose in bloom great axe. Bardic: BD195 Eclipse staff with shaft version B (approved December 4, 1:42 PM), BD191 Pride of lions hammer, BD197 Cathedral bell flail, BD201 Lion's fanfare hand cannon, BD77 Harp great bow, BD140 Treble-clef great sword. Trickster: TR251 Harvest moon sabre, TR287 Carousel charger war axe, TR284 Spring trap great maul, TR157 Mirror-shard daggers, TR94 Strongman's great mallet, TR54 Masked sabre | `references/approved/`, moved with `git mv`, unchanged since delivery (each checksum equals the one taken at delivery, MEASURED); `MANIFEST.sha256` lists them |
+| Not approved, kept, 3 | BD195 Eclipse staff with shaft version A (the marks as in the picked close-up, which read as real runes). Brandon chose B. SW127 Prism scimitar as first delivered, and with recut blade B. Brandon chose recut A. Notes: `Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar recut blade A and B - notes.md` | `full/` |
 | Cut, 1 | SW87 Rose bouquet mace. Kept as made, not deleted | `full/` |
 
 - The same 17 approved pictures are copied, with the same checksum list, into `references/approved/` of the build repo `BrandonChurch93/Fantasy-RPG-Weapon-Pack-2` (step 11 of the brief).

@@ -59,8 +59,18 @@ How it is read:
 - The sheet of all three sets was remade with these picks at 1:10 PM: `../Fantasy RPG Weapon Pack 2 - Approved weapons of all three sets - 3910x2100.jpg`.
 - BDBG15 was made with the staff in shaft version B as a stand-in. The weapons in every background picture are stand-ins; in the film the built model stands there, with whichever shaft he picks.
 
+## Brandon's pick of the aurora
+
+December 4, 2026, 1:41 PM Mountain Time, in the Building chat (as written; the whole message is in `../README.md`):
+
+> "Here is the background effect I like for the bar set BDBG4B"
+
+Read as: BDBG4B, the larger of the two steps, is the background behind the whole Bardic set ("the bar set"). BDBG4 and BDBG4A stay as made, not picked.
+
+From the same message, for the film: "We should show each of the main weapons with its particle in the background the full set reveal, and then the backgrounds of the full set." Read as: each set's main weapon is shown with its own background (SWFX41, BDBG15, TRFX74 top right panel as read), each set is revealed whole, and the set's background (SW207, BDBG4B, TR274) plays behind the whole set. The film is planned in the build repo, not here.
+
 ## Open with Brandon
 
-- B1 BD195 Eclipse staff: shaft version A or B. Until then the staff is not approved and the pack stands at 17 of 18.
-- The aurora behind the Bardic set: BDBG4 as it is, BDBG4A or BDBG4B.
+- Answered December 4, 1:42 PM: the Eclipse staff gets shaft version B; the pack stands at 18 of 18 approved.
+- Answered December 4, 1:41 PM: the aurora behind the Bardic set is BDBG4B.
 - Is TRFX74, top right panel, the four-lights effect he means for the Harvest moon sabre? Not answered yet.
