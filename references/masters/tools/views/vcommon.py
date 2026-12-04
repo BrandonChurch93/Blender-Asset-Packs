@@ -29,7 +29,7 @@ def front_source(code):
     if not re.search(r' - %s (.*?) final picture.* - (2160x3840|3840x2160)\.png$' % re.escape(code), os.path.basename(pic)):
         raise SystemExit('fronts_not_approved.json: the picture of %s must be named ".. - %s <name> final picture.. - 2160x3840.png" (or 3840x2160)' % (code, code))
     _say('FRONT NOT APPROVED: %s uses %s (from fronts_not_approved.json; not approved; made ahead of Brandon\'s pick)' % (code, pic))
-    return dict(picture=pic, mask=mask, approved=False, why=ov.get('why', ''))
+    return dict(picture=pic, mask=mask, approved=False, why=ov.get('why', ''), line=ov.get('line') or None, notes_head=ov.get('notes_head') or [])
 def approved_file(code):
     """path of the front picture (the old name is kept: for a code in fronts_not_approved.json and not in approved/ it is that picture)"""
     return front_source(code)['picture']
@@ -38,6 +38,16 @@ def front_note(code):
     S = front_source(code)
     return None if S['approved'] else 'Front used: %s (not approved; made ahead of Brandon\'s pick)' % os.path.basename(S['picture'])
 def front_word(code): return 'approved front' if front_source(code)['approved'] else 'front (not approved yet)'
+def front_line(code):
+    """the entry's own sentence ("line" in fronts_not_approved.json) for the sheet's header band and the notes' head; None for an approved front or an entry without one"""
+    return front_source(code).get('line')
+def front_head(code):
+    """lines for the head of the notes, right under the title ("notes_head" in fronts_not_approved.json; the "line" is put in if the list lacks it); [] for an approved front"""
+    S = front_source(code); h = list(S.get('notes_head') or [])
+    return h + [S['line']] if S.get('line') and S['line'] not in h else h
+def picture_word(code, cap=False):
+    """what the strict-front wording calls the picture a strict front is measured against"""
+    return ('The approved picture' if cap else 'the approved picture') if front_source(code)['approved'] else ('The front (not approved)' if cap else 'the front (not approved)')
 def name_of(code):
     return re.search(r' - %s (.*?) final picture' % re.escape(code), os.path.basename(approved_file(code))).group(1)
 def base(code): return 'Fantasy RPG Weapon Pack 2 - %s %s' % (code, name_of(code))

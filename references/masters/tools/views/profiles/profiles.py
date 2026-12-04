@@ -4,7 +4,12 @@
     python3 /home/user/workspace/mw/views/profiles/profiles.py SW216 TR94   only the named ones (they must be in status.json)
 
 Reads (never writes): wap2/references/approved/, mw/<CODE>/final_alpha.png, mw/views/<CODE>/work and /out, mw/views/landmarks/,
-mw/views/lead/status.json.  Writes only mw/views/profiles/out/<CODE>/.  See README.md beside this file.
+mw/views/lead/status.json, mw/views/fronts_not_approved.json.  Writes only mw/views/profiles/out/<CODE>/.  See README.md beside this file.
+
+A weapon whose front is NOT APPROVED: if there is no picture of it in approved/ AND mw/views/fronts_not_approved.json lists the code,
+the front picture and its mask are taken from that entry (keys "picture", "mask", "why"; optional "label"). Every output then says so:
+a second head line in the CSV, "front_not_approved": true with the why in landmarks.json, and the title of the check picture.
+A weapon that has a picture in approved/ is never read from that list.
 """
 import sys, os, glob, json, re, csv
 import numpy as np, cv2
@@ -12,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 WS = '/home/user/workspace/'
 APPROVED = WS + 'wap2/references/approved/'; MW = WS + 'mw/'; V = MW + 'views/'; OUT = V + 'profiles/out/'
-STATUS = V + 'lead/status.json'
+STATUS = V + 'lead/status.json'; NOT_APPROVED = V + 'fronts_not_approved.json'
 G = np.array([110, 110, 112], np.uint8)
 FIRST = ('# Weapon pixels come from the cut-out masks (half cover or more). Side-view widths of flat parts (blades, wings, plates) '
          "are the picture model's guess, not a measure; widths of round parts agree with the front as far as landmarks.json says.")
@@ -80,11 +85,20 @@ def edge_gap(mask, pic):
 def gather(code, status):
     """the views of one weapon: label, mask (bool), picture (RGB), files. All in the frame of the approved picture."""
     S = json.load(open(V + 'landmarks/%s.json' % code))
-    ap = one(APPROVED + 'Fantasy RPG Weapon Pack 2 - %s * final picture* - *.png' % code, code + ' approved picture')
+    na = None
+    if not glob.glob(APPROVED + 'Fantasy RPG Weapon Pack 2 - %s * final picture* - *.png' % code) and os.path.exists(NOT_APPROVED):
+        e = json.load(open(NOT_APPROVED)).get(code)                # only a weapon with no approved picture is looked up here
+        if e:
+            for k in ('picture', 'mask'):
+                if not os.path.exists(e.get(k, '')): raise Stop('%s: fronts_not_approved.json names a %s that is not there (%s)' % (code, k, e.get(k)))
+            m = re.search(r'picture is version (\w+)', e.get('why', ''))
+            na = dict(why=e.get('why', ''), label=e.get('label') or (('version %s, ' % m.group(1)) if m else '') + "made ahead of Brandon's pick")
+    ap = e['picture'] if na else one(APPROVED + 'Fantasy RPG Weapon Pack 2 - %s * final picture* - *.png' % code, code + ' approved picture')
     name = re.search(r' - %s (.*?) final picture' % re.escape(code), os.path.basename(ap)).group(1)
     A = rgb(ap); lying = A.shape[1] > A.shape[0]
     ground = (A == G).all(2)
     cands = [p for p in [MW + code + '/final_alpha.png'] + sorted(glob.glob(MW + code + '?/final_alpha.png')) if os.path.exists(p)]
+    if na: cands = [e['mask']]                              # the mask the list names, no other
     best = None
     for p in cands:                                    # the alpha that is this picture's own: ground wherever it is clear
         al = grey(p)
@@ -104,7 +118,12 @@ def gather(code, status):
     pf = [x for x in sorted(glob.glob(V + code + '/out/*%s view - *.png' % kind)) if 'strict' not in x]
     if len(pf) != 1: raise Stop('%s: expected one %s view picture in out/, found %d' % (code, kind, len(pf)))
     views.append(dict(label='topview' if lying else 'side', mask=un(grey(mf)) >= 128, pic=rgb(pf[0]), mask_file=mf, pic_file=pf[0], take=t))
+    if na: views[0]['not_approved'] = na
     return name, lying, views, S
+
+
+def not_approved_line(na):
+    return '# FRONT NOT APPROVED (%s): the front columns come from a picture Brandon has not approved; they can change with his pick.' % na['label']
 
 
 def write_csv(path, lying, views, lo, hi):
@@ -112,7 +131,9 @@ def write_csv(path, lying, views, lo, hi):
     head = ['column' if lying else 'row']
     for v in views: head += ['%s_%s' % (v['label'], k) for k in (a, b, w, 'spans', 'runs')]
     with open(path, 'w', newline='') as f:
-        f.write(FIRST + '\n'); wr = csv.writer(f, lineterminator='\n'); wr.writerow(head)
+        f.write(FIRST + '\n')
+        if views[0].get('not_approved'): f.write(not_approved_line(views[0]['not_approved']) + '\n')
+        wr = csv.writer(f, lineterminator='\n'); wr.writerow(head)
         for i in range(lo, hi + 1):
             line = [i]
             for v in views:
@@ -157,15 +178,20 @@ def check_picture(path_stub, code, name, lying, views, lo, hi):
         ims.append((v, full))
     f = F(20)
     names = {'approved': 'APPROVED (turned)', 'front': 'FRONT' if len(views) == 2 else 'STRICT FRONT', 'side': 'SIDE', 'topview': 'TOP VIEW'}
+    na = views[0].get('not_approved')
+    if na: names[views[0]['label']] += ' (NOT APPROVED)'
     if lying:
         W = max(im.width for _, im in ims); H = head + sum(im.height + 30 for _, im in ims)
     else:
         W = sum(im.width for _, im in ims) + 12 * (len(ims) - 1); H = head + 34 + max(im.height for _, im in ims)
     t1 = '%s %s: the outline from the CSV drawn back on the pictures' % (code, name)
+    if na: t1 += '. FRONT NOT APPROVED (%s)' % na['label']
     t2 = 'Green: outermost %s. Orange marks in the dark margin: %s with more than one run.' % (('top and bottom per column', 'columns') if lying else ('left and right per row', 'rows'))
     W = max(W, int(max(f.getlength(t1), f.getlength(t2))) + 24)
     sheet = Image.new('RGB', (W, H), (22, 22, 24)); d = ImageDraw.Draw(sheet)
     d.text((12, 6), t1, font=f, fill=(240, 240, 240)); d.text((12, 34), t2, font=F(18), fill=(190, 190, 192))
+    if na:                                                # the warning once more in orange, over the same words
+        k = t1.index('FRONT NOT APPROVED'); d.text((12 + f.getlength(t1[:k]), 6), t1[k:], font=f, fill=(255, 150, 40))
     x, y = 0, head
     for v, im in ims:
         d.text((x + 12, y + 4), names[v['label']], font=F(18), fill=(240, 240, 240))
@@ -217,6 +243,9 @@ def do(code, status):
                    'The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.' % word),
              mask_edge_inside_colour_edge_px={v['label']: v['gap'] for v in views},
              mask_checks=checks, files={v['label']: dict(picture=v['pic_file'], mask=v['mask_file']) for v in views})
+    na = views[0].get('not_approved')
+    if na:
+        J['front_not_approved'] = True; J['front_not_approved_label'] = 'FRONT NOT APPROVED (%s)' % na['label']; J['front_not_approved_why'] = na['why']
     J['landmarks_front_against_%s' % side_label] = marks('landmarks_out.json', 'front', side_label)
     if len(views) == 3: J['landmarks_approved_against_strict_front'] = marks('landmarks_strict_out.json', 'approved', 'front')
     json.dump(J, open(base + 'landmarks.json', 'w'), indent=1, ensure_ascii=False)

@@ -16,6 +16,7 @@ In the pack; the picture is not moved to `references/approved/` yet. Brandon on 
    - The invented marks, from the top: a sun over a wave, a crescent moon, sound spreading from a dot, an eclipse ring with a dot above and below. No letters or runes. In doubt: the third can read like today's signal icon turned upside down.
 2. A warm haze of light hangs in the air beside the brass chimes. Reading: an effect, so it is off. The glowing crescent itself is unchanged.
 3. The soft floor shadow under the spike came off with the ground.
+4. Named on December 4, 2026, 2:09 AM Mountain Time (found by the worker who made the side view; the lead looked at 300 %): the left of the two small brass rivet rings on the foot spike (about row 3428, col 1033) has a short tail at its lower right and can read as a capital Q. The right ring has no tail. It is in the picture as picked and is the same in both versions. Not writing; a ring with a nick. Build both rings plain.
 
 ## Same as the close-up
 

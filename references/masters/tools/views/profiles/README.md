@@ -101,3 +101,18 @@ landmarks.py finds the weapon by colour (more than 12 levels off the ground); th
 - TR94 strict front: in rows 678 to 817 the right edge is the nose of the mask on the end face (it reaches column 1956 in row 793), not the barrel (the barrel's rim ends at column 1895 in row 547) (MEASURED).
 - BD191 and TR94 `approved_` columns: the head is turned in that picture, so its widths are not front widths; use `front_`.
 - Real sizes: all numbers are picture pixels of the 2160x3840 frame. How many px make a metre is UNKNOWN here.
+
+## A front that is NOT APPROVED (added Dec 4, 2026, 2:08 AM Mountain Time, by sweetheart_b_worker)
+
+If a weapon has no picture in `wap2/references/approved/` AND `mw/views/fronts_not_approved.json` lists its code, `profiles.py` takes the
+front picture and its mask from that entry (keys `picture`, `mask`, `why`; optional `label`). A weapon with a picture in approved/ is never
+read from the list. Every output then says so in plain words:
+
+- the CSV has a second head line starting `# FRONT NOT APPROVED (...)` (so two `#` lines before the column names instead of one);
+- `landmarks.json` holds `"front_not_approved": true`, `front_not_approved_label` and `front_not_approved_why` (the entry's why);
+- the check picture's title ends with FRONT NOT APPROVED (...) in orange and the front panel is headed FRONT (NOT APPROVED).
+
+File names do not change. Today this is BD195 Eclipse staff only (version B; side view side_t9, gate NOT PASSED, STATED from lead/status.json).
+MEASURED: SW216, TR94 and BD201 were run before and after the change; all 9 files have the same sha256 (byte for byte).
+When the entry leaves the list and the picture is in approved/, the tool runs the usual way; nothing to undo.
+`profiles_before_not_approved.py` is the tool as it was.

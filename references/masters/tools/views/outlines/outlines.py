@@ -11,6 +11,10 @@
               --fill none|grey        fill of the SVG paths (default none)
               --no-slivers            leave the slivers out of the SVG (the JSON keeps them, flagged "sliver": true)
 
+A weapon whose front is NOT APPROVED (profiles.py says so in its landmarks.json, key "front_not_approved", from
+mw/views/fronts_not_approved.json): the front's files are named "front view (not approved)" instead of "front view", its JSON holds
+"front_not_approved": true with the why, the SVG's comment line and the check picture say FRONT NOT APPROVED.
+
 Reads (never writes): profiles/out/<CODE>/"... landmarks.json" (which picture and which mask each view was read from),
 those pictures and masks, and mw/views/<CODE>/work/landmarks_out.json (the axis column).
 Writes only outlines/out/<CODE>/ (or --out) and outlines/out/numbers.json, table.md.  See README.md beside this file.
@@ -187,7 +191,7 @@ def compare(rings, mask, level, Wf, Hf, k):
                 mask_pixels=nmask, filled_pixels=npoly)
 
 
-def do_view(code, name, key, word, d, frame, lying, o, axis):
+def do_view(code, name, key, word, d, frame, lying, o, axis, na=None):
     Wf, Hf = frame; t0 = time.time()
     mpath = d['mask']; replaced = False
     if o['front_masks'] and mpath.endswith('/mw/%s/final_alpha.png' % code):
@@ -271,7 +275,7 @@ def do_view(code, name, key, word, d, frame, lying, o, axis):
     fill = 'none' if o['fill'] == 'none' else '#808080'
     with open(stub + 'outline for Blender.svg', 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="%d" height="%d" viewBox="0 0 %d %d">\n' % (Wf, Hf, Wf, Hf))
-        f.write('<!-- %s %s, %s: outline at half cover of the cut-out mask, frame pixels, x = 0 at the left edge of the first pixel -->\n' % (code, name.replace('--', '-'), word))
+        f.write('<!-- %s %s, %s: outline at half cover of the cut-out mask, frame pixels, x = 0 at the left edge of the first pixel%s -->\n' % (code, name.replace('--', '-'), word, ('. ' + na['label'].replace('--', '-')) if na else ''))
         for p in (ordered if o['slivers'] else real):                     # real pieces first (largest first), then the slivers
             f.write('<path id="%s" fill="%s" fill-rule="evenodd" stroke="#00a000" stroke-width="1" d="%s"/>\n' % (p['id'], fill, '\n'.join([fmt(p['outer'])] + [fmt(h) for h in p['holes']])))
         f.write('</svg>\n')
@@ -281,6 +285,7 @@ def do_view(code, name, key, word, d, frame, lying, o, axis):
                   'Pieces with "sliver": true are thin strips along the edge of a larger piece, not parts of the weapon (rule and numbers in check.sliver_rule and check.small_pieces); they come last. "id" is the name of the path in the SVG.',
              picture=d['picture'], check=check)
     if axis is not None: J['axis'] = axis
+    if na: J['front_not_approved'] = True; J['front_not_approved_label'] = na['label']; J['front_not_approved_why'] = na['why']
     J['pieces'] = [dict(piece=p['piece'], id=p['id'], sliver=p['sliver'], area_px=p['area_px'], bounding_box=p['bounding_box'], nodes=p['nodes'], outer=L(p['outer']), holes=[L(h) for h in p['holes']]) for p in ordered]
     json.dump(J, open(stub + 'outline polygons.json', 'w'), separators=(',', ':'))
     check['seconds'] = round(time.time() - t0, 1)
@@ -300,6 +305,8 @@ def check_picture(code, name, views, frame, lying, o):
             for hh in p['holes']: cv2.polylines(t, [q(hh)], True, ORANGE, 1, cv2.LINE_AA, 4)
         bar = np.full((head, w, 3), 24, np.uint8)
         cv2.putText(bar, '%s %s: %d pieces (green), %d holes (orange)' % (code, word, len(pieces), sum(len(p['holes']) for p in pieces)), (8, 23), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (235, 235, 235), 1, cv2.LINE_AA)
+        if '(not approved)' in word and o.get('na'):
+            cv2.putText(t, o['na']['label'], (8, 26), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (40, 150, 255), 2, cv2.LINE_AA)
         tiles.append(np.vstack([bar, t]))
     sheet = np.vstack(tiles) if lying else np.hstack(tiles)
     for old in glob.glob(o['out'] + code + '/* outline curves drawn on the pictures - *.jpg'): os.remove(old)
@@ -332,10 +339,14 @@ def main():
             numbers[code] = dict(waiting=True); json.dump(numbers, open(npath, 'w'), indent=1); continue
         P = json.load(open(lm[0])); name = P['name']; frame = P['frame']; lying = frame[0] > frame[1]; three = 'approved' in P['files']
         os.makedirs(o['out'] + code, exist_ok=True); print('== %s %s' % (code, name)); views = []; rec = dict(name=name, frame=frame, views={})
+        na = dict(label=P.get('front_not_approved_label') or 'FRONT NOT APPROVED', why=P.get('front_not_approved_why', '')) if P.get('front_not_approved') else None
+        o['na'] = na; first = next(iter(P['files']))                   # the first view is the one read from the front picture
+        if na: rec['front_not_approved'] = na['label']; print('   ' + na['label'])
         try:
             for key, d in P['files'].items():
                 word = VIEWWORD['strict' if (three and key == 'front') else key]
-                pieces, check = do_view(code, name, key, word, d, frame, lying, o, axis_of(code, key, three, lying, frame))
+                if na and key == first: word = 'front view (not approved)' if key == 'front' else 'front picture (not approved)'
+                pieces, check = do_view(code, name, key, word, d, frame, lying, o, axis_of(code, key, three, lying, frame), na if key == first else None)
                 views.append((key, word, d, pieces)); rec['views'][word] = check
                 c1, ck = check['filled_back_at_mask_size'], check['filled_back_enlarged']
                 print('   %-17s mask %dx%d | pieces %d (under 200 px: %d, slivers: %d), holes %d | dropped %d pieces %.0f px, %d holes %.0f px | nodes %d -> %d | largest distance %.3f px | traced line filled back: %d px differ | at mask size: %d px differ (%d of them dropped specks; %.4f %% of the mask), IoU %.5f | %s | %.0f s'
@@ -345,6 +356,9 @@ def main():
                          ('at %dx: %.4f %% differ, IoU %.5f' % (ck['times'], ck['share_of_mask_pixels_pct'], ck['intersection_over_union'])) if ck else 'no enlarged check (mask too large)', check['seconds']))
             p, s = check_picture(code, name, views, frame, lying, o); rec['check_picture'] = os.path.basename(p); rec['check_picture_scale'] = round(s, 4)
             print('   wrote %d SVG, %d JSON, %s' % (len(views), len(views), os.path.basename(p)))
+            keep = set('Fantasy RPG Weapon Pack 2 - %s %s %s outline %s' % (code, name, w, e) for _, w, _, _ in views for e in ('for Blender.svg', 'polygons.json'))
+            for old in glob.glob(o['out'] + code + '/* outline for Blender.svg') + glob.glob(o['out'] + code + '/* outline polygons.json'):
+                if os.path.basename(old) not in keep: os.remove(old); print('   removed a file of an earlier naming: ' + os.path.basename(old))
             numbers[code] = rec
         except Exception as e:
             print('   STOPPED: %s' % e); numbers[code] = dict(stopped=str(e))

@@ -77,7 +77,7 @@
     "small_pieces": [],
     "thin_slit_holes": 0,
     "thin_slit_holes_list": [],
-    "seconds": 1.3
+    "seconds": 1.2
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/SW216/work/side_t3mf_mask.png",
@@ -7018,7 +7018,7 @@
       "gap_largest_px": 1.95
      }
     ],
-    "seconds": 1.3
+    "seconds": 1.1
    },
    "strict front view": {
     "mask_file": "/home/user/workspace/mw/views/TR94/work/front_t1_mask.png",
@@ -7377,7 +7377,7 @@
       "gap_largest_px": 2.12
      }
     ],
-    "seconds": 1.5
+    "seconds": 1.2
    },
    "side view": {
     "mask_file": "/home/user/workspace/mw/views/TR94/work/side_t2_mask.png",
@@ -7731,10 +7731,475 @@
       "gap_largest_px": 2.5
      }
     ],
-    "seconds": 1.5
+    "seconds": 1.2
    }
   },
   "check_picture": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet outline curves drawn on the pictures - 3318x2000.jpg",
+  "check_picture_scale": 0.512
+ },
+ "BD195": {
+  "name": "Eclipse staff",
+  "frame": [
+   2160,
+   3840
+  ],
+  "views": {
+   "front view (not approved)": {
+    "mask_file": "/home/user/workspace/mw/BD195/final_alpha.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 896,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 1727,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 139,
+     "pieces_area_px": 48.5,
+     "holes": 733,
+     "holes_area_px": 634.8,
+     "largest_px": 11.4
+    },
+    "min_area_px": 12.0,
+    "pieces": 4,
+    "pieces_under_200_px": 3,
+    "holes": 20,
+    "nodes_traced": 51024,
+    "nodes_after_simplifying": 5766,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.25,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3799,
+     "share_of_mask_pixels_pct": 0.2226,
+     "share_of_all_pixels_pct": 0.0458,
+     "intersection_over_union": 0.997777,
+     "mask_pixels": 1706350,
+     "filled_pixels": 1707979
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 58705,
+     "share_of_mask_pixels_pct": 0.2148,
+     "share_of_all_pixels_pct": 0.04424,
+     "intersection_over_union": 0.997855,
+     "mask_pixels": 27330970,
+     "filled_pixels": 27342057
+    },
+    "polygon_area_px": 1708884.8,
+    "slivers": 3,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 32.0,
+      "length_px": 91.4,
+      "across_px": 0.7,
+      "width_px": 0.35,
+      "near_share": 1.0,
+      "gap_median_px": 1.03,
+      "gap_largest_px": 1.2,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_002",
+      "sliver": true,
+      "area_px": 19.3,
+      "length_px": 53.6,
+      "across_px": 0.61,
+      "width_px": 0.36,
+      "near_share": 1.0,
+      "gap_median_px": 1.01,
+      "gap_largest_px": 1.36,
+      "inside_a_hole_of_a_larger_piece": false
+     },
+     {
+      "id": "sliver_003",
+      "sliver": true,
+      "area_px": 22.8,
+      "length_px": 38.3,
+      "across_px": 0.89,
+      "width_px": 0.6,
+      "near_share": 1.0,
+      "gap_median_px": 1.17,
+      "gap_largest_px": 2.0,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 10,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 11,
+      "bounding_box": [
+       674.3,
+       330.5,
+       750.2,
+       431.9
+      ],
+      "area_px": 150.2,
+      "length_px": 126.2,
+      "across_px": 1.99,
+      "width_px": 1.19,
+      "near_share": 1.0,
+      "gap_median_px": 1.39,
+      "gap_largest_px": 2.08
+     },
+     {
+      "of": "piece_001",
+      "hole": 12,
+      "bounding_box": [
+       1096.3,
+       299.3,
+       1102.9,
+       347.2
+      ],
+      "area_px": 49.5,
+      "length_px": 48.2,
+      "across_px": 1.92,
+      "width_px": 1.03,
+      "near_share": 1.0,
+      "gap_median_px": 1.36,
+      "gap_largest_px": 1.83
+     },
+     {
+      "of": "piece_001",
+      "hole": 13,
+      "bounding_box": [
+       786.0,
+       482.2,
+       799.9,
+       501.3
+      ],
+      "area_px": 20.9,
+      "length_px": 23.1,
+      "across_px": 1.3,
+      "width_px": 0.91,
+      "near_share": 1.0,
+      "gap_median_px": 1.32,
+      "gap_largest_px": 1.56
+     },
+     {
+      "of": "piece_001",
+      "hole": 14,
+      "bounding_box": [
+       1091.2,
+       252.8,
+       1093.9,
+       275.2
+      ],
+      "area_px": 16.3,
+      "length_px": 22.5,
+      "across_px": 1.52,
+      "width_px": 0.72,
+      "near_share": 1.0,
+      "gap_median_px": 1.49,
+      "gap_largest_px": 1.84
+     },
+     {
+      "of": "piece_001",
+      "hole": 15,
+      "bounding_box": [
+       1607.6,
+       2015.2,
+       1623.5,
+       2016.5
+      ],
+      "area_px": 14.6,
+      "length_px": 15.9,
+      "across_px": 1.29,
+      "width_px": 0.92,
+      "near_share": 1.0,
+      "gap_median_px": 0.24,
+      "gap_largest_px": 1.22
+     },
+     {
+      "of": "piece_001",
+      "hole": 16,
+      "bounding_box": [
+       1626.2,
+       1665.2,
+       1627.5,
+       1685.7
+      ],
+      "area_px": 15.6,
+      "length_px": 20.5,
+      "across_px": 0.96,
+      "width_px": 0.76,
+      "near_share": 1.0,
+      "gap_median_px": 1.44,
+      "gap_largest_px": 2.16
+     },
+     {
+      "of": "piece_001",
+      "hole": 17,
+      "bounding_box": [
+       844.7,
+       1668.0,
+       861.7,
+       1674.2
+      ],
+      "area_px": 16.4,
+      "length_px": 17.7,
+      "across_px": 1.44,
+      "width_px": 0.93,
+      "near_share": 1.0,
+      "gap_median_px": 0.9,
+      "gap_largest_px": 1.24
+     },
+     {
+      "of": "piece_001",
+      "hole": 18,
+      "bounding_box": [
+       1566.3,
+       2019.3,
+       1568.4,
+       2036.0
+      ],
+      "area_px": 16.1,
+      "length_px": 16.7,
+      "across_px": 1.88,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 2.18,
+      "gap_largest_px": 3.05
+     },
+     {
+      "of": "piece_001",
+      "hole": 19,
+      "bounding_box": [
+       826.0,
+       1661.2,
+       844.4,
+       1668.0
+      ],
+      "area_px": 15.5,
+      "length_px": 19.3,
+      "across_px": 1.59,
+      "width_px": 0.8,
+      "near_share": 1.0,
+      "gap_median_px": 1.04,
+      "gap_largest_px": 1.48
+     },
+     {
+      "of": "piece_001",
+      "hole": 20,
+      "bounding_box": [
+       1093.4,
+       275.7,
+       1095.9,
+       290.2
+      ],
+      "area_px": 12.8,
+      "length_px": 14.5,
+      "across_px": 1.72,
+      "width_px": 0.88,
+      "near_share": 1.0,
+      "gap_median_px": 1.34,
+      "gap_largest_px": 1.57
+     }
+    ],
+    "seconds": 1.4
+   },
+   "side view": {
+    "mask_file": "/home/user/workspace/mw/views/BD195/work/side_t9_mask.png",
+    "mask_size": [
+     2160,
+     3840
+    ],
+    "mask_replaced_by_option": false,
+    "traced": "marching squares at half cover (level 127.5 of 255), linear between pixel centres",
+    "rings_traced": 126,
+    "lines_not_closed": 0,
+    "traced_line_filled_back_pixels_that_differ": 0,
+    "pixels_changed_by_dropping_specks": 318,
+    "holes_without_a_piece": 0,
+    "dropped_under_min_area": {
+     "pieces": 43,
+     "pieces_area_px": 105.5,
+     "holes": 75,
+     "holes_area_px": 153.5,
+     "largest_px": 9.5
+    },
+    "min_area_px": 12.0,
+    "pieces": 2,
+    "pieces_under_200_px": 1,
+    "holes": 6,
+    "nodes_traced": 10964,
+    "nodes_after_simplifying": 2576,
+    "tolerance_px": 0.25,
+    "largest_distance_curve_to_traced_line_px": 0.2236,
+    "filled_back_at_mask_size": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 318,
+     "share_of_mask_pixels_pct": 0.1035,
+     "share_of_all_pixels_pct": 0.00383,
+     "intersection_over_union": 0.998965,
+     "mask_pixels": 307194,
+     "filled_pixels": 307258
+    },
+    "filled_back_enlarged": {
+     "times": 4,
+     "raster": [
+      8640,
+      15360
+     ],
+     "pixels_that_differ": 8156,
+     "share_of_mask_pixels_pct": 0.1659,
+     "share_of_all_pixels_pct": 0.00615,
+     "intersection_over_union": 0.998342,
+     "mask_pixels": 4915356,
+     "filled_pixels": 4916212
+    },
+    "polygon_area_px": 307260.0,
+    "slivers": 1,
+    "slivers_of_200_px_or_more": 0,
+    "small_pieces_not_slivers": 0,
+    "slivers_written_to_svg": true,
+    "slivers_inside_a_hole_of_a_larger_piece": 0,
+    "sliver_rule": {
+     "small_under_area_px": 200.0,
+     "or_small_under_px_across": 3.0,
+     "thin_width_under_px": 3.0,
+     "near_within_px": 3.5,
+     "near_along_more_than_share_of_length": 0.5,
+     "words": "a piece is a sliver when it is small (its area is under small_under_area_px, or the smallest turned rectangle around it is under or_small_under_px_across on its short side) AND its width (area divided by the long side of that rectangle) is under thin_width_under_px AND its nearer side lies within near_within_px of a ring of a larger piece (one that is not small in that sense) along more than that share of its length"
+    },
+    "small_pieces": [
+     {
+      "id": "sliver_001",
+      "sliver": true,
+      "area_px": 18.5,
+      "length_px": 11.0,
+      "across_px": 2.0,
+      "width_px": 1.68,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.0,
+      "inside_a_hole_of_a_larger_piece": false
+     }
+    ],
+    "thin_slit_holes": 5,
+    "thin_slit_holes_list": [
+     {
+      "of": "piece_001",
+      "hole": 2,
+      "bounding_box": [
+       1086.0,
+       1458.0,
+       1088.0,
+       1494.0
+      ],
+      "area_px": 71.5,
+      "length_px": 36.0,
+      "across_px": 2.0,
+      "width_px": 1.99,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 3,
+      "bounding_box": [
+       1033.0,
+       778.0,
+       1034.0,
+       802.0
+      ],
+      "area_px": 23.5,
+      "length_px": 24.0,
+      "across_px": 1.0,
+      "width_px": 0.98,
+      "near_share": 1.0,
+      "gap_median_px": 2.0,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 4,
+      "bounding_box": [
+       1017.0,
+       2159.0,
+       1019.0,
+       2168.0
+      ],
+      "area_px": 16.5,
+      "length_px": 9.0,
+      "across_px": 2.0,
+      "width_px": 1.83,
+      "near_share": 1.0,
+      "gap_median_px": 1.0,
+      "gap_largest_px": 1.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 5,
+      "bounding_box": [
+       1079.0,
+       3680.0,
+       1083.0,
+       3687.0
+      ],
+      "area_px": 15.5,
+      "length_px": 6.4,
+      "across_px": 4.24,
+      "width_px": 2.44,
+      "near_share": 1.0,
+      "gap_median_px": 1.43,
+      "gap_largest_px": 2.5
+     },
+     {
+      "of": "piece_001",
+      "hole": 6,
+      "bounding_box": [
+       1102.0,
+       1139.0,
+       1103.0,
+       1154.0
+      ],
+      "area_px": 14.5,
+      "length_px": 15.0,
+      "across_px": 1.0,
+      "width_px": 0.97,
+      "near_share": 1.0,
+      "gap_median_px": 1.72,
+      "gap_largest_px": 2.0
+     }
+    ],
+    "seconds": 1.1
+   }
+  },
+  "front_not_approved": "FRONT NOT APPROVED (version B, made ahead of Brandon's pick)",
+  "check_picture": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff outline curves drawn on the pictures - 2212x2000.jpg",
   "check_picture_scale": 0.512
  }
 }

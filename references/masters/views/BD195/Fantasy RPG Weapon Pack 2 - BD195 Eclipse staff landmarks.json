@@ -1,0 +1,233 @@
+{
+ "code": "BD195",
+ "name": "Eclipse staff",
+ "frame": [
+  2160,
+  3840
+ ],
+ "ground_rgb": [
+  110,
+  110,
+  112
+ ],
+ "length_runs_along": "rows",
+ "gate": "NOT PASSED: 1 of the 11 gate lines fails (9 landmarks and the two ends): the disc rim's lower edge, front row 1478, side row 1457 (-0.59 %, 3.3 px over the line of 0.5 % of the length; read by eye). The other ten lines are within 0.17 %, round widths within +2.3 %. Best of 12 takes (side_t9, of round 2: the front squeezed to a tenth of its width as the only guide); kept by the lead and named as failed, the gate not changed. FRONT NOT APPROVED: made from version B (invented marks) with the shaft band made plain; versions A and B differ only in that band",
+ "cautions": "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width our guide squeezed the disc to and not knowledge: the thickness of the disc, the rays, the plate and the arm is UNKNOWN and is set in the build. The arm and the crescent are not shown. The chimes are drawn as three thin rods lying on the shaft, not tubes on hooks. The head's right side plate fades out about rows 700 to 1150 (by eye). The spike is the front's spike again. Use it for nothing but the rows of block, collars and shaft, which the front gives as well. Named: the left of the two brass rivet rings on the foot spike of the front has a short tail and can read as a capital Q (versions A and B alike)",
+ "side_view_take": "side_t9",
+ "strict_front_take": null,
+ "weapon_ends_in_the_csv": {
+  "front": [
+   153,
+   3684
+  ],
+  "side": [
+   151,
+   3687
+  ]
+ },
+ "note": "Landmark rows and widths are copied from landmarks.py, which measures the pictures by colour (more than 12 levels off the ground). The CSV uses the cut-out masks (half cover or more); a mask edge sits a few px inside the colour edge, see mask_edge_inside_colour_edge_px.",
+ "mask_edge_inside_colour_edge_px": {
+  "front": {
+   "median_px": 2.0,
+   "p99_px": 14.0,
+   "max_px": 436.0,
+   "min_px": 0.0,
+   "lines_over_8px": 174,
+   "lines": 3532
+  },
+  "side": {
+   "median_px": 1.0,
+   "p99_px": 5.0,
+   "max_px": 51.0,
+   "min_px": -1.0,
+   "lines_over_8px": 21,
+   "lines": 3537
+  }
+ },
+ "mask_checks": [
+  {
+   "view": "front",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 1706350,
+   "mask_px_exactly_ground_pct": 0.0001,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.866,
+   "overlap_with_colour_rule_pct": 96.26
+  },
+  {
+   "view": "side",
+   "size": [
+    2160,
+    3840
+   ],
+   "mask_px": 307194,
+   "mask_px_exactly_ground_pct": 0.0,
+   "non_mask_px_more_than_12_levels_off_ground_pct": 0.151,
+   "overlap_with_colour_rule_pct": 95.7
+  }
+ ],
+ "files": {
+  "front": {
+   "picture": "/home/user/workspace/mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/BD195/final_alpha.png"
+  },
+  "side": {
+   "picture": "/home/user/workspace/mw/views/BD195/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view - 2160x3840.png",
+   "mask": "/home/user/workspace/mw/views/BD195/work/side_t9_mask.png"
+  }
+ },
+ "front_not_approved": true,
+ "front_not_approved_label": "FRONT NOT APPROVED (version B, made ahead of Brandon's pick)",
+ "front_not_approved_why": "B1 BD195 Eclipse staff is not approved yet; the lead ordered its side view ahead of Brandon's pick (the lead's message of Dec 4, stamped 1:31 AM MT by the lead). The picture is version B (invented shaft marks). The mask final_alpha.png is the cut-out alpha of version A's join; it serves both versions: A and B have the same exact-ground pixels (0 px differ between the two ground maps, 6,494,318 px of exact ground each, MEASURED by trickster_a_worker Dec 4; bardic_worker measured the same outline). Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway.",
+ "landmarks_front_against_side": {
+  "take": "side_t9",
+  "measured_on": "Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png",
+  "length_px": 3536,
+  "ends_by_landmarks_py": {
+   "front": [
+    152,
+    3687
+   ],
+   "side": [
+    151,
+    3689
+   ]
+  },
+  "landmarks": [
+   {
+    "name": "top ray tip (top)",
+    "kind": "top",
+    "front_row": 152,
+    "side_row": 151,
+    "offset_pct_of_length": -0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "disc rim, upper edge on the axis",
+    "kind": "by_eye",
+    "front_row": 608,
+    "side_row": 609,
+    "offset_pct_of_length": 0.03,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "disc rim, lower edge on the axis",
+    "kind": "by_eye",
+    "front_row": 1478,
+    "side_row": 1457,
+    "offset_pct_of_length": -0.59,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": false
+   },
+   {
+    "name": "brass ring under the arm block widest",
+    "kind": "widest",
+    "front_row": 1828,
+    "side_row": 1822,
+    "offset_pct_of_length": -0.17,
+    "round": true,
+    "front_width": 136,
+    "side_width": 136,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "brass collar under the cord wrap widest",
+    "kind": "widest_ext",
+    "front_row": 2113,
+    "side_row": 2110,
+    "offset_pct_of_length": -0.08,
+    "round": true,
+    "front_width": 171,
+    "side_width": 175,
+    "width_offset_pct": 2.3,
+    "inside_the_gate": true
+   },
+   {
+    "name": "longest chime, lower end",
+    "kind": "by_eye",
+    "front_row": 2431,
+    "side_row": 2426,
+    "offset_pct_of_length": -0.14,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "wooden shaft narrowest",
+    "kind": "narrowest",
+    "front_row": 2570,
+    "side_row": 2570,
+    "offset_pct_of_length": 0.0,
+    "round": true,
+    "front_width": 113,
+    "side_width": 113,
+    "width_offset_pct": 0.0,
+    "inside_the_gate": true
+   },
+   {
+    "name": "upper dark collar widest",
+    "kind": "widest_ext",
+    "front_row": 2785,
+    "side_row": 2784,
+    "offset_pct_of_length": -0.03,
+    "round": true,
+    "front_width": 175,
+    "side_width": 174,
+    "width_offset_pct": -0.6,
+    "inside_the_gate": true
+   },
+   {
+    "name": "lower dark collar widest",
+    "kind": "widest_ext",
+    "front_row": 3288,
+    "side_row": 3293,
+    "offset_pct_of_length": 0.14,
+    "round": true,
+    "front_width": 182,
+    "side_width": 181,
+    "width_offset_pct": -0.5,
+    "inside_the_gate": true
+   },
+   {
+    "name": "spike widest",
+    "kind": "widest_ext",
+    "front_row": 3414,
+    "side_row": 3420,
+    "offset_pct_of_length": 0.17,
+    "round": false,
+    "front_width": 183,
+    "side_width": 180,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   },
+   {
+    "name": "spike tip (bottom)",
+    "kind": "bottom",
+    "front_row": 3687,
+    "side_row": 3689,
+    "offset_pct_of_length": 0.06,
+    "round": false,
+    "front_width": null,
+    "side_width": null,
+    "width_offset_pct": null,
+    "inside_the_gate": true
+   }
+  ]
+ }
+}
