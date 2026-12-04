@@ -1,0 +1,87 @@
+{
+ "blade_mask_px": 737496,
+ "delivered_tone_L_C": [
+  80.9,
+  12.0
+ ],
+ "A": {
+  "differ_outside_blade": 0,
+  "differ_inside_blade": 737066,
+  "blade_px_same_as_delivered": 430,
+  "outline_match_of_design_take_pct": 99.65,
+  "outline_match_final_pct": 99.8,
+  "sharpness_vs_delivered": 2.53,
+  "sharpness_vs_new_base": 1.15,
+  "tone_L_C": [
+   82.6,
+   11.7
+  ],
+  "ground_exact": true,
+  "sections": [
+   {
+    "n": 1,
+    "take": "SW127A_s1_t2.png",
+    "fit": 0.999,
+    "drift": 3.2,
+    "changed_pct": 0.0,
+    "takes": 2
+   },
+   {
+    "n": 2,
+    "take": "SW127A_s2_t2.png",
+    "fit": 0.999,
+    "drift": 3.9,
+    "changed_pct": 0.0,
+    "takes": 2
+   },
+   {
+    "n": 3,
+    "take": "SW127A_s3_t2.png",
+    "fit": 0.999,
+    "drift": 3.9,
+    "changed_pct": 0.0,
+    "takes": 2
+   }
+  ]
+ },
+ "B": {
+  "differ_outside_blade": 0,
+  "differ_inside_blade": 737228,
+  "blade_px_same_as_delivered": 268,
+  "outline_match_of_design_take_pct": 99.52,
+  "outline_match_final_pct": 99.74,
+  "sharpness_vs_delivered": 4.58,
+  "sharpness_vs_new_base": 1.27,
+  "tone_L_C": [
+   82.7,
+   12.0
+  ],
+  "ground_exact": true,
+  "sections": [
+   {
+    "n": 1,
+    "take": "SW127B_s1_base.png",
+    "fit": 1.0,
+    "drift": 0.0,
+    "changed_pct": 0.0,
+    "takes": 3
+   },
+   {
+    "n": 2,
+    "take": "SW127B_s2_t2.png",
+    "fit": 0.996,
+    "drift": 4.5,
+    "changed_pct": 0.0,
+    "takes": 2
+   },
+   {
+    "n": 3,
+    "take": "SW127B_s3_t2.png",
+    "fit": 0.999,
+    "drift": 3.8,
+    "changed_pct": 0.0,
+    "takes": 2
+   }
+  ]
+ }
+}
