@@ -18,25 +18,26 @@ OUT = '/home/user/workspace/mw/packs3/out/'
 G = (110, 110, 112)
 DARK = (22, 22, 24); BAND = (34, 34, 37); WHITE = (242, 242, 242); SOFT = (196, 196, 198); AMBER = (255, 200, 90)
 DIV = (40, 40, 42); INK = (20, 20, 22)
-H = 684            # picture height of every upright weapon
+H = 671            # picture height of every upright weapon (684 until the row with the main weapon that is not approved needed a second badge line)
 CANNON_W = 1.02    # the lying hand cannon: its width as a share of H
 GAP = 58; PAD = 44; MARGIN = 14
 TITLE_H = 104; HEAD_H = 232; CAP_H = 150; ROW_GAP = 22; FOOT_H = 62
+BADGE2 = 38        # added under a row in which one weapon carries two badges (main weapon and not approved)
 
 SETS = [
     dict(name='SWEETHEART', sub='6 of 6 approved',
          rows=[[('S1', 'SW184'), ('S2', 'SW190'), ('S4', 'SW127')], [('S3', 'SW218'), ('S6', 'SW187'), ('S7', 'SW216')]],
          main='SW184'),
     dict(name='BARDIC', sub='5 of 6 approved, the Eclipse staff waits for your shaft pick',
-         rows=[[('B2', 'BD191'), ('B3', 'BD197'), ('B5', 'BD77')], [('B4', 'BD201'), ('B6', 'BD140'), ('B1', 'BD195')]],
-         main=None),
+         rows=[[('B1', 'BD195'), ('B2', 'BD191'), ('B3', 'BD197')], [('B4', 'BD201'), ('B5', 'BD77'), ('B6', 'BD140')]],
+         main='BD195'),
     dict(name='TRICKSTER', sub='6 of 6 approved',
          rows=[[('T1', 'TR251'), ('T2', 'TR287'), ('T3', 'TR284')], [('T4', 'TR157'), ('T5', 'TR94'), ('T6', 'TR54')]],
          main='TR251'),
 ]
 DEFAULT_NOTES = {
     'SWEETHEART': ['Main weapon: S1 SW184 Archangel scythe', 'Set reveal background: SW207, shooting stars', 'Main weapon background: SWFX41, halo, column of light and feathers'],
-    'BARDIC': ['Main weapon: not named yet', 'Set reveal background: not picked yet', 'Main weapon background: not picked yet'],
+    'BARDIC': ['Main weapon: B1 BD195 Eclipse staff (not approved until you pick its shaft)', 'Set reveal background: BDBG4 Aurora of song', 'Main weapon background: BDBG15, the eclipse'],
     'TRICKSTER': ['Main weapon: T1 TR251 Harvest moon sabre', 'Set reveal background: TR274, violet smoke, gold stars and moons, five spotlights', 'Main weapon background: four spotlights and violet smoke (TRFX74, top right panel)'],
 }
 F = lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', int(n))
@@ -100,7 +101,9 @@ def main():
         width = max(sum(i['im'].width for i in r) + GAP * (len(r) - 1) for r in rows) + 2 * PAD
         cols.append(dict(s=s, rows=rows, w=width))
     W = sum(c['w'] for c in cols) + 2 * (len(cols) - 1)
-    HT = TITLE_H + HEAD_H + 2 * (H + CAP_H) + ROW_GAP + FOOT_H
+    caps = [CAP_H + (BADGE2 if any((not i['ok']) and i['code'] == c['s']['main'] for c in cols for i in c['rows'][r]) else 0) for r in range(2)]
+    HT = TITLE_H + HEAD_H + 2 * H + sum(caps) + ROW_GAP + FOOT_H
+    assert HT <= 2100, HT
     sheet = Image.new('RGB', (W, HT), G); d = ImageDraw.Draw(sheet)
     d.rectangle([0, 0, W, TITLE_H], fill=DARK)
     d.text((PAD, TITLE_H / 2), 'Fantasy RPG Weapon Pack 2', font=FB(48), fill=WHITE, anchor='lm')
@@ -122,7 +125,7 @@ def main():
             while d.textlength(line, font=f) > c['w'] - 2 * PAD and f.size > 17: f = F(f.size - 1)
             d.text((x + PAD, yy), line, font=f, fill=(AMBER if 'not ' in line else SOFT)); yy += 41
         y = TITLE_H + HEAD_H
-        for r in c['rows']:
+        for rn, r in enumerate(c['rows']):
             used = sum(i['im'].width for i in r)
             gap = (c['w'] - 2 * PAD - used) / (len(r) - 1)
             cx0 = x + PAD
@@ -139,12 +142,12 @@ def main():
                 for ln in wrap(d, i['name'], F(28), cellw)[:2]:
                     d.text((cx, ty), ln, font=F(28), fill=SOFT, anchor='ma'); ty += 33
                 if i['code'] == s['main']:
-                    pill(d, cx, ty + 5, 'MAIN WEAPON', FB(21), AMBER, INK)
+                    ty += pill(d, cx, ty + 5, 'MAIN WEAPON', FB(21), AMBER, INK) + 7
                 if not i['ok']:
-                    d.rounded_rectangle([cx0 - 22, y + 8, cx0 + im.width + 22, y + 16 + H + CAP_H - 6], radius=12, outline=AMBER, width=3)
+                    d.rounded_rectangle([cx0 - 22, y + 8, cx0 + im.width + 22, y + 16 + H + caps[rn] - 6], radius=12, outline=AMBER, width=3)
                     pill(d, cx, ty + 5, 'NOT APPROVED: SHAFT A OR B', FB(19), AMBER, INK)
                 cx0 += im.width + gap
-            y += H + CAP_H + ROW_GAP
+            y += H + caps[rn] + ROW_GAP
         if k < len(cols) - 1:
             d.rectangle([x + c['w'], TITLE_H, x + c['w'] + 1, HT - FOOT_H], fill=DIV)
         x += c['w'] + 2

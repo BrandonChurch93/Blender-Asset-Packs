@@ -35,7 +35,7 @@ The codes are those of the pictures in `references/drafts/` (the Generations cha
 
 - "the rainbow seminar ... direction A" is read as S4 SW127 Prism scimitar with recut blade A, which he approved on December 4, 12:16 AM. Nothing changes.
 - "fortunately" is read as "unfortunately".
-- The sheet he asked for, all three sets side by side with what is approved: `../Fantasy RPG Weapon Pack 2 - Approved weapons of all three sets - 3995x2088.jpg`, made in code by `../tools/three-packs/make_three_packs.py` from the approved pictures.
+- The sheet he asked for, all three sets side by side with what is approved: `../Fantasy RPG Weapon Pack 2 - Approved weapons of all three sets - 3910x2100.jpg`, made in code by `../tools/three-packs/make_three_packs.py` from the approved pictures.
 
 ## Brandon's word on the Bardic set
 
@@ -56,6 +56,7 @@ How it is read:
 
 - "cooler" is read as better looking, not as colder in colour.
 - "the different versions of the eclipse staff": the two shaft versions were shown on December 3 only as a small sheet of the marks. They are now shown whole and enlarged, every mark named: `../Fantasy RPG Weapon Pack 2 - B1 BD195 Eclipse staff shaft version A and version B - 3854x2068.jpg`, made in code by `../tools/staff-ab/make_ab_sheet.py` from the two existing pictures. Nothing was generated for it.
+- The sheet of all three sets was remade with these picks at 1:10 PM: `../Fantasy RPG Weapon Pack 2 - Approved weapons of all three sets - 3910x2100.jpg`.
 - BDBG15 was made with the staff in shaft version B as a stand-in. The weapons in every background picture are stand-ins; in the film the built model stands there, with whichever shaft he picks.
 
 ## Open with Brandon
