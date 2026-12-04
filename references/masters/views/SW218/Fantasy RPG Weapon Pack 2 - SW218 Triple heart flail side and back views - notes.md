@@ -1,8 +1,6 @@
 # SW218 Triple heart flail - side and back views - notes
 
-**SIDE: head turned a quarter turn; handle and chain are the front again and mean nothing here.** (This line was added by `SW218/label_head_only.py`; the sheet says the same over its SIDE column.)
-
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:30 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:15 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -79,7 +77,7 @@ MEASURED on the pictures' own pixels, more than 12 levels off the ground, front 
 - A thin darker line runs along the outline of the chain links in the side picture that the front does not have. Small.
 - Cut-out: the inside of the loop on top of the handle (near x 1940 to 2010, y 1790 to 1850) was left shut and was opened with one hand point; all ten heart links are open. Nothing bitten found at full size.
 - Effects: no flare, haze, ray or sparkle found outside the stones at full size. The pink light on the inner faces of the lower cage bars (rows about 1900 to 2250) is in the front too.
-- Marks: no real writing, real rune or real emblem seen at full size in the side view. The crown's band is speckled as in the front; nothing can be read.
+- Marks: no real writing, real rune or real emblem seen at full size in the side view. The crown's band is speckled as in the front; nothing can be read. (put right after the second look, 1:13 AM MT: the second look saw, in the side view only, right of the spike at rows about 1250 to 1260, cols about 1005 to 1040, one small dark wavy line with two loops on a smooth patch; it reads as a tiny scroll, the nearest letter reading would be a joined "sa" or "ua", not sure, not a word (by eye at 3x; I looked at 4x and see the same line). In the front the tiny pale marks on the band run from col about 860 to 945 (rows about 1245 to 1255) and look like sham letters or digits; nothing readable (by eye))
 
 ## Do not mirror
 
@@ -89,8 +87,9 @@ The back column of the sheet is the approved front flipped by script. It is righ
 - The chain: which link passes in front of which, and where the chain hangs. It hangs loose anyway.
 - The cage bars and scrolls: which bar crosses in front of which. From behind the order is the other way round; the flipped picture keeps the front's order.
 - The tassel: three strings hang in front and two behind in the front picture; from behind it is the other way round.
-- The tiny pale marks on the crown's band (front, near x 908 to 946, y 1245 to 1255): a flipped mark is a different mark; take them from the front only.
+- The tiny pale marks on the crown's band (front, cols about 860 to 945, rows about 1245 to 1255, read by the second look, trickster_b_worker, by eye at 3x; the maker's first reading was x 908 to 946, y 1245 to 1255, which is too narrow): a flipped mark is a different mark; take them from the front only. (put right after the second look, 1:15 AM MT)
 - The facets and the white burst of the three heart crystals: the front shows their front faces only. What their backs look like is not known from any picture: UNKNOWN.
+- The small wire coil between the cone and the large pearl (front rows about 2455 to 2505, cols about 950 to 1010, by eye): a wound spiral; a spiral keeps its hand when seen from behind, the flipped picture shows it wrong-handed. The side view draws it as a ring with loops, not a spiral; take the coil from the front only. (put right after the second look, 1:13 AM MT)
 - Nothing else one-sided seen: crown, cone, pearls, collars and studs look the same from both sides as far as the front shows.
 
 ## What the side view cannot tell

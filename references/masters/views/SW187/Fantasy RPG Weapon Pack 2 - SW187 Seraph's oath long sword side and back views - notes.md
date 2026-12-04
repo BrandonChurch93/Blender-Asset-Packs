@@ -1,6 +1,6 @@
 # SW187 Seraph's oath long sword - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:25 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:15 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -34,7 +34,7 @@ Hand mends of `side_t1m` (MEASURED; done after placing, the take itself is uncha
 
 | take | prompt key | kept | why |
 |---|---|---|---|
-| side_t1 | `side` | yes, as `side_t1m` | a true side view at the first call: blade edge-on, three rings edge-on as bars, wings folded to one stack, pearl strings and wrap in place. `side_t1m` is the same take with the pink flare right of the heart gem cut away by hand (`SW187/mend_flare.py`). |
+| side_t1 | `side` | yes, as `side_t1m` | a true side view at the first call: blade edge-on, three rings as open ovals seen from a little above with the ground showing through each (put right after the second look, 1:13 AM MT; the line said "three rings edge-on as bars"), wings folded to one stack, pearl strings and wrap in place. `side_t1m` is the same take with the pink flare right of the heart gem cut away by hand (`SW187/mend_flare.py`). |
 | back_t1 | `back` (pilot) | no | pilot back take, dropped by decision: it is the front flipped left to right (MEASURED in the pilot), pearl strings and wrap spiral wrong-handed. Not an out file. |
 | back_t2 | `back2` (pilot) | no | pilot back take, dropped: again the front flipped. Not an out file. |
 
@@ -67,7 +67,7 @@ MEASURED from `profile.py` (px in the 2160x3840 picture), front width / side thi
 
 - Blade, rows 740 to 1640: 203 to 205 wide / 88 to 90 thick. STATED: too thick for a flat sword blade seen edge-on (about 0.44 of its width); the picture model's guess. Build the blade thin from the front's bevel lines, not from this number.
 - Blade towards the tip: rows 240, 340, 440, 540: 70, 122, 158, 181 wide / 47, 72, 81, 82 thick.
-- Three rings: seen edge-on as bars. Their heights and widths are right (see Numbers): 750/750, 592/593, 401/400 px. The bar thickness of a ring in the side view was not measured on its own (it merges with the blade and wing stack at the axis): UNKNOWN.
+- Three rings: drawn as open ovals seen from a little above, as in the front, not as bars. The ground shows through each, left and right of the blade: exact-ground patches at rows 1763 to 1791, 2029 to 2051 and 2276 to 2287 (MEASURED by the second look; my own count of the same patches gives rows 1764 to 1790, 2030 to 2049 and 2276 to 2286). (put right after the second look, 1:13 AM MT; the line said "seen edge-on as bars"). Their heights and widths are right (see Numbers): 750/750, 592/593, 401/400 px. The tube thickness of a ring in the side view was not measured on its own: UNKNOWN. The second look says it can be read where a ring stands free of the blade.
 - Wings: in the front up to 1,435 px across (row 2140); in the side view one stack 107 to 119 px thick (rows 2140 to 2540). STATED: believable as folded feather layers; the count of layers is the model's.
 - Heart gem block, row 2740: 614 wide in the front / 231 thick in the side view. The side view shows a round faceted stone standing out about 110 px on each side of the block: made up (the front shows one heart-shaped gem face; nothing says there is a second on the back).
 - Grip, rows 3140, 3240, 3340, 3440: 135, 133, 146, 135 wide / 131, 130, 144, 143 thick (side -3 % to +6 % of the front). Gated collars 149/148 and 149/151, pearl 149/149. Build the grip round at the front's width.
@@ -80,6 +80,8 @@ MEASURED from `profile.py` (px in the 2160x3840 picture), front width / side thi
 - Grip at row 3440 is 143 px in the side view against 135 in the front (+6 %); not a gated landmark. Take the front's width.
 - Cut-out: nothing bitten or shut found at full size. Soft edge as in Numbers.
 - Marks: no real writing, real rune or real emblem seen at full size in the side view.
+- The grip is the front again: the wrap, both pearl strings and the star charms sit at the same places and slant the same way as in the front (by eye, second look). So the side view does not show where the stars and pearls lie a quarter turn round the grip. (put right after the second look, 1:13 AM MT)
+- Two blue specks on the blade's right edge, rows 310 to 315 and 322 to 326, cols 1115 to 1117: 29 px in all by the second look's test, 26 px by my own test at the same rows and columns (MEASURED both). The front has no blue pixel by either test (MEASURED). A colour fault of the take; do not build from it. (put right after the second look, 1:13 AM MT)
 
 ## Do not mirror
 
@@ -91,6 +93,7 @@ The back column of the sheet is the approved front flipped by script. It is righ
 - The heart gem and its setting: the front shows one gem face. Whether the back has a gem, a plain plate or the same heart is not known from any picture: UNKNOWN, a design choice for Brandon or the modeller.
 - The feather layering of the wings: front layers lie over back layers; the flipped picture keeps the front's order.
 - Anything engraved or inlaid on the blade, rings or collars: take it from the front only; a flipped mark is a different mark.
+- The small gold star charms on the grip (front rows about 3010 to 3050 and 3330 to 3370, by eye, second look): which side of the grip each hangs on. The flipped picture puts each on the other side. (put right after the second look, 1:13 AM MT)
 
 ## What the side view cannot tell
 
@@ -98,7 +101,7 @@ The back column of the sheet is the approved front flipped by script. It is righ
 - Depth of gems and of anything set into a face: made up. Here: the round stone on each side of the heart block.
 - All engraving and marks in the side view: invented; take engraving from the front only.
 - Nothing is hidden in this view; the opposite side (90 degrees left) was not made, because the sword is the same on both edges in the front.
-- The bar thickness of the three rings: UNKNOWN (not measured on its own).
+- The tube thickness of the three rings: UNKNOWN (not measured on its own). (put right after the second look, 1:15 AM MT; the line said "bar thickness"; the rings are open ovals, not bars)
 
 ## Verdict
 

@@ -1,6 +1,6 @@
 # BD77 Harp great bow - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:41 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:14 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -22,7 +22,10 @@ Placed takes (MEASURED):
 | placed take | from | scale | weapon rows | across |
 |---|---|---|---|---|
 | side_t1 | BD77_side_t1.png | 1.3968 | 151-3686 | 1392-2159 |
+| side_t1_sh | BD77_side_t1.png | 1.3968 | 151-3686 | 1092-2034 (moved -300 columns by "shift_cols") |
 | side_t3 | BD77_side_t3.png | 1.3968 | 151-3684 | 1388-2054 |
+| side_t4_sh | BD77_side_t4.png | 1.3968 | 151-3685 | 1088-2036 (moved -300 columns by "shift_cols") |
+| side_t5_sh | BD77_side_t5.png | 1.3968 | 151-3684 | 1078-2036 (moved -300 columns by "shift_cols") |
 
 ## Takes
 
@@ -71,7 +74,7 @@ Looked at full size from top to bottom (by eye unless said). Four landmarks on t
 
 - GATE FAIL, grip: in the front the grip runs slanting, so each brass band covers a tall range of rows: upper band rows 1762 to 1885, lower band rows 2248 to 2385. The side view draws the grip as if the stave stood upright: two level bands, rows 1762 to 1822 and rows 2243 to 2332. The upper edges agree; the lower end of the grip is 53 px higher in the side view than in the front (1.5 % of the height, the line is 0.5 %). Take every grip height from the front.
 - Lost: the eight gold harp strings and their eight brass pins are not shown at all (the wording put them behind the bowstring).
-- Added: one small brass loop round the bowstring at about row 2460. The front has nothing there.
+- Added: one small brass loop round the bowstring at rows about 2505 to 2545, middle about 2525, cols about 1458 to 1490 (by eye on a ruled crop). The front has nothing there. (put right after the second look, 1:13 AM MT; the line said "at about row 2460"; the second look and my own look at a ruled crop agree on the new rows)
 - Brass rims: a thin brass rim down both edges of the strip, rows about 1260 to 1760, and a brass frame shaped like a U, rows about 2380 to 2690. They sit at the heights of the shoulder panel and of the short scroll below the grip, but their shapes are made up, and they show brass on both faces of the stave. The front shows one face only: whether the back face carries brass is UNKNOWN.
 - Volutes: both are shown edge-on with a brass edge on both sides. Same doubt: brass on the back face is UNKNOWN.
 - Hooks: in the front each brass hook sits on the limb's flank with the leather loop hung in it. The side view shows a brass saddle across the whole strip with the loop hanging under its middle. The shape is made up; the heights agree (upper loop lower end 727 / 724, lower loop top 3097 / 3097, by eye).

@@ -1,6 +1,6 @@
 # TR54 Masked sabre - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:32 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:14 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -93,6 +93,7 @@ The back column of the sheet is the approved front flipped by script. It is righ
 - The scratches on the diamond panel (groups of two or three strokes, wear marks): a flipped scratch is a different scratch, and whether the back has the same panel at all is UNKNOWN.
 - The scrollwork on the cap and on the pommel: flipped scrollwork is different scrollwork.
 - The slots of the bells: in the flipped picture they point the other way.
+- The nicks and scratches on the steel blade and its cutting edge (front rows about 350 to 1950, by eye): wear marks like those on the diamond panel; a flipped nick is a different nick, and what the back face carries is UNKNOWN. (put right after the second look, 1:13 AM MT)
 - Right to take from the flipped picture: the outline, and the places of the fangs, since the slot is open and the same fangs show from behind.
 
 ## What the side view cannot tell

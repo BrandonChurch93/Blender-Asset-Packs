@@ -1,6 +1,6 @@
 # BD191 Pride of lions hammer - side and back views - notes
 
-Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 12:46 AM Mountain Time.
+Stage 1, step 11: side view as a build aid, and the back as the front mirrored by script. Written Friday Dec 4, 2026, 1:14 AM Mountain Time.
 A build aid, not a final picture. Nothing published, committed or pushed.
 
 Labels: MEASURED = read from the files by a script or at full size; STATED = my reading or reasoning; UNKNOWN = not found out.
@@ -114,6 +114,7 @@ The back column of the sheet is the strict front flipped by script. It is right 
 - The two masks: the flip swaps left and right. Which mask roars with the full face of the approved picture must be taken from the approved picture, not from the back column.
 - The leaf inlay and the small pearl shapes on the hoops, the pearl panels and studs on the pole: whether the back of the drum and pole carries the same inlay is UNKNOWN.
 - The tassels: where each hangs.
+- The four tassel cords: each is a twisted red and gold cord (strict front, rows about 2100 to 2390, by eye). A twisted cord seen from behind twists the same way; the flipped picture shows the twist the wrong way. (put right after the second look, 1:13 AM MT)
 
 ## What the side view cannot tell
 
