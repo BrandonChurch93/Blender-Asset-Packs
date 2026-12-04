@@ -1,0 +1,162 @@
+{
+ "BDBG4A": {
+  "BD195": {
+   "mask_px": 22501,
+   "mean_diff": 9.65,
+   "p95_diff": 35.0,
+   "share_over_25": 8.71,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.459
+  },
+  "BD191": {
+   "mask_px": 67035,
+   "mean_diff": 19.58,
+   "p95_diff": 63.3,
+   "share_over_25": 25.52,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.284
+  },
+  "BD197": {
+   "mask_px": 85062,
+   "mean_diff": 14.58,
+   "p95_diff": 54.7,
+   "share_over_25": 16.8,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.318
+  },
+  "BD201": {
+   "mask_px": 17875,
+   "mean_diff": 20.03,
+   "p95_diff": 65.1,
+   "share_over_25": 26.64,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.224
+  },
+  "BD77": {
+   "mask_px": 30261,
+   "mean_diff": 17.27,
+   "p95_diff": 55.0,
+   "share_over_25": 22.5,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.286
+  },
+  "BD140": {
+   "mask_px": 22591,
+   "mean_diff": 11.91,
+   "p95_diff": 35.0,
+   "share_over_25": 11.24,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.3
+  },
+  "_sky_mean_diff": 28.1,
+  "_floor_mean_diff": 20.1,
+  "_floor_mean_rgb_BDBG4": [
+   38.7,
+   38.8,
+   43.5
+  ],
+  "_floor_mean_rgb_BDBG4A": [
+   49.0,
+   66.3,
+   65.0
+  ]
+ },
+ "BDBG4B": {
+  "BD195": {
+   "mask_px": 22501,
+   "mean_diff": 9.84,
+   "p95_diff": 34.7,
+   "share_over_25": 9.04,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.427
+  },
+  "BD191": {
+   "mask_px": 67035,
+   "mean_diff": 21.06,
+   "p95_diff": 68.3,
+   "share_over_25": 27.76,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.246
+  },
+  "BD197": {
+   "mask_px": 85062,
+   "mean_diff": 15.22,
+   "p95_diff": 54.3,
+   "share_over_25": 17.79,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.298
+  },
+  "BD201": {
+   "mask_px": 17875,
+   "mean_diff": 20.69,
+   "p95_diff": 67.0,
+   "share_over_25": 26.59,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.197
+  },
+  "BD77": {
+   "mask_px": 30261,
+   "mean_diff": 17.8,
+   "p95_diff": 57.0,
+   "share_over_25": 23.34,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.341
+  },
+  "BD140": {
+   "mask_px": 22591,
+   "mean_diff": 10.96,
+   "p95_diff": 32.7,
+   "share_over_25": 9.13,
+   "shift_px": [
+    0,
+    0
+   ],
+   "peak": 0.429
+  },
+  "_sky_mean_diff": 46.3,
+  "_floor_mean_diff": 25.6,
+  "_floor_mean_rgb_BDBG4": [
+   38.7,
+   38.8,
+   43.5
+  ],
+  "_floor_mean_rgb_BDBG4B": [
+   45.4,
+   73.8,
+   75.2
+  ]
+ }
+}

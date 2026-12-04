@@ -1,6 +1,6 @@
 # Backgrounds for the film: what Brandon has picked, and the new Bardic options
 
-December 4, 2026, 10:57 AM Mountain Time. Written by the Building chat.
+December 4, 2026, 10:57 AM Mountain Time. Written by the Building chat. Brought up to date December 4, 2026, 1:07 PM Mountain Time, with his word of 12:53 PM.
 
 Backgrounds and effects belong to the film only. They are never part of a downloaded weapon. Nothing here is a final picture and nothing here opens Stage 2: no kit, no film plan, Blender not opened.
 
@@ -30,15 +30,36 @@ The codes are those of the pictures in `references/drafts/` (the Generations cha
 | Sweetheart, the six revealed together | SW207 | Pink and white shooting stars behind the line-up | Picked |
 | Trickster, the six revealed together | TR274 | Violet smoke, hanging gold stars and moons, a fan of five spotlights | Picked |
 | Trickster, stand-out weapon T1 TR251 Harvest moon sabre | "the four lights shining down on it and the purple smoke behind it" | Read as TRFX74, the top right panel of that sheet | Picked in words; the code is my match and is asked back in the chat |
-| Bardic, the six revealed together | none | The existing pictures are all built on music notes; he wants more atmosphere | Open: options BDBG1 to BDBG8, `bardic-round-1/` |
-| Bardic, stand-out weapon | none, and the weapon is not named | | Open: options BDBG11 to BDBG18, `bardic-round-1/` |
+| Bardic, the six revealed together | none at 10:30 AM | The existing pictures are all built on music notes; he wants more atmosphere | Answered at 12:53 PM, below: BDBG4 |
+| Bardic, stand-out weapon | none at 10:30 AM, and the weapon was not named | | Answered at 12:53 PM, below: B1 BD195 Eclipse staff with BDBG15 |
 
 - "the rainbow seminar ... direction A" is read as S4 SW127 Prism scimitar with recut blade A, which he approved on December 4, 12:16 AM. Nothing changes.
 - "fortunately" is read as "unfortunately".
 - The sheet he asked for, all three sets side by side with what is approved: `../Fantasy RPG Weapon Pack 2 - Approved weapons of all three sets - 3995x2088.jpg`, made in code by `../tools/three-packs/make_three_packs.py` from the approved pictures.
 
+## Brandon's word on the Bardic set
+
+December 4, 2026, 12:53 PM Mountain Time, in the Building chat (voice-typed, as written):
+
+> "For the main weapon of the Bardick set, I do want to do the eclipse staff and I think for the eclipse staff it's background effect should be the actual eclipse BDBG15
+>
+> Then for the whole set, the background effect could be BDBG for Aurora of song I particularly like the reflections on the ground, but I think the Aurora could probably look a little bit cooler
+>
+> Next, I don't see the different versions of the eclipse staff so I can't approve one of the other yet"
+
+How it is read:
+
+| Where it plays | Brandon's pick | What the picture shows | Standing |
+|---|---|---|---|
+| Bardic, main weapon B1 BD195 Eclipse staff | BDBG15 | The staff's head sits inside a black disc with a gold corona and long fine rays; the corona is mirrored in the floor | Picked. The staff itself is not approved until he picks its shaft |
+| Bardic, the six revealed together | BDBG4 ("BDBG for" is read as BDBG four; he names it: Aurora of song) | Five ribbons of light with small notes across a starry sky, a faint aurora, a mirroring floor | Picked, with one change asked: a cooler-looking aurora, the floor reflections kept. Two strengths of that change are in `bardic-round-2/` (BDBG4A, BDBG4B); which one, or BDBG4 as it is, is open |
+
+- "cooler" is read as better looking, not as colder in colour.
+- "the different versions of the eclipse staff": the two shaft versions were shown on December 3 only as a small sheet of the marks. They are now shown whole and enlarged, every mark named: `../Fantasy RPG Weapon Pack 2 - B1 BD195 Eclipse staff shaft version A and version B - 3854x2068.jpg`, made in code by `../tools/staff-ab/make_ab_sheet.py` from the two existing pictures. Nothing was generated for it.
+- BDBG15 was made with the staff in shaft version B as a stand-in. The weapons in every background picture are stand-ins; in the film the built model stands there, with whichever shaft he picks.
+
 ## Open with Brandon
 
-- Is TRFX74, top right panel, the four-lights effect he means?
-- Which Bardic weapon is the stand-out, which background plays behind the Bardic set and which behind that weapon.
-- Still open from before: B1 BD195 Eclipse staff, shaft A or B.
+- B1 BD195 Eclipse staff: shaft version A or B. Until then the staff is not approved and the pack stands at 17 of 18.
+- The aurora behind the Bardic set: BDBG4 as it is, BDBG4A or BDBG4B.
+- Is TRFX74, top right panel, the four-lights effect he means for the Harvest moon sabre? Not answered yet.

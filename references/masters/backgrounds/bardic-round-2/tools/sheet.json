@@ -1,0 +1,36 @@
+{
+ "stamp": "December 4, 2026, 1:04 PM Mountain Time",
+ "sheet": "Fantasy RPG Weapon Pack 2 - Bardic backgrounds round 2 BDBG4 Aurora of song as picked and two stronger auroras - 2628x2100.jpg",
+ "pictures": [
+  {
+   "code": "BDBG4",
+   "use": "As you picked it",
+   "caption": "Five ribbons with small notes cross a starry sky. A faint aurora hangs on the right."
+  },
+  {
+   "code": "BDBG4A",
+   "use": "Smaller step",
+   "caption": "Two tall green and teal curtains with blue-violet tops hang across the sky."
+  },
+  {
+   "code": "BDBG4B",
+   "use": "Larger step",
+   "caption": "Rayed emerald, teal and violet curtains fill the sky, with a burst of rays high in the middle."
+  }
+ ],
+ "measured": [
+  "MEASURED by code against BDBG4 as picked",
+  "No weapon moved: 0 px in both, all six.",
+  "Sky outside the weapons, mean colour change of 255: 28 in A, 46 in B. B is the larger change.",
+  "Floor, mean red, green, blue of 255: 39, 39, 44 as picked; 49, 66, 65 in A; 45, 74, 75 in B.",
+  "Inside the weapons, mean colour change 10 to 21 of 255 in both: the stand-in weapons were redrawn in light and fine detail."
+ ],
+ "by_eye": [
+  "BY EYE at full size",
+  "A reads partly as hanging cloth: smooth sheets with bright folded hems near the floor and one hard straight edge at the upper right.",
+  "B reads as northern lights: fine upright rays with soft edges.",
+  "The seven notes (one a beamed pair) and the treble clef are in the same places in both; none added, none lost. The floor still mirrors ribbons and weapons in both, and now the aurora too."
+ ],
+ "named": "Named: all three carry the seven music notes and the treble clef that were asked for in round 1. The bell's band of small raised notes belongs to the approved bell; it is redrawn a little differently in each. The staff's shaft marks are redrawn stand-ins about 20 px tall: in BDBG4 the third reads like a small letter E; in A and B they are a ring over a bar, a crescent, a ring over a bar and a plain oval that can read as a zero or the letter O. The small dark spiked shape on the bottom edge under the bell is the floor reflection of the flail's spiked ball, in all three. Nothing else reads as writing.",
+ "stand_in": "The weapons in these pictures are stand-ins redrawn by the picture model from the approved pictures, not the designs. In the film the built models stand here."
+}

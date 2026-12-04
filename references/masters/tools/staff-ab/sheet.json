@@ -1,0 +1,56 @@
+{
+ "file": "Fantasy RPG Weapon Pack 2 - B1 BD195 Eclipse staff shaft version A and version B - 3854x2068.jpg",
+ "size": [
+  3854,
+  2068
+ ],
+ "stamp": "December 4, 2026, 1:05 PM Mountain Time",
+ "differing_box": [
+  1038,
+  2219,
+  1119,
+  2694
+ ],
+ "differing_px": 36032,
+ "picture_px": 8294400,
+ "staff_box": [
+  166,
+  151,
+  1993,
+  3687
+ ],
+ "mark_rows": [
+  [
+   2235,
+   2313
+  ],
+  [
+   2355,
+   2441
+  ],
+  [
+   2479,
+   2558
+  ],
+  [
+   2597,
+   2677
+  ]
+ ],
+ "whole_scale": 0.441,
+ "zoom_scale": 3.0303,
+ "names": {
+  "A": [
+   "like the fehu rune",
+   "the othala rune",
+   "a short bar",
+   "like the uruz rune"
+  ],
+  "B": [
+   "a sun over a wave",
+   "a crescent moon",
+   "sound spreading from a dot",
+   "an eclipse ring, a dot above and below"
+  ]
+ }
+}
