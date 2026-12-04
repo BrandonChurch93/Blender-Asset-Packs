@@ -4,9 +4,9 @@ Step 11 of the brief: after approval, side and back views of each weapon as buil
 
 ## Where it stands
 
-December 4, 2026, 12:40 AM Mountain Time.
+December 4, 2026, 12:41 AM Mountain Time.
 
-- 11 of the 17 approved weapons have their side view here, each in its own folder with the sheet of the three views and the notes. The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).
+- 12 of the 17 approved weapons have their side view here, each in its own folder with the sheet of the three views and the notes. The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).
 - B1 BD195 Eclipse staff is not approved yet (Brandon has not chosen its shaft) and has no views.
 - The two-weapon pilot is in `pilot/`, unchanged. SW187 and TR287 were made again in the final format without new picture calls.
 
@@ -21,7 +21,7 @@ December 4, 2026, 12:40 AM Mountain Time.
 | BD191 B2 Pride of lions hammer | not yet | in work | |
 | BD197 B3 Cathedral bell flail | `BD197/` | PASS: 7 landmarks, largest row offset +0.49 % (bell rim, just inside the line: the front shows the bell a little from below), largest round-width offset -0.2 % | Only the head is turned a quarter turn; haft and chain are the front again. Rope, knot and both tassels are missing; the lion seen from the yoke's end reads as sitting upright (take both lions from the front); the end plate is invented; yoke depth 259 to 268 px is a guess; the bell is round, so the side adds little |
 | BD201 B4 Lion's fanfare hand cannon | `BD201/` | NOT PASSED: 3 of 6 landmarks are off by more than 0.5 % of the length (piston 1 cap -0.90 %, piston 2 cap -0.62 %, ear +0.85 %; all read by eye, good to about 15 px); no round part could be gated. Best of 8 takes, kept and named as failed | A top view, because the weapon lies in its picture. Use it only for the outline from above of grip, valve block, coil and lion's head; take every place along the length from the front. Piston caps (silver domes), windows on both sides, the clef (flat scroll pieces and a strip), pearl inlay on both sides and all engraving are made up; blade, trigger and guard are hidden |
-| BD77 B5 Harp great bow | not yet | in work | |
+| BD77 B5 Harp great bow | `BD77/` | NOT PASSED: 1 of 9 landmarks fails, the lower grip band's bottom edge (front row 2385, side row 2332, -1.50 %): the grip runs slanting in the front and upright in the side take. The other eight pass (largest +0.28 %), round widths within 2.1 %. Best of 5 takes, kept and named as failed | Use it for two things only: the stave's thickness (93 to 168 px, a guess) and the arrow head's thickness. Take every grip height from the front. All eight harp strings and their pins are missing; a brass loop on the bowstring, a brass rim and a U-shaped frame are made up; the arrow's feathers were not turned and its place means nothing |
 | BD140 B6 Treble-clef great sword | `BD140/` | One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; every rigid part passes (largest row offset +0.25 %, neck 77/74, ball 216/218). Taken by the lead with the fail named, the gate not changed | The clef is drawn as two brass plates, one in front of and one behind the blade; its depth and layout are made up and differed in all five takes. Blade 24 to 71 px thick is a guess; the ring under the ball is drawn face-on; five cords on the tassel skirt in the front, three here |
 | TR251 T1 Harvest moon sabre | `TR251/` | PASS: 9 landmarks, largest row offset +0.42 % (teeth line, read by eye), largest round-width offset 0.5 % | A floating second star was cut out by hand (mend.py, named in the notes); the head-on face with two eyes, a steel point on top, a stub above the guard and a slotted pommel knob are made up; blade thickness and the cutting edge's section cannot be told |
 | TR287 T2 Carousel charger war axe | `TR287/` | PASS: 10 landmarks, largest row offset -0.17 % (grip top collar), largest round-width offset +4.0 % (neck above the end bell, 50/52 px) | The axe blade is not shown (it points away behind the head), so its thickness cannot be told; a dark spike right of the forelock and the chest engraving (its cap close to a fleur-de-lis) are made up; the reins are drawn as two bell strings; the ribbons are a made-up left-right pair |
@@ -50,5 +50,5 @@ MEASURED by the worker and checked again by the lead on December 4, 2026, 12:04 
 ## Files
 
 - `pilot/`: the pilot record, unchanged.
-- Beside this file, per weapon, when made: the side view (2160x3840 PNG), one sheet of front, side and mirrored front with the landmark rows, and notes.
+- One folder per weapon, named by its code (`SW184/`, `BD77/` and so on). In it: the side view (2160x3840 PNG; the hand cannon has a top view, 3840x2160), one sheet of front, side and mirrored front with the landmark rows, and the notes. When made, the same folder also holds the front view at a higher resolution and its outline masks.
 - `../tools/views/`: the worker's scripts (cut-out, placing, landmarks, sheet). Working scripts with the paths of the Building chat's machine in them.
