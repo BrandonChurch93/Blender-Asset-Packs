@@ -1,6 +1,6 @@
 Fantasy RPG Weapon Pack 2 - T2 TR287 Carousel charger war axe - prompt for the final picture
 
-Written December 3, 2026, 6:12 PM Mountain Time by masters.py.
+Written December 3, 2026, 6:14 PM Mountain Time by masters.py.
 
 Picture model: nano_banana_pro (the model the close-ups were made with).
 Source: references/drafts/round-5/clean/TR287 - Chess-knight war axe Carousel charger close-up sheet.jpg
@@ -13,7 +13,7 @@ Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey b
 
 The weapon's own sentence in that prompt: "The handle grip at the bottom is a plain round bar wrapped in wide slanting bands of bright purple cloth and near-black cloth with a fine woven grain and no stitching; it keeps exactly the width, the position and the band layout it has in image 1."
 
-Until 4:30 PM Mountain Time the prompt had no own sentence for this weapon. It was changed after a misreading came back in the takes. Takes rendered with that wording: TR287_s1_t1.png, TR287_s2_t1.png, TR287_s3_t1.png, TR287_s4_t1.png, TR287_s4_t2.png, TR287_s5_t1.png, TR287_s6_t1.png, TR287_s6_t2.png.
+Until 4:30 PM Mountain Time the prompt had no own sentence for this weapon. It was changed after a misreading came back in the takes. Takes rendered with that wording: TR287_s1_t1.png, TR287_s2_t1.png, TR287_s4_t1.png, TR287_s4_t2.png, TR287_s5_t1.png, TR287_s6_t1.png, TR287_s6_t2.png.
 
 Cut-out settings set by hand for this weapon after the check of all 19 cut-outs (points in close-up pixels; see matte.py):
   keep_polys: 1 set; air_seeds: 1 set
