@@ -7,6 +7,9 @@ No picture model here. The take is cut out with the pack's matte tool (matte.py,
 its top and bottom rows are the front picture's top and bottom rows, and set on flat grey RGB 110,110,112.
 Left to right: the back view is set where it overlaps the mirrored front best (rows fixed); the side view is set with the
 middle of its lowest tenth (grip end / pommel) on the column where the front has it.
+Optional "shift_cols": n in landmarks/<CODE>.json moves a side or top view n columns sideways (minus = left, plus = right), for a weapon
+whose side view is much wider on one side of the axis than the canvas has room for (a bow with its arrow). Rows and scale do not change. The record
+says how many columns and pixels fell off the canvas ("off_canvas") and place.py prints a WARNING if any did.
 Writes work/<view>_<take>.png (placed picture), work/<view>_<take>_mask.png, work/<view>_<take>.json.
 """
 import sys, os, glob, json
@@ -70,6 +73,10 @@ def main(code, view, take, k_doubt=8.0, tag='', seeds=''):
             c = np.where(lo.any(0))[0]; return (c[0] + c[-1]) / 2.0
         dx = int(round(axis(fm) - axis(bm)))
         if vcommon.landscape(code): dx = int(round(W / 2.0 - (cols[0] + cols[-1]) / 2.0))   # top view of a lying weapon: set on the canvas's middle line
+    shift = 0 if view in ('back', 'front') else int(vcommon.settings(code).get('shift_cols', 0))   # "shift_cols": n in landmarks/<CODE>.json moves a side or top view n columns (minus = left)
+    dx += shift
+    lost_l, lost_r = max(0, -(int(cols[0]) + dx)), max(0, int(cols[-1]) + dx - (W - 1))   # columns of the cut-out that fall off the canvas
+    lost_px = int(bm[:, :max(0, -dx)].sum() + bm[:, max(0, W - dx):].sum())
     can, ca = put(dx)
     wm = cv2.dilate((ca > 0.02).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
     can[~wm] = G
@@ -81,11 +88,15 @@ def main(code, view, take, k_doubt=8.0, tag='', seeds=''):
                front_rows=[ft, fb], view_rows=list(rows(mask)), view_cols=[int(np.where(mask.any(0))[0][0]), int(np.where(mask.any(0))[0][-1])],
                front_cols=[int(np.where(fm.any(0))[0][0]), int(np.where(fm.any(0))[0][-1])],
                ground_px_not_exact=int(off.sum()), canvas=[int(can.shape[1]), int(can.shape[0])],
+               shift_cols=shift, off_canvas=dict(cols_left=lost_l, cols_right=lost_r, px=lost_px),
                k_doubt=float(k_doubt), air_seeds=seeds, matte={k: v for k, v in info.items() if k in ('air_frac', 'holes', 'leak_into_core')})
     if view == 'back':
         rec['iou_with_mirrored_front'] = iou(mask, fm[:, ::-1]); rec['iou_with_front_not_mirrored'] = iou(mask, fm)
     json.dump(rec, open(d + 'work/' + name + '.json', 'w'), indent=1)
     print(json.dumps(rec))
+    if lost_px:
+        print('WARNING: %d px of the weapon fall off the canvas (%d columns off the left edge, %d off the right). The placed view is cut there. '
+              'Set "shift_cols": n in landmarks/%s.json (minus moves the view left, plus right; now %d) and run place.py again.' % (lost_px, lost_l, lost_r, code, shift))
 
 if __name__ == '__main__':
     main(*sys.argv[1:7])   # optional: k_doubt (default 8, the matte tool's own default), a tag added to the output name,

@@ -28,7 +28,8 @@ o = ['# %s %s - %s and back views - notes' % (code, vcommon.name_of(code), view)
 recs = sorted(f for f in glob.glob(V + code + '/work/*_t*.json'))
 o += ['Placed takes (MEASURED):', '', '| placed take | from | scale | weapon %ss | across |' % rc, '|---|---|---|---|---|']
 for f in recs:
-    j = json.load(open(f)); o.append('| %s | %s | %.4f | %d-%d | %d-%d |' % (os.path.basename(f)[:-5], j['take'], j['scale'], j['view_rows'][0], j['view_rows'][1], j['view_cols'][0], j['view_cols'][1]))
+    j = json.load(open(f)); o.append('| %s | %s | %.4f | %d-%d | %d-%d%s |' % (os.path.basename(f)[:-5], j['take'], j['scale'], j['view_rows'][0], j['view_rows'][1], j['view_cols'][0], j['view_cols'][1],
+        (' (moved %+d columns by "shift_cols")' % j['shift_cols'] if j.get('shift_cols') else '') + (' **CUT at the canvas edge: %d px lost**' % j['off_canvas']['px'] if j.get('off_canvas', {}).get('px') else '')))
 for f in recs:
     j = json.load(open(f)); h = j.get('hand_mend')
     if h and os.path.basename(f)[:-5] == cfg['side']:

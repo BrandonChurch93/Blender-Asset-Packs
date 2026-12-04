@@ -176,5 +176,16 @@
    "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side view - 2160x3840.png",
    "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet strict front view - 2160x3840.png"
   ]
+ },
+ "SW216": {
+  "name": "Rose in bloom great axe",
+  "gate": "NOT PASSED: 2 of 5 landmarks fail, the crystal bud's widest row (380 / 418, +1.07 %: the bud is nearly as wide over all those rows, so the row is weakly fixed; its width agrees, 283 / 284) and the blade tips at the bottom (1805 / 1768, -1.05 %, read by eye: the edge is 37 px short). The other three pass (largest -0.20 %), round widths within -1.4 %. Best of 5 takes, mended by hand, kept and named as failed",
+  "cautions": "The picture model drew the two rose blade faces again beside the edge-on view in all five takes; they were cut out by hand, and holes in the dark steel of the edge (22,989 px that the cut-out had taken for ground) were filled from the same take: 14 hand-mend lines in the notes. Use it for the bud, haft, collars, grip and end crystal from the side and for the thickness of the head (163 to 230 px, the model's guess). The blade's edge shape (ridge, plates, point) is the model's; the heart is not seen and its depth is not known; the two leaves under the bud and one by the haft are not shown; the stem winds differently",
+  "published": "December 4, 1:00 AM",
+  "files": [
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe front, side and back views - 3670x2076.jpg",
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side and back views - notes.md",
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view - 2160x3840.png"
+  ]
  }
 }
