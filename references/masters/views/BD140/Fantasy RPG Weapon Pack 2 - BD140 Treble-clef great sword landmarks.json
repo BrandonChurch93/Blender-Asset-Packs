@@ -11,7 +11,7 @@
   112
  ],
  "length_runs_along": "rows",
- "gate": "One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; every rigid part passes (largest row offset +0.25 %, neck 77/74, ball 216/218). Taken by the lead with the fail named, the gate not changed",
+ "gate": "NOT PASSED: 1 of 7 landmarks fails, the width of the tassel skirt, a soft hanging part: 109 px in the front, 117 px in the side (+7.3 %; the line is 5 %). The six other landmarks and the two ends pass: largest row offset +0.25 % (the tassel skirt's own row), next -0.23 % (clef top, read by eye); neck 77/74, ball 216/218. Kept by the lead with the fail named, the gate not changed",
  "cautions": "The clef is drawn as two brass plates, one in front of and one behind the blade; its depth and layout are made up and differed in all five takes. Blade 24 to 71 px thick is a guess; the ring under the ball is drawn face-on; five cords on the tassel skirt in the front, three here",
  "side_view_take": "side_t2",
  "strict_front_take": null,

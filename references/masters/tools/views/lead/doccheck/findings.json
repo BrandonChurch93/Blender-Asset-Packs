@@ -1,26 +1,12 @@
 {
- "run": "Dec 4 2:32 AM",
+ "run": "Dec 4 2:34 AM",
  "findings": [
-  {
-   "code": "BD140",
-   "check": 3,
-   "weight": 2,
-   "where": "BD140 landmarks.json",
-   "text": "\"gate\" is not status.json's gate line: published \"One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; ...\" | status \"NOT PASSED: 1 of 7 landmarks fails, the width of the tassel skirt, a soft hanging part: 109 px in th...\""
-  },
   {
    "code": "BD140",
    "check": 6,
    "weight": 0,
    "where": "BD140 notes:150",
    "text": "for reading: \"367 px at rows 2991 to 3012, cols 1118 to 1144\": the published picture now holds 305 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
-  },
-  {
-   "code": "BD195",
-   "check": 3,
-   "weight": 1,
-   "where": "BD195 landmarks.json",
-   "text": "\"cautions\" is not status.json's line: published \"Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o...\" | status \"Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o...\""
   },
   {
    "code": "BD195",
@@ -73,6 +59,13 @@
   },
   {
    "code": "BD195",
+   "check": 6,
+   "weight": 0,
+   "where": "BD195 notes:310",
+   "text": "for reading: \"6,255 px of exact ground joined edge to edge, rows 705 to 1141, cols 1104 to 1123\": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
+  },
+  {
+   "code": "BD195",
    "check": 7,
    "weight": 0,
    "where": "views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json:1",
@@ -122,13 +115,6 @@
   },
   {
    "code": "TR157",
-   "check": 2,
-   "weight": 0,
-   "where": "views/TR157/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front, side and back views - 3670x2076.jpg",
-   "text": "for reading: the sheet (Dec 4 1:16 AM) is older than the kept take's file mw/views/TR157/work/side_t1f.png (Dec 4 1:20 AM); by time only, the take may have been written again with the same bytes"
-  },
-  {
-   "code": "TR157",
    "check": 6,
    "weight": 0,
    "where": "TR157 notes:98",
@@ -149,116 +135,11 @@
    "text": "for reading: \"1,279 px lies there, rows 856 to 949, cols 1301 to 1339\": the published picture now holds 1045 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done)"
   },
   {
-   "code": "TR54",
-   "check": 5,
-   "weight": 1,
-   "where": "status.json TR54 published",
-   "text": "\"published December 4, 12:33 AM\" but Masked sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 12:40 AM: copied in later without a new line in status.json?"
-  },
-  {
-   "code": "TR54",
-   "check": 5,
-   "weight": 1,
-   "where": "status.json TR54 published",
-   "text": "\"published December 4, 12:33 AM\" but Masked sabre side view - 2160x3840.png carries the time Dec 4 12:40 AM: copied in later without a new line in status.json?"
-  },
-  {
    "code": "TR94",
    "check": 3,
    "weight": 0,
    "where": "status.json TR94 gate",
    "text": "for reading: \"+4.7 %\" is not an offset of the kept take's gate table (history, or stale?): \"... stud tips in the side view against 1143 px tall in the strict front (+4.7 %, a hand measure, ju...\""
-  },
-  {
-   "code": "BD140",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/BD140/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Treble-clef great sword front, side and back views - 3670x2076.jpg (published 519898 bytes Dec 4 12:25 AM, source 519763 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "BD191",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/BD191/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Pride of lions hammer front, side and back views - 4750x2076.jpg (published 1126927 bytes Dec 4 12:45 AM, source 1127042 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "BD195",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/BD195/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Eclipse staff front, side and back views - 3670x2076.jpg (published 745185 bytes Dec 4 2:09 AM, source 745377 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "BD197",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/BD197/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Cathedral bell flail front, side and back views - 3670x2076.jpg (published 974713 bytes Dec 4 12:30 AM, source 975024 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "SW127",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/SW127/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Prism scimitar front, side and back views - 3670x2076.jpg (published 571470 bytes Dec 4 12:49 AM, source 573276 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "SW184",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/SW184/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Archangel scythe front, side and back views - 3670x2076.jpg (published 674099 bytes Dec 4 12:25 AM, source 674514 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "SW218",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/SW218/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Triple heart flail front, side and back views - 3670x2076.jpg (published 871529 bytes Dec 4 12:30 AM, source 871772 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "TR157",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/TR157/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Mirror-shard daggers front, side and back views - 3670x2076.jpg (published 790408 bytes Dec 4 1:16 AM, source 796762 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "TR251",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/TR251/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Harvest moon sabre front, side and back views - 3670x2076.jpg (published 800828 bytes Dec 4 12:27 AM, source 803121 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "TR284",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/TR284/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Spring trap great maul front, side and back views - 3670x2076.jpg (published 711775 bytes Dec 4 1:21 AM, source 712612 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "TR287",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/TR287/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Carousel charger war axe front, side and back views - 3670x2076.jpg (published 855742 bytes Dec 4 12:29 AM, source 857718 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "TR54",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/TR54/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Masked sabre front, side and back views - 3670x2076.jpg (published 785364 bytes Dec 4 12:40 AM, source 786406 bytes Dec 4 2:30 AM)"
-  },
-  {
-   "code": "TR94",
-   "check": 1,
-   "weight": 2,
-   "where": "mw/views/TR94/out/",
-   "text": "1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Strongman's great mallet front, side and back views - 4750x2076.jpg (published 908503 bytes Dec 4 1:17 AM, source 910236 bytes Dec 4 2:30 AM)"
   },
   {
    "code": "README",
@@ -285,7 +166,7 @@
  "summary": {
   "BD140": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.33,
     10
@@ -310,12 +191,12 @@
     4,
     4
    ],
-   "published": "December 4, 12:27 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 1
   },
   "BD191": {
    "files": 14,
-   "same": 13,
+   "same": 14,
    "sheet_panel": [
     0.8,
     15
@@ -346,12 +227,12 @@
     3,
     3
    ],
-   "published": "December 4, 12:48 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 0
   },
   "BD195": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.34,
     11
@@ -374,14 +255,14 @@
    "word": "NOT PASSED",
    "stamps": [
     4,
-    8
+    9
    ],
-   "published": "December 4, 2:23 AM",
-   "boxes": 2
+   "published": "December 4, 2:32 AM",
+   "boxes": 3
   },
   "BD197": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     1.16,
     17
@@ -406,7 +287,7 @@
     4,
     1
    ],
-   "published": "December 4, 12:31 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 0
   },
   "BD201": {
@@ -470,7 +351,7 @@
   },
   "SW127": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.35,
     12
@@ -495,12 +376,12 @@
     4,
     1
    ],
-   "published": "December 4, 12:51 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 0
   },
   "SW184": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.34,
     13
@@ -525,7 +406,7 @@
     3,
     5
    ],
-   "published": "December 4, 12:26 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 1
   },
   "SW187": {
@@ -620,7 +501,7 @@
   },
   "SW218": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     1.13,
     25
@@ -645,12 +526,12 @@
     4,
     8
    ],
-   "published": "December 4, 12:31 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 0
   },
   "TR157": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.69,
     14
@@ -675,12 +556,12 @@
     5,
     4
    ],
-   "published": "December 4, 1:31 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 2
   },
   "TR251": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.64,
     15
@@ -705,12 +586,12 @@
     4,
     3
    ],
-   "published": "December 4, 12:28 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 0
   },
   "TR284": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.7,
     14
@@ -735,12 +616,12 @@
     5,
     1
    ],
-   "published": "December 4, 1:31 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 2
   },
   "TR287": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.89,
     16
@@ -765,12 +646,12 @@
     4,
     0
    ],
-   "published": "December 4, 12:30 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 0
   },
   "TR54": {
    "files": 11,
-   "same": 10,
+   "same": 11,
    "sheet_panel": [
     0.56,
     14
@@ -795,12 +676,12 @@
     4,
     3
    ],
-   "published": "December 4, 12:33 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 1
   },
   "TR94": {
    "files": 14,
-   "same": 13,
+   "same": 14,
    "sheet_panel": [
     0.79,
     14
@@ -831,7 +712,7 @@
     5,
     1
    ],
-   "published": "December 4, 1:31 AM",
+   "published": "December 4, 2:32 AM",
    "boxes": 0
   }
  }

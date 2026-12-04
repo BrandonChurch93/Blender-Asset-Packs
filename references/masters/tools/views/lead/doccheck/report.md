@@ -1,6 +1,6 @@
 # Words against files: the published side views
 
-Made by `doccheck.py` (trickster_a_worker). Clock at the run: **Dec 4 2:32 AM, 2026, Mountain Time** (MEASURED, the machine's clock in America/Boise).
+Made by `doccheck.py` (trickster_a_worker). Clock at the run: **Dec 4 2:34 AM, 2026, Mountain Time** (MEASURED, the machine's clock in America/Boise).
 
 Scope: `wap2/references/masters/views/README.md` and the 18 weapon folders, against `mw/views/lead/status.json`, `mw/views/landmarks/<CODE>.json`, `<CODE>/work/landmarks_out.json` (and `landmarks_strict_out.json`), `<CODE>/out/`, `<CODE>/work/`, `profiles/out/<CODE>/`, `outlines/out/<CODE>/`. Left out: `outlines/README.md`, `mw/hires/`, `pilot/`. Nothing was changed; no view tool was run. In scope under its label: BD195, whose front is NOT APPROVED (front and label from `mw/views/fronts_not_approved.json`); the script asks that the notes, the published landmarks.json and the README say so, flags "approved" said of it, and flags any file of it in `references/approved/`.
 
@@ -12,56 +12,50 @@ Weights: **3** a file, a take or a verdict is wrong; **2** a number or a named f
 
 | weapon | files | same bytes as source | kept take | gate files | 1 bytes | 2 take | 3 gate | 4 names | 5 times | 6 stale | 7 rules |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BD140 | 11 | 10 | `side_t2` | side FAIL, 1 of 7 failed | **1** | OK | **1** | OK | OK | OK (+1 to read) | OK |
-| BD191 | 14 | 13 | `side_t1`, strict `front_t2` | side PASS, 0 of 7 failed; strict PASS | **1** | OK | OK | OK | OK | OK | OK |
-| BD195 | 11 | 10 | `side_t9` | side FAIL, 1 of 9 failed | **1** | OK | **1** (+1 to read) | OK (+4 to read) | OK | OK (+2 to read) | OK (+3 to read) |
-| BD197 | 11 | 10 | `side_t2` | side PASS, 0 of 7 failed | **1** | OK | OK | OK | OK | OK | OK |
+| BD140 | 11 | 11 | `side_t2` | side FAIL, 1 of 7 failed | OK | OK | OK | OK | OK | OK (+1 to read) | OK |
+| BD191 | 14 | 14 | `side_t1`, strict `front_t2` | side PASS, 0 of 7 failed; strict PASS | OK | OK | OK | OK | OK | OK | OK |
+| BD195 | 11 | 11 | `side_t9` | side FAIL, 1 of 9 failed | OK | OK | OK (+1 to read) | OK (+4 to read) | OK | OK (+3 to read) | OK (+3 to read) |
+| BD197 | 11 | 11 | `side_t2` | side PASS, 0 of 7 failed | OK | OK | OK | OK | OK | OK | OK |
 | BD201 | 11 | 11 | `top_t3` | side FAIL, 3 of 6 failed | OK | OK | OK | OK | OK | OK | OK |
 | BD77 | 11 | 11 | `side_t3` | side FAIL, 1 of 9 failed | OK | OK | OK | OK | OK | OK | OK |
-| SW127 | 11 | 10 | `side_t5` | side PASS, 0 of 7 failed | **1** | OK | OK | OK | OK | OK | OK |
-| SW184 | 11 | 10 | `side_t4` | side PASS, 0 of 6 failed | **1** | OK | OK | OK | OK | OK | OK |
+| SW127 | 11 | 11 | `side_t5` | side PASS, 0 of 7 failed | OK | OK | OK | OK | OK | OK | OK |
+| SW184 | 11 | 11 | `side_t4` | side PASS, 0 of 6 failed | OK | OK | OK | OK | OK | OK | OK |
 | SW187 | 11 | 11 | `side_t1m` | side PASS, 0 of 6 failed | OK | OK | OK | OK | OK | OK | OK |
 | SW190 | 11 | 11 | `side_t8` | side PASS, 0 of 9 failed | OK | OK | OK (+2 to read) | OK | OK | OK (+2 to read) | OK |
 | SW216 | 11 | 11 | `side_t3mf` | side FAIL, 2 of 5 failed | OK | OK | OK | OK | OK | OK | OK |
-| SW218 | 11 | 10 | `side_t3s` | side PASS, 0 of 7 failed | **1** | OK | OK | OK | OK | OK | OK |
-| TR157 | 11 | 10 | `side_t1f` | side PASS, 0 of 18 failed | **1** | OK (+1 to read) | OK | OK | OK | OK (+2 to read) | OK |
-| TR251 | 11 | 10 | `side_t5m` | side PASS, 0 of 9 failed | **1** | OK | OK | OK | OK | OK | OK |
-| TR284 | 11 | 10 | `side_t1f` | side FAIL, 2 of 11 failed | **1** | OK | OK | OK | OK | OK (+1 to read) | OK |
-| TR287 | 11 | 10 | `side_t4` | side PASS, 0 of 10 failed | **1** | OK | OK | OK | OK | OK | OK |
-| TR54 | 11 | 10 | `side_t3` | side PASS, 0 of 9 failed | **1** | OK | OK | OK | **2** | OK | OK |
-| TR94 | 14 | 13 | `side_t2`, strict `front_t1` | side PASS, 0 of 10 failed; strict PASS | **1** | OK | OK (+1 to read) | OK | OK | OK | OK |
+| SW218 | 11 | 11 | `side_t3s` | side PASS, 0 of 7 failed | OK | OK | OK | OK | OK | OK | OK |
+| TR157 | 11 | 11 | `side_t1f` | side PASS, 0 of 18 failed | OK | OK | OK | OK | OK | OK (+2 to read) | OK |
+| TR251 | 11 | 11 | `side_t5m` | side PASS, 0 of 9 failed | OK | OK | OK | OK | OK | OK | OK |
+| TR284 | 11 | 11 | `side_t1f` | side FAIL, 2 of 11 failed | OK | OK | OK | OK | OK | OK (+1 to read) | OK |
+| TR287 | 11 | 11 | `side_t4` | side PASS, 0 of 10 failed | OK | OK | OK | OK | OK | OK | OK |
+| TR54 | 11 | 11 | `side_t3` | side PASS, 0 of 9 failed | OK | OK | OK | OK | OK | OK | OK |
+| TR94 | 14 | 14 | `side_t2`, strict `front_t1` | side PASS, 0 of 10 failed; strict PASS | OK | OK | OK (+1 to read) | OK | OK | OK | OK |
 | README | - | - | - | - | OK | OK | OK | OK (+1 to read) | OK | OK (+1 to read) | OK (+1 to read) |
 
 Read by the script: 208 lines of the notes' gate tables and 208 landmarks of the published landmarks.json files against the gate files; 0 sentences with the word Blender and 47 with BD195 in the 18 folders.
 
-Counts: 17 findings with a weight, 23 places for reading. Weapons with nothing weighted: BD201, BD77, SW187, SW190, SW216.
+Counts: 0 findings with a weight, 23 places for reading. Weapons with nothing weighted: BD140, BD191, BD195, BD197, BD201, BD77, SW127, SW184, SW187, SW190, SW216, SW218, TR157, TR251, TR284, TR287, TR54, TR94.
 
 ## BD140 Treble-clef great sword
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 7 landmarks besides the ends, 1 failed, largest row offset of the parts 0.25 %, largest round-width offset 7.3 %. Stamps with a date read: 4; bare times: 4. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.33 levels, 999 in 1000 px within 10 levels. CSV lines compared with the kept take's mask: 3538. Outline curves, area of the rings against the mask's px: side view 348992 / 348992 (+0.000 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 7 landmarks besides the ends, 1 failed, largest row offset of the parts 0.25 %, largest round-width offset 7.3 %. Stamps with a date read: 4; bare times: 4. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.33 levels, 999 in 1000 px within 10 levels. CSV lines compared with the kept take's mask: 3538. Outline curves, area of the rings against the mask's px: side view 348992 / 348992 (+0.000 %).
 
 | check | weight | where | finding |
 |---|---|---|---|
-| 1 bytes | 2 | mw/views/BD140/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Treble-clef great sword front, side and back views - 3670x2076.jpg (published 519898 bytes Dec 4 12:25 AM, source 519763 bytes Dec 4 2:30 AM) |
-| 3 gate | 2 | BD140 landmarks.json | "gate" is not status.json's gate line: published "One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; ..." / status "NOT PASSED: 1 of 7 landmarks fails, the width of the tassel skirt, a soft hanging part: 109 px in th..." |
 | 6 stale words | 0 | BD140 notes:150 | for reading: "367 px at rows 2991 to 3012, cols 1118 to 1144": the published picture now holds 305 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 
 ## BD191 Pride of lions hammer
 
-MEASURED: 14 files published, 13 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.23 %, largest round-width offset 2.7 %; strict front gate PASS. Stamps with a date read: 3; bare times: 3. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.8 levels, 999 in 1000 px within 15 levels. CSV lines compared with the kept take's mask: 3546. Outline curves, area of the rings against the mask's px: side view 1380298 / 1379845 (+0.033 %); strict front view 2229190 / 2228882 (+0.014 %).
+MEASURED: 14 files published, 14 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.23 %, largest round-width offset 2.7 %; strict front gate PASS. Stamps with a date read: 3; bare times: 3. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.8 levels, 999 in 1000 px within 15 levels. CSV lines compared with the kept take's mask: 3546. Outline curves, area of the rings against the mask's px: side view 1380298 / 1379845 (+0.033 %); strict front view 2229190 / 2228882 (+0.014 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/BD191/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Pride of lions hammer front, side and back views - 4750x2076.jpg (published 1126927 bytes Dec 4 12:45 AM, source 1127042 bytes Dec 4 2:30 AM) |
+OK: nothing found.
 
 ## BD195 Eclipse staff
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 9 landmarks besides the ends, 1 failed, largest row offset of the parts -0.59 %, largest round-width offset 2.3 %. Stamps with a date read: 4; bare times: 8. Exact-ground boxes measured again: 2. Sheet's panel against the kept take reduced: mean difference 0.34 levels, 999 in 1000 px within 11 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 307260 / 307194 (+0.021 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 9 landmarks besides the ends, 1 failed, largest row offset of the parts -0.59 %, largest round-width offset 2.3 %. Stamps with a date read: 4; bare times: 9. Exact-ground boxes measured again: 3. Sheet's panel against the kept take reduced: mean difference 0.34 levels, 999 in 1000 px within 11 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 307260 / 307194 (+0.021 %).
 
 | check | weight | where | finding |
 |---|---|---|---|
-| 1 bytes | 2 | mw/views/BD195/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Eclipse staff front, side and back views - 3670x2076.jpg (published 745185 bytes Dec 4 2:09 AM, source 745377 bytes Dec 4 2:30 AM) |
-| 3 gate | 1 | BD195 landmarks.json | "cautions" is not status.json's line: published "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o..." / status "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o..." |
 | 3 gate | 0 | status.json BD195 cautions | for reading: "100 %" is not an offset of the kept take's gate table (history, or stale?): "...97 to 3311) can look like a stamp or two or three small characters at 100 %, nothing readable, ..." |
 | 4 names, sizes | 0 | BD195 notes:12 | for reading: names "BD195 Eclipse staff final picture with invented marks - 2160x3840.png", found only in /home/user/workspace/mw/BD195 |
 | 4 names, sizes | 0 | BD195 notes:21 | for reading: names "BD195 Eclipse staff final picture with invented marks - 2160x3840.png", found only in /home/user/workspace/mw/BD195 |
@@ -69,17 +63,16 @@ MEASURED: 11 files published, 10 the same bytes as their source (notes: the part
 | 4 names, sizes | 0 | BD195 notes:308 | for reading: names "BD195 Eclipse staff final picture - notes.md", found only in /home/user/workspace/wap2/references/masters |
 | 6 stale words | 0 | BD195 notes:287 | for reading: "6,257 px of exact ground are shut inside the weapon, rows 705 to 1142, cols 1104 to 1123": the published picture now holds 6260 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 | 6 stale words | 0 | BD195 notes:306 | for reading: "6,255 px of exact ground in one patch, rows 705 to 1141, cols 1104 to 1123": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
+| 6 stale words | 0 | BD195 notes:310 | for reading: "6,255 px of exact ground joined edge to edge, rows 705 to 1141, cols 1104 to 1123": the published picture now holds 6259 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 | 7 house rules | 0 | views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json:1 | for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): "approved" in a sentence with BD195: "Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway" |
 | 7 house rules | 0 | views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff landmarks.json:83 | for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): "approved" in a sentence with BD195: "Take this entry out when BD195 is approved; if it is in approved/ the tools ignore the entry anyway" |
 | 7 house rules | 0 | views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md:201 | for reading (the folder approved/, or a when/once/if sentence; no claim that it is approved): "approved" in a sentence with BD195: "Whichever he picks, once the picked picture is in `approved/`, the BD195 entry is to be taken out of `fronts_not_approved" |
 
 ## BD197 Cathedral bell flail
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts 0.49 %, largest round-width offset -0.2 %. Stamps with a date read: 4; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 1.16 levels, 999 in 1000 px within 17 levels. CSV lines compared with the kept take's mask: 3276. Outline curves, area of the rings against the mask's px: side view 1684737 / 1684509 (+0.014 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts 0.49 %, largest round-width offset -0.2 %. Stamps with a date read: 4; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 1.16 levels, 999 in 1000 px within 17 levels. CSV lines compared with the kept take's mask: 3276. Outline curves, area of the rings against the mask's px: side view 1684737 / 1684509 (+0.014 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/BD197/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Cathedral bell flail front, side and back views - 3670x2076.jpg (published 974713 bytes Dec 4 12:30 AM, source 975024 bytes Dec 4 2:30 AM) |
+OK: nothing found.
 
 ## BD201 Lion's fanfare hand cannon
 
@@ -95,19 +88,15 @@ OK: nothing found.
 
 ## SW127 Prism scimitar
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.31 %, largest round-width offset 3.6 %. Stamps with a date read: 4; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.35 levels, 999 in 1000 px within 12 levels. CSV lines compared with the kept take's mask: 3536. Outline curves, area of the rings against the mask's px: side view 406243 / 406121 (+0.030 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.31 %, largest round-width offset 3.6 %. Stamps with a date read: 4; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.35 levels, 999 in 1000 px within 12 levels. CSV lines compared with the kept take's mask: 3536. Outline curves, area of the rings against the mask's px: side view 406243 / 406121 (+0.030 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/SW127/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Prism scimitar front, side and back views - 3670x2076.jpg (published 571470 bytes Dec 4 12:49 AM, source 573276 bytes Dec 4 2:30 AM) |
+OK: nothing found.
 
 ## SW184 Archangel scythe
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 6 landmarks besides the ends, 0 failed, largest row offset of the parts 0.3 %, largest round-width offset -5.0 %. Stamps with a date read: 3; bare times: 5. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.34 levels, 999 in 1000 px within 13 levels. CSV lines compared with the kept take's mask: 2668. Outline curves, area of the rings against the mask's px: side view 365972 / 365898 (+0.020 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 6 landmarks besides the ends, 0 failed, largest row offset of the parts 0.3 %, largest round-width offset -5.0 %. Stamps with a date read: 3; bare times: 5. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.34 levels, 999 in 1000 px within 13 levels. CSV lines compared with the kept take's mask: 2668. Outline curves, area of the rings against the mask's px: side view 365972 / 365898 (+0.020 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/SW184/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Archangel scythe front, side and back views - 3670x2076.jpg (published 674099 bytes Dec 4 12:25 AM, source 674514 bytes Dec 4 2:30 AM) |
+OK: nothing found.
 
 ## SW187 Seraph's oath long sword
 
@@ -134,65 +123,51 @@ OK: nothing found.
 
 ## SW218 Triple heart flail
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.19 %, largest round-width offset 2.3 %. Stamps with a date read: 4; bare times: 8. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 1.13 levels, 999 in 1000 px within 25 levels. CSV lines compared with the kept take's mask: 3195. Outline curves, area of the rings against the mask's px: side view 1042870 / 1042440 (+0.041 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 7 landmarks besides the ends, 0 failed, largest row offset of the parts -0.19 %, largest round-width offset 2.3 %. Stamps with a date read: 4; bare times: 8. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 1.13 levels, 999 in 1000 px within 25 levels. CSV lines compared with the kept take's mask: 3195. Outline curves, area of the rings against the mask's px: side view 1042870 / 1042440 (+0.041 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/SW218/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Triple heart flail front, side and back views - 3670x2076.jpg (published 871529 bytes Dec 4 12:30 AM, source 871772 bytes Dec 4 2:30 AM) |
+OK: nothing found.
 
 ## TR157 Mirror-shard daggers
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 18 landmarks besides the ends, 0 failed, largest row offset of the parts 0.24 %, largest round-width offset 2.0 %. Stamps with a date read: 5; bare times: 4. Exact-ground boxes measured again: 2. Sheet's panel against the kept take reduced: mean difference 0.69 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3351. Outline curves, area of the rings against the mask's px: side view 1076194 / 1076008 (+0.017 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 18 landmarks besides the ends, 0 failed, largest row offset of the parts 0.24 %, largest round-width offset 2.0 %. Stamps with a date read: 5; bare times: 4. Exact-ground boxes measured again: 2. Sheet's panel against the kept take reduced: mean difference 0.69 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3351. Outline curves, area of the rings against the mask's px: side view 1076194 / 1076008 (+0.017 %).
 
 | check | weight | where | finding |
 |---|---|---|---|
-| 1 bytes | 2 | mw/views/TR157/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Mirror-shard daggers front, side and back views - 3670x2076.jpg (published 790408 bytes Dec 4 1:16 AM, source 796762 bytes Dec 4 2:30 AM) |
-| 2 take | 0 | views/TR157/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front, side and back views - 3670x2076.jpg | for reading: the sheet (Dec 4 1:16 AM) is older than the kept take's file mw/views/TR157/work/side_t1f.png (Dec 4 1:20 AM); by time only, the take may have been written again with the same bytes |
 | 6 stale words | 0 | TR157 notes:98 | for reading: "260 px of exact ground at rows 2118 to 2184, cols 581 to 587": the published picture now holds 0 px of exact ground in that box |
 | 6 stale words | 0 | TR157 notes:158 | for reading: "260 px of exact ground at rows 2118 to 2184, cols 581 to 587": the published picture now holds 0 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 
 ## TR251 Harvest moon sabre
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 9 landmarks besides the ends, 0 failed, largest row offset of the parts 0.42 %, largest round-width offset 0.5 %. Stamps with a date read: 4; bare times: 3. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.64 levels, 999 in 1000 px within 15 levels. CSV lines compared with the kept take's mask: 3534. Outline curves, area of the rings against the mask's px: side view 937469 / 937428 (+0.004 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 9 landmarks besides the ends, 0 failed, largest row offset of the parts 0.42 %, largest round-width offset 0.5 %. Stamps with a date read: 4; bare times: 3. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.64 levels, 999 in 1000 px within 15 levels. CSV lines compared with the kept take's mask: 3534. Outline curves, area of the rings against the mask's px: side view 937469 / 937428 (+0.004 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/TR251/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Harvest moon sabre front, side and back views - 3670x2076.jpg (published 800828 bytes Dec 4 12:27 AM, source 803121 bytes Dec 4 2:30 AM) |
+OK: nothing found.
 
 ## TR284 Spring trap great maul
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 11 landmarks besides the ends, 2 failed, largest row offset of the parts -2.69 %, largest round-width offset -2.9 %. Stamps with a date read: 5; bare times: 1. Exact-ground boxes measured again: 2. Sheet's panel against the kept take reduced: mean difference 0.7 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 1141476 / 1141240 (+0.021 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side FAIL, 11 landmarks besides the ends, 2 failed, largest row offset of the parts -2.69 %, largest round-width offset -2.9 %. Stamps with a date read: 5; bare times: 1. Exact-ground boxes measured again: 2. Sheet's panel against the kept take reduced: mean difference 0.7 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 1141476 / 1141240 (+0.021 %).
 
 | check | weight | where | finding |
 |---|---|---|---|
-| 1 bytes | 2 | mw/views/TR284/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Spring trap great maul front, side and back views - 3670x2076.jpg (published 711775 bytes Dec 4 1:21 AM, source 712612 bytes Dec 4 2:30 AM) |
 | 6 stale words | 0 | TR284 notes:168 | for reading: "1,279 px lies there, rows 856 to 949, cols 1301 to 1339": the published picture now holds 1045 px of exact ground in that box (in the appended block: history unless the lead's lines say what was done) |
 
 ## TR287 Carousel charger war axe
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 10 landmarks besides the ends, 0 failed, largest row offset of the parts -0.17 %, largest round-width offset 4.0 %. Stamps with a date read: 4; bare times: 0. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.89 levels, 999 in 1000 px within 16 levels. CSV lines compared with the kept take's mask: 3536. Outline curves, area of the rings against the mask's px: side view 1194270 / 1193816 (+0.038 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 10 landmarks besides the ends, 0 failed, largest row offset of the parts -0.17 %, largest round-width offset 4.0 %. Stamps with a date read: 4; bare times: 0. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.89 levels, 999 in 1000 px within 16 levels. CSV lines compared with the kept take's mask: 3536. Outline curves, area of the rings against the mask's px: side view 1194270 / 1193816 (+0.038 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/TR287/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Carousel charger war axe front, side and back views - 3670x2076.jpg (published 855742 bytes Dec 4 12:29 AM, source 857718 bytes Dec 4 2:30 AM) |
+OK: nothing found.
 
 ## TR54 Masked sabre
 
-MEASURED: 11 files published, 10 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 9 landmarks besides the ends, 0 failed, largest row offset of the parts -0.28 %, largest round-width offset 2.0 %. Stamps with a date read: 4; bare times: 3. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.56 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 711816 / 711522 (+0.041 %).
+MEASURED: 11 files published, 11 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 9 landmarks besides the ends, 0 failed, largest row offset of the parts -0.28 %, largest round-width offset 2.0 %. Stamps with a date read: 4; bare times: 3. Exact-ground boxes measured again: 1. Sheet's panel against the kept take reduced: mean difference 0.56 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3537. Outline curves, area of the rings against the mask's px: side view 711816 / 711522 (+0.041 %).
 
-| check | weight | where | finding |
-|---|---|---|---|
-| 1 bytes | 2 | mw/views/TR54/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Masked sabre front, side and back views - 3670x2076.jpg (published 785364 bytes Dec 4 12:40 AM, source 786406 bytes Dec 4 2:30 AM) |
-| 5 times | 1 | status.json TR54 published | "published December 4, 12:33 AM" but Masked sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 12:40 AM: copied in later without a new line in status.json? |
-| 5 times | 1 | status.json TR54 published | "published December 4, 12:33 AM" but Masked sabre side view - 2160x3840.png carries the time Dec 4 12:40 AM: copied in later without a new line in status.json? |
+OK: nothing found.
 
 ## TR94 Strongman's great mallet
 
-MEASURED: 14 files published, 13 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 10 landmarks besides the ends, 0 failed, largest row offset of the parts 0.45 %, largest round-width offset 2.0 %; strict front gate PASS. Stamps with a date read: 5; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.79 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3540. Outline curves, area of the rings against the mask's px: side view 1491641 / 1491203 (+0.029 %); strict front view 2198022 / 2197381 (+0.029 %).
+MEASURED: 14 files published, 14 the same bytes as their source (notes: the part above the mark). Gate files: side PASS, 10 landmarks besides the ends, 0 failed, largest row offset of the parts 0.45 %, largest round-width offset 2.0 %; strict front gate PASS. Stamps with a date read: 5; bare times: 1. Exact-ground boxes measured again: 0. Sheet's panel against the kept take reduced: mean difference 0.79 levels, 999 in 1000 px within 14 levels. CSV lines compared with the kept take's mask: 3540. Outline curves, area of the rings against the mask's px: side view 1491641 / 1491203 (+0.029 %); strict front view 2198022 / 2197381 (+0.029 %).
 
 | check | weight | where | finding |
 |---|---|---|---|
-| 1 bytes | 2 | mw/views/TR94/out/ | 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Strongman's great mallet front, side and back views - 4750x2076.jpg (published 908503 bytes Dec 4 1:17 AM, source 910236 bytes Dec 4 2:30 AM) |
 | 3 gate | 0 | status.json TR94 gate | for reading: "+4.7 %" is not an offset of the kept take's gate table (history, or stale?): "... stud tips in the side view against 1143 px tall in the strict front (+4.7 %, a hand measure, ju..." |
 
 ## README
@@ -207,23 +182,7 @@ MEASURED: 14 files published, 13 the same bytes as their source (notes: the part
 
 The list the lead must fix, script and reading together, is further down.
 
-1. [2] BD140, mw/views/BD140/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Treble-clef great sword front, side and back views - 3670x2076.jpg (published 519898 bytes Dec 4 12:25 AM, source 519763 bytes Dec 4 2:30 AM)
-2. [2] BD191, mw/views/BD191/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Pride of lions hammer front, side and back views - 4750x2076.jpg (published 1126927 bytes Dec 4 12:45 AM, source 1127042 bytes Dec 4 2:30 AM)
-3. [2] BD195, mw/views/BD195/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Eclipse staff front, side and back views - 3670x2076.jpg (published 745185 bytes Dec 4 2:09 AM, source 745377 bytes Dec 4 2:30 AM)
-4. [2] BD197, mw/views/BD197/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Cathedral bell flail front, side and back views - 3670x2076.jpg (published 974713 bytes Dec 4 12:30 AM, source 975024 bytes Dec 4 2:30 AM)
-5. [2] SW127, mw/views/SW127/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Prism scimitar front, side and back views - 3670x2076.jpg (published 571470 bytes Dec 4 12:49 AM, source 573276 bytes Dec 4 2:30 AM)
-6. [2] SW184, mw/views/SW184/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Archangel scythe front, side and back views - 3670x2076.jpg (published 674099 bytes Dec 4 12:25 AM, source 674514 bytes Dec 4 2:30 AM)
-7. [2] SW218, mw/views/SW218/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Triple heart flail front, side and back views - 3670x2076.jpg (published 871529 bytes Dec 4 12:30 AM, source 871772 bytes Dec 4 2:30 AM)
-8. [2] TR157, mw/views/TR157/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Mirror-shard daggers front, side and back views - 3670x2076.jpg (published 790408 bytes Dec 4 1:16 AM, source 796762 bytes Dec 4 2:30 AM)
-9. [2] TR251, mw/views/TR251/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Harvest moon sabre front, side and back views - 3670x2076.jpg (published 800828 bytes Dec 4 12:27 AM, source 803121 bytes Dec 4 2:30 AM)
-10. [2] TR284, mw/views/TR284/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Spring trap great maul front, side and back views - 3670x2076.jpg (published 711775 bytes Dec 4 1:21 AM, source 712612 bytes Dec 4 2:30 AM)
-11. [2] TR287, mw/views/TR287/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Carousel charger war axe front, side and back views - 3670x2076.jpg (published 855742 bytes Dec 4 12:29 AM, source 857718 bytes Dec 4 2:30 AM)
-12. [2] TR54, mw/views/TR54/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Masked sabre front, side and back views - 3670x2076.jpg (published 785364 bytes Dec 4 12:40 AM, source 786406 bytes Dec 4 2:30 AM)
-13. [2] TR94, mw/views/TR94/out/: 1 published file is NOT the bytes of the source; the source is NEWER: made again after publishing and not published again (Dec 4 2:30 AM): Strongman's great mallet front, side and back views - 4750x2076.jpg (published 908503 bytes Dec 4 1:17 AM, source 910236 bytes Dec 4 2:30 AM)
-14. [2] BD140, BD140 landmarks.json: "gate" is not status.json's gate line: published "One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; ..." | status "NOT PASSED: 1 of 7 landmarks fails, the width of the tassel skirt, a soft hanging part: 109 px in th..."
-15. [1] BD195, BD195 landmarks.json: "cautions" is not status.json's line: published "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o..." | status "Tells little. The head is drawn as a slab 101 px wide at its widest (MEASURED), which is the width o..."
-16. [1] TR54, status.json TR54 published: "published December 4, 12:33 AM" but Masked sabre front, side and back views - 3670x2076.jpg carries the time Dec 4 12:40 AM: copied in later without a new line in status.json?
-17. [1] TR54, status.json TR54 published: "published December 4, 12:33 AM" but Masked sabre side view - 2160x3840.png carries the time Dec 4 12:40 AM: copied in later without a new line in status.json?
+Nothing.
 
 ## Read by hand
 
