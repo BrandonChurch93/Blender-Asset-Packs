@@ -161,6 +161,9 @@ The other 16 pictures and 17 plain masks are byte for byte what the build wrote 
   and counts again on the file read back. The same call stands in `hires.py` where the old closed mask was made (not run since; a build is not run over `out/`). The frame-size count of the approved cut-out's own pinholes and specks is kept in `measures.json` under `approved_outline_edge`, not inside `closed_mask`.
 - `final.py measures|closed|closed_trial|notes|prove`: writes no picture and no plain mask. `measures` measures the lock and the other picture numbers of SW127, BD77, TR94 again on the file in `out/` (same code as the build's measure; key `edge_mend`),
   adds the counted specks (`edge_specks_counted_not_mended`), the named places (`named_not_mended`) and BD195's `mask_mend`; a details sheet is made again only where one of its crops shows a mended box (same six crops).
+- `final.py words CODE ...`: writes only the sentences and the named places of `measures.json` again (the lead's rulings in `SENTENCE`, `NAMED`); measures nothing again.
+  The words on a fourth place, the four named places and BD195's plain FAIL line are the lead's rulings; numbers marked "checker" are MEASURED by sweetheart_b_worker (`second/mendcheck/results/`), not by this tool.
+- `look_mend.py CODE` (SW127, BD77, TR94): windows of the mended box in three rows (before the mend, now, the approved picture enlarged plainly) at 5 times size, `<CODE>/look/<CODE>_look_mend_now_<n>.jpg`. Reads only.
 - `ab.py counts CODE`: the count table (`mw/hires/ab_counts.json`, table `mw/hires/ab_counts_table.md`). Counts only. The tests are written out in the docstring of `cmd_counts`.
 - `third.py CODE x0 y0 x1 y1`: crops at 500 % and numbers of a place the count names. `noblend.py`, `ground_rule.py`, `mend_try.py`, `mend_look.py`, `mend_check.py`: tools of the trials below; read only or dry.
 

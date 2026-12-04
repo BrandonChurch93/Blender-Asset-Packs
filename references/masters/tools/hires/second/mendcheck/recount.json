@@ -1,0 +1,110 @@
+{
+ "SW127": {
+  "table": {
+   "over_10": 617,
+   "over_30": 11,
+   "largest": 51
+  },
+  "A_my_rewrite": {
+   "over_10": 617,
+   "over_30": 11,
+   "largest": 51
+  },
+  "A2_with_the_makers_frame_pixel": {
+   "over_10": 617,
+   "over_30": 11,
+   "largest": 51
+  },
+  "B_noblend_rule": {
+   "over_10": 848,
+   "over_30": 24,
+   "largest": 53.4
+  },
+  "rows_where_the_two_frame_pixel_rules_differ": 0,
+  "columns": 0,
+  "first_rows": [],
+  "first_columns": [],
+  "over_30_px_counted_by_one_and_not_the_other": [],
+  "over_10_px_counted_by_one_and_not_the_other": 0,
+  "B_and_A_over_30": {
+   "both": 11,
+   "only_B": 13,
+   "only_A": 0,
+   "only_B_not_in_true_outside": 0,
+   "only_B_in_true_outside": 13,
+   "only_A_first": []
+  }
+ },
+ "BD77": {
+  "table": {
+   "over_10": 533,
+   "over_30": 67,
+   "largest": 62
+  },
+  "A_my_rewrite": {
+   "over_10": 533,
+   "over_30": 67,
+   "largest": 62
+  },
+  "A2_with_the_makers_frame_pixel": {
+   "over_10": 533,
+   "over_30": 67,
+   "largest": 62
+  },
+  "B_noblend_rule": {
+   "over_10": 699,
+   "over_30": 74,
+   "largest": 62.0
+  },
+  "rows_where_the_two_frame_pixel_rules_differ": 0,
+  "columns": 0,
+  "first_rows": [],
+  "first_columns": [],
+  "over_30_px_counted_by_one_and_not_the_other": [],
+  "over_10_px_counted_by_one_and_not_the_other": 0,
+  "B_and_A_over_30": {
+   "both": 67,
+   "only_B": 7,
+   "only_A": 0,
+   "only_B_not_in_true_outside": 0,
+   "only_B_in_true_outside": 7,
+   "only_A_first": []
+  }
+ },
+ "BD140": {
+  "table": {
+   "over_10": 934,
+   "over_30": 16,
+   "largest": 44
+  },
+  "A_my_rewrite": {
+   "over_10": 934,
+   "over_30": 16,
+   "largest": 44
+  },
+  "A2_with_the_makers_frame_pixel": {
+   "over_10": 934,
+   "over_30": 16,
+   "largest": 44
+  },
+  "B_noblend_rule": {
+   "over_10": 1197,
+   "over_30": 22,
+   "largest": 46.0
+  },
+  "rows_where_the_two_frame_pixel_rules_differ": 0,
+  "columns": 0,
+  "first_rows": [],
+  "first_columns": [],
+  "over_30_px_counted_by_one_and_not_the_other": [],
+  "over_10_px_counted_by_one_and_not_the_other": 0,
+  "B_and_A_over_30": {
+   "both": 16,
+   "only_B": 6,
+   "only_A": 0,
+   "only_B_not_in_true_outside": 1,
+   "only_B_in_true_outside": 5,
+   "only_A_first": []
+  }
+ }
+}

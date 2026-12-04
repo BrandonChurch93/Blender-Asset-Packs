@@ -1,19 +1,19 @@
 {
  "part": "manifest",
  "results": {
-  "manifest_lines": 375,
-  "files_on_disk_without_the_manifest_itself": 376,
-  "sha_ok": 375,
+  "manifest_lines": 381,
+  "files_on_disk_without_the_manifest_itself": 381,
+  "sha_ok": 381,
   "weapon_folders": 18,
   "weapons_in_index": 17,
-  "files_named_in_index": 374,
+  "files_named_in_index": 379,
   "per_weapon_files": {
    "SW184": 20,
    "SW190": 20,
    "SW218": 20,
-   "SW127": 19,
-   "SW187": 19,
-   "SW216": 19,
+   "SW127": 20,
+   "SW187": 20,
+   "SW216": 20,
    "BD191": 24,
    "BD197": 20,
    "BD201": 20,
@@ -27,15 +27,10 @@
    "TR54": 20
   },
   "not_approved_files": {
-   "BD195": 29
+   "BD195": 31
   }
  },
  "findings": [
-  {
-   "w": 2,
-   "what": "file in the folders that the manifest does not list",
-   "file": "README.md"
-  },
   {
    "w": 2,
    "what": "file in the folders that index.json does not name",

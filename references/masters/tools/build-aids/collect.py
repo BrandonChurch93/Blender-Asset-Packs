@@ -35,7 +35,7 @@ def role_of(b, na=False):
          (r' front view at rendered resolution[^/]* - notes\.md$', 'front_hires_notes', 'How the hi-res front was made, what it was measured against, what is enlarged only.'),
          (r' front view at rendered resolution[^/]* - measures\.json$', 'front_hires_measures', 'Every number of the hi-res front (lock against the approved picture, mask rule, detail, areas).'),
          (r' front view at rendered resolution[^/]* - second look\.md$', 'front_hires_second_look', 'A worker who did not make the hi-res front looked at all of it at 100 % and wrote this.'),
-         (r' front view outline mask closed for tracing[^/]* - \d+x\d+\.png$', 'front_hires_mask_closed', 'The same mask with one-pixel gaps closed (for tracing). 8-bit, soft edge.'),
+         (r' front view outline mask closed for tracing[^/]* - \d+x\d+\.png$', 'front_hires_mask_closed', 'The plain mask with pixels raised to 255 only where a closing shuts gaps of up to 2 px (thin slits just inside an edge, one-pixel gaps in a piece). Nothing is lowered; every real opening is still one hole. For tracing: drop pieces under 200 px, or use the outline curves. 8-bit, soft edge.'),
          (r' front view outline mask[^/]* - \d+x\d+\.png$', 'front_hires_mask', 'Cut-out mask of the hi-res front: white weapon on black, 8-bit, soft edge. Where it is 0 the picture is exact ground.'),
          (r' rendered resolution beside the [^/]* full-size details - \d+x\d+\.jpg$', 'front_hires_details_sheet', 'Six places at 100 %: approved picture enlarged beside the hi-res front.'),
          (r' strict front view - \d+x\d+\.png$', 'strict_front', 'Front view with the head square to the camera (the approved picture shows the head turned). 2160x3840, same rows as the approved picture.'),

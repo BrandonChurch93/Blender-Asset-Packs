@@ -1,0 +1,930 @@
+{
+ "BD140": [
+  {
+   "box": [
+    1209,
+    2684,
+    1217,
+    2720
+   ],
+   "px": 89,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 18
+  },
+  {
+   "box": [
+    1213,
+    2726,
+    1216,
+    2729
+   ],
+   "px": 6,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1215,
+    2733,
+    1221,
+    2746
+   ],
+   "px": 32,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1590,
+    3725,
+    1594,
+    3728
+   ],
+   "px": 7,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1590,
+    3731,
+    1592,
+    3736
+   ],
+   "px": 8,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1593,
+    3731,
+    1595,
+    3736
+   ],
+   "px": 7,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1590,
+    3738,
+    1598,
+    3749
+   ],
+   "px": 30,
+   "openings": 1,
+   "pieces_touched": 3,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1597,
+    3755,
+    1602,
+    3760
+   ],
+   "px": 12,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 21
+  },
+  {
+   "box": [
+    1605,
+    3773,
+    1610,
+    3784
+   ],
+   "px": 26,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1609,
+    3785,
+    1618,
+    3800
+   ],
+   "px": 42,
+   "openings": 1,
+   "pieces_touched": 3,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1618,
+    3798,
+    1620,
+    3801
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1617,
+    3803,
+    1619,
+    3804
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1619,
+    3805,
+    1623,
+    3810
+   ],
+   "px": 10,
+   "openings": 1,
+   "pieces_touched": 3,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1623,
+    3808,
+    1625,
+    3811
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1622,
+    3812,
+    1630,
+    3825
+   ],
+   "px": 48,
+   "openings": 1,
+   "pieces_touched": 3,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1631,
+    3823,
+    1633,
+    3826
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 80
+  },
+  {
+   "box": [
+    1633,
+    3826,
+    1635,
+    3829
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 80
+  },
+  {
+   "box": [
+    1637,
+    3832,
+    1638,
+    3834
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 80
+  },
+  {
+   "box": [
+    1638,
+    3835,
+    1640,
+    3837
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 80
+  },
+  {
+   "box": [
+    1640,
+    3837,
+    1641,
+    3839
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 80
+  },
+  {
+   "box": [
+    1642,
+    3840,
+    1643,
+    3842
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 80
+  },
+  {
+   "box": [
+    1640,
+    3843,
+    1645,
+    3847
+   ],
+   "px": 10,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 80
+  },
+  {
+   "box": [
+    1681,
+    3895,
+    1685,
+    3899
+   ],
+   "px": 8,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1686,
+    3900,
+    1745,
+    3947
+   ],
+   "px": 153,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  }
+ ],
+ "SW127": [
+  {
+   "box": [
+    1265,
+    4901,
+    1267,
+    4914
+   ],
+   "px": 24,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 18
+  },
+  {
+   "box": [
+    1264,
+    4920,
+    1266,
+    4930
+   ],
+   "px": 20,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 18
+  }
+ ],
+ "SW190": [
+  {
+   "box": [
+    1600,
+    1914,
+    1603,
+    1920
+   ],
+   "px": 13,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 57
+  },
+  {
+   "box": [
+    1600,
+    1939,
+    1602,
+    1942
+   ],
+   "px": 6,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 57
+  },
+  {
+   "box": [
+    1128,
+    2038,
+    1131,
+    2040
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 15
+  },
+  {
+   "box": [
+    1939,
+    2091,
+    1952,
+    2108
+   ],
+   "px": 43,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1921,
+    2109,
+    1939,
+    2127
+   ],
+   "px": 50,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    964,
+    2153,
+    969,
+    2173
+   ],
+   "px": 43,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    979,
+    2210,
+    994,
+    2250
+   ],
+   "px": 90,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    993,
+    2253,
+    997,
+    2258
+   ],
+   "px": 10,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1962,
+    2528,
+    1974,
+    2531
+   ],
+   "px": 18,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 18
+  },
+  {
+   "box": [
+    1937,
+    2530,
+    1956,
+    2534
+   ],
+   "px": 32,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 18
+  },
+  {
+   "box": [
+    1420,
+    2714,
+    1451,
+    2728
+   ],
+   "px": 97,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1451,
+    2726,
+    1495,
+    2748
+   ],
+   "px": 159,
+   "openings": 1,
+   "pieces_touched": 3,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1498,
+    2747,
+    1514,
+    2757
+   ],
+   "px": 44,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1577,
+    2770,
+    1584,
+    2777
+   ],
+   "px": 25,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1585,
+    2773,
+    1588,
+    2775
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1587,
+    2776,
+    1590,
+    2779
+   ],
+   "px": 6,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1893,
+    3926,
+    1894,
+    3927
+   ],
+   "px": 1,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 645
+  },
+  {
+   "box": [
+    1893,
+    4037,
+    1894,
+    4038
+   ],
+   "px": 1,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 645
+  },
+  {
+   "box": [
+    1893,
+    4049,
+    1894,
+    4050
+   ],
+   "px": 1,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 645
+  },
+  {
+   "box": [
+    1893,
+    4065,
+    1894,
+    4067
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 645
+  },
+  {
+   "box": [
+    1893,
+    4077,
+    1894,
+    4078
+   ],
+   "px": 1,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 645
+  },
+  {
+   "box": [
+    1893,
+    4080,
+    1894,
+    4081
+   ],
+   "px": 1,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 645
+  },
+  {
+   "box": [
+    1891,
+    4134,
+    1894,
+    4139
+   ],
+   "px": 10,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 645
+  }
+ ],
+ "SW218": [
+  {
+   "box": [
+    1357,
+    1897,
+    1360,
+    1907
+   ],
+   "px": 19,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1764,
+    1897,
+    1766,
+    1903
+   ],
+   "px": 12,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1758,
+    1906,
+    1765,
+    1929
+   ],
+   "px": 45,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1359,
+    1910,
+    1362,
+    1919
+   ],
+   "px": 16,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1039,
+    2519,
+    1041,
+    2521
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1038,
+    2524,
+    1042,
+    2537
+   ],
+   "px": 30,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1034,
+    2539,
+    1038,
+    2552
+   ],
+   "px": 25,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1033,
+    2555,
+    1035,
+    2557
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    1197,
+    2682,
+    1201,
+    2705
+   ],
+   "px": 36,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    2137,
+    2761,
+    2139,
+    2770
+   ],
+   "px": 18,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  }
+ ],
+ "TR251": [
+  {
+   "box": [
+    1380,
+    643,
+    1385,
+    647
+   ],
+   "px": 11,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 18
+  },
+  {
+   "box": [
+    1382,
+    651,
+    1383,
+    653
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 18
+  },
+  {
+   "box": [
+    1216,
+    772,
+    1218,
+    774
+   ],
+   "px": 4,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 12
+  },
+  {
+   "box": [
+    1145,
+    843,
+    1146,
+    845
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    871,
+    1185,
+    875,
+    1187
+   ],
+   "px": 8,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    867,
+    1186,
+    868,
+    1188
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    666,
+    1651,
+    686,
+    1664
+   ],
+   "px": 49,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    689,
+    1664,
+    691,
+    1667
+   ],
+   "px": 5,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  }
+ ],
+ "TR284": [
+  {
+   "box": [
+    2270,
+    2942,
+    2272,
+    2945
+   ],
+   "px": 5,
+   "openings": 1,
+   "pieces_touched": 3,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    2265,
+    2943,
+    2269,
+    2947
+   ],
+   "px": 8,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    2273,
+    2944,
+    2275,
+    2947
+   ],
+   "px": 6,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 15
+  }
+ ],
+ "TR287": [
+  {
+   "box": [
+    1861,
+    1004,
+    1863,
+    1005
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 15
+  },
+  {
+   "box": [
+    2004,
+    1452,
+    2006,
+    1453
+   ],
+   "px": 2,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 30
+  },
+  {
+   "box": [
+    2002,
+    1463,
+    2007,
+    1487
+   ],
+   "px": 47,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 30
+  },
+  {
+   "box": [
+    2112,
+    5933,
+    2123,
+    5943
+   ],
+   "px": 45,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  }
+ ],
+ "TR94": [
+  {
+   "box": [
+    2049,
+    6008,
+    2057,
+    6020
+   ],
+   "px": 32,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  },
+  {
+   "box": [
+    2044,
+    6025,
+    2048,
+    6029
+   ],
+   "px": 9,
+   "openings": 1,
+   "pieces_touched": 2,
+   "smallest_piece_touched_px": 9
+  }
+ ]
+}

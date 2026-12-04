@@ -875,7 +875,7 @@ def cmd_notes(code):
     od = os.path.join(OUT, code, "out")
     m = json.load(open(os.path.join(od, "measures.json")))
     name = m["name"]
-    now = datetime.datetime.now(zoneinfo.ZoneInfo("America/Boise")).strftime("%B %-d, %Y, %-I:%M %p Mountain Time")
+    now = datetime.datetime.now(zoneinfo.ZoneInfo("America/Boise")).strftime("%B %-d, %Y")      # the date only, read from the clock here: the notes carry no clock time
     r, o, g, d, lk = m["reduced_vs_approved"], m["outline"], m["gain"], m["detail_share"], m["lock"]
     seen_p = os.path.join(OUT, code, "seen.md")
     seen = open(seen_p).read().strip() if os.path.exists(seen_p) else "UNKNOWN: not looked at yet."
@@ -890,7 +890,7 @@ def cmd_notes(code):
                   outside_ok="outside the outline", not_bitten_ok="bitten")
     failed = " and ".join(names_[k] for k in names_ if not lk[k])
     L = [f"# {code} {name}: front view at rendered resolution, {W_}x{H_}", "",
-         f"Written {now} by `mw/hires/tools/hires.py`. Not published. No picture model was called: computed from the approved picture and the takes on disk.", "",
+         f"Written {now} by `mw/hires/tools/hires.py` and `final.py`. Not published. No picture model was called: computed from the approved picture and the takes on disk.", "",
          "## What it is", "",
          f"- The approved picture ({W_*3//5}x{H_*3//5}) with its own rendered detail put back at the size it was rendered: {W_}x{H_}, 5/3 times the approved size.",
          "- Made as: the approved picture enlarged by 5/3 (Lanczos), plus the fine detail of each take the join used, laid in with the join's own recorded fit, only where that take, reduced, agrees with the approved picture; then set so that reducing it gives the approved picture back.",
@@ -912,6 +912,7 @@ def cmd_notes(code):
             + ". Each is a hard step of one pixel in the approved picture (a near-white or near-black pixel beside its opposite or beside the ground). At a size ratio of 5 to 3 the finer pixels straddle the approved ones, so such a step cannot be met exactly without going below 0 or above 255. The limit is not loosened: this is a FAIL on that one number."] if r.get('px_over_largest_limit') and not final.held(m) else []),
          *mend_lock_line(m),
          *(final.lock_lines(code, m) if final.held(m) else why_largest_line(code)),
+         *final.fail_plain(code, m),
          f"- Not part of the lock, for the record. Reduced with other filters (Pillow, antialiased; largest channel per pixel, over the same weapon pixels): bicubic mean {of['bicubic']['this_picture']['mean']:.2f}, 99.9th {of['bicubic']['this_picture']['p999']:.0f}, largest {of['bicubic']['this_picture']['max']}; "
          f"Lanczos mean {of['lanczos']['this_picture']['mean']:.2f}, 99.9th {of['lanczos']['this_picture']['p999']:.0f}, largest {of['lanczos']['this_picture']['max']}. "
          f"The approved picture plainly enlarged and reduced the same way: bicubic mean {of['bicubic']['plain_enlargement']['mean']:.2f}, 99.9th {of['bicubic']['plain_enlargement']['p999']:.0f}, largest {of['bicubic']['plain_enlargement']['max']}; "

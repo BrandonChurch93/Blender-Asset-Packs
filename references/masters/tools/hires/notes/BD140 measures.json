@@ -610,5 +610,276 @@
  "approved_outline_edge": {
   "pinholes_6_or_under": 494,
   "specks_6_or_under": 72
- }
+ },
+ "edge_specks_counted_not_mended": {
+  "ground_side_specks": {
+   "over_10": 934,
+   "over_30": 16,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 934,
+   "over_10_paler_than_plain": 880,
+   "over_30_paler_than_plain": 15,
+   "largest": 44,
+   "clusters_over_10": 59,
+   "largest_cluster_over_10": {
+    "box": [
+     2102,
+     3426,
+     2421,
+     3826
+    ],
+    "px": 149,
+    "paler_than_plain": 170,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 6,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1936,
+      6021,
+      1998,
+      6144
+     ],
+     "px": 8,
+     "paler_than_plain": 8,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1841,
+      6128,
+      1878,
+      6144
+     ],
+     "px": 4,
+     "paler_than_plain": 4,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1457,
+      2838,
+      1458,
+      2839
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1294,
+      2900,
+      1295,
+      2901
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2050,
+      3950,
+      2051,
+      3951
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 4,
+   "that_window": [
+    1953,
+    6017,
+    1994,
+    6058
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3403,
+    "over_30": 22,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2745,
+    "over_10_share_at_mask_8_or_less": 0.3156,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.7273,
+    "over_30_share_at_mask_8_or_less": 0.7273
+   }
+  },
+  "weapon_side": {
+   "band_px": 74039,
+   "over_60": 0,
+   "over_40": 21,
+   "clusters_over_40": 2,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1437,
+      2632,
+      1572,
+      2836
+     ],
+     "px": 20
+    },
+    {
+     "box": [
+      1441,
+      2789,
+      1442,
+      2790
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 8,
+   "that_window": [
+    1503,
+    2743,
+    1544,
+    2784
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 64,
+  "mask": {
+   "slit": {
+    "px": 3926,
+    "groups": 1689,
+    "groups_of_10_px_or_more": 60,
+    "largest": [
+     {
+      "box": [
+       1802,
+       5603,
+       1803,
+       5637
+      ],
+      "px": 34
+     },
+     {
+      "box": [
+       1660,
+       2920,
+       1661,
+       2953
+      ],
+      "px": 33
+     },
+     {
+      "box": [
+       1702,
+       1364,
+       1703,
+       1396
+      ],
+      "px": 32
+     },
+     {
+      "box": [
+       2289,
+       4417,
+       2306,
+       4433
+      ],
+      "px": 28
+     },
+     {
+      "box": [
+       1685,
+       2115,
+       1686,
+       2143
+      ],
+      "px": 28
+     }
+    ]
+   },
+   "ridge": {
+    "px": 1967,
+    "groups": 1099,
+    "groups_of_10_px_or_more": 17,
+    "largest": [
+     {
+      "box": [
+       2139,
+       2426,
+       2141,
+       2459
+      ],
+      "px": 45
+     },
+     {
+      "box": [
+       2131,
+       2174,
+       2132,
+       2197
+      ],
+      "px": 23
+     },
+     {
+      "box": [
+       2339,
+       4090,
+       2342,
+       4107
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       1662,
+       2812,
+       1664,
+       2827
+      ],
+      "px": 15
+     },
+     {
+      "box": [
+       1682,
+       2169,
+       1683,
+       2183
+      ],
+      "px": 14
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 7365
+  },
+  "true_outside": {
+   "regions": 8,
+   "small_regions_not_outside": 1263,
+   "px_under_half_cover_not_outside": 6956
+  },
+  "sentence": "A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons whose cut-out is cut hardest at the lower end, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. Why the approved cut-outs are hard at the lower end is UNKNOWN. A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).",
+  "test_of_record": "The test of record for \"of the kind that was mended\": pale ground-side specks over 30 together with pixels at 0,0,0 that the plain enlargement has not, at the same edge. Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines.",
+  "lower_end": {
+   "text": "The tassel ends lie at the weapon's lower end too. Steps from full cover straight to none in the approved cut-out: 23 of 998 outline pixels in the lowest 171 frame rows (2.30 %), against 1 of 20,265 along the rest of the outline (0.005 %); the six weapons with a place of the mended kind at the lower end have 4.00 to 5.76 % there. MEASURED by the lead on the approved cut-out at frame size (`mw/hires/lead_try/hard_low.py`, numbers in `hard_low.json`).",
+   "steps_full_to_none_in_the_lowest_171_frame_rows": [
+    23,
+    998
+   ],
+   "along_the_rest_of_the_outline": [
+    1,
+    20265
+   ],
+   "measured_by": "the lead, mw/hires/lead_try/hard_low.json"
+  }
+ },
+ "named_not_mended": [
+  {
+   "box": [
+    1801,
+    6021,
+    1998,
+    6144
+   ],
+   "what": "The tassel ends: the largest cluster of the counted ground-side specks over 30 (12 pale pixels on mask value 1, in two groups of 8 and 4; found by sweetheart_a_worker by count). Not of the kind: no black teeth (weapon side over 40 from plain: 0 px; at 0,0,0: 0 px). The lead's own held solve there cost the lock (99.9th 2.36 -> 2.64, largest 7.76 -> 13.92, 5 px over 12), so it is named, not mended. STATED by the lead."
+  }
+ ]
 }

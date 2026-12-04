@@ -5,6 +5,7 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 - `PLAN.md`: the plan, the one prompt, what the pilot changed and what the run changed.
 - `tools/`: the recipe (`masters.py`, `matte.py`, `prep.py`, `weapons.json`).
 - `tools/recut-SW127/`: the working scripts of the Prism scimitar blade recut.
+- `tools/views/`, `tools/hires/`, `tools/build-aids/`: how the build aids were made and checked (side views; high-resolution fronts with the edge mend and the masks; the package in the build repo and its independent check). Scripts, settings, counts and reports; no picture over 400 KB. Each has its own README.
 - `tools/backgrounds-review/`: the source of the backgrounds review page Brandon asked for on December 3, 2026, 10:56 PM Mountain Time: a picking tool for the film's backgrounds, read from `references/drafts/` without changing it. It is not part of the final pictures and decides nothing; see its README.
 - `full/`: the full-size PNGs that are not approved (2160x3840). The approved ones are in `../approved/`, with `MANIFEST.sha256`.
 - Beside this file, per weapon: a reduced JPG, the prompt with its section record, and notes (what was unclear and my reading; what is hard to build in Blender).
@@ -13,7 +14,7 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 
 ## Where it stands
 
-December 4, 2026, 12:21 AM Mountain Time.
+December 4, 2026, 3:41 AM Mountain Time.
 
 Brandon's word, December 3, 2026, 10:56 PM Mountain Time, in the Building chat (voice-typed, as written):
 
@@ -37,6 +38,17 @@ Read as: the Prism scimitar with recut blade A is approved; his background picks
 - The same 17 approved pictures are copied, with the same checksum list, into `references/approved/` of the build repo `BrandonChurch93/Fantasy-RPG-Weapon-Pack-2` (step 11 of the brief).
 - Delivered to Brandon on December 3, 2026, from 6:20 PM Mountain Time, in three messages: each final picture beside its close-up, with sheets of full-size details and of the faults and doubts named in the notes. Every fault still in a picture is named in that picture's notes.
 - What the run changed against the plan (takes, sections, cut-outs, the join, the known limit): `PLAN.md`, "What the run changed".
+
+## Build aids
+
+Made from December 4, 2026, 12:22 AM Mountain Time, on Brandon's word of 12:16 AM ("Keep working until the files are super hi res and perfect for blender."). All of it is made from the approved pictures. None of it is a final picture and none of it needs his approval; where an aid and an approved picture differ, the approved picture rules. Nothing was opened in Blender.
+
+- **Side views** of all 17 approved weapons at 2160x3840, on the rows of the front (a top view for BD201, which lies in its frame; a strict front as well for BD191 and TR94, which were approved in a turned view). Each is measured against the front at named landmarks: 12 pass, 5 did not pass and are kept and named (SW216, BD201, BD77, BD140, TR284). `views/<CODE>/`; the table is in `views/README.md`.
+- **Outline numbers and outline curves** for every view (CSV by row, SVG and JSON in frame pixels): `views/<CODE>/`. What Blender's SVG importer does with the curves is STATED from its source, not tried.
+- **High-resolution fronts** at 3600x6400 (BD201 6400x3600) with their masks: in the build repo, which is private, `references/build-aids/<CODE>/`, with `index.json`, `MANIFEST.sha256` and a README that says what each file is and what can be trusted: 348 files, 266 MB (MEASURED). They are the approved pictures enlarged by 5/3 with the fine detail of their own rendered sections put back; a finer picture, not a pixel-sharp one (fine detail from the sections alone x1.17 to x1.74 against the plain enlargement, MEASURED). Reduced again they give the approved picture back within the lock's limits, except that 3 fail the limit "largest" and pass everything else (SW127 25.4, BD77 26.4, TR94 25.1). Those are the ones with a mended edge: at the weapon's lower end the locking step had left a saw-tooth of pure-black pixels with pale dots beside them; it was mended in one box a weapon from the plain enlargement, and inside that box the lock is given up on purpose (the limit was not loosened; the masks and every pixel outside the box are untouched). Other, weaker places of the kind were counted and named, not mended. The mask "closed for tracing" was made again by a new rule after the independent check found the first one lower than the plain mask. No 4320x7680 version exists: tested on two weapons, it adds nothing. Here: the tools, settings, measures and second looks in `tools/hires/`, and one proof sheet per set in `views/`.
+- **Side views stay at 2160x3840 on purpose.** They are the picture model's drawing; enlarging them would add nothing true.
+- **B1 BD195 Eclipse staff** is not approved (the shaft is not chosen). Aids for both versions were made ahead of his pick and are kept apart under that label: `views/BD195/` here and `references/build-aids/not-approved/BD195/` in the build repo (31 files). Its side view did not pass and tells little.
+- Everything else that is not here on purpose (real sizes, part lists, materials, rigs, the plan and the kit) is Stage 2, which opens when Stage 1 is closed.
 
 ## Working files, on disk only
 

@@ -1,6 +1,6 @@
-VERDICT: FAULT
+VERDICT: CLEAN, THINGS NAMED
 
-The fault is in both masks only, the same files as A's (one strip made by the hi-res step, Masks item 1). The picture itself is clean, things named. The front is not approved.
+Until the mask strip was mended this read: "The fault is in both masks only, the same files as A's (one strip made by the hi-res step, Masks item 1)." That strip is mended (see the dated section at the end). The picture itself is clean, things named. The front is not approved.
 
 BD195 Eclipse staff, high-resolution front view, version B (shaft with invented marks), second look. Written 02:26 AM MT, Dec 4, 2026, by trickster_a_worker. Nothing in mw/hires/BD195A/out/, mw/hires/BD195B/out/, mw/hires/tools/ or mw/hires/second/tools/ was changed. No picture calls.
 The left pane of every pair is the FINAL picture (not approved) enlarged by 5/3; the label on the pairs says "approved" because the shared tiler (second/tools/look.py, not edited) prints that word. BD195A/run_look.py wraps it and only gives it the two BD195 pictures.
@@ -65,3 +65,30 @@ Looked at: whole weapon reduced with both edges drawn (mask/overview.jpg), 8 pla
 - Whether the build traces the masks at half cover.
 - The place of B's 13th pixel over 12.
 - Whether marks 3 and 4 are near enough to those signs to matter: I only say what they read as.
+
+## After the mask mend, looked at again 3:33 AM MT, Dec 4, 2026, by trickster_a_worker
+
+First line was FAULT until the mask strip was mended; it is CLEAN, THINGS NAMED from this look on, because the one fault (Masks item 1) is gone and nothing new is wrong there. The Masks section above is left as it was written at 2:26 AM: its item 1 and every closed-mask number in it speak of the masks as they were then (kept in mw/hires/second/mendcheck/before/BD195B/). Read only; nothing in any out/ folder or in mw/hires/tools/ was changed; no picture calls. Crops, scripts and numbers: mw/hires/second/BD195B/relook/. The masks of A and B are the same files and the seven strip and slit crops are byte for byte the same in both relook folders (MEASURED, md5), so this section reads the same in BD195A/look.md.
+
+Counted with my own code (the scripts are in mw/hires/second/BD195A/relook/: count.py, edge.py, slits.py, whole.py, crop.py; they write their crops and numbers into both relook folders), all MEASURED:
+- Plain mask now against the before file: 181 pixels differ, 0 outside the box [2084, 3415, 2096, 3592]; 178 raised (from 85 to 127, to 128 to 148), 3 lowered: [2089, 3580] 128 to 127, [2089, 3581] 128 to 127, [2089, 3583] 129 to 127. The changed pixels lie in x 2089 to 2092, y 3415 to 3591. As the maker's record says.
+- Closed mask lower than the plain mask: 0 pixels. Higher: 19,559 pixels, every one of them 255.
+- A's and B's masks the same files (sha256): plain yes, closed yes. The pictures are the same files as before the mend: yes, both.
+
+1. The mended strip (relook/strip_500_upper.png, strip_500_lower.png and the same two at half cover, _half.png; 500 %; picture | plain mask before | plain mask now | closed mask now):
+- The fault is gone. Before: a white line 1 px wide at x 2089 beside the chime, cut off from the body by a dark line 1 px wide at x 2090 (by eye). Now the body runs out to x 2089 in one piece, in the plain and in the closed mask (by eye). MEASURED: rows 3423 to 3583 that cross half cover more than once: before 160 of 161, plain now 0, closed now 0; pieces at half cover cut off from the body in x 2070 to 2110, y 3380 to 3640: before 5 (one of 160 px), plain now 3 (2 px each, above the box, rows 3382 to 3400, as before), closed now 0.
+- Nothing new there, by eye. The 3 lowered pixels trim the lower end of the old line by 1 px; the closed mask sets two of them (rows 3580, 3581) and [2089, 3422] to 255.
+- The mask follows the picture's edge as it did. MEASURED, rows 3423 to 3583: half-cover edge at x 2089 to 2090 (mean 2089.02; before 2089.01, the outer edge of the old line), the picture's first pixel more than 12 levels off the ground at x 2086 to 2087 (mean 2086.11): the mask edge sits 2.9 px inside it, before and now. In the 60 rows above the box it sits 3.6 px inside, in the 60 rows below 3.2 px. By eye the edge is on the dark edge line, the pale rim outside it, as in the rest of the chime.
+- Left as it was, outside the box, plain mask only, NAMED (the soft mask's small holes, as in the Masks section): slits 1 px wide at x 2092 under the box (2, 9, 2 and 24 px in rows 3592 to 3640, where my window ends). The closed mask has none of them.
+- The shared second/tools/alpha_check.py through BD195A/strips.py, run again for B (relook/strips_now_B.txt; the same output as A's): plain mask 6 strips of 100 px or longer (7 before; item 1 is not among them) and 3 slits (the same three); closed mask 0 strips and 0 slits (2 strips before).
+
+2. The three slits over 200 px that the closed mask shuts (relook/slit_1.png, slit_2.png, slit_3.png; 400 %, 300 %, 400 %; picture | plain now | closed now | picture with the raised pixels in magenta):
+- [1818, 422, 1840, 591], [1140, 572, 1254, 725], [1292, 778, 1373, 891]: each is a dark line 1 to 2 px wide in the plain mask along the edge of a ray, just inside its dark edge line. The picture has blue-grey ray there and no opening (by eye). Nothing that is an opening in the picture is filled.
+- MEASURED: slit pixels 295, 391, 221; left under half cover in the closed mask 12, 9, 0; pixels of exact ground in the slits 0, 0, 0; picture median there 17, 13, 24 levels off the ground; raised pixels in the boxes 283, 385, 235, none on exact ground. In slit 3 a few raised pixels stand 1 px out of the edge as single steps (by eye); none is on exact ground.
+- Whole mask, MEASURED: the picture's openings of 25 px or more (exact ground, 11 of them, 406,870 px): 0 pixels raised by the closing, 0 at half cover in the closed mask. The closed mask has 25 places under half cover cut off from the ground, 10 of them over 200 px.
+
+NAMED, not faults of the look:
+- The closed mask sets 4 pixels of exact ground to 255 where the plain mask is 0: [1827, 6062], [1827, 6063], [1787, 6127], [1787, 6128], two specks of 2 px each in the pale rim at the staff's lower tip (relook/ground_raised_1.png, ground_raised_2.png, 800 %). Neither is an opening (by eye); the maker's measures.json states the 4.
+- Both versions fail the lock's "largest": 13 pixels over 12 in this version (12 in A, 13 in B), largest 18.20, none at the cut-out line; small bright glints on dark metal inside the staff. STATED by the lead as MEASURED by the maker and by sweetheart_b_worker; not measured again in this look. My Numbers section above (2:26 AM) has the same largest and the same count for this version.
+
+UNKNOWN: whether the build traces the plain or the closed mask, and at which level.

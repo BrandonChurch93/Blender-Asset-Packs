@@ -1,7 +1,7 @@
 {
  "results": {
-  "files_in_index": 29,
-  "files_on_disk": 29,
+  "files_in_index": 31,
+  "files_on_disk": 31,
   "same_set": true,
   "roles": {
    "final_picture_not_approved": 2,
@@ -13,6 +13,7 @@
    "front_hires_mask_closed": 2,
    "front_hires_details_sheet": 2,
    "front_hires_measures": 2,
+   "front_hires_second_look": 2,
    "outline_curve_svg": 2,
    "outline_curve_json": 2,
    "three_view_sheet": 1,
@@ -104,23 +105,23 @@
     "where": "wap2/references/masters/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - notes.md"
    },
    "front view at rendered resolution (shaft as picked) - 3600x6400.png": {
-    "same_name_found": 1,
-    "same_bytes": 1,
+    "same_name_found": 2,
+    "same_bytes": 2,
     "where": "mw/hires/BD195A/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft as picked) - 3600x6400.png"
    },
    "front view at rendered resolution (shaft as picked) - notes.md": {
-    "same_name_found": 1,
+    "same_name_found": 2,
     "same_bytes": 1,
     "where": "mw/hires/BD195A/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft as picked) - notes.md"
    },
    "front view outline mask (shaft as picked) - 3600x6400.png": {
-    "same_name_found": 1,
+    "same_name_found": 4,
     "same_bytes": 1,
     "where": "mw/hires/BD195A/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask (shaft as picked) - 3600x6400.png"
    },
    "front view outline mask closed for tracing (shaft as picked) - 3600x6400.png": {
-    "same_name_found": 1,
-    "same_bytes": 1,
+    "same_name_found": 9,
+    "same_bytes": 3,
     "where": "mw/hires/BD195A/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask closed for tracing (shaft as picked) - 3600x6400.png"
    },
    "rendered resolution beside the final picture enlarged (shaft as picked), full-size details - 2060x1648.jpg": {
@@ -133,25 +134,30 @@
     "same_bytes": 0,
     "where": ""
    },
+   "front view at rendered resolution (shaft as picked) - second look.md": {
+    "same_name_found": 0,
+    "same_bytes": 0,
+    "where": ""
+   },
    "front view at rendered resolution (shaft with invented marks) - 3600x6400.png": {
-    "same_name_found": 1,
-    "same_bytes": 1,
+    "same_name_found": 2,
+    "same_bytes": 2,
     "where": "mw/hires/BD195B/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft with invented marks) - 3600x6400.png"
    },
    "front view at rendered resolution (shaft with invented marks) - notes.md": {
-    "same_name_found": 1,
+    "same_name_found": 2,
     "same_bytes": 1,
     "where": "mw/hires/BD195B/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft with invented marks) - notes.md"
    },
    "front view outline mask (shaft with invented marks) - 3600x6400.png": {
-    "same_name_found": 1,
+    "same_name_found": 4,
     "same_bytes": 1,
     "where": "mw/hires/BD195B/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask (shaft with invented marks) - 3600x6400.png"
    },
    "front view outline mask closed for tracing (shaft with invented marks) - 3600x6400.png": {
-    "same_name_found": 1,
-    "same_bytes": 1,
-    "where": "mw/hires/BD195B/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask closed for tracing (shaft with invented marks) - 3600x6400.png"
+    "same_name_found": 9,
+    "same_bytes": 3,
+    "where": "mw/hires/tries/closed_trial/BD195B/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask closed for tracing (shaft with invented marks) - 3600x6400.png"
    },
    "rendered resolution beside the final picture enlarged (shaft with invented marks), full-size details - 2060x1648.jpg": {
     "same_name_found": 1,
@@ -163,15 +169,20 @@
     "same_bytes": 0,
     "where": ""
    },
+   "front view at rendered resolution (shaft with invented marks) - second look.md": {
+    "same_name_found": 0,
+    "same_bytes": 0,
+    "where": ""
+   },
    "front view (not approved) outline for Blender.svg": {
     "same_name_found": 4,
     "same_bytes": 2,
-    "where": "mw/views/outlines/work/before_slits/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline for Blender.svg"
+    "where": "mw/views/outlines/out/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline for Blender.svg"
    },
    "front view (not approved) outline polygons.json": {
     "same_name_found": 4,
     "same_bytes": 2,
-    "where": "mw/views/outlines/work/before_slits/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json"
+    "where": "mw/views/outlines/out/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json"
    },
    "front, side and back views - 3670x2076.jpg": {
     "same_name_found": 2,
@@ -195,13 +206,13 @@
    },
    "outline curves drawn on the pictures - 2212x2000.jpg": {
     "same_name_found": 3,
-    "same_bytes": 1,
-    "where": "wap2/references/masters/views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff outline curves drawn on the pictures - 2212x2000.jpg"
+    "same_bytes": 2,
+    "where": "mw/views/outlines/out/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff outline curves drawn on the pictures - 2212x2000.jpg"
    },
    "side and back views - notes.md": {
     "same_name_found": 2,
-    "same_bytes": 2,
-    "where": "mw/views/BD195/out/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md"
+    "same_bytes": 1,
+    "where": "wap2/references/masters/views/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md"
    },
    "side view - 2160x3840.png": {
     "same_name_found": 2,
@@ -211,12 +222,12 @@
    "side view outline for Blender.svg": {
     "same_name_found": 4,
     "same_bytes": 2,
-    "where": "mw/views/outlines/work/before_slits/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline for Blender.svg"
+    "where": "mw/views/outlines/out/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline for Blender.svg"
    },
    "side view outline polygons.json": {
     "same_name_found": 4,
     "same_bytes": 2,
-    "where": "mw/views/outlines/work/before_slits/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline polygons.json"
+    "where": "mw/views/outlines/out/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline polygons.json"
    },
    "front view (not approved) outline mask - 2160x3840.png": {
     "same_name_found": 0,
@@ -289,10 +300,10 @@
     "same_size": true,
     "not_exact_ground_where_mask_is_0": 0,
     "more_than_12_off_where_mask_is_0": 0,
-    "mask_px_at_128": 4740394,
+    "mask_px_at_128": 4740569,
     "overlap_as_it_is": 0.9625,
-    "overlap_mirrored": 0.9446,
-    "overlap_turned_half": 0.2367,
+    "overlap_mirrored": 0.9447,
+    "overlap_turned_half": 0.2368,
     "overlap_moved_4px": 0.9554,
     "mask_rows": [
      254,
@@ -307,14 +318,14 @@
     "same_size": true,
     "not_exact_ground_where_mask_is_0": 0,
     "more_than_12_off_where_mask_is_0": 0,
-    "mask_px_at_128": 4752943,
-    "overlap_as_it_is": 0.9649,
-    "overlap_mirrored": 0.9468,
-    "overlap_turned_half": 0.2372,
-    "overlap_moved_4px": 0.9576,
+    "mask_px_at_128": 4760128,
+    "overlap_as_it_is": 0.966,
+    "overlap_mirrored": 0.9473,
+    "overlap_turned_half": 0.2374,
+    "overlap_moved_4px": 0.9584,
     "mask_rows": [
      254,
-     6145
+     6144
     ],
     "mask_cols": [
      279,
@@ -325,10 +336,10 @@
     "same_size": true,
     "not_exact_ground_where_mask_is_0": 0,
     "more_than_12_off_where_mask_is_0": 0,
-    "mask_px_at_128": 4740394,
+    "mask_px_at_128": 4740569,
     "overlap_as_it_is": 0.9625,
-    "overlap_mirrored": 0.9446,
-    "overlap_turned_half": 0.2367,
+    "overlap_mirrored": 0.9447,
+    "overlap_turned_half": 0.2368,
     "overlap_moved_4px": 0.9554,
     "mask_rows": [
      254,
@@ -343,14 +354,14 @@
     "same_size": true,
     "not_exact_ground_where_mask_is_0": 0,
     "more_than_12_off_where_mask_is_0": 0,
-    "mask_px_at_128": 4752943,
-    "overlap_as_it_is": 0.9649,
-    "overlap_mirrored": 0.9467,
-    "overlap_turned_half": 0.2372,
-    "overlap_moved_4px": 0.9576,
+    "mask_px_at_128": 4760128,
+    "overlap_as_it_is": 0.966,
+    "overlap_mirrored": 0.9473,
+    "overlap_turned_half": 0.2374,
+    "overlap_moved_4px": 0.9584,
     "mask_rows": [
      254,
-     6145
+     6144
     ],
     "mask_cols": [
      279,
@@ -360,15 +371,15 @@
   },
   "mapping": {
    "A": {
-    "mask_mean_abs_diff": 0.0604,
+    "mask_mean_abs_diff": 0.0606,
     "mask_largest_diff": 57.2,
-    "share_within_8_pct": 99.82,
+    "share_within_8_pct": 99.8188,
     "picture_mean_abs_diff_inside_mask": 0.139
    },
    "B": {
-    "mask_mean_abs_diff": 0.0604,
+    "mask_mean_abs_diff": 0.0606,
     "mask_largest_diff": 57.2,
-    "share_within_8_pct": 99.82,
+    "share_within_8_pct": 99.8188,
     "picture_mean_abs_diff_inside_mask": 0.141
    }
   },

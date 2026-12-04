@@ -35,7 +35,7 @@
    "gate_first_words": "PASS: 7 landmarks, largest row offset -0"
   },
   "SW127": {
-   "files": 19,
+   "files": 20,
    "views": [
     "front",
     "side"
@@ -46,7 +46,7 @@
    "gate_first_words": "PASS: 7 landmarks, largest row offset -0"
   },
   "SW187": {
-   "files": 19,
+   "files": 20,
    "views": [
     "front",
     "side"
@@ -57,7 +57,7 @@
    "gate_first_words": "PASS: 6 landmarks, largest row offset 0."
   },
   "SW216": {
-   "files": 19,
+   "files": 20,
    "views": [
     "front",
     "side"

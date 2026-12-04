@@ -88,7 +88,7 @@
   "mask_px_raised_from_0_to_1": 74332,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 2061,
-  "closed_mask_px_raised_from_0_to_1": 58478,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -222,17 +222,266 @@
  "seconds": 58.4,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view outline mask closed for tracing - 3600x6400.png",
-  "pinholes_before_after": [
-   964,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   3600,
+   6400
   ],
-  "specks_before_after": [
-   492,
-   16
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 28992,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 7519,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.996482
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 1,
+  "px_added_at_half_cover": 28992,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 3891,
+  "largest_places": [
+   {
+    "box": [
+     1889,
+     3465,
+     1892,
+     3920
+    ],
+    "px": 789
+   },
+   {
+    "box": [
+     2024,
+     2483,
+     2195,
+     2680
+    ],
+    "px": 461
+   },
+   {
+    "box": [
+     2846,
+     3112,
+     2997,
+     3249
+    ],
+    "px": 385
+   },
+   {
+    "box": [
+     2912,
+     2915,
+     3047,
+     3061
+    ],
+    "px": 378
+   },
+   {
+    "box": [
+     551,
+     2918,
+     640,
+     3021
+    ],
+    "px": 296
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 493,
+  "raised_clump_widest_px": 4.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 1213,
+   "after": 90,
+   "real_openings_before": 24,
+   "real_openings_after": 24,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 1620907,
+   "real_openings_px_after": 1608836,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": 0.9611,
+   "thin_holes_kept_by_the_rule": [],
+   "slits_before": 1189,
+   "slits_after": 8,
+   "slits_shut": 1183,
+   "slits_shut_in_part": 6,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 0,
+   "slits_over_200_shut_or_now_200_or_under": 0,
+   "slits_over_200_list": [],
+   "small_slits_before": 1189,
+   "small_slits_shut": 1183,
+   "small_slits_shut_px": 5377,
+   "small_slits_shut_in_part": 6,
+   "small_slits_shut_in_part_px_raised": 317,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 979,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 58,
+   "new_px_in_sum": 713,
+   "new_largest_px": 27,
+   "new_deeper_than_2": 0,
+   "new_deeper_than_2_list": [],
+   "new_five_largest": [
+    {
+     "box": [
+      2442,
+      4609,
+      2448,
+      4618
+     ],
+     "px": 27,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      782,
+      2196,
+      786,
+      2204
+     ],
+     "px": 24,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      3077,
+      2570,
+      3080,
+      2577
+     ],
+     "px": 21,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      505,
+      2832,
+      510,
+      2839
+     ],
+     "px": 21,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      515,
+      2854,
+      520,
+      2861
+     ],
+     "px": 21,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 2168,
+   "after": 501,
+   "joined": 1667,
+   "specks_6_or_under_before": 1952,
+   "specks_6_or_under_after": 462,
+   "under_200_px_before": 2167,
+   "under_200_px_after": 500,
+   "largest_px_before": 5921010,
+   "largest_px_after": 5956571
+  },
+  "raised_px_on_exact_ground": 1,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 29653,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 6,
+  "real_openings_guarded_px_put_back": 661,
+  "real_openings_guarded_list": [
+   {
+    "box": [
+     942,
+     1109,
+     1746,
+     2800
+    ],
+    "px": 266940,
+    "deepest_px": 110.64,
+    "holes_it_would_have_become": 6,
+    "px_put_back": 478
+   },
+   {
+    "box": [
+     1127,
+     1675,
+     1343,
+     2293
+    ],
+    "px": 67887,
+    "deepest_px": 78.01,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 4
+   },
+   {
+    "box": [
+     1533,
+     1892,
+     1608,
+     1995
+    ],
+    "px": 3755,
+    "deepest_px": 23.85,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 19
+   },
+   {
+    "box": [
+     1850,
+     2075,
+     2005,
+     2280
+    ],
+    "px": 15180,
+    "deepest_px": 50.99,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 93
+   },
+   {
+    "box": [
+     1833,
+     2524,
+     1995,
+     2603
+    ],
+    "px": 6704,
+    "deepest_px": 30.27,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 50
+   },
+   {
+    "box": [
+     1887,
+     3465,
+     2203,
+     4830
+    ],
+    "px": 218701,
+    "deepest_px": 138.24,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 17
+   }
+  ],
+  "bridges_put_back": 23,
+  "bridges_put_back_px": 661,
+  "largest_bridge_put_back_px": 159,
+  "guard_rounds": 1,
+  "counted_on_the_file_read_back": true,
+  "sha256": "66c71615e468c2be37f12b455254ac8e4558820efbbfba6cefa7470ada2f907b",
+  "plain_mask_sha256": "24295fc7ee04193b858d4fca22329ef0208456fbce6ca9ec765eae68a654e936"
  },
  "crops": [
   {
@@ -351,5 +600,284 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
- }
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 964,
+  "specks_6_or_under": 492
+ },
+ "edge_specks_counted_not_mended": {
+  "ground_side_specks": {
+   "over_10": 991,
+   "over_30": 7,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 991,
+   "over_10_paler_than_plain": 194,
+   "over_30_paler_than_plain": 0,
+   "largest": 46,
+   "clusters_over_10": 129,
+   "largest_cluster_over_10": {
+    "box": [
+     2055,
+     4457,
+     2304,
+     4763
+    ],
+    "px": 67,
+    "paler_than_plain": 22,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 4,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      1055,
+      5352,
+      1086,
+      5398
+     ],
+     "px": 3,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1527,
+      1244,
+      1568,
+      1278
+     ],
+     "px": 2,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2262,
+      4507,
+      2263,
+      4508
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      1882,
+      5927,
+      1883,
+      5928
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 2,
+   "that_window": [
+    1527,
+    1237,
+    1568,
+    1278
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 5863,
+    "over_30": 20,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.169,
+    "over_10_share_at_mask_8_or_less": 0.2086,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.35,
+    "over_30_share_at_mask_8_or_less": 0.35
+   }
+  },
+  "weapon_side": {
+   "band_px": 175864,
+   "over_60": 0,
+   "over_40": 62,
+   "clusters_over_40": 11,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      813,
+      1468,
+      877,
+      1612
+     ],
+     "px": 35
+    },
+    {
+     "box": [
+      2229,
+      1016,
+      2347,
+      1080
+     ],
+     "px": 11
+    },
+    {
+     "box": [
+      1266,
+      1041,
+      1319,
+      1071
+     ],
+     "px": 4
+    },
+    {
+     "box": [
+      2718,
+      1464,
+      2734,
+      1493
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      2686,
+      1414,
+      2692,
+      1423
+     ],
+     "px": 2
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 20,
+   "that_window": [
+    796,
+    1551,
+    837,
+    1592
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 0,
+  "mask": {
+   "slit": {
+    "px": 4694,
+    "groups": 2926,
+    "groups_of_10_px_or_more": 16,
+    "largest": [
+     {
+      "box": [
+       1710,
+       3487,
+       1711,
+       3527
+      ],
+      "px": 40
+     },
+     {
+      "box": [
+       1866,
+       2535,
+       1885,
+       2537
+      ],
+      "px": 22
+     },
+     {
+      "box": [
+       1730,
+       2535,
+       1745,
+       2537
+      ],
+      "px": 21
+     },
+     {
+      "box": [
+       1887,
+       2535,
+       1896,
+       2537
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       947,
+       2056,
+       949,
+       2070
+      ],
+      "px": 16
+     }
+    ]
+   },
+   "ridge": {
+    "px": 8372,
+    "groups": 4854,
+    "groups_of_10_px_or_more": 22,
+    "largest": [
+     {
+      "box": [
+       1892,
+       3860,
+       1894,
+       3926
+      ],
+      "px": 97
+     },
+     {
+      "box": [
+       1892,
+       3792,
+       1894,
+       3847
+      ],
+      "px": 60
+     },
+     {
+      "box": [
+       1894,
+       3164,
+       1896,
+       3193
+      ],
+      "px": 34
+     },
+     {
+      "box": [
+       2002,
+       1931,
+       2003,
+       1962
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       1893,
+       4016,
+       1894,
+       4037
+      ],
+      "px": 21
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 17016
+  },
+  "true_outside": {
+   "regions": 25,
+   "small_regions_not_outside": 1189,
+   "px_under_half_cover_not_outside": 5769
+  },
+  "sentence": "A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons whose cut-out is cut hardest at the lower end, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. Why the approved cut-outs are hard at the lower end is UNKNOWN. A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).",
+  "test_of_record": "The test of record for \"of the kind that was mended\": pale ground-side specks over 30 together with pixels at 0,0,0 that the plain enlargement has not, at the same edge. Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines."
+ },
+ "named_not_mended": [
+  {
+   "box": [
+    813,
+    1468,
+    877,
+    1612
+   ],
+   "what": "Rim lines: 35 weapon-side pixels over 40 from plain in one cluster (most in one 41 px window: 20). Not of the kind: 0 specks over 30, 0 px at 0,0,0, lock in the window largest 0.68. Seen at 500 %: clean sharpened rim lines."
+  }
+ ]
 }

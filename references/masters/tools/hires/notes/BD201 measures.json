@@ -594,5 +594,231 @@
  "approved_outline_edge": {
   "pinholes_6_or_under": 838,
   "specks_6_or_under": 79
- }
+ },
+ "edge_specks_counted_not_mended": {
+  "ground_side_specks": {
+   "over_10": 545,
+   "over_30": 2,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 545,
+   "over_10_paler_than_plain": 264,
+   "over_30_paler_than_plain": 0,
+   "largest": 35,
+   "clusters_over_10": 97,
+   "largest_cluster_over_10": {
+    "box": [
+     4954,
+     351,
+     5146,
+     421
+    ],
+    "px": 39,
+    "paler_than_plain": 0,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 2,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      5489,
+      385,
+      5490,
+      386
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      5662,
+      535,
+      5663,
+      536
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 1,
+   "that_window": [
+    5449,
+    345,
+    5490,
+    386
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 3250,
+    "over_30": 4,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.1677,
+    "over_10_share_at_mask_8_or_less": 0.2003,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.5,
+    "over_30_share_at_mask_8_or_less": 0.5
+   }
+  },
+  "weapon_side": {
+   "band_px": 88562,
+   "over_60": 0,
+   "over_40": 4,
+   "clusters_over_40": 2,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      1249,
+      790,
+      1272,
+      797
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      5517,
+      393,
+      5518,
+      394
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 3,
+   "that_window": [
+    1231,
+    756,
+    1272,
+    797
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 90,
+  "mask": {
+   "slit": {
+    "px": 3324,
+    "groups": 1870,
+    "groups_of_10_px_or_more": 21,
+    "largest": [
+     {
+      "box": [
+       2570,
+       412,
+       2571,
+       464
+      ],
+      "px": 52
+     },
+     {
+      "box": [
+       3977,
+       1459,
+       3998,
+       1460
+      ],
+      "px": 21
+     },
+     {
+      "box": [
+       3079,
+       1432,
+       3097,
+       1433
+      ],
+      "px": 18
+     },
+     {
+      "box": [
+       3021,
+       1271,
+       3023,
+       1286
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       3853,
+       1454,
+       3870,
+       1455
+      ],
+      "px": 17
+     }
+    ]
+   },
+   "ridge": {
+    "px": 3909,
+    "groups": 2126,
+    "groups_of_10_px_or_more": 20,
+    "largest": [
+     {
+      "box": [
+       307,
+       2940,
+       308,
+       2966
+      ],
+      "px": 26
+     },
+     {
+      "box": [
+       1639,
+       1274,
+       1657,
+       1275
+      ],
+      "px": 18
+     },
+     {
+      "box": [
+       1714,
+       1542,
+       1726,
+       1554
+      ],
+      "px": 17
+     },
+     {
+      "box": [
+       1902,
+       628,
+       1903,
+       644
+      ],
+      "px": 16
+     },
+     {
+      "box": [
+       4024,
+       1441,
+       4033,
+       1443
+      ],
+      "px": 14
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 8896
+  },
+  "true_outside": {
+   "regions": 10,
+   "small_regions_not_outside": 1262,
+   "px_under_half_cover_not_outside": 5137
+  },
+  "sentence": "A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons whose cut-out is cut hardest at the lower end, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. Why the approved cut-outs are hard at the lower end is UNKNOWN. A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).",
+  "test_of_record": "The test of record for \"of the kind that was mended\": pale ground-side specks over 30 together with pixels at 0,0,0 that the plain enlargement has not, at the same edge. Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines."
+ },
+ "named_not_mended": [
+  {
+   "box": [
+    4704,
+    1616,
+    4833,
+    1739
+   ],
+   "what": "A smooth black outline with the approved cut-out's own pale rim line outside it, both harder than in the plain enlargement. Named, not of the kind. Counted and seen by the lead (`mw/hires/lead_try/pair_count.json`, looks in `mw/hires/lead_try/looks/`)."
+  }
+ ]
 }

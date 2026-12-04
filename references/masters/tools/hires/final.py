@@ -25,7 +25,12 @@ g8 = h.G.astype(np.uint8)
 J = lambda name: json.load(open(os.path.join(h.OUT, name))) if os.path.exists(os.path.join(h.OUT, name)) else {}
 sha = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
 MENDED = ("SW127", "BD77", "TR94")
-SENTENCE = ("Seen as a fault by eye only on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three places are mended. "
+SENTENCE = ("A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. "
+            "No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). "
+            "MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. "
+            "The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. "
+            "All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons "
+            "whose cut-out is cut hardest at the lower end, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. Why the approved cut-outs are hard at the lower end is UNKNOWN. "
             "A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).")
 KIND = ("The test of record for \"of the kind that was mended\": pale ground-side specks over 30 together with pixels at 0,0,0 that the plain enlargement has not, at the same edge. "
         "Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines.")
@@ -35,15 +40,34 @@ NAMED = {
     "BD140": [dict(box=[1801, 6021, 1998, 6144], what="The tassel ends: the largest cluster of the counted ground-side specks over 30 (12 pale pixels on mask value 1, in two groups of 8 and 4; found by sweetheart_a_worker by count). "
                    "Not of the kind: no black teeth (weapon side over 40 from plain: 0 px; at 0,0,0: 0 px). The lead's own held solve there cost the lock "
                    "(99.9th 2.36 -> 2.64, largest 7.76 -> 13.92, 5 px over 12), so it is named, not mended. STATED by the lead.")],
-    "BD77": [dict(box=[2913, 1281, 3067, 1819], what="Upper limb, the thin dark outline along the white part: 99 weapon-side pixels over 40 from plain in one cluster (most in any one 41 px window: 14) and beside it 62 ground-side pixels over 30. "
-                  "Not of the kind: the 62 are dark, not pale (brightness 28 to 56; the dark outline lies one pixel onto mask value 1), 0 px at 0,0,0, lock in the window largest 1.52. "
-                  "Seen at 500 %: one thin, even, dark line, sharper and darker than the plain enlargement (darkest 19 against 68); no teeth, no dots.")],
+    "BD77": [dict(box=[2911, 1284, 3065, 1872], what="Arrow head's left edge, the thin dark outline along the blade's white rim. Named, not of the kind. By the lead's count 21 pure-black pixels the plain enlargement has not and 108 pale pixels, "
+                  "most of them on the white rim where the soft mask dips under half cover; by this count 99 weapon-side pixels over 40 from plain in one cluster (most in any one 41 px window: 14) and 62 ground-side pixels over 30, dark, not pale "
+                  "(brightness 28 to 56). Seen by the lead at 900 %, by sweetheart_a_worker at 500 % and 100 %, by the maker at 500 % and by the mend's checker (sweetheart_b_worker): one smooth black outline, blacker and crisper than in the plain enlargement, "
+                  "with the approved picture's own pale fringe; no saw-tooth, no dots. Lock largest there 1.68 (MEASURED by the checker).")],
+    "TR251": [dict(box=[1630, 6030, 2040, 6135], what="Lower rim of the middle lobe: the same kind as the three mended places, weaker. Counted, tried, not mended. "
+                   "Counted by the mend's checker (sweetheart_b_worker): 11 pale specks and 16 pure-black pixels the plain enlargement has not; per 100 px of outline 0.98 specks and 1.43 black pixels, against 3.2 to 4.0 and 4.4 to 6.1 in the three mended boxes "
+                   "before their mend; lock largest there 9.20. By this count it is the weapon's largest counted place (7 ground-side specks over 30, all paler than the plain enlargement). "
+                   "Tried by the lead: the held solve in box [1785, 6030, 1925, 6135] takes the weapon from pass (largest 9.20) to FAIL on \"largest\" (20.04, 8 px over 12). Not mended: the lock's limit binds. "
+                   "MEASURED by the checker and by the lead (`mw/hires/lead_try/TR251_f.json`, `pair_count.json`).")],
+    "BD201": [dict(box=[4704, 1616, 4833, 1739], what="A smooth black outline with the approved cut-out's own pale rim line outside it, both harder than in the plain enlargement. Named, not of the kind. "
+                   "Counted and seen by the lead (`mw/hires/lead_try/pair_count.json`, looks in `mw/hires/lead_try/looks/`).")],
+    "BD195A": [dict(box=[1647, 5685, 1790, 6129], what="The largest of seven places of the lead's count: a smooth black outline with the final picture's own pale rim line outside it, both harder than in the plain enlargement. Named, not of the kind. "
+                    "Counted and seen by the lead (`mw/hires/lead_try/pair_count.json`, looks in `mw/hires/lead_try/looks/`). The mend's checker (sweetheart_b_worker) saw the same on two stretches (lock largest there 2.84 and 4.36) "
+                    "and MEASURED 0 frame pixels over 6 at the cut-out line in the whole weapon. Of the 38 cells that fired in the checker's test, 2 stretches were looked at by the checker and 7 places by the lead; the rest rests on the count.")],
     "SW187": [dict(box=[1944, 784, 1971, 1062], what="Blade edge: 93 weapon-side pixels over 40 from plain in one cluster (most in one 41 px window: 22). Not of the kind: 0 specks over 30, 0 px at 0,0,0, lock in the window largest 0.44. "
                    "Seen at 500 %: a clean bright rim line, sharper than the plain enlargement.")],
     "SW190": [dict(box=[813, 1468, 877, 1612], what="Rim lines: 35 weapon-side pixels over 40 from plain in one cluster (most in one 41 px window: 20). Not of the kind: 0 specks over 30, 0 px at 0,0,0, lock in the window largest 0.68. "
                    "Seen at 500 %: clean sharpened rim lines.")],
-    "BD197": [dict(box=[386, 3467, 402, 3589], what="The approved picture's own, found by the package checker and measured by the lead in the approved picture: between the thin cord and the tassel, frame x 231 to 241, y 2080 to 2153, "
+    "BD197": [dict(box=[3160, 5880, 3520, 5940], what="Lower rim of the pommel (the bell rim): the same kind as the three mended places, weaker. Counted, tried, not mended. Seen by the mend's checker (sweetheart_b_worker) at 500 % and by the lead at 800 %. "
+                   "Checker's count: 10 pale specks and 11 pure-black pixels the plain enlargement has not; per 100 px of outline 1.13 specks and 1.24 black pixels, about a third of the three mended boxes before their mend "
+                   "(3.2 to 4.0 and 4.4 to 6.1); lock largest there 10.04. Tried by the lead: the held solve in box [3120, 5860, 3320, 5960] takes the weapon from pass (largest 10.48) to FAIL on \"largest\" (17.52, 13 px over 12). "
+                   "Not mended: the lock's limit binds. MEASURED by the checker and by the lead (`mw/hires/lead_try/BD197_f.json`, `pair_count.json`)."),
+              dict(box=[386, 3467, 402, 3589], what="The approved picture's own, found by the package checker and measured by the lead in the approved picture: between the thin cord and the tassel, frame x 231 to 241, y 2080 to 2153, "
                    "a wedge of neutral grey (123 to 135; ground 110, 110, 112) that the approved cut-out counts as weapon (cover 255, 220 frame px). By eye a gap between the cords. Build it as a gap. Nothing was changed. STATED by the lead.")],
+    "TR157": [dict(box=[860, 5890, 1070, 5990], what="Lower rims, this box and box [2600, 5880, 2810, 5980]: a faint form of the kind that was mended. Named only. Seen by the mend's checker (sweetheart_b_worker) at 500 %: "
+                   "a hard black stepped line on the edge (23 of the black pixels are one flat row at y 5985), 3 pale dots in all; lock largest at the line 8.32. MEASURED by the checker.")],
+    "TR284": [dict(box=[1600, 6030, 1810, 6130], what="Lower rim: a faint form of the kind that was mended. Named only. Seen by the mend's checker (sweetheart_b_worker) at 500 %: one short run of black teeth, 5 pale dots, "
+                   "3 pure-black pixels the plain enlargement has not; lock largest there 8.08. MEASURED by the checker.")],
 }
 # By eye, of workers who did not make the file; the lead's words.
 THIN_EYE = {
@@ -54,6 +78,7 @@ THIN_EYE = {
 }
 # Counted exactly in whole numbers by sweetheart_b_worker (25 x the reduced value is a whole number); STATED to the maker by the lead.
 EXACT = {"SW127": (67, 1), "BD77": (34, 1), "TR94": (72, 3)}
+NAMED["BD195B"] = NAMED["BD195A"]
 TRIED = {
     "SW127": ["First band mend (the band along the hard cut-out edge enlarged only, capped per channel by the mask's blend): lock 0.1227 / 1.64 / 17.92 / 7 px -> 0.1334 / 3.12 / 47.44 / 517 px over 12; the 99.9th limit of 2.5 broke and the cap shifted hue (345 px bluer than plain by more than 12). The same band with no cap: 0.1292 / 2.40 / 43.88 / 246.",
               "Weapon-side clamps toward the plain enlargement at 60, 40 and 25 levels: 12, 71 and 321 px changed, largest 22.5, 27.8, 32.6; the saw-tooth was still there by eye.",
@@ -65,6 +90,31 @@ TRIED = {
              "A ground-side rule over the whole picture, with a put-back at 12: 577 px changed, 126 left; lock 0.1229 / 1.60 / 21.00 / 3. Not taken for all 19. Without the put-back threshold: 270,357 px, 99.9th 7.40."],
     "TR94": ["Only the held solve was run here, after it was settled on SW127 and BD77 (what was tried there and not taken is in their notes)."],
 }
+
+
+LOW_PLACE = ("BD77", "TR94", "BD197", "TR251", "TR157", "TR284")
+
+
+def lower_end(code):
+    """The lead's measure of the approved cut-out at frame size (mw/hires/lead_try/hard_low.py, hard_low.json): outline pixels whose cover steps
+    from full straight to none (cover 250 or more with a neighbour of 5 or less among its 8), in the lowest 171 frame rows against the rest."""
+    d = J("lead_try/hard_low.json").get(code)
+    if not d or code not in LOW_PLACE + ("SW127", "BD140"):
+        return None
+    lo, m_ = d["very_low"][:2]; r, n_ = d["very_top"][0] + d["very_rest"][0], d["very_top"][1] + d["very_rest"][1]
+    num = f"{lo:,} of {m_:,} outline pixels in the lowest 171 frame rows ({100.0 * lo / m_:.2f} %), against {r:,} of {n_:,} along the rest of the outline ({100.0 * r / n_:.3f} %)"
+    src = " MEASURED by the lead on the approved cut-out at frame size (`mw/hires/lead_try/hard_low.py`, numbers in `hard_low.json`)."
+    if code in LOW_PLACE:
+        t = ("Why the place lies at the lower end: it lies where the approved cut-out is cut hardest. There its cover steps from full straight to none within one frame pixel, with no soft pixel between: " + num
+             + ". So a near-black outline pixel stands straight against the exact ground, and at 5 hi-res pixels to 3 frame pixels the lock cannot follow that step without pure-black teeth. "
+             "The other approved weapons have 0 to 2.93 % such steps at the lower end. Why the approved cut-out is hard at the lower end: UNKNOWN." + src)
+    elif code == "SW127":
+        t = ("Why the place lies at the lower end: not explained by the cut-out's hardness. On the pale crystal the approved cut-out has few steps from full cover straight to none: " + num
+             + "; the six other weapons with a place at the lower end have 4.00 to 5.76 % there. The cause here is UNKNOWN beyond what `mw/hires/why_largest.json` says about the failing pixels." + src)
+    else:
+        t = ("The tassel ends lie at the weapon's lower end too. Steps from full cover straight to none in the approved cut-out: " + num
+             + "; the six weapons with a place of the mended kind at the lower end have 4.00 to 5.76 % there." + src)
+    return dict(text=t, steps_full_to_none_in_the_lowest_171_frame_rows=[lo, m_], along_the_rest_of_the_outline=[r, n_], measured_by="the lead, mw/hires/lead_try/hard_low.json")
 
 
 def mend_entries(code, kind):
@@ -247,7 +297,8 @@ def sheet(code, m, U8, H8, old8):
 
 
 # ----------------------------------------------------------------------------- measures for every weapon
-def cmd_measures(code):
+def cmd_measures(code, words_only=False):
+    """words_only: write the sentences and the named places again; measure nothing again (the picture's numbers stay as measured)."""
     od = os.path.join(h.OUT, code, "out"); mp = os.path.join(od, "measures.json")
     keep = os.path.join(h.OUT, code, "work", "before_final"); os.makedirs(keep, exist_ok=True)
     if not os.path.exists(os.path.join(keep, "measures.json")):
@@ -256,12 +307,29 @@ def cmd_measures(code):
     counts = J("ab_counts.json")
     if code not in counts:
         raise SystemExit(code + ": not in ab_counts.json yet")
-    if code in MENDED:
+    if code in MENDED and not words_only:
         m = remeasure(code, m)
         cl = counts[code]["lock"]
         assert abs(cl["largest"] - m["reduced_vs_approved"]["max_worst"]) < 0.006, "the count table was not made on the mended picture"
+    if code in MENDED:
+        e = m["edge_mend"]; sc = e.get("sheet_crops_that_show_the_box") or []
+        sh = glob.glob(os.path.join(od, "*full-size details*.jpg")); kf = os.path.join(keep, os.path.basename(sh[0]))
+        same = os.path.exists(kf) and sha(sh[0]) == sha(kf)
+        if isinstance(e["sheet"], dict):
+            e["sheet"]["byte_for_byte_the_sheet_before"] = bool(same)
+        for cr in m["crops"]:
+            hc = [x for x in sc if x["n"] == cr["n"]]
+            if hc and hc[0]["px_that_differ_from_the_picture_before"] == 0 and same:
+                cr["note"] = f"Shows {hc[0]['share_of_the_box']*100:.0f} % of the mended box, a part where no pixel was changed: this crop shows what it showed before the mend."
+            elif hc:
+                cr["note"] = "Shows the mended box (this crop was made again after the mend; the other crops are the same pixels as before)."
     c = dict(counts[code]); c.pop("lock", None)
     c["sentence"] = SENTENCE; c["test_of_record"] = KIND
+    le = lower_end(code)
+    if le:
+        c["lower_end"] = le
+    else:
+        c.pop("lower_end", None)
     m["edge_specks_counted_not_mended"] = c
     named = [dict(box=j["box"], what=j["what"], found_by=j.get("found_by", "")) for j in mend_entries(code, "named, not mended")] + NAMED.get(code, [])
     if named:
@@ -269,7 +337,7 @@ def cmd_measures(code):
     else:
         m.pop("named_not_mended", None)
     w = J("mask_mend_written.json").get(code)
-    if w:
+    if w and not words_only:
         pic, msk, cls = nb.files(code)
         assert sha(msk) == w["sha256"] and sha(pic) == w["picture_sha256"]
         j = mend_entries(code, "masks only")[0]
@@ -457,7 +525,7 @@ def lock_lines(code, m):
     e = m["edge_mend"]; a, b = e["lock_after"], e["lock_before"]; r = m["reduced_vs_approved"]
     pl = r["places_over_largest_limit"]; pin = [p for p in pl if p["in_the_mended_box"]]; pout = [p for p in pl if not p["in_the_mended_box"]]
     fmt = lambda ps: "; ".join(f"{p['box']} ({p['px']} px, up to {p['largest']})" for p in ps)
-    L = [f"- The {r['px_over_largest_limit']} pixels over the limit for the largest difference (frame boxes): {a['inside_the_box']['px_over_12']} lie inside the mended box {e['box']} (frame box {e['frame_boxes_with_one_px_margin'][0]}), in {len(pin)} place(s): {fmt(pin)}; "
+    L = [f"- The {r['px_over_largest_limit']} pixels over the limit for the largest difference (frame boxes): {a['inside_the_box']['px_over_12']} lie inside the mended box {e['box']} (in frame pixels, with one frame pixel of margin: {e['frame_boxes_with_one_px_margin'][0]}), in {len(pin)} place(s): {fmt(pin)}; "
          + (f"{a['outside_the_box']['px_over_12']} lie outside it: {fmt(pout)}." if pout else f"none lies outside it (largest outside {a['outside_the_box']['largest']:.2f}).")]
     w = J("why_largest.json").get(code)
     t = (f"- Why \"largest\" fails, as the picture is now. Before the mend {b['whole']['px_over_12']} pixels were over the limit (largest {b['whole']['largest']:.2f}): {b['inside_the_box']['px_over_12']} at this very edge, inside the box, and {b['outside_the_box']['px_over_12']} outside it. ")
@@ -479,8 +547,24 @@ def lock_lines(code, m):
         t += f"Outside the box no pixel is over the limit (largest {a['outside_the_box']['largest']:.2f}), as before the mend. "
     t += "The limit is not changed and this stays a FAIL, on largest only."
     x = (f"- The count of {r['px_over_largest_limit']} is the tool's own, in single precision, the same way for all 19. Counted exactly in whole numbers by the mend's checker (sweetheart_b_worker; 25 times the reduced value is a whole number): "
-         f"{e['px_over_12_counted_exactly']} pixels over 12, and {e['px_at_exactly_12']} standing at exactly 12.00, which single precision puts a hair over or under.")
+         f"{e['px_over_12_counted_exactly']} pixels over 12, and {e['px_at_exactly_12']} standing at exactly 12.00, which single precision puts a hair over or under. "
+         f"To keep the two counts apart: by the tool {r['px_over_largest_limit']} = {a['inside_the_box']['px_over_12']} in the mended box + {a['outside_the_box']['px_over_12']} outside it; "
+         f"counted exactly {e['px_over_12_counted_exactly']} = {e['px_over_12_counted_exactly'] - a['outside_the_box']['px_over_12']} + {a['outside_the_box']['px_over_12']}"
+         + (f" (the {a['outside_the_box']['px_over_12']} outside are at the rose-gold tip, the same before and after the mend, largest {a['outside_the_box']['largest']:.2f})." if code == "SW127" else "."))
     return L + [t, x]
+
+
+def fail_plain(code, m):
+    """BD195A / BD195B: one plain line (ordered by the lead) that the picture fails "largest" and that nothing was mended there."""
+    if code not in ("BD195A", "BD195B") or m["lock"]["pass"]:
+        return []
+    r = m["reduced_vs_approved"]; pl = r["places_over_largest_limit"]; w = J("why_largest.json").get(code, {})
+    edge = [p for p in pl if p["on_outline"]]
+    return [f"- Said plainly: this picture FAILS \"largest\" ({r['px_over_largest_limit']} pixels over 12, largest {r['max_worst']:.2f}). "
+            + ("None of them is at the cut-out line" if not edge else f"{sum(p['px'] for p in edge)} of them are at the cut-out line")
+            + ": they are small bright glints on dark metal inside the staff (what they are: STATED by the lead). "
+            + (f"The best any picture can reach for this weapon as built is {w['largest_best_possible_as_built']:.2f} (`mw/hires/why_largest.json`). " if w else "")
+            + "Nothing was mended there. Not approved: made ahead of Brandon's pick, from a source picture that is not in `references/approved`."]
 
 
 def mend_lines(code, m):
@@ -492,14 +576,20 @@ def mend_lines(code, m):
             b, a = j["in_the_box_before"], j["in_the_box_after"]
             L.append(f"{n}. Box {j['box']} in the pixels of this picture (frame box {j['frame_box']}). {j['what']} Found by {j['found_by']}.")
             L.append("   - What the held solve is: inside the box, a band along the cut-out line (full up to 2.0 px either side of the half-cover line of the outline mask, fading out at 3.5 px, and over the last 6 px to the box border) "
-                     "is solved again from the plain enlargement, in ten passes that pull the reduced picture toward the approved one. In every pass each band pixel is held between the lowest and the highest value the approved picture has "
-                     "within one frame pixel (3 x 3), per channel, so nothing in the band is blacker or paler than the approved picture is there. Exact ground under mask 0 stays exact ground.")
+                     "is solved again from the plain enlargement, in ten passes that pull the reduced picture toward the approved one. In every pass each band pixel is held, per channel, between the lowest and the highest value the approved picture has "
+                     "within one frame pixel (3 x 3), so nothing in the band is blacker or paler than the approved picture is there, and exact ground under mask 0 stays exact ground.")
             L.append(f"   - Band {j['band_px']:,} px. Changed {j['changed_px']:,} px ({j['changed_weapon_side_px']:,} at half cover or more, {j['changed_ground_side_px']:,} under it), by up to {j['largest_change']} levels; "
                      f"that is {e['share_of_weapon_px']*100:.2f} % of the weapon's pixels.")
             if e.get("sheet_crops_that_show_the_box"):
-                L.append("   - On the details sheet: " + "; ".join(f"crop {c['n']} shows {c['share_of_the_box']*100:.0f} % of the box" for c in e["sheet_crops_that_show_the_box"]) + ". The sheet was made again for that crop only; its other crops are the same pixels as before.")
+                sc = e["sheet_crops_that_show_the_box"]; t = "   - On the details sheet: " + "; ".join(f"crop {c['n']} shows {c['share_of_the_box']*100:.0f} % of the box" for c in sc) + ". "
+                if e["sheet"].get("byte_for_byte_the_sheet_before"):
+                    t += "No pixel was changed in the part it shows, so the sheet, made again, is byte for byte the file it was. To see the mend: `mw/hires/" + code + "/look/" + code + "_look_mend_now_1.jpg` to `_3.jpg` (rows: before, now, plain enlargement; 5 times size)."
+                else:
+                    t += ("The sheet was made again for that crop only; its other crops are the same pixels as before (the sheet before is kept in `mw/hires/" + code + "/work/before_final/`). "
+                          "Closer: `mw/hires/" + code + "/look/" + code + "_look_mend_now_1.jpg` to `_3.jpg` (rows: before, now, plain enlargement; 5 times size).")
+                L.append(t)
             else:
-                L.append("   - On the details sheet: no crop touches the box, so the sheet is the file it was. Crops of the box at 500 %, before and after: `mw/hires/tries/" + code + "_dry_1_before_500.png`, `" + code + "_dry_1_held_500.png`.")
+                L.append("   - On the details sheet: no crop touches the box, so the sheet is the file it was. To see the mend: `mw/hires/" + code + "/look/" + code + "_look_mend_now_1.jpg` to `_3.jpg` (rows: before, now, plain enlargement; 5 times size).")
             L.append(f"   - In the box, before then after: ground-side pixels beyond the approved picture's values within one frame pixel by more than 10 levels: {b['ground_side_beyond_approved_local_range_over_10']} then {a['ground_side_beyond_approved_local_range_over_10']}; "
                      f"by more than 30: {b['ground_side_beyond_approved_local_range_over_30']} then {a['ground_side_beyond_approved_local_range_over_30']}; "
                      f"weapon-side pixels within 2 px of the line more than 40 levels from the plain enlargement: {b['weapon_side_within_2_px_from_plain_over_40']} then {a['weapon_side_within_2_px_from_plain_over_40']}; "
@@ -511,7 +601,6 @@ def mend_lines(code, m):
                  f"Whole weapon, before: {_lk(b['whole'])}; after: {_lk(a['whole'])}.")
         L.append(f"- Outside the box not one pixel differs from the file before the mend (MEASURED: {e['changed_outside_the_boxes_px']} pixels differ outside; the file before is kept in `mw/hires/{code}/work/before_mend/`, "
                  f"sha256 before {e['sha256_before']}, after {e['sha256_after']}). The plain outline mask is byte for byte the same.")
-        L.append("- " + KIND)
         if e.get("tried_and_not_taken"):
             L.append("- Tried and not taken (MEASURED at the time; lock as mean / 99.9th / largest / px over 12):")
             L += ["   - " + t for t in e["tried_and_not_taken"]]
@@ -554,9 +643,9 @@ def specks_lines(m):
     else:
         t += (f"So \"they lie on mask value 1 of 255 or just above\" holds for the count above, not for this wider one: {100 - s8*100:.1f} % of it sits at mask values 9 to 127, on the soft edge itself, "
               "where the picture's edge is sharper than the plain enlargement (see the overshoot line under \"What was gained\"). With the mask used as cover such a pixel shows by its mask value's share. "
-              "Not looked at one by one: what they look like is UNKNOWN beyond the looks recorded below.")
+              "Not looked at one by one: what they look like is UNKNOWN beyond the looks recorded in these notes.")
     L.append(t)
-    L.append(f"- Weapon side, within 2 px inside the half-cover line ({w['band_px']:,} px): {w['over_60']} pixels more than 60 levels from the plain enlargement, {w['over_40']} more than 40, in {w['clusters_over_40']} clusters. "
+    L.append(f"- Weapon side, within 2 px inside the half-cover line ({w['band_px']:,} px): pixels more than 60 levels from the plain enlargement: {w['over_60']}; more than 40: {w['over_40']}, in {w['clusters_over_40']} clusters. "
              + ("Largest clusters over 40: " + "; ".join(box(q) for q in w["largest_clusters_over_40"]) + f". Most in any one 41 px window: {w['most_over_40_in_one_41_px_window']}." if w["largest_clusters_over_40"] else "No cluster."))
     L.append(f"- Pixels at 0,0,0 where the plain enlargement is not 0,0,0, whole picture: {c.get('px_at_0_0_0_that_plain_has_not', 0):,} (this counts every such pixel, also inside dark parts where the plain enlargement is 1 to 8).")
     L.append(f"- Outline mask against the cover enlarged plainly (bicubic): slits (mask under half cover where the enlarged cover is over it) {mk['slit']['px']:,} px in {mk['slit']['groups']:,} groups, {mk['slit']['groups_of_10_px_or_more']} of 10 px or more; "
@@ -564,10 +653,12 @@ def specks_lines(m):
              + ("Longest slits: " + "; ".join(box(q) for q in mk["slit"]["largest"][:3]) + ". " if mk["slit"]["largest"] else "")
              + ("Longest ridges: " + "; ".join(box(q) for q in mk["ridge"]["largest"][:3]) + "." if mk["ridge"]["largest"] else ""))
     L.append("- " + c["sentence"])
+    if c.get("lower_end"):
+        L.append("- " + c["lower_end"]["text"])
     L.append("- " + c["test_of_record"])
     nm = m.get("named_not_mended")
     if nm:
-        L += ["", "## Named, not mended", ""]
+        L += ["", "## Named places, not mended", ""]
         for n, j in enumerate(nm, 1):
             L.append(f"{n}. Box {j['box']} in the pixels of this picture. {j['what']}" + (f" Found by {j['found_by']}." if j.get("found_by") else ""))
     return L
@@ -598,7 +689,7 @@ def mask_lines(code, m):
             f"{cm['raised_px_in_clumps_wider_than_2']} raised pixels lie in clumps wider than 2 px (widest {cm['raised_clump_widest_px']} px) where single mask pixels lie scattered on a soft edge. "
             f"{cm['raised_px_on_exact_ground']} raised pixels lie on exact ground in the picture, so \"mask over 0 means weapon\" is not a rule of this file. The picture itself is not changed by it.",
             *([f"- The thin hole kept by the rule, looked at: {THIN_EYE[code][0]}. By eye of {THIN_EYE[code][1]}, who did not make the file."] if h_["thin_holes_kept_by_the_rule"] else []),
-            f"- Made by `mw/hires/tools/closed.py` (trickster_b_worker) from the first mask in this folder and counted again on the file read back from disk (same numbers: {cm['counted_on_the_file_read_back']}). Boxes are x0,y0-x1,y1 in the pixels of the mask."]
+            f"- Made by `mw/hires/tools/closed.py` (trickster_b_worker) from the first mask in this folder and counted again on the file read back from disk ({'the same numbers' if cm['counted_on_the_file_read_back'] else 'NOT the same numbers'}). Boxes are x0,y0-x1,y1 in the pixels of the mask."]
 
 
 if __name__ == "__main__":
@@ -610,6 +701,8 @@ if __name__ == "__main__":
     for code in sys.argv[2:]:
         if cmd == "measures":
             cmd_measures(code)
+        elif cmd == "words":
+            cmd_measures(code, words_only=True)
         elif cmd == "closed":
             cmd_closed(code)
         elif cmd == "closed_trial":

@@ -90,6 +90,19 @@ def one(code):
     ishole = ~open0; ishole[0] = False
     shutpix = b1 & ~b0
     left = garea - np.bincount(gl[shutpix], minlength=ng + 1)
+    # rule B: my own 3x3 closing (outside the frame counts as ground); what it would raise, what was put back, and where
+    gp = np.pad(~b0, 3, constant_values=True)
+    mine = (~ndi.binary_opening(gp, structure=S8))[3:-3, 3:-3] & ~b0
+    back = mine & ~b1                                   # the closing would raise it, the function did not
+    bl, nbk = ndi.label(back, structure=S8); bsz = np.bincount(bl.ravel(), minlength=nbk + 1); bsz[0] = 0
+    inhole = np.bincount(gl[back], minlength=ng + 1)    # put-back px per old ground group
+    R['t6'] = dict(my_closing_would_raise=int(mine.sum()), raised_but_not_in_my_closing=int((shutpix & ~mine).sum()), px_put_back=int(back.sum()),
+                   put_back_clumps=int(nbk), largest_put_back_clump=int(bsz.max()) if nbk else 0,
+                   put_back_in_open_ground=int(inhole[open0].sum()), put_back_in_holes=int(inhole[ishole].sum()), holes_with_put_back=int((inhole[ishole] > 0).sum()))
+    back_per_hole = inhole
+    bl4, nb4 = ndi.label(back, structure=S4); b4sz = np.bincount(bl4.ravel(), minlength=nb4 + 1); b4sz[0] = 0   # put-back groups joined by sides
+    R['t6'].update(put_back_groups_by_sides=int(nb4), largest_put_back_group_by_sides=int(b4sz.max()) if nb4 else 0)
+    b4obj = ndi.find_objects(bl4); needless = []
     gobj = ndi.find_objects(gl)
     real, slits_big, n_slit, n_slit_shut, n_real_small = [], [], 0, 0, 0
     for lab in np.nonzero(ishole)[0]:
@@ -105,7 +118,14 @@ def one(code):
             rem = sub & ~b1[sl]
             ll, nafter = ndi.label(rem, structure=S4)
             largest_after = int(np.bincount(ll.ravel())[1:].max()) if nafter else 0
-        e = dict(box=box(gobj[lab - 1]), px_before=a, px_after=l, deepest_px_from_mask=round(deepest, 2), holes_after=int(nafter), largest_after=int(largest_after))
+        e = dict(box=box(gobj[lab - 1]), px_before=a, px_after=l, deepest_px_from_mask=round(deepest, 2), holes_after=int(nafter), largest_after=int(largest_after), px_put_back=int(back_per_hole[lab]))
+        if back_per_hole[lab]:                        # how many holes it would be had the put-back pixels been raised too
+            e['holes_if_not_put_back'] = int(ndi.label(sub & ~b1[sl] & ~back[sl], structure=S4)[1])
+            # every put-back group by itself: were it raised (the others left put back), would the opening be in more than one piece
+            rem = sub & ~b1[sl]; ids = np.unique(bl4[sl][sub & back[sl]]); e['put_back_groups'] = int(len(ids)); e['put_back_groups_that_part_nothing'] = 0
+            for g_ in ids:
+                if ndi.label(rem & (bl4[sl] != g_), structure=S4)[1] < 2:
+                    e['put_back_groups_that_part_nothing'] += 1; needless.append(dict(opening_box=e['box'], group_box=box(b4obj[g_ - 1]), px=int(b4sz[g_])))
         if deepest > 2.0:
             deep = sub & (d > 2.0)
             e['px_deeper_than_2'] = int(deep.sum()); e['px_deeper_than_2_raised'] = int((deep & b1[sl]).sum())
@@ -117,7 +137,9 @@ def one(code):
                    real_not_one_hole_after=[e for e in real if e['holes_after'] != 1],
                    real_that_lost_a_deep_px=[e for e in real if e['px_deeper_than_2_raised']],
                    real_that_lost_rim=sorted([e for e in real if e['px_after'] < e['px_before']], key=lambda e: e['px_after'] - e['px_before']),
+                   real_with_px_put_back=[e for e in real if e['px_put_back']], slits_px_put_back=int(sum(back_per_hole[l_] for l_ in np.nonzero(ishole)[0])) - sum(e['px_put_back'] for e in real),
                    real_px_before=sum(e['px_before'] for e in real), real_px_after=sum(e['px_after'] for e in real),
+                   put_back_groups_that_part_nothing=needless, thin_real=[e for e in real if e['deepest_px_from_mask'] <= 3.0],
                    real_fell_from_over_200_to_200_or_under=[e for e in real if e['px_before'] > 200 and e['px_after'] <= 200],
                    real_smallest=min(real, key=lambda e: e['px_before']) if real else None,
                    real_all=real if len(real) <= 60 else None,
@@ -134,11 +156,12 @@ def one(code):
     newbay = isholeA & open0[parent]
     hobj = ndi.find_objects(hl); nb = np.nonzero(newbay)[0]; nb = nb[np.argsort(-harea[nb], kind='stable')]
     bays = []
-    for lab in nb[:8]:
+    for lab in nb:
         sl = pad(hobj[lab - 1], plain.shape, 1); d = ndi.distance_transform_edt(~b1[sl])
         bays.append(dict(box=box(hobj[lab - 1]), px=int(harea[lab]), deepest_px_from_closed_mask=round(float(d[hl[sl] == lab].max()), 2)))
     R['t3'].update(holes_after=int(isholeA.sum()), holes_over_200_before=int((ishole & (garea > 200)).sum()), holes_over_200_after=int((isholeA & (harea > 200)).sum()),
-                   new_holes_from_open_ground=int(newbay.sum()), new_holes_px=int(harea[nb].sum()), new_holes_over_200=int((harea[nb] > 200).sum()), new_holes_largest=bays)
+                   new_holes_from_open_ground=int(newbay.sum()), new_holes_px=int(harea[nb].sum()), new_holes_over_200=int((harea[nb] > 200).sum()), new_holes_deeper_than_2=sum(1 for e in bays if e['deepest_px_from_closed_mask'] > 2.0), new_holes_largest=bays[:8],
+                   new_holes_deeper_than_2_list=[e for e in bays if e['deepest_px_from_closed_mask'] > 2.0])
     del hl, parent
     # (5) pieces at half cover (8-connected), before and after
     p0, n0 = ndi.label(b0, structure=S8); p1, n1 = ndi.label(b1, structure=S8)
@@ -180,13 +203,33 @@ def one(code):
             ('raised on exact ground', f.get('raised_px_on_exact_ground'), R['t2']['on_exact_ground_colour_in_picture']),
             ('holes before', fh.get('before'), R['t3']['holes_before']), ('holes after', fh.get('after'), R['t3']['holes_after']),
             ('new holes from open ground', fh.get('new_from_bays_whose_mouth_was_shut'), R['t3']['new_holes_from_open_ground']),
-            ('holes over 200 before', fh.get('over_200_before'), R['t3']['holes_over_200_before']), ('holes over 200 after', fh.get('over_200_after'), R['t3']['holes_over_200_after']),
+            ('real openings before', fh.get('real_openings_before'), R['t3']['real_openings']),
+            ('real openings px before', fh.get('real_openings_px_before'), R['t3']['real_px_before']), ('real openings px after', fh.get('real_openings_px_after'), R['t3']['real_px_after']),
+            ('slits before', fh.get('slits_before'), R['t3']['slits']), ('slits shut', fh.get('slits_shut'), R['t3']['slits_shut']),
+            ('slits over 200 before', fh.get('slits_over_200_before'), len(slits_big)),
+            ('slits over 200 shut or 200 or under', fh.get('slits_over_200_shut_or_now_200_or_under'), len(R['t3']['slits_over_200_shut_or_200_or_under'])),
+            ('new holes deeper than 2', fh.get('new_deeper_than_2'), R['t3']['new_holes_deeper_than_2']),
+            ('px the plain closing would raise', f.get('px_the_plain_closing_would_raise'), R['t6']['my_closing_would_raise']),
+            ('px put back', (f.get('real_openings_guarded_px_put_back', f.get('real_openings_left_alone_px_put_back')) or 0) + (f.get('deep_px_put_back') or 0), R['t6']['px_put_back']),
+            ('bridges put back (groups by sides)', f.get('bridges_put_back'), R['t6']['put_back_groups_by_sides']), ('bridges put back px', f.get('bridges_put_back_px'), R['t6']['px_put_back']),
+            ('largest bridge put back', f.get('largest_bridge_put_back_px'), R['t6']['largest_put_back_group_by_sides']),
+            ('new holes px in sum', fh.get('new_px_in_sum'), R['t3']['new_holes_px']),
+            ('new holes deeper than 2, the list', sorted((tuple(e['box']), e['px'], e['deepest_px']) for e in fh.get('new_deeper_than_2_list', [])) if 'new_deeper_than_2_list' in fh else None,
+             sorted((tuple(e['box']), e['px'], e['deepest_px_from_closed_mask']) for e in R['t3']['new_holes_deeper_than_2_list'])),
+            ('thin holes kept, the list', sorted((tuple(e['box']), e['px_before'], e['px_after'], e['deepest_px'], e['holes_after']) for e in fh.get('thin_holes_kept_by_the_rule', [])) if 'thin_holes_kept_by_the_rule' in fh else None,
+             sorted((tuple(e['box']), e['px_before'], e['px_after'], e['deepest_px_from_mask'], e['holes_after']) for e in R['t3']['thin_real'])),
+            ('deep px of real openings raised', fh.get('real_openings_deep_px_raised'), sum(e['px_deeper_than_2_raised'] for e in real)),
             ('pieces before', fp.get('before'), R['t5']['pieces_before']), ('pieces after', fp.get('after'), R['t5']['pieces_after'])]
-    R['facts_beside_mine'] = [dict(what=w, its=a, mine=b, same=(a == b)) for w, a, b in cmp_]
-    mine_list = sorted([(tuple(e['box']), e['px_before'], e['px_after']) for e in real + slits_big if e['px_before'] > 200 and e['px_after'] <= 200])
-    its_list = sorted([(tuple(e['box']), e['px_before'], e['px_still_open']) for e in fh.get('over_200_lost_or_shrunk_list', [])])
-    R['lost_or_shrunk_list_same_as_its'] = mine_list == its_list
-    R['its_lost_or_shrunk_list'] = fh.get('over_200_lost_or_shrunk_list')
+    R['facts_beside_mine'] = [dict(what=w, its=str(a) if isinstance(a, list) else a, mine=str(b) if isinstance(b, list) else b, same=(a == b)) for w, a, b in cmp_]
+    mine_list = sorted([(tuple(e['box']), e['px_before'], e['px_after'], e['deepest_px_from_mask']) for e in slits_big])
+    its_list = sorted([(tuple(e['box']), e['px_before'], e['px_left'], e['deepest_px']) for e in fh.get('slits_over_200_list', [])])
+    R['slits_over_200_list_same_as_its'] = mine_list == its_list
+    R['its_slits_over_200_list'] = fh.get('slits_over_200_list')
+    R['its_left_alone_list'] = facts.get('real_openings_guarded_list', facts.get('real_openings_left_alone_list'))
+    mine_g = sorted([(tuple(e['box']), e['px_put_back']) for e in real if e['px_put_back']])
+    its_g = sorted([(tuple(e['box']), e['px_put_back']) for e in (R['its_left_alone_list'] or []) if e['px_put_back']])
+    R['put_back_list_same_as_its'] = mine_g == its_g
+    R['facts_keys'] = sorted(facts.keys()); R['facts_holes_keys'] = sorted(fh.keys())
     R['its_facts'] = facts
     R['seconds'] = round(time.time() - t0, 1)
     np.savez_compressed(TMP + code + '.npz', raised=np.packbits(raised), shape=np.array(raised.shape))
@@ -201,11 +244,12 @@ if __name__ == '__main__':
         r = one(c); r['closed_py_sha256'] = SHA0; r['closed_py_same_at_end'] = (sha(SRC) == SHA0)
         res[c] = r; json.dump(res, open(out, 'w'), indent=1)
         t = r['t3']; q = r['t5']; u = r['t4']
+        print(c, 't6', r['t6'], 'real with put back', [(e['box'], e['px_put_back'], e.get('holes_if_not_put_back')) for e in r['t3']['real_with_px_put_back']][:4])
         print('%s %.0fs | lower %d | differ %d, not255 %d, were>=128 %d, plain max %s | raised %d in %d regions, largest %s, 3x3 %d, no-8nb %d | real %d not-one %d lost-deep %d lost-rim %d | slits>200 %d shut/<=200 %d | new holes %d (>200: %d) | pieces %d>%d, joined >200: %d, largest joined %d | list same %s | facts differ: %s'
               % (c, r['seconds'], r['t1_px_closed_lower_than_plain'], r['t2']['px_that_differ'], r['t2']['px_not_255_in_closed'], r['t2']['px_that_were_128_or_more_in_plain'], r['t2']['plain_highest_there'],
                  u['px_raised'], u['regions'], u['largest'][:1], u['squares_3x3_all_raised'], u['raised_px_with_no_mask_px_among_its_8_neighbours'],
                  t['real_openings'], len(t['real_not_one_hole_after']), len(t['real_that_lost_a_deep_px']), len(t['real_that_lost_rim']),
                  len(t['slits_over_200']), len(t['slits_over_200_shut_or_200_or_under']), t['new_holes_from_open_ground'], t['new_holes_over_200'],
-                 q['pieces_before'], q['pieces_after'], q['joined_pieces_over_200'], q['largest_joined_piece_px'], r['lost_or_shrunk_list_same_as_its'],
+                 q['pieces_before'], q['pieces_after'], q['joined_pieces_over_200'], q['largest_joined_piece_px'], r['slits_over_200_list_same_as_its'],
                  [e['what'] for e in r['facts_beside_mine'] if not e['same']]), flush=True)
     print('closed.py sha256 at start', SHA0, 'same at end', sha(SRC) == SHA0, flush=True)

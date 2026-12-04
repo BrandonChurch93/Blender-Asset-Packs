@@ -11,6 +11,14 @@ ix = json.load(open(OUT + '/index.json'))
 extra = json.load(open(W + '/mw/build_aids/readme_extra.json'))       # what cannot be read from files: words the lead wrote
 why = json.load(open(HR + '/why_largest.json')) if os.path.exists(HR + '/why_largest.json') else {}
 rows_h = []; rows_v = []; nfail = []; looks = {}
+# The edge mend. mend.json = which boxes; finish_dry.json = the numbers of the run that was then written; finish_written.json = what was written.
+import hashlib
+mend = json.load(open(HR + '/mend.json')); fdry = json.load(open(HR + '/finish_dry.json')); fwr = json.load(open(HR + '/finish_written.json'))
+MENDED = [c for c in ix['weapons'] if any(j['mend'] == 'held solve' for j in mend.get(c, []))]
+def mbox(c): return [j for j in mend[c] if j['mend'] == 'held solve'][0]['box']
+for c in MENDED:      # the records must speak of the picture that is on disk, and dry run and writing must agree
+    assert hashlib.sha256(open(fwr[c]['picture'], 'rb').read()).hexdigest() == fwr[c]['sha256'], c + ': the picture on disk is not the one the mend record speaks of'
+    assert fwr[c]['changed_px'] == fdry[c]['held_solve_changed_px'] and fwr[c]['changed_outside_boxes_px'] == 0 and fwr[c]['boxes'] == [mbox(c)], c + ': dry run, written record and mend.json differ'
 tot_files = 0; tot_bytes = 0
 for c, w in ix['weapons'].items():
     m = json.load(open(f'{HR}/{c}/out/measures.json'))
@@ -22,6 +30,10 @@ for c, w in ix['weapons'].items():
     v = open(lk).readline().strip().replace('VERDICT:', '').strip() if os.path.exists(lk) else 'not looked at yet'
     looks[c] = v
     verdict = 'pass' if ok else 'FAIL on "largest" only (%d px)' % r['px_over_largest_limit'] if fails == ['max'] else 'FAIL: ' + ', '.join(fails)
+    if c in MENDED:   # measures.json must carry the numbers of the mended picture, the same as the mend's own record
+        la = fdry[c]['lock_after_held_solve']
+        assert fails == ['max'] and r['px_over_largest_limit'] == la['whole']['px_over_12'] and abs(r['max_worst'] - la['whole']['largest']) < 0.006, c + ': measures.json and the mend record differ'
+        verdict = 'FAIL on "largest" only (%d px: %d in the mended box, %d outside it)' % (la['whole']['px_over_12'], la['inside_boxes']['px_over_12'], la['outside_boxes']['px_over_12'])
     rows_h.append('| %s %s %s | %dx%d | %.3f / %.2f / %.1f | %s | %.4f | x%.2f (x%.2f) | %.1f %% | %s |' % (
         c, w['slot'], w['name'], m['size'][0], m['size'][1], r['mean_worst'], r['p999_worst'], r['max_worst'], verdict,
         m['outline']['iou'], g['laplacian_ratio'], g['laplacian_ratio_over_control'], 100 * m['enlarged_only_share'], v.capitalize() if v.isupper() is False else v))
@@ -96,7 +108,38 @@ A('## File facts (MEASURED)\n')
 A('- Pictures: PNG, 8 bits a channel, RGB, no alpha, not interlaced. Masks: PNG, 8-bit grey. The 51 high-resolution PNGs (17 pictures, 34 masks) hold only the chunks IHDR, IDAT and IEND: no gamma, no colour profile, no sRGB chunk, no text. So nothing in a file tells a reader to change the colours; "sRGB" is what the reader assumes.')
 A('- STATED, not tried: in Blender the pictures are read as sRGB by default and a mask should be set to Non-Color.')
 A('- Ground: exactly RGB 110, 110, 112 outside the weapon in every picture. In the high-resolution fronts one rule ties mask and picture: **wherever the mask is 0, the picture is exactly 110, 110, 112** (0 pixels break it, in both masks of all 17).')
-A('- **The masks are soft** (the approved cut-out\'s own edge). Use them as cover, not as a hard line. For a hard outline use the curves, or the mask "closed for tracing". At half cover the plain high-resolution mask has loose specks and slits along some edges, named in the second looks (for example TR287, a 1 px wide island 341 px long beside the shaft; BD191, a slit 198 px long inside the handle\'s left edge).\n')
+A('- **The masks are soft** (the approved cut-out\'s own edge). Use them as cover, not as a hard line. For a hard outline use the curves, or the mask "closed for tracing". At half cover the plain high-resolution mask has loose specks and slits along some edges, named in the second looks (for example TR287, a 1 px wide island 341 px long beside the shaft; BD191, a slit 198 px long inside the handle\'s left edge).')
+# The mask "closed for tracing": every number from the facts in each weapon's measures.json (key closed_mask). The facts were counted on the file read back,
+# and counted again by a worker who did not write the rule, with code of his own (mw/build_aids/check/report_closed.md).
+cms = {c: json.load(open(f'{HR}/{c}/out/measures.json'))['closed_mask'] for c in ix['weapons']}
+for c, cm in cms.items():
+    assert cm['made_by'] == 'closed_from_plain' and cm['gap_px'] == 2 and cm['raised_to'] == 255 and cm['guard'] == 'cuts', c + ': closed mask not made by the rule of record'
+    assert cm['px_lower_than_plain'] == 0 and cm['real_openings_rule_holds'] is True and cm['holes']['real_openings_before'] == cm['holes']['real_openings_after'], c + ': the closed mask breaks its rule'
+    assert cm['holes']['real_openings_lost'] == 0 and cm['holes']['real_openings_split'] == 0 and cm['holes']['real_openings_deep_px_raised'] == 0, c + ': a real opening is touched'
+    pk = OUT + '/' + c + '/' + ix['weapons'][c]['views']['front']['mask_hires_closed']
+    assert hashlib.sha256(open(pk, 'rb').read()).hexdigest() == cm['sha256'], c + ': the closed mask in the pack is not the file its facts speak of'
+def hb(b): return '%d,%d-%d,%d' % tuple(b)
+c_sl = [(c, t) for c, cm in cms.items() for t in cm['holes']['slits_over_200_list']]
+c_th = [(c, t) for c, cm in cms.items() for t in cm['holes']['thin_holes_kept_by_the_rule']]
+c_nd = [(c, t) for c, cm in cms.items() for t in cm['holes']['new_deeper_than_2_list']]
+assert sorted(set(c for c, _ in c_th)) == sorted(extra['thin_holes']), 'the thin holes in the facts are not the ones the lead has words for'
+c_raised = sorted(cm['px_raised'] for cm in cms.values()); c_u200 = sorted((cm['pieces']['under_200_px_after'], c) for c, cm in cms.items())
+A('- **The mask "closed for tracing"** is the plain mask with pixels raised to 255 only where a closing at half cover shuts gaps of up to 2 px: thin slits just inside an edge and one-pixel gaps between parts of one piece. Nothing is lowered. MEASURED on the %d files, and counted again by a worker who did not write the rule, with code of his own: '
+  '%s pixels raised in all (%s to %s a mask), none farther than %.2f px from the plain mask at half cover; all %d real openings (holes with a point deeper than 2.0 px: string gaps, rings, cages, chain links) are still one hole each; slits %s before, %d after. Of the raised pixels %d lie on exact ground (single notches in a rim, %d to %d a mask).' % (
+      len(cms), format(sum(c_raised), ','), format(c_raised[0], ','), format(c_raised[-1], ','), max(cm['farthest_raised_from_plain_half_cover_px'] for cm in cms.values()),
+      sum(cm['holes']['real_openings_after'] for cm in cms.values()), format(sum(cm['holes']['slits_before'] for cm in cms.values()), ','), sum(cm['holes']['slits_after'] for cm in cms.values()),
+      sum(cm['raised_px_on_exact_ground'] for cm in cms.values()), min(cm['raised_px_on_exact_ground'] for cm in cms.values()), max(cm['raised_px_on_exact_ground'] for cm in cms.values())))
+A('- **What the closed mask leaves to do when tracing.** Loose specks remain, %d to %d pieces under 200 px a mask (%s has the most): **drop every piece under 200 px, or use the outline curves**. '
+  'Slits over 200 px, shut or nearly: %s. Thin holes the rule keeps, because their deepest point is over 2.0 px: %s. '
+  'Where the mouth of a small bay is shut, a new small hole is left: %d in all, %d of them deeper than 2.0 px (%s). '
+  'Where a hairline runs just inside the rim of a real opening it is left as the plain mask has it, so that the opening is not parted: %s px in %d masks (%s).\n' % (
+      c_u200[0][0], c_u200[-1][0], c_u200[-1][1],
+      '; '.join('%s box %s, %d px, %d left' % (c, hb(t['box']), t['px_before'], t['px_left']) for c, t in c_sl) or 'none',
+      '; '.join('%s box %s, %d px, %d after: %s' % (c, hb(t['box']), t['px_before'], t['px_after'], extra['thin_holes'][c]) for c, t in c_th) or 'none',
+      sum(cm['holes']['new_from_bays_whose_mouth_was_shut'] for cm in cms.values()), len(c_nd),
+      '; '.join('%s %d px at %s' % (c, t['px'], hb(t['box'])) for c, t in c_nd) or 'none',
+      format(sum(cm['bridges_put_back_px'] for cm in cms.values()), ','), sum(1 for cm in cms.values() if cm['bridges_put_back_px'] > 0),
+      ', '.join('%s %d' % (c, cm['bridges_put_back_px']) for c, cm in cms.items() if cm['bridges_put_back_px'] > 0)))
 A('## The front view at 3600x6400: what it is and what it is not\n')
 A('- **What it is.** The approved picture enlarged by 5/3, with the fine detail of its own rendered sections put back at the size the picture model rendered them. It is locked to the approved picture: reduced by area averaging to 2160x3840 it gives the approved picture back within the limits below. The lock holds for area averaging (cv2 INTER_AREA) only; other filters give larger differences because the edges are sharper.')
 A('- **What it is not.** It is a finer picture, not a pixel-sharp one. Against the plain enlargement the fine-detail measure (Laplacian energy) is x%.2f to x%.2f; the part that comes from the rendered sections themselves, and not from the sharpening of the lock, is x%.2f to x%.2f (the number in brackets below). The gain shows in fine relief, engraving and weave; smooth and glowing places look nearly the same as the enlargement.' % (
@@ -104,6 +147,11 @@ A('- **What it is not.** It is a finer picture, not a pixel-sharp one. Against t
     min(json.load(open(f'{HR}/{c}/out/measures.json'))['gain']['laplacian_ratio_over_control'] for c in ix['weapons']), max(json.load(open(f'{HR}/{c}/out/measures.json'))['gain']['laplacian_ratio_over_control'] for c in ix['weapons'])))
 A('- **No larger size exists.** %s' % extra['no_larger'])
 A('- **Edges come out harder.** %s' % extra['harder'])
+ab = json.load(open(HR + '/ab_counts.json'))
+w30 = sorted((ab[c]['ground_side_specks']['same_test_at_any_mask_value_under_half_cover']['over_30'], c) for c in ix['weapons'])
+n30 = sorted(ab[c]['ground_side_specks']['over_30'] for c in ix['weapons'])
+for c in ix['weapons']: assert ab[c]['ground_side_specks']['over_10_at_mask_0'] == 0, c + ': a stray pixel on mask value 0'
+A('- **Single stray pixels at the edge.** %s' % (extra['specks'] % dict(lo30=w30[0][0], hi30=w30[-1][0], most30=', '.join('%s %d' % (c, n) for n, c in w30[::-1][:3]), n_lo=n30[0], n_hi=n30[-1])))
 A('- **Places that are enlarged only** (no rendered section showed them as approved: mends, kept base pixels) are listed with their boxes in each weapon\'s notes; their share of the weapon is in the table.')
 A('- Limits of the lock, set on the pilot and not loosened: mean 0.30, 99.9th percentile 2.5, largest 12 levels (worst channel, over weapon pixels); outline overlap 0.999 at half cover.\n')
 A('| Weapon | Size | Reduced against the approved picture: mean / 99.9th / largest | Lock | Outline overlap | Fine detail against the plain enlargement (from the sections alone) | Enlarged only | Independent look at 100 % |')
@@ -111,12 +159,61 @@ A('|---|---|---|---|---|---|---|---|')
 P.extend(rows_h)
 A('')
 if nfail:
-    A('**The %d that fail "largest"** (%s) fail on %s single pixels each and pass everything else. %s\n' % (
-        len(nfail), ', '.join(c for c, *_ in nfail), ' to '.join(str(x) for x in sorted({min(r['px_over_largest_limit'] for _, _, r, _ in nfail), max(r['px_over_largest_limit'] for _, _, r, _ in nfail)})), extra['why_largest']))
+    # this paragraph is written for the case that the weapons failing the lock are the mended ones, on "largest" only; anything else stops the run
+    assert sorted(c for c, *_ in nfail) == sorted(MENDED), 'the weapons that fail the lock are not the mended ones: write this paragraph anew'
+    assert all(f == ['max'] for *_, f in nfail)
+    for c in MENDED:   # why_largest.json is the state BEFORE the mend; it must be the same state the mend's record calls "before"
+        assert why[c]['failing_px'] == fdry[c]['lock_before']['whole']['px_over_12'] and abs(why[c]['largest_now'] - fdry[c]['lock_before']['whole']['largest']) < 0.006, c + ': why_largest.json is not the state before the mend'
+        assert why[c]['on_outline_px'] == why[c]['failing_px'], c + ': not all failing pixels were on the outline'
+    best = sorted(why[c]['largest_best_possible_as_built'] for c in MENDED)
+    kinds = {}
+    for c in MENDED:
+        for k, n in why[c]['kinds'].items(): kinds[k] = kinds.get(k, 0) + n
+    assert sorted(kinds) == sorted(['range', 'range and mask rule together', 'neither: the block can be met, the passes did not get there']) and sum(kinds.values()) == sum(why[c]['failing_px'] for c in MENDED), 'why_largest.json has kinds the paragraph has no words for'
+    assert best[0] > 12, 'one of the three could have passed: the paragraph says otherwise'
+    mn = json.load(open(HR + '/lead_try/mend_numbers.json'))      # the lead's own count of pure black the plain enlargement has not
+    for c in MENDED: assert mn[c]['mended_box'] == mbox(c), c + ': the lead counted another box'
+    A('**The %d that fail "largest"** (%s) pass everything else, and they are the three with a mended edge (next paragraph). Each failed before the mend as well, on a few single pixels, all of them on the outline: %s. %s Over 12 after the mend, inside the mended box / outside it: %s.\n' % (
+        len(nfail), ', '.join(c for c, *_ in nfail),
+        ', '.join('%s %d px (largest %.1f)' % (c, fdry[c]['lock_before']['whole']['px_over_12'], fdry[c]['lock_before']['whole']['largest']) for c, *_ in nfail),
+        extra['why_largest'] % dict(best_lo='%.1f' % best[0], best_hi='%.1f' % best[-1], n=sum(why[c]['failing_px'] for c in MENDED),
+                                    k_range=kinds['range'], k_both=kinds['range and mask rule together'], k_neither=kinds['neither: the block can be met, the passes did not get there']),
+        '; '.join('%s %d px / %d px (largest %.1f / %.1f)' % (c, fdry[c]['lock_after_held_solve']['inside_boxes']['px_over_12'], fdry[c]['lock_after_held_solve']['outside_boxes']['px_over_12'],
+                                                              fdry[c]['lock_after_held_solve']['inside_boxes']['largest'], fdry[c]['lock_after_held_solve']['outside_boxes']['largest']) for c, *_ in nfail)))
+    pl = {c: [q for q in fdry[c]['places'] if q['box'] == mbox(c)][0] for c in MENDED}
+    mm = {c: json.load(open(f'{HR}/{c}/out/measures.json')) for c in MENDED}
+    for c in MENDED: assert mm[c]['edge_mend']['box'] == mbox(c) and mm[c]['edge_mend']['sha256_after'] == fwr[c]['sha256'], c + ': measures.json speaks of another mend'
+    A('**Edge mend, three places (MEASURED).** %s\n' % (extra['edge_mend'] % dict(
+        boxes='; '.join('%s %s, box %s' % (c, extra['edge_mend_where'][c], ', '.join(str(v) for v in mbox(c))) for c in MENDED),
+        changed='; '.join('%s %s' % (c, format(fwr[c]['changed_px'], ',')) for c in MENDED),
+        black='; '.join('%s %d to %d' % (c, mn[c]['before']['inside_box'], mn[c]['now']['inside_box']) for c in MENDED),
+        pale='; '.join('%s %d to %d' % (c, pl[c]['before']['ground_side_beyond_approved_local_range_over_30'], pl[c]['after']['ground_side_beyond_approved_local_range_over_30']) for c in MENDED),
+        lock_in='; '.join('%s %.2f to %.2f' % (c, pl[c]['lock_inside_before']['mean'], pl[c]['lock_inside_after']['mean']) for c in MENDED),
+        exact=', '.join('%s %d' % (c, mm[c]['edge_mend']['px_over_12_counted_exactly']) for c in MENDED),
+        at12=', '.join('%d' % mm[c]['edge_mend']['px_at_exactly_12'] for c in MENDED),
+        tool=', '.join('%d' % mm[c]['reduced_vs_approved']['px_over_largest_limit'] for c in MENDED))))
+    # the other places of the kind: the lead's own trials and the checker's like-with-like counts
+    t197 = json.load(open(HR + '/lead_try/BD197_f.json')); t251 = json.load(open(HR + '/lead_try/TR251_f.json')); c4 = json.load(open(HR + '/second/mendcheck/results/cmp4.json'))
+    k197 = c4['BD197 out [3160, 5880, 3520, 5940]']; k251 = c4['TR251 out [1630, 6030, 2040, 6135]']
+    yard = [c4[k] for k in c4 if ' before ' in k and any(k.startswith(c + ' before ' + str(mbox(c))) for c in MENDED)]
+    assert len(yard) == 3 and t197['before']['whole_over_12'] == 0 and t251['before']['whole_over_12'] == 0
+    for k in (k197, k251):   # 'about a third as many per length of outline' must be true of both counts
+        assert k['over_30_per_100_line_px'] < 0.45 * min(y['over_30_per_100_line_px'] for y in yard) and k['black_per_100_line_px'] < 0.45 * min(y['black_per_100_line_px'] for y in yard), 'not about a third'
+    def kn(k): return '%d pale dots over 30 and %d black pixels, lock largest there %.2f' % (k['ground_side_over_30'], k['black_px_the_plain_has_not_near_the_line'], k['lock_largest'])
+    def kt(t): return 'largest %.2f to %.2f, %d px over 12' % (t['before']['whole_largest'], t['held']['whole_largest'], t['held']['whole_over_12'])
+    hl = json.load(open(HR + '/lead_try/hard_low.json'))      # full cover straight against none, by band of rows, on the approved cut-outs
+    six = extra['low_places']; assert set(hl) == set(ix['weapons']) and not set(six) - set(hl)
+    def nl(c): return (hl[c]['very_top'][0] + hl[c]['very_rest'][0]) / (hl[c]['very_top'][1] + hl[c]['very_rest'][1])
+    s6 = sorted(hl[c]['very_low'][2] for c in six); so = sorted(hl[c]['very_low'][2] for c in hl if c not in six)
+    assert s6[0] > so[-1] and max(nl(c) for c in hl) < 0.0025, 'the lower ends of the six are not the hardest: the sentence is not true'
+    why_low = extra['why_low'] % dict(lo='%.1f' % (100 * s6[0]), hi='%.1f' % (100 * s6[-1]), six=', '.join(six), other='%.1f' % (100 * so[-1]), elsewhere='%.2f' % (100 * max(nl(c) for c in hl)), sw127='%.1f' % (100 * hl['SW127']['very_low'][2]))
+    A('**Other places of the kind, counted and not mended (MEASURED).** %s\n' % (extra['other_places'] % dict(
+        bd197_box='3160,5880-3520,5940', bd197_n=kn(k197), tr251_box='1630,6030-2040,6135', tr251_n=kn(k251), bd197_try=kt(t197), tr251_try=kt(t251), why_low=why_low)))
 cnt = {}
 for c, v in looks.items(): cnt[v] = cnt.get(v, 0) + 1
 lead_in = 'A second worker, who did not make the file, looked at each high-resolution front at 100 %% beside the approved picture and at its masks. Verdicts (first line of each `second look.md`): %s.' % '; '.join(
     '%d %s' % (n, v) for v, n in sorted(cnt.items(), key=lambda t: -t[1]))
+assert cms['BD191']['holes']['slits_after'] == 0, 'BD191: a slit is left in the closed mask, the words say none'
 A('**Independent look.** %s %s\n' % (lead_in, extra['second_look']))
 A('## Side views: what to trust\n')
 A('- Made by the picture model (`nano_banana_pro`) from the approved front, placed on the front\'s rows, then measured against the front at named landmarks. The gate: every landmark within 0.5 % of the weapon\'s length of its row in the front, round parts within 5 % of their width in the front.')
@@ -165,6 +262,18 @@ if na:
         A('| %s. %s | `%s` | `%s` | %.3f / %.2f / %.1f | %s | x%.2f (x%.2f) | %s |' % (v, d['what'], d['final_picture'].split(' - ', 1)[1], d['picture_hires'].split(' - ', 1)[1],
             r['mean_worst'], r['p999_worst'], r['max_worst'], verdict, g['laplacian_ratio'], g['laplacian_ratio_over_control'], look))
     A('')
+    mmw = json.load(open(HR + '/mask_mend_written.json'))
+    b_cm = {v: json.load(open(f'{HR}/BD195{v}/out/measures.json'))['closed_mask'] for v in 'AB'}
+    for v in 'AB':
+        assert why['BD195' + v]['on_outline_px'] == 0 and b_cm[v]['made_by'] == 'closed_from_plain' and b_cm[v]['px_lower_than_plain'] == 0 and b_cm[v]['real_openings_rule_holds'] is True
+        assert mmw['BD195' + v]['changed_outside_boxes_px'] == 0 and mmw['BD195' + v]['boxes'] == mmw['BD195A']['boxes'] and mmw['BD195' + v]['changed_px'] == mmw['BD195A']['changed_px']
+    assert b_cm['A']['sha256'] == b_cm['B']['sha256'] and mmw['BD195A']['sha256'] == mmw['BD195B']['sha256']
+    A('- **Both versions fail "largest"** (A %d px, B %d px, largest %.1f; the best any picture built this way could reach there is %.1f), none of those pixels at the cut-out line: %s' % (
+        why['BD195A']['failing_px'], why['BD195B']['failing_px'], max(why['BD195A']['largest_now'], why['BD195B']['largest_now']), why['BD195A']['largest_best_possible_as_built'], extra['bd195_lock']))
+    A('- **Its masks** are the same for both versions, byte for byte (the shaft marks lie inside the outline). One strip in the plain mask, made by the high-resolution step, was mended: box %s, %d px changed (%d raised, %d lowered), nothing outside the box, the pictures not touched. '
+      'The mask closed for tracing is made by the same rule as the 17: %s px raised, none lowered, all %d real openings still one hole each; slits over 200 px shut or nearly: %s.' % (
+        hb(mmw['BD195A']['boxes'][0]), mmw['BD195A']['changed_px'], mmw['BD195A']['raised_px'], mmw['BD195A']['lowered_px'], format(b_cm['A']['px_raised'], ','), b_cm['A']['holes']['real_openings_after'],
+        '; '.join('box %s, %d px, %d left' % (hb(t['box']), t['px_before'], t['px_left']) for t in b_cm['A']['holes']['slits_over_200_list']) or 'none'))
     A('- **Side view** (made from version B with the shaft band plain, so it shows no shaft marks of either version): %s' % na['side_view_against_the_front'])
     A('- What not to trust in it: %s' % na['do_not_trust_in_the_side_view'])
     A('- %s' % extra['bd195_marks'])

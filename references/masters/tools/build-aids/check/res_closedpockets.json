@@ -1,0 +1,358 @@
+{
+ "BD140": [
+  {
+   "box": [
+    1209,
+    2612,
+    1494,
+    3105
+   ],
+   "px_before": 72162,
+   "px_put_back": 127,
+   "pieces": 3,
+   "cut_off_px": [
+    18,
+    12
+   ]
+  },
+  {
+   "box": [
+    1577,
+    3330,
+    1833,
+    3980
+   ],
+   "px_before": 64033,
+   "px_put_back": 389,
+   "pieces": 10,
+   "cut_off_px": [
+    80,
+    21,
+    12,
+    12,
+    12,
+    9,
+    9,
+    9,
+    9
+   ]
+  }
+ ],
+ "SW127": [
+  {
+   "box": [
+    1263,
+    4472,
+    1689,
+    5467
+   ],
+   "px_before": 302926,
+   "px_put_back": 44,
+   "pieces": 2,
+   "cut_off_px": [
+    18
+   ]
+  }
+ ],
+ "SW190": [
+  {
+   "box": [
+    942,
+    1109,
+    1746,
+    2800
+   ],
+   "px_before": 266940,
+   "px_put_back": 478,
+   "pieces": 6,
+   "cut_off_px": [
+    12,
+    12,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "box": [
+    1127,
+    1675,
+    1343,
+    2293
+   ],
+   "px_before": 67887,
+   "px_put_back": 4,
+   "pieces": 2,
+   "cut_off_px": [
+    15
+   ]
+  },
+  {
+   "box": [
+    1533,
+    1892,
+    1608,
+    1995
+   ],
+   "px_before": 3755,
+   "px_put_back": 19,
+   "pieces": 2,
+   "cut_off_px": [
+    57
+   ]
+  },
+  {
+   "box": [
+    1850,
+    2075,
+    2005,
+    2280
+   ],
+   "px_before": 15180,
+   "px_put_back": 93,
+   "pieces": 2,
+   "cut_off_px": [
+    9
+   ]
+  },
+  {
+   "box": [
+    1833,
+    2524,
+    1995,
+    2603
+   ],
+   "px_before": 6704,
+   "px_put_back": 50,
+   "pieces": 2,
+   "cut_off_px": [
+    18
+   ]
+  },
+  {
+   "box": [
+    1887,
+    3465,
+    2203,
+    4830
+   ],
+   "px_before": 218701,
+   "px_put_back": 17,
+   "pieces": 2,
+   "cut_off_px": [
+    645
+   ]
+  }
+ ],
+ "SW218": [
+  {
+   "box": [
+    1645,
+    1835,
+    1766,
+    2008
+   ],
+   "px_before": 14915,
+   "px_put_back": 57,
+   "pieces": 2,
+   "cut_off_px": [
+    9
+   ]
+  },
+  {
+   "box": [
+    1356,
+    1850,
+    1405,
+    1970
+   ],
+   "px_before": 3270,
+   "px_put_back": 35,
+   "pieces": 2,
+   "cut_off_px": [
+    9
+   ]
+  },
+  {
+   "box": [
+    1197,
+    2300,
+    2028,
+    3785
+   ],
+   "px_before": 473889,
+   "px_put_back": 36,
+   "pieces": 2,
+   "cut_off_px": [
+    12
+   ]
+  },
+  {
+   "box": [
+    840,
+    2439,
+    1042,
+    2667
+   ],
+   "px_before": 21934,
+   "px_put_back": 63,
+   "pieces": 4,
+   "cut_off_px": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "box": [
+    2135,
+    2661,
+    2230,
+    2782
+   ],
+   "px_before": 5011,
+   "px_put_back": 18,
+   "pieces": 2,
+   "cut_off_px": [
+    12
+   ]
+  }
+ ],
+ "TR251": [
+  {
+   "box": [
+    1307,
+    643,
+    1403,
+    738
+   ],
+   "px_before": 4053,
+   "px_put_back": 13,
+   "pieces": 2,
+   "cut_off_px": [
+    18
+   ]
+  },
+  {
+   "box": [
+    1134,
+    763,
+    1245,
+    875
+   ],
+   "px_before": 5437,
+   "px_put_back": 6,
+   "pieces": 3,
+   "cut_off_px": [
+    12,
+    9
+   ]
+  },
+  {
+   "box": [
+    833,
+    1079,
+    967,
+    1217
+   ],
+   "px_before": 8164,
+   "px_put_back": 10,
+   "pieces": 2,
+   "cut_off_px": [
+    9
+   ]
+  },
+  {
+   "box": [
+    576,
+    1512,
+    752,
+    1675
+   ],
+   "px_before": 11535,
+   "px_put_back": 54,
+   "pieces": 2,
+   "cut_off_px": [
+    9
+   ]
+  }
+ ],
+ "TR284": [
+  {
+   "box": [
+    2231,
+    2939,
+    2275,
+    3035
+   ],
+   "px_before": 3567,
+   "px_put_back": 19,
+   "pieces": 3,
+   "cut_off_px": [
+    15,
+    9
+   ]
+  }
+ ],
+ "TR287": [
+  {
+   "box": [
+    1250,
+    675,
+    1865,
+    1206
+   ],
+   "px_before": 180913,
+   "px_put_back": 2,
+   "pieces": 2,
+   "cut_off_px": [
+    15
+   ]
+  },
+  {
+   "box": [
+    1998,
+    687,
+    2350,
+    1701
+   ],
+   "px_before": 174533,
+   "px_put_back": 49,
+   "pieces": 2,
+   "cut_off_px": [
+    30
+   ]
+  },
+  {
+   "box": [
+    2109,
+    5926,
+    2126,
+    5945
+   ],
+   "px_before": 90,
+   "px_put_back": 45,
+   "pieces": 2,
+   "cut_off_px": [
+    9
+   ]
+  }
+ ],
+ "TR94": [
+  {
+   "box": [
+    2019,
+    5992,
+    2064,
+    6062
+   ],
+   "px_before": 218,
+   "px_put_back": 41,
+   "pieces": 3,
+   "cut_off_px": [
+    9,
+    9
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "part": "partC_mend",
+ "results": {
+  "SW184": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "SW190": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "SW218": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "SW127": {
+   "picture_same_bytes_as_before": false,
+   "plain_mask_same_bytes_as_before": true,
+   "picture_same_size": true,
+   "picture_px_that_differ": 6919,
+   "picture_differ_box_x0_y0_x1_y1_last_px": [
+    1515,
+    5945,
+    1994,
+    6143
+   ],
+   "largest_level_step": 92,
+   "box": [
+    1515,
+    5945,
+    1995,
+    6147
+   ],
+   "px_that_differ_outside_the_box_as_x0_y0_x1_y1_one_past": 0,
+   "px_that_differ_outside_the_box_with_x1_y1_counted_in": 0,
+   "differing_px_where_plain_mask_is_0": 0,
+   "differing_px_now_exact_ground": 151,
+   "differing_px_were_exact_ground": 2,
+   "differing_px_at_mask_255": 1701,
+   "differing_px_at_mask_1_to_254": 5218
+  },
+  "SW187": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "SW216": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "BD191": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "BD197": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "BD201": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "BD77": {
+   "picture_same_bytes_as_before": false,
+   "plain_mask_same_bytes_as_before": true,
+   "picture_same_size": true,
+   "picture_px_that_differ": 4156,
+   "picture_differ_box_x0_y0_x1_y1_last_px": [
+    2243,
+    5901,
+    2667,
+    6143
+   ],
+   "largest_level_step": 77,
+   "box": [
+    2243,
+    5901,
+    2669,
+    6147
+   ],
+   "px_that_differ_outside_the_box_as_x0_y0_x1_y1_one_past": 0,
+   "px_that_differ_outside_the_box_with_x1_y1_counted_in": 0,
+   "differing_px_where_plain_mask_is_0": 0,
+   "differing_px_now_exact_ground": 276,
+   "differing_px_were_exact_ground": 0,
+   "differing_px_at_mask_255": 1078,
+   "differing_px_at_mask_1_to_254": 3078
+  },
+  "BD140": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "TR251": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "TR287": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "TR284": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "TR157": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "TR94": {
+   "picture_same_bytes_as_before": false,
+   "plain_mask_same_bytes_as_before": true,
+   "picture_same_size": true,
+   "picture_px_that_differ": 8497,
+   "picture_differ_box_x0_y0_x1_y1_last_px": [
+    1509,
+    5890,
+    2129,
+    6142
+   ],
+   "largest_level_step": 98,
+   "box": [
+    1500,
+    5890,
+    2160,
+    6165
+   ],
+   "px_that_differ_outside_the_box_as_x0_y0_x1_y1_one_past": 0,
+   "px_that_differ_outside_the_box_with_x1_y1_counted_in": 0,
+   "differing_px_where_plain_mask_is_0": 0,
+   "differing_px_now_exact_ground": 208,
+   "differing_px_were_exact_ground": 1,
+   "differing_px_at_mask_255": 1974,
+   "differing_px_at_mask_1_to_254": 6523
+  },
+  "TR54": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": true
+  },
+  "BD195A": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": false,
+   "mask_px_that_differ": 181,
+   "mask_differ_box_x0_y0_x1_y1_last_px": [
+    2089,
+    3415,
+    2092,
+    3591
+   ],
+   "mask_px_raised": 178,
+   "mask_px_lowered": 3,
+   "mask_values_before_there": [
+    85,
+    93,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ],
+   "mask_values_now_there": [
+    127,
+    128,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
+   ]
+  },
+  "BD195B": {
+   "picture_same_bytes_as_before": true,
+   "plain_mask_same_bytes_as_before": false,
+   "mask_px_that_differ": 181,
+   "mask_differ_box_x0_y0_x1_y1_last_px": [
+    2089,
+    3415,
+    2092,
+    3591
+   ],
+   "mask_px_raised": 178,
+   "mask_px_lowered": 3,
+   "mask_values_before_there": [
+    85,
+    93,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ],
+   "mask_values_now_there": [
+    127,
+    128,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
+   ]
+  },
+  "_before_files_not_as_in_their_SHA256SUMS": []
+ },
+ "findings": []
+}

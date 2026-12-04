@@ -201,7 +201,7 @@
   "mask_px_raised_from_0_to_1": 41269,
   "mask_0_but_not_ground_px": 0,
   "mask_over_0_and_exactly_ground_px": 1232,
-  "closed_mask_px_raised_from_0_to_1": 33632,
+  "closed_mask_px_raised_from_0_to_1": 0,
   "closed_mask_0_but_not_ground_px": 0
  },
  "other_filters": {
@@ -335,17 +335,254 @@
  "seconds": 35.8,
  "closed_mask": {
   "file": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view outline mask closed for tracing - 3600x6400.png",
-  "pinholes_before_after": [
-   1034,
-   0
+  "made_by": "closed_from_plain",
+  "gap_px": 2,
+  "raised_to": 255,
+  "guard": "cuts",
+  "size": [
+   3600,
+   6400
   ],
-  "specks_before_after": [
-   100,
-   9
+  "level": 128,
+  "deep_px": 2.0,
+  "px_lower_than_plain": 0,
+  "px_raised": 22384,
+  "raised_values": [
+   255
   ],
-  "frame_px_added_at_half_level": 4256,
-  "frame_px_removed": 0,
-  "iou_with_approved_outline": 0.998039
+  "raised_px_that_were_at_half_cover_already": 0,
+  "raised_px_where_plain_was_0": 1,
+  "px_added_at_half_cover": 22384,
+  "px_removed_at_half_cover": 0,
+  "nothing_removed": true,
+  "places_raised": 2754,
+  "largest_places": [
+   {
+    "box": [
+     2030,
+     3989,
+     2034,
+     4338
+    ],
+    "px": 695
+   },
+   {
+    "box": [
+     1221,
+     1617,
+     1310,
+     1704
+    ],
+    "px": 214
+   },
+   {
+    "box": [
+     2744,
+     1766,
+     2825,
+     1844
+    ],
+    "px": 204
+   },
+   {
+    "box": [
+     2512,
+     2940,
+     2590,
+     3022
+    ],
+    "px": 187
+   },
+   {
+    "box": [
+     1831,
+     4233,
+     1833,
+     4338
+    ],
+    "px": 183
+   }
+  ],
+  "raised_px_in_clumps_wider_than_2": 134,
+  "raised_clump_widest_px": 3.0,
+  "farthest_raised_from_plain_half_cover_px": 1.41,
+  "real_openings_rule_holds": true,
+  "holes": {
+   "before": 2005,
+   "after": 26,
+   "real_openings_before": 9,
+   "real_openings_after": 9,
+   "real_openings_lost": 0,
+   "real_openings_split": 0,
+   "real_openings_with_a_piece_cut_off_the_rim": 0,
+   "real_openings_deep_px_raised": 0,
+   "real_openings_px_before": 544012,
+   "real_openings_px_after": 540054,
+   "real_openings_not_touched": 0,
+   "real_openings_smallest_share_kept": 0.8778,
+   "thin_holes_kept_by_the_rule": [
+    {
+     "box": [
+      2109,
+      5926,
+      2126,
+      5945
+     ],
+     "px_before": 90,
+     "px_after": 79,
+     "deepest_px": 2.24,
+     "holes_after": 1
+    }
+   ],
+   "slits_before": 1996,
+   "slits_after": 3,
+   "slits_shut": 1993,
+   "slits_shut_in_part": 3,
+   "slits_not_touched": 0,
+   "slits_over_200_before": 0,
+   "slits_over_200_shut_or_now_200_or_under": 0,
+   "slits_over_200_list": [],
+   "small_slits_before": 1996,
+   "small_slits_shut": 1993,
+   "small_slits_shut_px": 7032,
+   "small_slits_shut_in_part": 3,
+   "small_slits_shut_in_part_px_raised": 150,
+   "small_slits_not_touched": 0,
+   "pinholes_6_or_under_before": 1748,
+   "pinholes_6_or_under_after": 0,
+   "new_from_bays_whose_mouth_was_shut": 14,
+   "new_px_in_sum": 187,
+   "new_largest_px": 30,
+   "new_deeper_than_2": 1,
+   "new_deeper_than_2_list": [
+    {
+     "box": [
+      2445,
+      3555,
+      2450,
+      3560
+     ],
+     "px": 24,
+     "deepest_px": 2.83
+    }
+   ],
+   "new_five_largest": [
+    {
+     "box": [
+      1781,
+      4393,
+      1784,
+      4403
+     ],
+     "px": 30,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      2445,
+      3555,
+      2450,
+      3560
+     ],
+     "px": 24,
+     "deepest_px": 2.83
+    },
+    {
+     "box": [
+      938,
+      4126,
+      942,
+      4131
+     ],
+     "px": 16,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      265,
+      2830,
+      268,
+      2835
+     ],
+     "px": 15,
+     "deepest_px": 2.0
+    },
+    {
+     "box": [
+      1863,
+      1201,
+      1866,
+      1205
+     ],
+     "px": 12,
+     "deepest_px": 2.0
+    }
+   ],
+   "real_openings_breaking_the_rule": []
+  },
+  "pieces": {
+   "before": 1321,
+   "after": 84,
+   "joined": 1237,
+   "specks_6_or_under_before": 1229,
+   "specks_6_or_under_after": 77,
+   "under_200_px_before": 1319,
+   "under_200_px_after": 83,
+   "largest_px_before": 6014863,
+   "largest_px_after": 6040765
+  },
+  "raised_px_on_exact_ground": 1,
+  "closed_0_but_not_ground_px": 0,
+  "plain_0_but_not_ground_px": 0,
+  "px_the_plain_closing_would_raise": 22480,
+  "deep_px_put_back": 0,
+  "real_openings_guarded": 3,
+  "real_openings_guarded_px_put_back": 96,
+  "real_openings_guarded_list": [
+   {
+    "box": [
+     1250,
+     675,
+     1865,
+     1206
+    ],
+    "px": 180913,
+    "deepest_px": 172.7,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 2
+   },
+   {
+    "box": [
+     1998,
+     687,
+     2350,
+     1701
+    ],
+    "px": 174533,
+    "deepest_px": 128.14,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 49
+   },
+   {
+    "box": [
+     2109,
+     5926,
+     2126,
+     5945
+    ],
+    "px": 90,
+    "deepest_px": 2.24,
+    "holes_it_would_have_become": 2,
+    "px_put_back": 45
+   }
+  ],
+  "bridges_put_back": 4,
+  "bridges_put_back_px": 96,
+  "largest_bridge_put_back_px": 47,
+  "guard_rounds": 1,
+  "counted_on_the_file_read_back": true,
+  "sha256": "0d0d791abf2b8cb41087812a76c011b974f61ca970ad11d6a995d7e139b00ff3",
+  "plain_mask_sha256": "b1077e0a800d24a4ac3f37d9a5e2398319f0c82d67d2d8c31bcec41bb213025e"
  },
  "crops": [
   {
@@ -464,5 +701,253 @@
   "back_projection_iterations": 4,
   "narrow_passes": 4,
   "narrow_threshold": 1.5
+ },
+ "approved_outline_edge": {
+  "pinholes_6_or_under": 1034,
+  "specks_6_or_under": 100
+ },
+ "edge_specks_counted_not_mended": {
+  "ground_side_specks": {
+   "over_10": 580,
+   "over_30": 5,
+   "over_10_at_mask_0": 0,
+   "over_10_at_mask_1": 580,
+   "over_10_paler_than_plain": 359,
+   "over_30_paler_than_plain": 1,
+   "largest": 35,
+   "clusters_over_10": 64,
+   "largest_cluster_over_10": {
+    "box": [
+     260,
+     2014,
+     563,
+     2864
+    ],
+    "px": 121,
+    "paler_than_plain": 48,
+    "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+   },
+   "clusters_over_30": 3,
+   "largest_clusters_over_30": [
+    {
+     "box": [
+      370,
+      2315,
+      386,
+      2353
+     ],
+     "px": 3,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      2627,
+      2907,
+      2628,
+      2908
+     ],
+     "px": 1,
+     "paler_than_plain": 0,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    },
+    {
+     "box": [
+      957,
+      4196,
+      958,
+      4197
+     ],
+     "px": 1,
+     "paler_than_plain": 1,
+     "px_at_0_0_0_that_plain_has_not_within_20_px": 0
+    }
+   ],
+   "most_over_30_in_one_41_px_window": 3,
+   "that_window": [
+    345,
+    2312,
+    386,
+    2353
+   ],
+   "same_test_at_any_mask_value_under_half_cover": {
+    "over_10": 2450,
+    "over_30": 9,
+    "over_10_share_at_mask_0": 0.0,
+    "over_10_share_at_mask_1_or_less": 0.2367,
+    "over_10_share_at_mask_8_or_less": 0.2735,
+    "over_30_share_at_mask_0": 0.0,
+    "over_30_share_at_mask_1_or_less": 0.5556,
+    "over_30_share_at_mask_8_or_less": 0.6667
+   }
+  },
+  "weapon_side": {
+   "band_px": 116983,
+   "over_60": 0,
+   "over_40": 8,
+   "clusters_over_40": 4,
+   "largest_clusters_over_40": [
+    {
+     "box": [
+      477,
+      2100,
+      504,
+      2142
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      953,
+      4194,
+      964,
+      4215
+     ],
+     "px": 3
+    },
+    {
+     "box": [
+      332,
+      2489,
+      333,
+      2490
+     ],
+     "px": 1
+    },
+    {
+     "box": [
+      372,
+      2351,
+      373,
+      2352
+     ],
+     "px": 1
+    }
+   ],
+   "clusters_over_60": 0,
+   "largest_clusters_over_60": [],
+   "most_over_40_in_one_41_px_window": 3,
+   "that_window": [
+    923,
+    4174,
+    964,
+    4215
+   ]
+  },
+  "px_at_0_0_0_that_plain_has_not": 1002,
+  "mask": {
+   "slit": {
+    "px": 5039,
+    "groups": 2729,
+    "groups_of_10_px_or_more": 37,
+    "largest": [
+     {
+      "box": [
+       1446,
+       3490,
+       1448,
+       3532
+      ],
+      "px": 42
+     },
+     {
+      "box": [
+       917,
+       1876,
+       921,
+       1901
+      ],
+      "px": 31
+     },
+     {
+      "box": [
+       706,
+       4039,
+       726,
+       4058
+      ],
+      "px": 30
+     },
+     {
+      "box": [
+       917,
+       3984,
+       919,
+       4000
+      ],
+      "px": 19
+     },
+     {
+      "box": [
+       1831,
+       4289,
+       1832,
+       4308
+      ],
+      "px": 19
+     }
+    ]
+   },
+   "ridge": {
+    "px": 5599,
+    "groups": 2929,
+    "groups_of_10_px_or_more": 28,
+    "largest": [
+     {
+      "box": [
+       2032,
+       4009,
+       2033,
+       4236
+      ],
+      "px": 227
+     },
+     {
+      "box": [
+       2420,
+       3488,
+       2422,
+       3530
+      ],
+      "px": 42
+     },
+     {
+      "box": [
+       2545,
+       2969,
+       2567,
+       2990
+      ],
+      "px": 28
+     },
+     {
+      "box": [
+       1362,
+       4060,
+       1363,
+       4086
+      ],
+      "px": 26
+     },
+     {
+      "box": [
+       1830,
+       4233,
+       1831,
+       4252
+      ],
+      "px": 19
+     }
+    ]
+   },
+   "px_disagreeing_across_half_cover": 12838
+  },
+  "true_outside": {
+   "regions": 9,
+   "small_regions_not_outside": 1997,
+   "px_under_half_cover_not_outside": 7320
+  },
+  "sentence": "A saw-tooth (pure-black teeth with pale dots beside them) was found at full strength at three places only: on SW127 and BD77 (second looks) and on TR94 (found by this count, agreed by eye at 500 %); those three are mended. No fourth box, ruled by the lead. At the strength of the three there is none: over all 19 no frame pixel is over 12 at the cut-out line outside the three boxes, but 2 px at SW127's rose-gold tip (largest 16.48, named in SW127's notes). MEASURED by the mend's checker (sweetheart_b_worker, `mw/hires/second/mendcheck/results/`) and by the lead's own pair count (`mw/hires/lead_try/pair_count.json`), with looks at 500 to 900 %. The same kind, weaker, is named and not mended on BD197 and TR251 (the held solve was tried there and broke the lock), and a faint form is named on TR157 and TR284; see their notes. All seven places (three mended, four named) lie at the weapon's lower end, file rows about 5,880 to 6,165. MEASURED by the lead on the approved cut-outs: six of the seven (all but SW127) are the six weapons whose cut-out is cut hardest at the lower end, cover stepping from full straight to none within one frame pixel; the notes of those weapons carry the numbers. Why the approved cut-outs are hard at the lower end is UNKNOWN. A rule over the whole picture was tried and not taken, because it would have spent the lock's margin (BD191: largest 9.04 -> 11.92, 99.9th 1.48 -> 1.68).",
+  "test_of_record": "The test of record for \"of the kind that was mended\": pale ground-side specks over 30 together with pixels at 0,0,0 that the plain enlargement has not, at the same edge. Weapon-side pixels far from the plain enlargement alone are not the test: they also count clean sharpened lines."
  }
 }
