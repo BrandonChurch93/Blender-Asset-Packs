@@ -1,0 +1,148 @@
+{
+ "round": 10,
+ "band_note": "Round 10 first look",
+ "sheet_suffix": "sheet",
+ "labelled_format": "jpg",
+ "clean_format": "jpg",
+ "looks": [
+  {
+   "code": "CC1",
+   "name": "Look 1 Chess Court",
+   "weapons": [
+    "King great sword",
+    "Queen rapier",
+    "Bishop glaive",
+    "Knights' great bow",
+    "Rook maul",
+    "Pawn dagger pair"
+   ]
+  },
+  {
+   "code": "RT1",
+   "name": "Look 2 Round Table",
+   "weapons": [
+    "Sword-in-the-stone great sword",
+    "Grail mace",
+    "Green knight great axe",
+    "Lady-of-the-lake rapier",
+    "Wizard's owl staff",
+    "Dragon-banner halberd"
+   ]
+  },
+  {
+   "code": "AR1",
+   "name": "Look 3 Arcana",
+   "weapons": [
+    "Wheel-of-fortune throwing ring",
+    "Justice great sword",
+    "Reaper's scythe",
+    "Chariot halberd",
+    "Hermit's lantern staff",
+    "Emperor's ram maul"
+   ]
+  },
+  {
+   "code": "OL1",
+   "name": "Look 4 Olympus",
+   "weapons": [
+    "Thunderbolt great sword",
+    "Sea-king's trident",
+    "Huntress's great bow",
+    "Forge-god's hammer",
+    "Messenger's winged dagger pair",
+    "Three-headed hound flail"
+   ]
+  },
+  {
+   "code": "FT1",
+   "name": "Look 5 Fortune",
+   "weapons": [
+    "Jackpot maul",
+    "Roulette throwing ring",
+    "Dice flail",
+    "Ace-of-spades glaive",
+    "Horseshoe sickle pair",
+    "High-roller rapier"
+   ]
+  },
+  {
+   "code": "EC1",
+   "name": "Look 6 Emerald City",
+   "weapons": [
+    "Tin woodman's great axe",
+    "Scarecrow's war fork",
+    "Cyclone flail",
+    "Wizard's balloon mace",
+    "Winged-monkey dagger pair",
+    "Emerald-city great sword"
+   ]
+  },
+  {
+   "code": "EL1",
+   "name": "Look 7 Elements",
+   "weapons": [
+    "Flame great sword",
+    "Tide glaive",
+    "Gale great bow",
+    "Mountain maul",
+    "Lightning rapier",
+    "Frost dagger pair"
+   ]
+  },
+  {
+   "code": "VH1",
+   "name": "Look 8 Valhalla",
+   "weapons": [
+    "World-tree spear",
+    "Raven throwing-axe pair",
+    "World-serpent great bow",
+    "Longship great axe",
+    "Valkyrie great sword",
+    "Thunder hammer"
+   ]
+  },
+  {
+   "code": "WL1",
+   "name": "Look 9 Wonderland",
+   "weapons": [
+    "Flamingo mallet",
+    "Grinning-cat sickle pair",
+    "Tea-party flail",
+    "Card-soldier halberd",
+    "Vorpal great sword",
+    "Late-rabbit rapier"
+   ]
+  },
+  {
+   "code": "TB1",
+   "name": "Look 10 Toybox",
+   "weapons": [
+    "Wind-up great sword",
+    "Building-block maul",
+    "Tin-soldier rapier",
+    "Toy-train flail",
+    "Bladed yo-yo pair",
+    "Kite glaive"
+   ]
+  }
+ ],
+ "overviews": [
+  {
+   "file": "ALL - round 10 ten first looks.jpg",
+   "subtitle": "Round 10 first looks: ten worlds. Two join Storybook.",
+   "codes": [
+    "CC1",
+    "RT1",
+    "AR1",
+    "OL1",
+    "FT1",
+    "EC1",
+    "EL1",
+    "VH1",
+    "WL1",
+    "TB1"
+   ],
+   "cols": 3
+  }
+ ]
+}
