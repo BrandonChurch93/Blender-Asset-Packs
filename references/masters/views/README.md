@@ -4,31 +4,31 @@ Step 11 of the brief: after approval, side and back views of each weapon as buil
 
 ## Where it stands
 
-December 4, 2026, 12:31 AM Mountain Time.
+December 4, 2026, 12:40 AM Mountain Time.
 
-- 7 of the 17 approved weapons have their side view here, each in its own folder with the sheet of the three views and the notes. The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).
+- 11 of the 17 approved weapons have their side view here, each in its own folder with the sheet of the three views and the notes. The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).
 - B1 BD195 Eclipse staff is not approved yet (Brandon has not chosen its shaft) and has no views.
 - The two-weapon pilot is in `pilot/`, unchanged. SW187 and TR287 were made again in the final format without new picture calls.
 
 | Weapon | Folder | Measured against the front | What not to trust in it |
 |---|---|---|---|
 | SW184 S1 Archangel scythe | `SW184/` | PASS: 6 landmarks, largest row offset +0.30 %, largest round-width offset -5.0 % (neck above the end heart, on the line) | Bow drawn on both sides of the shaft (take it from the front); heart crystal bulges out of both faces; wings 41 to 52 px and blade about 50 px thick are the model's guess; which face is the front cannot be told |
-| SW190 S2 Armillary staff | not yet | in work | |
+| SW190 S2 Armillary staff | `SW190/` | PASS: 7 landmarks, largest row offset -0.40 % (level ring, read by eye, close to the line), largest round-width offset +3.8 % (crystal spire). Level ring 1002 px in the front, 1025 px in the side (+2.3 %, the worker's pixel measure) | The upright ring is about 170 px too narrow to be one round ring with the front (do not take its width from the side); the level ring passes behind the outer ring's band where a build would pass in front; the two pearl swags are lost and one ribbon is invented; heart crystals stand out of both faces (whether the back has stones is not known) |
 | SW218 S3 Triple heart flail | `SW218/` | PASS: 7 landmarks, largest row offset -0.19 %, largest round-width offset +2.3 % (tassel large pearl) | Only the head is turned a quarter turn; handle and chain are the front again. Cage depth is a guess (541 px); an upright bar and side scrolls in the cage are invented; count the heart crystals from the front |
 | SW127 S4 Prism scimitar (recut blade A) | not yet | in work | |
 | SW187 S6 Seraph's oath long sword | `SW187/` | PASS: 6 landmarks, largest row offset 0.11 % of the length, largest round-width offset +1.3 % | Heart gem drawn as a round stone on both sides (made up); blade 88 to 90 px thick against 203 to 205 wide (the model's guess, too thick); a pink flare right of the heart was cut out by hand |
 | SW216 S7 Rose in bloom great axe | not yet | in work | |
 | BD191 B2 Pride of lions hammer | not yet | in work | |
 | BD197 B3 Cathedral bell flail | `BD197/` | PASS: 7 landmarks, largest row offset +0.49 % (bell rim, just inside the line: the front shows the bell a little from below), largest round-width offset -0.2 % | Only the head is turned a quarter turn; haft and chain are the front again. Rope, knot and both tassels are missing; the lion seen from the yoke's end reads as sitting upright (take both lions from the front); the end plate is invented; yoke depth 259 to 268 px is a guess; the bell is round, so the side adds little |
-| BD201 B4 Lion's fanfare hand cannon | not yet | in work | |
+| BD201 B4 Lion's fanfare hand cannon | `BD201/` | NOT PASSED: 3 of 6 landmarks are off by more than 0.5 % of the length (piston 1 cap -0.90 %, piston 2 cap -0.62 %, ear +0.85 %; all read by eye, good to about 15 px); no round part could be gated. Best of 8 takes, kept and named as failed | A top view, because the weapon lies in its picture. Use it only for the outline from above of grip, valve block, coil and lion's head; take every place along the length from the front. Piston caps (silver domes), windows on both sides, the clef (flat scroll pieces and a strip), pearl inlay on both sides and all engraving are made up; blade, trigger and guard are hidden |
 | BD77 B5 Harp great bow | not yet | in work | |
 | BD140 B6 Treble-clef great sword | `BD140/` | One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; every rigid part passes (largest row offset +0.25 %, neck 77/74, ball 216/218). Taken by the lead with the fail named, the gate not changed | The clef is drawn as two brass plates, one in front of and one behind the blade; its depth and layout are made up and differed in all five takes. Blade 24 to 71 px thick is a guess; the ring under the ball is drawn face-on; five cords on the tassel skirt in the front, three here |
 | TR251 T1 Harvest moon sabre | `TR251/` | PASS: 9 landmarks, largest row offset +0.42 % (teeth line, read by eye), largest round-width offset 0.5 % | A floating second star was cut out by hand (mend.py, named in the notes); the head-on face with two eyes, a steel point on top, a stub above the guard and a slotted pommel knob are made up; blade thickness and the cutting edge's section cannot be told |
 | TR287 T2 Carousel charger war axe | `TR287/` | PASS: 10 landmarks, largest row offset -0.17 % (grip top collar), largest round-width offset +4.0 % (neck above the end bell, 50/52 px) | The axe blade is not shown (it points away behind the head), so its thickness cannot be told; a dark spike right of the forelock and the chest engraving (its cap close to a fleur-de-lis) are made up; the reins are drawn as two bell strings; the ribbons are a made-up left-right pair |
 | TR284 T3 Spring trap great maul | not yet | in work | |
-| TR157 T4 Mirror-shard daggers | not yet | in work | |
+| TR157 T4 Mirror-shard daggers | `TR157/` | PASS, each dagger on its own: 9 landmarks a dagger, largest row offset -0.27 % (right dagger tip), largest round-width offset +2.0 %. Four of the nine rows per dagger are read by eye | Each dagger is turned on its own axis and the masks face each other. The guard is made up (a faceted point on both sides, no scrolls); the wire is drawn as 5 arches without its slant; the bell was not turned; frame thickness (69 to 85 px) and mask depth (226 px) are guesses |
 | TR94 T5 Strongman's great mallet | not yet | in work | |
-| TR54 T6 Masked sabre | not yet | in work | |
+| TR54 T6 Masked sabre | `TR54/` | PASS: 9 landmarks, largest row offset -0.28 % (cap bell rim, read by eye), largest round-width offset +2.0 %. Seven of the nine rows are read by eye, good to about 15 px; the nine spine bells each sit within 10 px of the front's | The back of the head is made up (a plain rounded brass back); the cap peak is drawn as a hook curling forward; a two-ring collar is added between mask and grip; the blade strip (95 to 98 px) does not taper and is a guess; the top 120 px of the spine have the wrong colour |
 
 ## What the pilot found
 
