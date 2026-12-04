@@ -8,6 +8,7 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 - `tools/backgrounds-review/`: the source of the backgrounds review page Brandon asked for on December 3, 2026, 10:56 PM Mountain Time: a picking tool for the film's backgrounds, read from `references/drafts/` without changing it. It is not part of the final pictures and decides nothing; see its README.
 - `full/`: the full-size PNGs that are not approved (2160x3840). The approved ones are in `../approved/`, with `MANIFEST.sha256`.
 - Beside this file, per weapon: a reduced JPG, the prompt with its section record, and notes (what was unclear and my reading; what is hard to build in Blender).
+- `views/`: side and back views as build aids for Blender (step 11 of the brief). Not final pictures, not for approval. Its README says what the two-weapon pilot found and what follows from it.
 - `pilot/`: reduced working pictures from the pilot, B1 BD195 Eclipse staff: its base, the model test, the six sections used, and the close-up beside the final picture.
 
 ## Where it stands

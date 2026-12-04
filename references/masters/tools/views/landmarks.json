@@ -1,0 +1,23 @@
+{
+ "SW187": {"name": "Seraph's oath long sword", "side": "side_t1", "back": "back_t1s", "landmarks": [
+   ["blade tip (top)", "top", 0, 0],
+   ["ring 1 widest", "widest_ext", 1650, 1900, 380],
+   ["ring 2 widest", "widest_ext", 1950, 2130, 300],
+   ["ring 3 widest", "widest_ext", 2220, 2350, 215],
+   ["collar under the heart widest", "widest", 2830, 2900],
+   ["lower collar widest", "widest", 3480, 3565],
+   ["pearl widest", "widest", 3575, 3691],
+   ["pearl bottom", "bottom", 0, 0]]},
+ "TR287": {"name": "Carousel charger war axe", "side": "side_t4", "back": "back_t2", "landmarks": [
+   ["top ball top", "top", 0, 0],
+   ["top ball widest", "widest", 160, 280],
+   ["collar under the ball widest", "widest", 345, 400],
+   ["neck ring 1 widest", "widest", 2020, 2110],
+   ["neck ring 2 widest", "widest", 2110, 2190],
+   ["neck ring 3 widest", "widest", 2200, 2275],
+   ["grip top collar widest", "widest", 2590, 2720],
+   ["grip narrowest", "narrowest", 2800, 3200],
+   ["neck above the end bell narrowest", "narrowest", 3400, 3520],
+   ["end bell widest", "widest", 3520, 3684],
+   ["end bell bottom", "bottom", 0, 0]]}
+}
