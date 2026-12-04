@@ -14,6 +14,7 @@ Not approved yet. Made December 3, 2026 (Mountain Time) by the Building chat wit
 3. The two ends of the band of music. At the left end a slanted stroke crosses the lines; at the right end a small tangled sign sits beside the last note. Neither is a readable clef, letter or number. Reading: kept as they are, not turned into a real sign.
 4. The inside of the bell and the top of the spiked ball are warm gold, as if lit from inside the bell. Reading: kept at the same colour and brightness; there is no haze in the air round them.
 5. The soft floor shadow under the haft came off with the ground.
+6. The slit between two strands of the rope, at x about 233 to 240, y about 2095 to 2150 of the full frame. In the final picture it is not flat ground but a pale grey sliver about 6 px wide (R, G, B 119 to 170 against the ground's 110, 110, 112; MEASURED). It is pale in the close-up too, where the lighter ground shows through the slit. No part of the weapon is lost there. Left as it is; the picture was not changed.
 
 ## Same as the close-up
 
