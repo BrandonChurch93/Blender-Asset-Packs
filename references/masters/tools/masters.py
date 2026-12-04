@@ -446,10 +446,16 @@ def cmd_join(code, sigma=28.0, feather=4.0):
     # `keep_base` (a weapon's own): boxes (x0, y0, x1, y1) in full-frame pixels in which the close-up's own pixels
     # stay. For a part too narrow for the measure to see that the sections left it out: a stem's 10 px centre that
     # was given back to the cut-out after the sections had been rendered
+    # An entry may also be an outline, a list of [x, y] points: for a strip along an edge where the cut-out has since
+    # dropped a glow line that the sections had already drawn; there the base's edge and its clear ground hold
     for bx in w.get("keep_base", []):
-        bx = bx if tall else [bx[1], bx[0], bx[3], bx[2]]
         mk = np.zeros(base.shape[:2], np.float32)
-        mk[int(bx[1]):int(bx[3]), int(bx[0]):int(bx[2])] = 1.0
+        if isinstance(bx[0], (list, tuple)):
+            pts = np.array(bx, np.float32)
+            cv2.fillPoly(mk, [np.round(pts if tall else pts[:, ::-1]).astype(np.int32)], 1.0)
+        else:
+            bx = bx if tall else [bx[1], bx[0], bx[3], bx[2]]
+            mk[int(bx[1]):int(bx[3]), int(bx[0]):int(bx[2])] = 1.0
         mk = cv2.GaussianBlur(mk, (0, 0), 1.5)[..., None]
         out = out * (1 - mk) + base * mk
     if not tall:

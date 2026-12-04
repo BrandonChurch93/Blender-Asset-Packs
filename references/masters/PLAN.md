@@ -1,6 +1,6 @@
 # Fantasy RPG Weapon Pack 2: plan for the final pictures (Stage 1)
 
-December 3, 2026, 2:50 PM Mountain Time; changed after the pilot at 3:45 PM (see "What the pilot changed"). By the Building chat: https://www.perplexity.ai/computer/tasks/7f7c664b-afe6-4933-a5df-0920879dd31b
+December 3, 2026, 2:50 PM Mountain Time; changed after the pilot at 3:45 PM (see "What the pilot changed") and after the run at 6:09 PM (see "What the run changed"). By the Building chat: https://www.perplexity.ai/computer/tasks/7f7c664b-afe6-4933-a5df-0920879dd31b
 For Brandon's 19 picks in `BUILDING-CHAT-BRIEF.md`. Nothing here cuts a list or approves a picture.
 
 ## What a final picture is
@@ -20,7 +20,7 @@ For Brandon's 19 picks in `BUILDING-CHAT-BRIEF.md`. Nothing here cuts a list or 
 5. Check, by eye at full size against the close-up: same outline, same parts (counted), same colours, sharp, nothing flat or empty, no seam.
 6. Save: the full-size PNG goes to `references/masters/full/`, with the reduced JPG, the prompt and the notes beside it, committed and pushed before the next weapon (the manager's word, December 3).
 
-A take is one render of one section. One is planned; a second or third redoes only a section that failed. No section is rendered more than three times, and the truest take is the one used.
+A take is one render of one section. One is planned; a second or third redoes only a section that failed. No section is rendered more than three times, and the truest take is the one used. That was the plan. It did not hold everywhere; "What the run changed" says where and why.
 
 ## The prompt
 
@@ -60,30 +60,67 @@ Every final picture inherits its cut-out, so all 19 were checked before the othe
 - T2 TR287 Carousel charger war axe: a strip of the blade's steel edge had been taken for ground; it is drawn round by hand and kept.
 - T6 TR54 Masked sabre: the slot between the two rows of fangs is read as open, as its top end is. The ground and haze seen through it are removed. Said beside the picture.
 
+## What the run changed
+
+The run: the other 18, December 3, 2026, 4:10 to 6:09 PM Mountain Time (the last two mends were still being published then), by five sub-agents (two for Sweetheart, one for Bardic, two for Trickster) on the one shared recipe. The lead kept the tools and the cut-outs. All 19 are published; none is approved. Each weapon's notes carry its own figures; this is the sum.
+
+Takes:
+
+- 212 takes were rendered for the 19 (counted from the notes), against 108 planned, one for each section.
+- Most: S4 SW127 Prism scimitar 21, S3 SW218 Triple heart flail 20, S5 SW87 Rose bouquet mace 20. Fewest: T6 TR54 Masked sabre 4.
+- "No section more than three times" held for each frame and wording, with one exception: the Prism scimitar. Its clear tip came back soft or restyled, its extra sentence was reworded four times, and its sections were rendered 8, 5, 3 and 5 times. Where a base was mended or a section got a closer frame, the count started again for the new input.
+- Sections that still fail their own measure after their takes, with what stays there: SW127 section 1 (the tip: the close-up's own pixels stay where they are crisper), SW87 section 6 (the crystal now comes from a closer section 7), BD201 section 3 (colour drift 6.7 against 6.5), BD140 sections 1, 3 and 4, TR287 section 6, TR94 section 5. Each is named in that weapon's notes.
+
+Sections:
+
+- Four weapons got one more section than planned: SW218 8, SW87 7, BD201 5, TR94 7. A narrow part in a wide frame drifts; a closer frame of that part alone holds it. The closer section is set over the joined rows and ends on a real edge of the part.
+
+Cut-outs mended during the run, after "The cut-out check" above had passed them:
+
+- T1 TR251: ten star holes opened. S1 SW184: mended after its first round, and once more at 6:00 PM (a glow line outside the blade's back edge). S5 SW87: two pockets and a shadow wedge. S3 SW218: the end pearl's rim, twice. T2 TR287: a wedge between the rein straps. B2 BD191: a hole in the pearl panel. T3 TR284: the bell's lower rim, on a fitted circle. S7 SW216: two slivers. B4 BD201: the silver centres of two valve stems. B5 BD77: a bite in the arrow head.
+- So the check before the run did not find everything: ten weapons were mended again, most of them after a sub-agent looked at the finished picture enlarged. A last look at all 19 for bites and edge fringes was made from 5:42 PM.
+
+The join (`tools/masters.py`), changed as faults showed. Each setting is a weapon's own, in `tools/weapons.json`, unless it says "all":
+
+- All, from 5:02 PM: what lies well inside the base's weapon stays, and so does a part whose own colour is the ground's (`ground_like`). Before that, a pale part the colour of the new ground could be cut as ground.
+- `place`: a mended cut-out keeps the weapon at the same place in the frame, so the takes still fit.
+- `drift_max`: a weapon made mostly of glowing crystal comes back a shade off in tone; the join sets the tone back, so that weapon may carry a wider limit for tone alone (SW218 8.5, TR94 8.0).
+- `agree`: how far a section's colour over an area may be from the base before the base's pixels stay (60 for all; SW127 95, BD140 85, TR287 95).
+- `tone_sigma`: thin glowing lines keep the base's tone (BD140 3; SW127 4 in its tip).
+- `use`, `use_soft`: a closer section is used for one part only and ends on a real edge (SW87 section 7, TR94 section 7, SW218 section 8).
+- `keep_crisp`: where a section lost a fine line that the close-up has, the close-up's own pixels stay; limited to named places, kept off round parts and off the outline (SW127).
+- `keep_base`: named boxes or strips in which the close-up's own pixels stay, for a part too narrow for the measure to see (BD201, BD77) and for an edge whose glow line the cut-out dropped after the sections were rendered (SW184).
+
+The prompt: the one wording held. Eight weapons carry one extra sentence (SW218, SW127, SW187, BD195, BD201, BD140, TR287, TR94); each prompt file has it.
+
+Known limit: ten pictures were published before the join was mended at 5:02 PM and have not been joined again (BD195, BD191, BD197, SW190, SW187, TR251, TR287, TR284, TR157, TR54). Joined again in a scratch folder with the mended join, each differs from its published picture in 1 to 111 pixels (MEASURED, 5:04 to 5:07 PM), so they were left as published.
+
+A second version of B1 BD195 Eclipse staff exists beside the picked one, at the manager's word: the same picture with four invented marks on the shaft in place of the four that read as runes. Brandon chooses; the picked one is not replaced.
+
 ## Per weapon
 
-For all 19: full-size PNG in `references/masters/full/`, reduced JPG (2,100 pixels on the long side) beside the prompt and notes; takes 1 planned for each section, 3 at most. Expected full-size PNG: about 3 MB each (the pilot's is 2.9 MB, MEASURED).
+For all 19: full-size PNG in `references/masters/full/`, reduced JPG (2,100 pixels on the long side) beside the prompt and notes; takes 1 planned for each section, 3 at most. The Sections column shows the sections as run. Expected full-size PNG: about 3 MB each (the pilot's is 2.9 MB, MEASURED).
 
 | No. | Code | Brandon's name | View | Size | Sections | To check, or to say beside the picture |
 |---|---|---|---|---|---|---|
 | S1 | SW184 | Archangel scythe | Front | 2160x3840 | 5 | Wide weapon. Halo floats. Purple-grey ground becomes the flat grey |
 | S2 | SW190 | Armillary staff | Front | 2160x3840 | 6 | The three rings stay tilted as drawn |
-| S3 | SW218 | Triple heart flail | Front, head hanging beside the handle | 2160x3840 | 7 | Wide weapon. Heart-link chain, three crystals in the cage |
+| S3 | SW218 | Triple heart flail | Front, head hanging beside the handle | 2160x3840 | 8 | Wide weapon. Heart-link chain, three crystals in the cage |
 | S4 | SW127 | Prism scimitar | Front, with the close-up's slight turn | 2160x3840 | 4 | Clear blade with the rainbow inside. Floor shadow comes off |
-| S5 | SW87 | Rose bouquet mace | Front | 2160x3840 | 6 | Roses counted |
+| S5 | SW87 | Rose bouquet mace | Front | 2160x3840 | 7 | Roses counted |
 | S6 | SW187 | Seraph's oath long sword | Front | 2160x3840 | 5 | Star glints on the blade are effects and come off. Three rings float |
 | S7 | SW216 | Rose in bloom great axe | Front | 2160x3840 | 6 | Wide weapon |
 | B1 | BD195 | Eclipse staff | Front | 2160x3840 | 6 | Four marks on the shaft look like runes: kept as picked, and said. Chimes counted |
 | B2 | BD191 | Pride of lions hammer | As the close-up, head turned about a third | 2160x3840 | 6 | The turn shows the roaring mask. The second mask is hidden |
 | B3 | BD197 | Cathedral bell flail | Front, bell hanging, haft beside it | 2160x3840 | 8 | Wide weapon. Haft leans as in the close-up |
-| B4 | BD201 | Lion's fanfare hand cannon | Side, level, muzzle right | 3840x2160 | 4 | The one wide frame. Floor shadow comes off. Tassel sticks out level; my reading: it hangs free |
+| B4 | BD201 | Lion's fanfare hand cannon | Side, level, muzzle right | 3840x2160 | 5 | The one wide frame. Floor shadow comes off. Tassel sticks out level; my reading: it hangs free |
 | B5 | BD77 | Harp great bow | Side of the bow, arrow upright beside it | 2160x3840 | 7 | Stays the plainest of Bardic's six: nothing added. Strings counted |
 | B6 | BD140 | Treble-clef great sword | Front | 2160x3840 | 4 | Close-up reads as a painting: one whole render to the 3D look first, design locked, lines and notes kept. Tassel lies on a floor; my reading: it hangs free |
 | T1 | TR251 | Harvest moon sabre | Front | 2160x3840 | 7 | Must read as a sabre: the polished outer rim is one clear ground edge, tip to hilt |
 | T2 | TR287 | Carousel charger war axe | Front | 2160x3840 | 6 | Ribbons and bells counted |
 | T3 | TR284 | Spring trap great maul | Front | 2160x3840 | 4 | Haft at the close-up's full length |
 | T4 | TR157 | Mirror-shard daggers (pair) | Front, side by side, points up | 2160x3840 | 7 | Wide. Both daggers in one picture |
-| T5 | TR94 | Strongman's great mallet | As the close-up, slight three-quarter | 2160x3840 | 6 | Asked for this way so the mask reads. The far striking face is hidden |
+| T5 | TR94 | Strongman's great mallet | As the close-up, slight three-quarter | 2160x3840 | 7 | Asked for this way so the mask reads. The far striking face is hidden |
 | T6 | TR54 | Masked sabre | Front | 2160x3840 | 4 | Bells and fangs counted |
 
 B2 and T5 are not plain front views. They keep the close-up's view, because a strict front view hides the face Brandon picked. The manager confirmed this on December 3: strict front views of those two come with the side and back views after approval.
