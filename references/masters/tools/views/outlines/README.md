@@ -3,8 +3,29 @@
 Made Dec 4, 2026 by sweetheart_a_worker. Folder: `/home/user/workspace/mw/views/outlines/`.
 
 **Import into Blender is NOT tested (Blender stays closed until Brandon gives the word).**
-What an importer will do with the scale is UNKNOWN and must be set in the build: the files hold frame pixels
-(2160 x 3840; BD201 3840 x 2160), nothing else. Which way the importer turns the y axis is UNKNOWN too (in the files y runs down).
+The files hold frame pixels (2160 x 3840; BD201 3840 x 2160), nothing else, and y runs down in them.
+What Blender's own SVG importer does with them is STATED below from its source code, read by the lead; nobody has run it.
+
+### What Blender's SVG importer will do with these files (added by the lead, Dec 4, 2026, 1:41 AM Mountain Time)
+
+STATED: read from the importer's source, `scripts/addons_core/io_curve_svg/import_svg.py` and `svg_util.py`, branch `main` of
+https://github.com/blender/blender as fetched on Dec 4, 2026 (copies in `mw/views/lead/blender_src/`). Not run. The Blender version the
+build will use is UNKNOWN; check these numbers on the first import, against a known width from the JSON.
+
+- **Scale.** `width` and `height` carry no unit, so the importer's unit step is skipped and its base scale holds:
+  1 px = 1/90 inch = 0.3048 / 12 / 90 m = 0.000282222 m. The 2160 x 3840 frame comes in 0.6096 m wide and 1.08373 m tall
+  (BD201: 1.08373 m wide, 0.6096 m tall). Real sizes are set in the build; this is only what the import gives.
+- **Axes and origin.** The importer flips y and moves the viewBox's bottom edge to zero. A point (x, y) of the file lands at
+  X = 0.000282222 * x, Y = 0.000282222 * (frame height - y), Z = 0: the frame's bottom left corner is the world origin, the weapon stands
+  upright along +Y in the XY plane (it lies on the floor seen from the front view; turn it 90 degrees about X to stand it up).
+  Back to frame pixels: x = X / 0.000282222, y = frame height - Y / 0.000282222.
+- **What it reads.** Path commands M, L and Z are in its table; numbers are split at spaces. `fill="none"` is read from the attribute,
+  so each `<path>` becomes one unfilled 3D curve object with one closed (cyclic) spline per ring, vector handles (straight segments),
+  named by the path's `id` (`piece_001`, largest first). The XML comment is skipped. `fill-rule`, `stroke` and `stroke-width` are not read:
+  with `--fill grey` the path becomes a filled 2D curve, and whether Blender's fill then leaves the holes open is UNKNOWN (not tested).
+- **Pieces under 200 px** come in as their own small curve objects (83 in the 36 files at the first run). They are slivers along an edge,
+  see "Thin parts"; a build can delete objects by the `area_px` in the JSON.
+- The same rings are in the `outline polygons.json` files as plain numbers, for building the curves or a mesh by script without the importer.
 
 Words on the numbers: MEASURED = a script measured it here. STATED = copied from another file, not measured here. UNKNOWN = not known.
 
@@ -195,7 +216,7 @@ where the mask has at least one eighth cover; "pixels in parts under 2 px wide, 
 
 ## Not done, not known
 
-- Import into Blender is NOT tested (Blender stays closed until Brandon gives the word). Scale and y direction on import: UNKNOWN, set them in the build.
+- Import into Blender is NOT tested (Blender stays closed until Brandon gives the word). Scale and y direction on import are STATED from the importer's source near the top of this file, not measured.
 - The curve follows the masks. Where a mask is wrong, the curve is wrong with it; this job did not judge the masks.
 - The tables above are from the run of 1:19 AM, Dec 4, 2026, on the masks at frame size. A later run writes fresh `out/table.md` and
   `out/numbers.json`; this README's tables do not change by themselves.

@@ -5,10 +5,13 @@ import sys, glob, json, numpy as np, cv2
 AP = '/home/user/workspace/wap2/references/approved/'
 HR = '/home/user/workspace/mw/hires/'
 G = np.array([112, 110, 110], np.int16)  # BGR of 110,110,112
+# Not approved yet (made ahead of Brandon's pick): the picture is named here, it is not in references/approved.
+NOT_APPROVED = {'BD195A': '/home/user/workspace/mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - 2160x3840.png',
+                'BD195B': '/home/user/workspace/mw/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png'}
 def one(code, level=''):
-    a = [f for f in glob.glob(AP + '*' + code + '*.png')]
+    a = [NOT_APPROVED[code]] if code in NOT_APPROVED else [f for f in glob.glob(AP + '*' + code + '*.png')]
     h = [f for f in glob.glob(HR + code + '/out/*front view at rendered resolution*.png')]
-    m = [f for f in glob.glob(HR + code + '/out/*front view outline mask - *.png')]
+    m = [f for f in glob.glob(HR + code + '/out/*front view outline mask *- *.png') if 'closed for tracing' not in f]
     if len(a) != 1 or len(h) != 1 or len(m) != 1: return print(code, 'FILES?', len(a), len(h), len(m))
     A = cv2.imread(a[0]); H = cv2.imread(h[0]); M = cv2.imread(m[0], 0)
     ah, aw = A.shape[:2]; hh, hw = H.shape[:2]
