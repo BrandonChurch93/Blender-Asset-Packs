@@ -11,7 +11,7 @@ The build aids themselves (high-resolution fronts, side views, masks, outline nu
 - `masters_readme.py`: writes the high-resolution part of this repo's `references/masters/` notes.
 - `record_hires_tools.sh`, `record_aids_tools.sh`: copy the records into this repo (no pictures over 400 KB).
 - `looks_closed_line.py`: wrote the lead's dated line at the end of each of the 19 second looks (their lines on the closed mask describe the earlier closed mask).
-- `looks_means_line.py`: wrote a second dated line at the end of nine second looks (the mean each gives is its own reading, summed in single precision; the table's mean rules).
+- `looks_means_line.py`: wrote a second dated line at the end of nine second looks (the mean each gives is its own reading: a single-precision sum in seven of them by the lead's test, likely so in the other two; the table's mean rules).
 - `check/`: the independent check of the package by a second worker who built none of it, with its scripts, logs and results: `report.md` (the package as first packed), `report_AB.md` (the outline files), `report_closed.md` (the rule that makes the mask closed for tracing; `report_closed_0252.md` is its first run on an earlier form of the rule), and `report_C.md` (the whole package as packed at 3:35 AM; first pass) and `report_D.md` (the second pass, on the package as pushed at 4:05 AM).
 
 ## What the check found (MEASURED by the checker, read by the lead)
