@@ -15,6 +15,7 @@ cp $V/profiles/profiles.py $V/profiles/README.md $T/profiles/
 cp $V/outlines/*.py $V/outlines/README.md $T/outlines/
 cp $V/outlines/out/numbers.json $V/outlines/out/table.md $V/outlines/out/thin_parts.json $V/outlines/out/thin_parts.md $T/outlines/
 rsync -a --delete $V/outlines/out/slivers/ $T/outlines/slivers/
+mkdir -p $T/outlines/slits; rsync -a --delete $V/outlines/out/slits/ $T/outlines/slits/
 for d in $V/second/*/; do c=$(basename $d); [ -f $d/second_look.md ] && { mkdir -p $T/second/$c; cp $d/second_look.md $T/second/$c/; }; done
 cp $V/sheets/make_sheets.py $T/sheets/
 cp $V/BD195/findings.md $V/BD195/make_guide.py $V/BD195/add_front_line.py $T/BD195/ 2>/dev/null || true
