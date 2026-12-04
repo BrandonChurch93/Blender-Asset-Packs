@@ -1,0 +1,84 @@
+{
+ "name": "Harvest moon sabre",
+ "side": "side_t5m",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "blade top",
+   "kind": "top"
+  },
+  {
+   "name": "big hanging star, widest points",
+   "kind": "by_eye",
+   "front_row": 935,
+   "side_row": 940
+  },
+  {
+   "name": "eyes, middle",
+   "kind": "by_eye",
+   "front_row": 1150,
+   "side_row": 1155
+  },
+  {
+   "name": "nose tip",
+   "kind": "by_eye",
+   "front_row": 1455,
+   "side_row": 1450
+  },
+  {
+   "name": "line between upper and lower front teeth",
+   "kind": "by_eye",
+   "front_row": 1700,
+   "side_row": 1715
+  },
+  {
+   "name": "collar under the guard widest",
+   "kind": "widest",
+   "rows": [
+    2541,
+    2568
+   ],
+   "round": true
+  },
+  {
+   "name": "lower collar widest",
+   "kind": "widest",
+   "rows": [
+    3303,
+    3336
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel ring widest",
+   "kind": "widest",
+   "rows": [
+    3342,
+    3388
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel neck narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3372,
+    3420
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel arms and bells widest",
+   "kind": "widest_ext",
+   "rows": [
+    3360,
+    3470
+   ],
+   "half_cols": 400
+  },
+  {
+   "name": "pommel bottom",
+   "kind": "bottom"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "name": "Strongman's great mallet",
+ "side": "side_t2",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "head top",
+   "kind": "top"
+  },
+  {
+   "name": "mask's nose, underside",
+   "kind": "by_eye",
+   "front_row": 808,
+   "side_row": 805
+  },
+  {
+   "name": "head underside at the collar",
+   "kind": "by_eye",
+   "front_row": 1284,
+   "side_row": 1292
+  },
+  {
+   "name": "collar under the head, lowest ring widest",
+   "kind": "widest",
+   "rows": [
+    1425,
+    1458
+   ],
+   "round": true
+  },
+  {
+   "name": "collar above the grip widest",
+   "kind": "widest",
+   "rows": [
+    2570,
+    2650
+   ],
+   "round": true
+  },
+  {
+   "name": "groove above the collar's lower ring narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2638,
+    2658
+   ],
+   "round": true
+  },
+  {
+   "name": "collar's lower ring above the grip widest",
+   "kind": "widest",
+   "rows": [
+    2654,
+    2668
+   ],
+   "round": true
+  },
+  {
+   "name": "grip widest",
+   "kind": "widest",
+   "rows": [
+    2860,
+    3020
+   ],
+   "round": true
+  },
+  {
+   "name": "collar under the grip widest",
+   "kind": "widest",
+   "rows": [
+    3250,
+    3310
+   ],
+   "round": true
+  },
+  {
+   "name": "neck above the bell narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3300,
+    3345
+   ],
+   "round": true
+  },
+  {
+   "name": "bell widest",
+   "kind": "widest",
+   "rows": [
+    3500,
+    3580
+   ],
+   "round": true
+  },
+  {
+   "name": "bell bottom",
+   "kind": "bottom"
+  }
+ ],
+ "strict_front": "front_t1",
+ "strict_landmarks": [
+  {
+   "name": "barrel top",
+   "kind": "top"
+  },
+  {
+   "name": "star, top point",
+   "kind": "by_eye",
+   "front_row": 452,
+   "side_row": 443
+  },
+  {
+   "name": "star, middle",
+   "kind": "by_eye",
+   "front_row": 700,
+   "side_row": 697
+  },
+  {
+   "name": "barrel underside at the collar",
+   "kind": "by_eye",
+   "front_row": 1284,
+   "side_row": 1284
+  },
+  {
+   "name": "collar under the head, lowest ring widest",
+   "kind": "widest",
+   "rows": [
+    1425,
+    1458
+   ],
+   "round": true
+  },
+  {
+   "name": "collar above the grip widest",
+   "kind": "widest",
+   "rows": [
+    2570,
+    2650
+   ],
+   "round": true
+  },
+  {
+   "name": "groove above the collar's lower ring narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2638,
+    2658
+   ],
+   "round": true
+  },
+  {
+   "name": "collar's lower ring above the grip widest",
+   "kind": "widest",
+   "rows": [
+    2654,
+    2668
+   ],
+   "round": true
+  },
+  {
+   "name": "grip widest",
+   "kind": "widest",
+   "rows": [
+    2860,
+    3020
+   ],
+   "round": true
+  },
+  {
+   "name": "collar under the grip widest",
+   "kind": "widest",
+   "rows": [
+    3250,
+    3310
+   ],
+   "round": true
+  },
+  {
+   "name": "neck above the bell narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3300,
+    3345
+   ],
+   "round": true
+  },
+  {
+   "name": "bell widest",
+   "kind": "widest",
+   "rows": [
+    3500,
+    3580
+   ],
+   "round": true
+  },
+  {
+   "name": "bell bottom",
+   "kind": "bottom"
+  }
+ ],
+ "front": "strict"
+}

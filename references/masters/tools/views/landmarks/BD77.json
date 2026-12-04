@@ -1,0 +1,94 @@
+{
+ "name": "Harp great bow",
+ "side": "side_t3",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "upper volute top",
+   "kind": "top"
+  },
+  {
+   "name": "lower volute bottom",
+   "kind": "bottom"
+  },
+  {
+   "name": "arrow tip",
+   "kind": "top",
+   "cols": [
+    1700,
+    2159
+   ]
+  },
+  {
+   "name": "arrow nock end",
+   "kind": "bottom",
+   "cols": [
+    1700,
+    2159
+   ]
+  },
+  {
+   "name": "arrow head rings widest",
+   "kind": "widest_ext",
+   "rows": [
+    1180,
+    1259
+   ],
+   "cols": [
+    1700,
+    2159
+   ],
+   "round": true
+  },
+  {
+   "name": "arrow steel band widest",
+   "kind": "widest_ext",
+   "rows": [
+    2390,
+    2452
+   ],
+   "cols": [
+    1700,
+    2159
+   ],
+   "round": true
+  },
+  {
+   "name": "arrow feathers widest",
+   "kind": "widest_ext",
+   "rows": [
+    2700,
+    2950
+   ],
+   "cols": [
+    1700,
+    2159
+   ],
+   "round": false
+  },
+  {
+   "name": "upper loop lower end",
+   "kind": "by_eye",
+   "front_row": 727,
+   "side_row": 724
+  },
+  {
+   "name": "grip upper band top",
+   "kind": "by_eye",
+   "front_row": 1762,
+   "side_row": 1765
+  },
+  {
+   "name": "grip lower band bottom",
+   "kind": "by_eye",
+   "front_row": 2385,
+   "side_row": 2332
+  },
+  {
+   "name": "lower loop top",
+   "kind": "by_eye",
+   "front_row": 3097,
+   "side_row": 3097
+  }
+ ]
+}

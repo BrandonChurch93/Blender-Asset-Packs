@@ -1,0 +1,166 @@
+{
+ "name": "Mirror-shard daggers",
+ "side": "side_t1",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "left dagger tip",
+   "kind": "top",
+   "cols": [
+    40,
+    1040
+   ]
+  },
+  {
+   "name": "left dagger mask top",
+   "kind": "by_eye",
+   "front_row": 1120,
+   "side_row": 1115
+  },
+  {
+   "name": "left dagger eye, middle",
+   "kind": "by_eye",
+   "front_row": 1390,
+   "side_row": 1390
+  },
+  {
+   "name": "left dagger nose tip",
+   "kind": "by_eye",
+   "front_row": 1580,
+   "side_row": 1577
+  },
+  {
+   "name": "left dagger chin bottom",
+   "kind": "by_eye",
+   "front_row": 2040,
+   "side_row": 2035
+  },
+  {
+   "name": "left dagger guard widest",
+   "kind": "widest_ext",
+   "rows": [
+    2200,
+    2460
+   ],
+   "cols": [
+    40,
+    1040
+   ],
+   "round": false
+  },
+  {
+   "name": "left dagger neck above the bell narrowest",
+   "kind": "narrowest_ext",
+   "rows": [
+    3340,
+    3420
+   ],
+   "cols": [
+    40,
+    1040
+   ],
+   "round": true
+  },
+  {
+   "name": "left dagger bell widest",
+   "kind": "widest_ext",
+   "rows": [
+    3420,
+    3530
+   ],
+   "cols": [
+    40,
+    1040
+   ],
+   "round": true
+  },
+  {
+   "name": "left dagger pommel end",
+   "kind": "bottom",
+   "cols": [
+    40,
+    1040
+   ]
+  },
+  {
+   "name": "right dagger tip",
+   "kind": "top",
+   "cols": [
+    1120,
+    2120
+   ]
+  },
+  {
+   "name": "right dagger mask top",
+   "kind": "by_eye",
+   "front_row": 1120,
+   "side_row": 1115
+  },
+  {
+   "name": "right dagger eye, middle",
+   "kind": "by_eye",
+   "front_row": 1390,
+   "side_row": 1390
+  },
+  {
+   "name": "right dagger nose tip",
+   "kind": "by_eye",
+   "front_row": 1580,
+   "side_row": 1574
+  },
+  {
+   "name": "right dagger chin bottom",
+   "kind": "by_eye",
+   "front_row": 2040,
+   "side_row": 2035
+  },
+  {
+   "name": "right dagger guard widest",
+   "kind": "widest_ext",
+   "rows": [
+    2200,
+    2460
+   ],
+   "cols": [
+    1120,
+    2120
+   ],
+   "round": false
+  },
+  {
+   "name": "right dagger neck above the bell narrowest",
+   "kind": "narrowest_ext",
+   "rows": [
+    3340,
+    3420
+   ],
+   "cols": [
+    1120,
+    2120
+   ],
+   "round": true
+  },
+  {
+   "name": "right dagger bell widest",
+   "kind": "widest_ext",
+   "rows": [
+    3420,
+    3530
+   ],
+   "cols": [
+    1120,
+    2120
+   ],
+   "round": true
+  },
+  {
+   "name": "right dagger pommel end",
+   "kind": "bottom",
+   "cols": [
+    1120,
+    2120
+   ]
+  }
+ ],
+ "side_title": "SIDE: each dagger turned on its own axis; the masks face each other"
+}

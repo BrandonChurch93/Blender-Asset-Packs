@@ -1,0 +1,75 @@
+{
+ "name": "Armillary staff",
+ "side": "side_t5",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "spire tip (top)",
+   "kind": "top"
+  },
+  {
+   "name": "crystal spire widest",
+   "kind": "widest",
+   "rows": [
+    300,
+    470
+   ],
+   "round": true
+  },
+  {
+   "name": "collar under the spire widest",
+   "kind": "widest",
+   "rows": [
+    470,
+    545
+   ],
+   "round": true
+  },
+  {
+   "name": "level ring, row of its two ends",
+   "kind": "by_eye",
+   "front_row": 1194,
+   "side_row": 1180
+  },
+  {
+   "name": "collar under the rings widest",
+   "kind": "widest",
+   "rows": [
+    1792,
+    1836
+   ],
+   "round": true
+  },
+  {
+   "name": "ball collar widest",
+   "kind": "widest",
+   "rows": [
+    2500,
+    2680
+   ],
+   "round": true
+  },
+  {
+   "name": "crown collar ring widest",
+   "kind": "widest",
+   "rows": [
+    3250,
+    3322
+   ],
+   "round": true
+  },
+  {
+   "name": "bottom crystal widest",
+   "kind": "widest",
+   "rows": [
+    3340,
+    3480
+   ],
+   "round": true
+  },
+  {
+   "name": "crystal point (bottom)",
+   "kind": "bottom"
+  }
+ ]
+}

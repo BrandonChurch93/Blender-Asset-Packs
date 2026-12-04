@@ -1,6 +1,7 @@
 """Cut a rendered view from its ground and place it on the 2160x3840 canvas on the front picture's rows.
 
-  python3 place.py CODE side|back TAKE_PNG
+  python3 place.py CODE side|top|front TAKE_PNG [k_doubt [tag [seeds]]]      TAKE_PNG must be named <CODE>_<view>_tN.png; output is work/<view>_tN<tag>.*
+  view front = a strict front take, placed on the approved picture. view top = the top view of a lying weapon (worked on turned a quarter turn clockwise).
 
 No picture model here. The take is cut out with the pack's matte tool (matte.py, not changed), scaled by ONE factor so that
 its top and bottom rows are the front picture's top and bottom rows, and set on flat grey RGB 110,110,112.
@@ -10,17 +11,14 @@ Writes work/<view>_<take>.png (placed picture), work/<view>_<take>_mask.png, wor
 """
 import sys, os, glob, json
 import numpy as np, cv2
-sys.path.insert(0, '/home/user/workspace/wap2/references/masters/tools')
+sys.path.insert(0, '/home/user/workspace/wap2/references/masters/tools'); sys.path.insert(0, '/home/user/workspace/mw/views/tools')
 import matte
 G = np.array([110, 110, 112], np.uint8); W, H = 2160, 3840
 A = '/home/user/workspace/wap2/references/approved/'
 V = '/home/user/workspace/mw/views/'
 
-def front(code):
-    f = glob.glob(A + 'Fantasy RPG Weapon Pack 2 - %s * final picture - 2160x3840.png' % code)[0]
-    rgb = cv2.cvtColor(cv2.imread(f), cv2.COLOR_BGR2RGB)
-    m = np.abs(rgb.astype(int) - G.astype(int)).max(2) > 3
-    return rgb, m, f
+def front(code, approved=False):
+    import vcommon; return vcommon.front(code, approved)
 
 def rows(m):
     r = np.where(m.any(1))[0]; return int(r[0]), int(r[-1])
@@ -39,10 +37,11 @@ def main(code, view, take, k_doubt=8.0, tag='', seeds=''):
     d = V + code + '/'; os.makedirs(d + 'work', exist_ok=True)
     name = view + '_' + os.path.basename(take).split('_')[-1].replace('.png', '') + tag
     rgb = cv2.cvtColor(cv2.imread(take), cv2.COLOR_BGR2RGB)
+    import vcommon; rgb = vcommon.to_work(rgb, code)   # a lying weapon (3840x2160 front) is worked on turned a quarter turn clockwise
     out, alpha, info = matte.cut_out(rgb, verbose=False, k_doubt=float(k_doubt), air_seeds=[tuple(int(v) for v in p.split(',')) for p in seeds.split(';') if p])
     m0 = clean(alpha > 0.5)
     alpha = np.where(cv2.dilate(m0.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0, alpha, 0).astype(np.float32)
-    frgb, fm, ffile = front(code)
+    frgb, fm, ffile = front(code, approved=(view == 'front'))   # a strict front take is placed on the approved picture; side and top on the front in use
     ft, fb = rows(fm); tt, tb = rows(m0)
     s = (fb - ft) / float(tb - tt)
     nw, nh = int(round(rgb.shape[1] * s)), int(round(rgb.shape[0] * s))
@@ -70,6 +69,7 @@ def main(code, view, take, k_doubt=8.0, tag='', seeds=''):
             t, b = rows(m); lo = m[int(b - 0.10 * (b - t)):b + 1]
             c = np.where(lo.any(0))[0]; return (c[0] + c[-1]) / 2.0
         dx = int(round(axis(fm) - axis(bm)))
+        if vcommon.landscape(code): dx = int(round(W / 2.0 - (cols[0] + cols[-1]) / 2.0))   # top view of a lying weapon: set on the canvas's middle line
     can, ca = put(dx)
     wm = cv2.dilate((ca > 0.02).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
     can[~wm] = G
@@ -77,7 +77,7 @@ def main(code, view, take, k_doubt=8.0, tag='', seeds=''):
     cv2.imwrite(d + 'work/' + name + '.png', cv2.cvtColor(can, cv2.COLOR_RGB2BGR))
     cv2.imwrite(d + 'work/' + name + '_mask.png', (mask * 255).astype(np.uint8))
     off = (np.abs(can.astype(int) - G.astype(int)).max(2) > 0) & ~wm
-    rec = dict(code=code, view=view, take=os.path.basename(take), take_size=[int(rgb.shape[1]), int(rgb.shape[0])], scale=s, dx=dx, dy=dy,
+    rec = dict(code=code, view=view, placed_on=ffile, take=os.path.basename(take), take_size=[int(rgb.shape[1]), int(rgb.shape[0])], scale=s, dx=dx, dy=dy,
                front_rows=[ft, fb], view_rows=list(rows(mask)), view_cols=[int(np.where(mask.any(0))[0][0]), int(np.where(mask.any(0))[0][-1])],
                front_cols=[int(np.where(fm.any(0))[0][0]), int(np.where(fm.any(0))[0][-1])],
                ground_px_not_exact=int(off.sum()), canvas=[int(can.shape[1]), int(can.shape[0])],

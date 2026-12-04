@@ -1,0 +1,72 @@
+{
+ "name": "Treble-clef great sword",
+ "side": "side_t2",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "blade tip (top)",
+   "kind": "top"
+  },
+  {
+   "name": "clef top",
+   "kind": "by_eye",
+   "front_row": 1472,
+   "side_row": 1464
+  },
+  {
+   "name": "grip top (lower edge of the upper collar)",
+   "kind": "by_eye",
+   "front_row": 2212,
+   "side_row": 2213
+  },
+  {
+   "name": "neck under the lower collar narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2740,
+    2772
+   ],
+   "round": true
+  },
+  {
+   "name": "ball widest",
+   "kind": "widest",
+   "rows": [
+    2790,
+    2950
+   ],
+   "round": true
+  },
+  {
+   "name": "bead on the cord widest",
+   "kind": "widest",
+   "rows": [
+    3130,
+    3176
+   ],
+   "round": true
+  },
+  {
+   "name": "tassel head band narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3170,
+    3216
+   ],
+   "round": true
+  },
+  {
+   "name": "tassel skirt widest (upper half)",
+   "kind": "widest",
+   "rows": [
+    3260,
+    3480
+   ],
+   "round": true
+  },
+  {
+   "name": "tassel bottom",
+   "kind": "bottom"
+  }
+ ]
+}

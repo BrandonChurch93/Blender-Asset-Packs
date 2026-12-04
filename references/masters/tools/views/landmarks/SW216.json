@@ -1,0 +1,55 @@
+{
+ "name": "Rose in bloom great axe",
+ "side": "side_t3m",
+ "direction": "left",
+ "landmarks": [
+  {
+   "name": "bud tip (top)",
+   "kind": "top"
+  },
+  {
+   "name": "crystal bud widest",
+   "kind": "widest",
+   "rows": [
+    330,
+    450
+   ],
+   "round": true
+  },
+  {
+   "name": "blade tips, top",
+   "kind": "by_eye",
+   "front_row": 446,
+   "side_row": 448
+  },
+  {
+   "name": "blade tips, bottom",
+   "kind": "by_eye",
+   "front_row": 1805,
+   "side_row": 1768
+  },
+  {
+   "name": "upper collar widest",
+   "kind": "widest",
+   "rows": [
+    2590,
+    2680
+   ],
+   "round": true
+  },
+  {
+   "name": "lower collar ring widest",
+   "kind": "widest",
+   "rows": [
+    3440,
+    3550
+   ],
+   "round": true
+  },
+  {
+   "name": "end crystal tip (bottom)",
+   "kind": "bottom"
+  }
+ ],
+ "side_title": "SIDE (camera 90 degrees left); 2 blade faces drawn again, cut by hand"
+}

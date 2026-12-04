@@ -1,0 +1,71 @@
+{
+ "name": "Seraph's oath long sword",
+ "side": "side_t1m",
+ "landmarks": [
+  {
+   "name": "blade tip (top)",
+   "kind": "top"
+  },
+  {
+   "name": "ring 1 widest",
+   "kind": "widest_ext",
+   "rows": [
+    1650,
+    1900
+   ],
+   "half_cols": 380,
+   "round": true
+  },
+  {
+   "name": "ring 2 widest",
+   "kind": "widest_ext",
+   "rows": [
+    1950,
+    2130
+   ],
+   "half_cols": 300,
+   "round": true
+  },
+  {
+   "name": "ring 3 widest",
+   "kind": "widest_ext",
+   "rows": [
+    2220,
+    2350
+   ],
+   "half_cols": 215,
+   "round": true
+  },
+  {
+   "name": "collar under the heart widest",
+   "kind": "widest",
+   "rows": [
+    2830,
+    2900
+   ],
+   "round": true
+  },
+  {
+   "name": "lower collar widest",
+   "kind": "widest",
+   "rows": [
+    3480,
+    3565
+   ],
+   "round": true
+  },
+  {
+   "name": "pearl widest",
+   "kind": "widest",
+   "rows": [
+    3575,
+    3691
+   ],
+   "round": true
+  },
+  {
+   "name": "pearl bottom",
+   "kind": "bottom"
+  }
+ ]
+}

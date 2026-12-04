@@ -1,0 +1,51 @@
+{
+ "name": "Lion's fanfare hand cannon",
+ "side": "top_t3",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "butt end (top)",
+   "kind": "top"
+  },
+  {
+   "name": "piston 1 cap, centre",
+   "kind": "by_eye",
+   "front_row": 1216,
+   "side_row": 1184
+  },
+  {
+   "name": "piston 2 cap, centre",
+   "kind": "by_eye",
+   "front_row": 1388,
+   "side_row": 1366
+  },
+  {
+   "name": "piston 3 cap, centre",
+   "kind": "by_eye",
+   "front_row": 1560,
+   "side_row": 1551
+  },
+  {
+   "name": "small brass ball, centre",
+   "kind": "by_eye",
+   "front_row": 1687,
+   "side_row": 1687
+  },
+  {
+   "name": "mane, front edge",
+   "kind": "by_eye",
+   "front_row": 2540,
+   "side_row": 2530
+  },
+  {
+   "name": "ear, middle",
+   "kind": "by_eye",
+   "front_row": 3140,
+   "side_row": 3170
+  },
+  {
+   "name": "lion's nose end (bottom)",
+   "kind": "bottom"
+  }
+ ]
+}

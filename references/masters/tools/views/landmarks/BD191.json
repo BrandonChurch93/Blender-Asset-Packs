@@ -1,0 +1,147 @@
+{
+ "name": "Pride of lions hammer",
+ "side": "side_t1",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "horn tip (top)",
+   "kind": "top"
+  },
+  {
+   "name": "lion's nose, middle",
+   "kind": "by_eye",
+   "front_row": 1548,
+   "side_row": 1540
+  },
+  {
+   "name": "underside of the drum hoop",
+   "kind": "by_eye",
+   "front_row": 2116,
+   "side_row": 2122
+  },
+  {
+   "name": "collar under the drum narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2150,
+    2250
+   ],
+   "round": true
+  },
+  {
+   "name": "pole between the pearl panels narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2360,
+    2420
+   ],
+   "round": true
+  },
+  {
+   "name": "upper glowing collar widest",
+   "kind": "widest",
+   "rows": [
+    2800,
+    2870
+   ],
+   "round": true
+  },
+  {
+   "name": "lower glowing collar widest",
+   "kind": "widest",
+   "rows": [
+    3440,
+    3510
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel widest",
+   "kind": "widest",
+   "rows": [
+    3560,
+    3660
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel end (bottom)",
+   "kind": "bottom"
+  }
+ ],
+ "strict_front": "front_t2",
+ "strict_landmarks": [
+  {
+   "name": "horn tip (top)",
+   "kind": "top"
+  },
+  {
+   "name": "collar under the drum widest",
+   "kind": "widest",
+   "rows": [
+    2110,
+    2210
+   ],
+   "round": true
+  },
+  {
+   "name": "pole between the pearl panels narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2360,
+    2420
+   ],
+   "round": true
+  },
+  {
+   "name": "upper glowing collar widest",
+   "kind": "widest",
+   "rows": [
+    2800,
+    2870
+   ],
+   "round": true
+  },
+  {
+   "name": "collar under the glow widest",
+   "kind": "widest",
+   "rows": [
+    2875,
+    2940
+   ],
+   "round": true
+  },
+  {
+   "name": "lower glowing collar widest",
+   "kind": "widest",
+   "rows": [
+    3440,
+    3510
+   ],
+   "round": true
+  },
+  {
+   "name": "neck above the pommel narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3485,
+    3540
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel widest",
+   "kind": "widest",
+   "rows": [
+    3560,
+    3660
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel end (bottom)",
+   "kind": "bottom"
+  }
+ ],
+ "front": "strict"
+}

@@ -1,0 +1,67 @@
+{
+ "name": "Archangel scythe",
+ "side": "side_t4",
+ "direction": "left",
+ "landmarks": [
+  {
+   "name": "wing tip (top)",
+   "kind": "top"
+  },
+  {
+   "name": "halo with its crystals widest",
+   "kind": "widest_ext",
+   "rows": [
+    800,
+    950
+   ],
+   "half_cols": 300,
+   "round": true
+  },
+  {
+   "name": "halo ring middle",
+   "kind": "by_eye",
+   "front_row": 962,
+   "side_row": 969
+  },
+  {
+   "name": "upper collar widest",
+   "kind": "widest",
+   "rows": [
+    2070,
+    2150
+   ],
+   "round": true
+  },
+  {
+   "name": "lower collar widest",
+   "kind": "widest",
+   "rows": [
+    2590,
+    2660
+   ],
+   "round": true
+  },
+  {
+   "name": "collar above the end heart widest",
+   "kind": "widest",
+   "rows": [
+    2990,
+    3030
+   ],
+   "round": true
+  },
+  {
+   "name": "neck above the end heart narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3030,
+    3075
+   ],
+   "round": true
+  },
+  {
+   "name": "end heart bottom",
+   "kind": "bottom"
+  }
+ ]
+}

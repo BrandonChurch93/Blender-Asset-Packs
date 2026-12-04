@@ -5,7 +5,7 @@ import sys, glob, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 A = '/home/user/workspace/wap2/references/approved/'; V = '/home/user/workspace/mw/views/'
 code, name = sys.argv[1:3]; pieces = int(sys.argv[3]) if len(sys.argv) > 3 else 3
-f = Image.open(glob.glob(A + 'Fantasy RPG Weapon Pack 2 - %s * final picture - 2160x3840.png' % code)[0]).convert('RGB')
+import sys as _s; _s.path.insert(0, '/home/user/workspace/mw/views/tools'); import vcommon; f = Image.fromarray(vcommon.front(code)[0])
 v = Image.open(V + code + '/work/' + name + '.png').convert('RGB')
 def cols(im):
     a = np.abs(np.asarray(im).astype(int) - [110, 110, 112]).max(2) > 3; c = np.where(a.any(0))[0]; r = np.where(a.any(1))[0]

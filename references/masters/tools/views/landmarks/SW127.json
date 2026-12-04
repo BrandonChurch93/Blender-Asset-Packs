@@ -1,0 +1,63 @@
+{
+ "name": "Prism scimitar",
+ "side": "side_t5",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "blade tip",
+   "kind": "top"
+  },
+  {
+   "name": "top end of the rose-gold back",
+   "kind": "by_eye",
+   "front_row": 678,
+   "side_row": 672
+  },
+  {
+   "name": "tip of the wing",
+   "kind": "by_eye",
+   "front_row": 2205,
+   "side_row": 2205
+  },
+  {
+   "name": "lowest pearl, middle",
+   "kind": "by_eye",
+   "front_row": 2376,
+   "side_row": 2382
+  },
+  {
+   "name": "bottom of the heart frame at the guard",
+   "kind": "by_eye",
+   "front_row": 2705,
+   "side_row": 2715
+  },
+  {
+   "name": "upper collar (sleeve under the heart) widest",
+   "kind": "widest",
+   "rows": [
+    2724,
+    2764
+   ],
+   "round": true
+  },
+  {
+   "name": "grip above the lower collar narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3246,
+    3262
+   ],
+   "round": true
+  },
+  {
+   "name": "top edge of the lower collar",
+   "kind": "by_eye",
+   "front_row": 3280,
+   "side_row": 3287
+  },
+  {
+   "name": "bottom of the heart crystal",
+   "kind": "bottom"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "name": "Masked sabre",
+ "side": "side_t3",
+ "direction": "left",
+ "landmarks": [
+  {
+   "name": "blade top",
+   "kind": "top"
+  },
+  {
+   "name": "top bell on the spine, middle",
+   "kind": "by_eye",
+   "front_row": 655,
+   "side_row": 650
+  },
+  {
+   "name": "ninth (lowest) bell on the spine, middle",
+   "kind": "by_eye",
+   "front_row": 1910,
+   "side_row": 1910
+  },
+  {
+   "name": "cap bell (on the peak), rim",
+   "kind": "by_eye",
+   "front_row": 2195,
+   "side_row": 2185
+  },
+  {
+   "name": "eye, middle",
+   "kind": "by_eye",
+   "front_row": 2425,
+   "side_row": 2425
+  },
+  {
+   "name": "side-horn bell, rim",
+   "kind": "by_eye",
+   "front_row": 2570,
+   "side_row": 2575
+  },
+  {
+   "name": "underside of the nose",
+   "kind": "by_eye",
+   "front_row": 2582,
+   "side_row": 2578
+  },
+  {
+   "name": "chin bottom",
+   "kind": "by_eye",
+   "front_row": 2870,
+   "side_row": 2872
+  },
+  {
+   "name": "upper ring of the lower collar widest",
+   "kind": "widest",
+   "rows": [
+    3350,
+    3373
+   ],
+   "round": true
+  },
+  {
+   "name": "lower collar widest",
+   "kind": "widest",
+   "rows": [
+    3380,
+    3420
+   ],
+   "round": true
+  },
+  {
+   "name": "pommel bottom",
+   "kind": "bottom"
+  }
+ ]
+}

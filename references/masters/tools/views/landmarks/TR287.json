@@ -1,0 +1,98 @@
+{
+ "name": "Carousel charger war axe",
+ "side": "side_t4",
+ "landmarks": [
+  {
+   "name": "top ball top",
+   "kind": "top"
+  },
+  {
+   "name": "top ball widest",
+   "kind": "widest",
+   "rows": [
+    160,
+    280
+   ],
+   "round": true
+  },
+  {
+   "name": "neck between ball and collar narrowest",
+   "kind": "narrowest",
+   "rows": [
+    262,
+    300
+   ],
+   "round": true
+  },
+  {
+   "name": "collar under the ball widest",
+   "kind": "widest",
+   "rows": [
+    296,
+    328
+   ],
+   "round": true
+  },
+  {
+   "name": "eyes, middle of the glow",
+   "kind": "by_eye",
+   "front_row": 1228,
+   "side_row": 1230
+  },
+  {
+   "name": "upper front teeth, lower edge",
+   "kind": "by_eye",
+   "front_row": 1385,
+   "side_row": 1380
+  },
+  {
+   "name": "neck ring 2 widest",
+   "kind": "widest",
+   "rows": [
+    2110,
+    2190
+   ],
+   "round": true
+  },
+  {
+   "name": "groove between neck rings 2 and 3 narrowest",
+   "kind": "narrowest",
+   "rows": [
+    2172,
+    2218
+   ],
+   "round": true
+  },
+  {
+   "name": "grip top collar widest",
+   "kind": "widest",
+   "rows": [
+    2590,
+    2720
+   ],
+   "round": true
+  },
+  {
+   "name": "neck above the end bell narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3400,
+    3520
+   ],
+   "round": true
+  },
+  {
+   "name": "end bell widest",
+   "kind": "widest",
+   "rows": [
+    3520,
+    3684
+   ],
+   "round": true
+  },
+  {
+   "name": "end bell bottom",
+   "kind": "bottom"
+  }
+ ]
+}

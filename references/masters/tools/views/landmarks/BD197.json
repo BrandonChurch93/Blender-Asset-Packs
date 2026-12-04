@@ -1,0 +1,99 @@
+{
+ "name": "Cathedral bell flail",
+ "side": "side_t2",
+ "direction": "right",
+ "side_title": "SIDE: head turned a quarter turn; handle and chain as in the front",
+ "landmarks": [
+  {
+   "name": "chain top (highest link)",
+   "kind": "top"
+  },
+  {
+   "name": "bell lion-mask band widest",
+   "kind": "widest_ext",
+   "rows": [
+    1440,
+    1600
+   ],
+   "cols": [
+    440,
+    1480
+   ],
+   "round": true
+  },
+  {
+   "name": "bell waist narrowest",
+   "kind": "narrowest_ext",
+   "rows": [
+    1600,
+    1800
+   ],
+   "cols": [
+    440,
+    1480
+   ],
+   "round": true
+  },
+  {
+   "name": "bell rim widest (from col 440)",
+   "kind": "widest_ext",
+   "rows": [
+    2140,
+    2295
+   ],
+   "cols": [
+    440,
+    1660
+   ]
+  },
+  {
+   "name": "spiked ball widest, spike tip to spike tip",
+   "kind": "widest_ext",
+   "rows": [
+    2440,
+    2700
+   ],
+   "cols": [
+    600,
+    1400
+   ],
+   "round": true
+  },
+  {
+   "name": "spiked ball lowest spike tip",
+   "kind": "bottom",
+   "cols": [
+    600,
+    1400
+   ]
+  },
+  {
+   "name": "haft brass ring above the grip widest",
+   "kind": "widest_ext",
+   "rows": [
+    2330,
+    2390
+   ],
+   "cols": [
+    1640,
+    2110
+   ]
+  },
+  {
+   "name": "haft end cap widest",
+   "kind": "widest_ext",
+   "rows": [
+    3440,
+    3545
+   ],
+   "cols": [
+    1640,
+    2110
+   ]
+  },
+  {
+   "name": "haft end cap bottom",
+   "kind": "bottom"
+  }
+ ]
+}

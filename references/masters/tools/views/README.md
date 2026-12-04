@@ -1,0 +1,137 @@
+# Side views as build aids - how to run one weapon
+
+Owner of these tools: trickster_a_worker. **Nobody else edits anything in `mw/views/tools/`.** If a script fails or lacks something, message the lead; do not patch it.
+Five workers run at once. You write only: `mw/views/<CODE>/`, `mw/views/landmarks/<CODE>.json`, `mw/views/prompts/<CODE>.json` for your own weapon codes.
+
+Rules: model `nano_banana_pro` only; no other model, service or website gets a picture. Nothing is published, committed or pushed. Approved pictures are read only. Times in Mountain Time from the clock (`TZ=America/Boise date`). Never write a number you did not measure. Label claims MEASURED, STATED or UNKNOWN.
+
+## Changes to the tools (newest first). Read these if you started before the time given.
+
+- 12:25 AM Dec 4: new `mend.py` for hand mends of a detached flare or doubled part, and a `"side_title"` setting for the sheet. See "Hand mends" and "A side view that is only partly turned" below. Nothing to re-run.
+- **12:23 AM Dec 4: widths are measured differently. RE-RUN `landmarks.py` (then `sheet.py` and `notes.py`) on every take gated before this.** Before, the front was measured on its own pixels and the side take on its cut-out mask, which sits 3 to 5 px inside the drawn edge on each side; round parts read 6 to 9 % too narrow in the side view and failed the 5 % line wrongly (found by sweetheart_a_worker on SW184). Now `landmarks.py` and `profile.py` measure **both** pictures the same way: the picture's own pixels more than 12 levels off the ground colour. The gate itself (0.5 % and 5 %) is unchanged. Nothing has to be placed again and no call has to be repeated. A take rejected **only** for round widths 5 to 9 % too narrow may pass now: run it again before spending a call. Rows move by a few px, so check your windows for WINDOW EDGE HIT again. Top and bottom now print the few px left by placing instead of 0 ("end, set by place.py"). If a `widest` or `narrowest` now reads 0 or far too small in the front, the part is close to the ground grey at the axis: use the `_ext` kind with `half_cols` for it.
+- 12:23 AM Dec 4: an approved picture named "... final picture with recut blade A - 2160x3840.png" (SW127 Prism scimitar) is found too; out files are named "... SW127 Prism scimitar side view ..." as for the others.
+- 12:19 AM Dec 4: lying weapon (BD201), strict fronts (BD191, TR94) and two weapons in one picture (TR157): last section.
+
+What is made per weapon, in `mw/views/<CODE>/out/`:
+- `Fantasy RPG Weapon Pack 2 - <CODE> <name> side view - 2160x3840.png`
+- `Fantasy RPG Weapon Pack 2 - <CODE> <name> front, side and back views - 3670x2076.jpg` (front | side | the front mirrored by script, with guide lines)
+- `Fantasy RPG Weapon Pack 2 - <CODE> <name> side and back views - notes.md`
+There is no picture-model back view. The back column is the approved front flipped by script; your notes say what must not be mirrored.
+
+Call caps: **5 picture calls a weapon; 8 for BD191, TR94 and BD201.** A failed call counts. Stop at the cap and report what you have.
+
+All commands run from `/home/user/workspace/mw/views`. `T=tools`.
+
+## Steps
+
+**1. Set up.** `python3 tools/new_weapon.py CODE`
+Makes `CODE/takes`, `work`, `out`, `CODE/ref_front.jpg` (the approved front at 1152x2048), `landmarks/CODE.json`, `prompts/CODE.json`, `CODE/findings.md`, and prints the weapon's rows and columns in the front. Look at the approved front at full size and read the weapon's notes in `wap2/references/masters/` (hard to build, marks) before you go on.
+
+**2. Prompt.** Generic first. Open `prompts/CODE.json`:
+- `"own"`: you may add one to three sentences saying which parts are flat (seen edge-on, thin, in one plane) and which are round (as wide as in image 1). Example (SW187): "The blade and the two wings lie in one flat plane, so from the side the blade is one thin vertical edge and the two wings are thin and lie one behind the other, as high as in image 1. The three rings round the blade are level round hoops and are as wide as in image 1. The grip, the collars and the pearl at the bottom are round and as wide as in image 1."
+- Run `python3 tools/prompts.py CODE`. It writes the texts under `"prompts"`: `side` (camera 90 degrees to the right) and `side_left` (to the left).
+- Simple, flat weapons: the generic prompt worked on the first call in the pilot.
+- **Deep or one-sided heads** (an animal head, a hammer head with a face, anything that looks one way): the generic prompt fails (the pilot got the front view again with a second head set in). Add a described variant under `"variants"`, for example
+  `"side2": {"what": "a war axe whose head is a carousel horse's head", "shows": "The camera stands exactly in front of the horse's nose, 90 degrees round the vertical long axis from where image 1 was taken, and looks straight at the horse's face. What this view shows: the weapon is a slim, upright, left-right symmetrical column. In the middle, from top to bottom: ... (every part by name, as it looks from there) ... The axe blade is a flat plate; from this side it points straight away from the camera, behind the horse, so it is NOT seen as a fan shape. Do not show the fan-shaped face of the blade. There is exactly one horse head."}`
+  then run `prompts.py CODE` again. The full pilot wording is in `prompts/TR287.json` (keys `side2`, `side3`). Say what is hidden, say "exactly one" of anything the model might double, and forbid emblems by name if a take shows one ("no fleur-de-lis, no coat of arms, no heraldic emblem").
+- Never change a wording that has been sent; add a new key (`side3`, ...). The notes print every prompt on file.
+- **Which side.** Where a blade or head would be hidden from the right (it points away behind a wider part), pick the side, 90 right or 90 left, that shows most. You may spend up to 2 calls (inside your cap) on the opposite side to get the hidden part's thickness; if that fails, record its thickness as UNKNOWN. Set `"direction": "left"` in `landmarks/CODE.json` if the kept take is from the left.
+
+**3. Render one take.** With the built-in picture tool: model `nano_banana_pro`, aspect ratio `9:16`, one reference image `/home/user/workspace/mw/views/CODE/ref_front.jpg`, the prompt text exactly as in `prompts/CODE.json`, output file `/home/user/workspace/mw/views/CODE/takes/CODE_side_t1` (the tool adds `.png`). The file name must be `CODE_side_tN.png`: N counts up, never reuse a number. One take at a time; look at it before the next call.
+
+**4. Look at the take** (reduced is enough here). Reject at once, without placing: the front view again, a three-quarter angle, a doubled part, a second weapon, text. Then change the wording (step 2), not the luck.
+
+**5. Place.** `python3 tools/place.py CODE side CODE/takes/CODE_side_t1.png` (about 20 s)
+Cuts the take out with the pack's matte tool, scales it by one factor so that its top and bottom rows are the front's, sets it on the front's axis column, ground 110,110,112. Writes `CODE/work/side_t1.png`, `side_t1_mask.png`, `side_t1.json`.
+- If the cut-out left a window shut (ground seen through the weapon, still filled with the take's grey): add hand points in take pixels: `python3 tools/place.py CODE side CODE/takes/CODE_side_t1.png 8 s "775,640;780,900"` writes `side_t1s.*`. Look at what each point removed before you keep it.
+- If the cut-out bit into steel that is close to the ground's grey: name it as a fault with its place; do not mend by hand painting.
+
+**6. Landmarks.** Set `"side": "side_t1"` (or `side_t1s`) in `landmarks/CODE.json` and list **5 to 7 landmarks besides top and bottom**, spread over the whole length: ends of the grip, collars, guard, bottom and widest row of the head, round pommel. The format and the kinds are at the top of `tools/landmarks.py`; `landmarks/SW187.json` and `landmarks/TR287.json` are worked examples. Mark every round part `"round": true`.
+- To choose row windows: `python3 tools/profile.py CODE side_t1 20` prints, row by row, the width of the run through the axis and the full extent, front and side. `python3 tools/ruled.py CODE side_t1` writes `work/ruled_side_t1_<n>.jpg`: front and side at half size with row numbers.
+- Run `python3 tools/landmarks.py CODE`. If a line says WINDOW EDGE HIT, the window cut the part off: move it and run again. A window must hold the same part in both pictures and nothing wider (a wing, a blade, a ribbon at the same rows spoils it; use `widest_ext` with `half_cols`, or another part).
+- Use `by_eye` only for things the outline cannot give (eyes, a mouth); they are good to about 15 px.
+
+**7. Accept gate.** `landmarks.py` prints PASS or FAIL:
+- every landmark within **0.5 % of the weapon's height** of its row in the front;
+- every round part within **5 % of the front's width**.
+Then the look at full size (`python3 tools/look.py CODE x y w h 1.0 side_t1` writes `/tmp/look_CODE_x_y.jpg`: the front and the side at the same box; go down the whole weapon in boxes of about 900x900): **flares, haze or sparkles; added parts; doubled parts; lost parts; emblems, real writing, real runes.** A take that fails the numbers, or has a doubled or added main part, is rejected: new take, inside the cap. Small faults stay and are named in the notes with their rows.
+
+**8. Out files.** `python3 tools/sheet.py CODE` copies the kept take to `out/` under its name, checks the ground (it must print `not_ground_farther_than_8px: 0`) and writes the sheet. Look at the sheet.
+
+**9. Notes.** Fill in `CODE/findings.md` (every TODO; keep the headings). The two sections "Do not mirror" and "What the side view cannot tell" are for the modeller: be exact about this weapon. Thickness numbers come from `profile.py`. Then `python3 tools/notes.py CODE` writes the notes file (it refuses while a TODO is left). Read the notes once through.
+
+**10. Report** to the lead: paths, gate numbers (largest offset, largest round-width offset), faults, calls, minutes, verdict (usable as it is / usable with named cautions / not usable).
+
+## Hand mends: taking out a detached flare, speck or doubled part
+
+Only for something that **does not touch the weapon**: a blob of haze beside it, a speck, a second small part floating free. Not for anything joined to the weapon and not for redrawing.
+
+1. Find the box of the blob in the placed take's own pixels (`work/side_t3.png`; the same numbers as in `ruled.py` and `look.py`): `x0 y0 x1 y1`, a little air round it, no weapon inside.
+2. `python3 tools/mend.py CODE side_t3 x0 y0 x1 y1 "detached pink haze right of the blade, not in the front"` (for a blob at cols 1482-1736, rows 815-1048: `... side_t3 1475 808 1743 1055 "..."`).
+   - Everything in the box becomes the ground colour 110,110,112, in the picture and in the mask. The take in `takes/` and `work/side_t3.*` are not changed.
+   - It writes `work/side_t3m.png`, `side_t3m_mask.png` and `side_t3m.json` with a `"hand_mend"` line: the box, the pixel count, your reason.
+   - It **refuses** if the box holds any pixel of the weapon itself (the largest connected piece, counted from 4 levels off the ground, so a haze that joins the blob to the weapon counts as joined). Then shrink the box. If the blob really is joined to the weapon, do not cut it by hand: name it under Faults, or make a new take if it spoils the outline.
+3. In `landmarks/CODE.json` set `"side": "side_t3m"`, then `landmarks.py`, `sheet.py`, `notes.py` again. A second blob: run `mend.py` on `side_t3m`; it is changed in place and the record gets a second line.
+4. `notes.py` lists every hand mend of the kept take under Method by itself. In `findings.md` say it too: in the Takes table ("kept, as side_t3m") and under Faults (what was there, that it was cut by hand, pixel count from the record).
+
+A hand mend costs no call. Do not write your own mending script; if `mend.py` cannot do it, message the lead.
+
+## A side view that is only partly turned (flails, chains: BD197, SW218)
+
+If the kept take has only the head turned and the handle and chain are the front again, the sheet must say so. In `landmarks/CODE.json` add, beside `"side"`:
+
+`"side_title": "SIDE: head turned a quarter turn; handle and chain as in the front"`
+
+`sheet.py` then prints that line over the SIDE column in place of "SIDE (camera 90 degrees to the right) - picture-model take". Keep it under about 70 characters (the column is 1080 px wide). Say the same under Faults and under "What the side view cannot tell" in `findings.md`, and gate only landmarks on the part that really is turned as round or not; the unturned part's rows still count for heights.
+
+## What the pilot found (expect the same)
+
+- Heights and round widths come out right (0.3 % and a few px). Thickness of flat parts, depth of gems and all engraving in a side view are the model's guesses.
+- The model adds flares beside glowing gems although told not to, small spikes near heads, and emblems in engraving (a fleur-de-lis on TR287). Look for them.
+- Takes are enlarged about 1.4 times, so the side view is softer than the front and has a blended edge up to about 7 px wide. That is normal and is in the notes automatically.
+- One take costs about 25 s, placing about 20 s.
+
+## Lying weapon (BD201) and strict fronts (BD191, TR94)
+
+READY (Dec 4, 12:19 AM Mountain Time). Both paths were run end to end with stand-in pictures (the approved picture used as the take), not yet with a real take: if a script fails, message the lead, do not edit the script.
+
+### A. Lying weapon: BD201 Lion's fanfare hand cannon (3840x2160, long axis lying). Cap 8 calls.
+
+The build aid is a **top view**: the camera moved 90 degrees up around the long axis, looking straight down. The steps are the ten above with these differences.
+
+1. `python3 tools/new_weapon.py BD201` prints "LYING weapon", makes `BD201/ref_front.jpg` at 2048x1152 and sets `"side": "top_t1"` in `landmarks/BD201.json`.
+2. Prompt: in `prompts/BD201.json` fill `"own_top"` with one paragraph that says what is seen from above for this weapon, part by part (which parts stand on top and are seen end-on: the three pistons, the treble clef; which hang below and are hidden: the blade, the trigger guard, the tassel; that the barrel and the lion's head are round and keep their width; that the blade is thin and under the barrel). Then `python3 tools/prompts.py BD201`. The prompt key is `top`.
+3. Call: `aspect_ratio: "16:9"`, reference `BD201/ref_front.jpg`, filename `/home/user/workspace/mw/views/BD201/takes/BD201_top_t1` (then `_t2` ...).
+4. Place: `python3 tools/place.py BD201 top BD201/takes/BD201_top_t1.png`. The take's left and right ends are set on the front's left and right ends (the front's end columns), one scale factor, and the weapon is centred on the middle of the picture's height.
+5. **Working position.** All work files (`work/top_t1.png`, masks, `ruled`, `look`, `profile`, the numbers in `landmarks.json`) are the picture turned a quarter turn clockwise: the left end is at the top. So a tool "row" r is **column r of the 3840x2160 picture**, and a tool column c is picture row 2159 - c. `sheet.py` turns the out files back. To look at a work file the right way up, turn it a quarter turn anticlockwise.
+6. Landmarks are places **along the length** (picture columns). The outline of a gun is not round about one axis, so: use `widest_ext` / `narrowest_ext` with `"cols": [0, 2159]` (whole width) or a narrower `cols`, and `by_eye` for parts the outline cannot give (piston centres, the trigger, the front edge of the lion's mane), read with `python3 tools/ruled.py BD201 top_t1`. Mark `"round": true` only on parts that are round about the barrel's axis and stand free in **both** views (a barrel ring, the muzzle); for those the top view's width must be within 5 % of the front's.
+7. Gate and look: as step 7. In the look, also check that nothing that hangs below (blade, guard, tassel) was drawn beside the barrel as if seen from the side: that is the front again, not a top view. Reject it.
+8. `python3 tools/sheet.py BD201` writes `... top view - 3840x2160.png` and a sheet of three rows (FRONT / TOP / BACK) with guide lines at the landmark columns. The BACK row is the approved front flipped top to bottom, so that the columns still line up; turned half a turn it is the back with the weapon the right way up. Say that in "Do not mirror".
+9. Notes: `findings.md` and `notes.py` as before; the notes file is named `... top and back views - notes.md`. Under "What the side view cannot tell" write what the **top** view cannot tell (the width of the blade across, the depth of the lion's face, all engraving).
+
+If after 8 calls no top view passes: say so plainly, keep the best take named as failed, and report. A side elevation from the muzzle end is not a substitute.
+
+### B. Strict front first: BD191 Pride of lions hammer, TR94 Strongman's great mallet. Cap 8 calls each, strict front and side together.
+
+Their approved picture shows the head turned (the close-up's view), so a side view cannot be placed against it part for part. First make a strict front, accept it, then make the side view from the strict front.
+
+1. `python3 tools/new_weapon.py CODE`.
+2. In `prompts/CODE.json` add (beside `"own"`):
+   `"strict_front": {"what": "a great mallet with a barrel-shaped head on a long pole", "shows": "In this front view the head's long axis runs left to right across the picture: one striking face points exactly left, the other exactly right, each seen edge-on as a thin rim; the barrel's side with the star fills the middle. Neither striking face is turned towards the camera; the face on the striking end is seen in profile only."}`
+   Write `what` and `shows` for your weapon from the approved picture and the weapon's notes in `wap2/references/masters/`: say which way the head's axis runs and what each end shows edge-on. Then `python3 tools/prompts.py CODE`. The prompt key is `front`.
+3. Call: `aspect_ratio: "9:16"`, reference `CODE/ref_front.jpg`, filename `.../CODE/takes/CODE_front_t1`.
+4. Place it on the approved picture: `python3 tools/place.py CODE front CODE/takes/CODE_front_t1.png`.
+5. In `landmarks/CODE.json` set `"strict_front": "front_t1"` and write the landmarks (pole and grip parts: collars, bands, the end bell; the head's top and bottom). Run `python3 tools/landmarks.py CODE strict`: the strict front against the approved picture. **Heights must pass (0.5 %).** Widths of the pole and grip parts must pass (5 %). The head's width will differ, because the approved picture shows it turned: do not mark head parts `"round"` for this check; if you want other landmarks for the side view later, put the strict-front set under `"strict_landmarks"` and the side set under `"landmarks"`.
+6. Accept by eye at full size: `python3 tools/look.py CODE x y w h 1.0 front_t1` shows approved | strict front. Same parts, same count (studs, bands, stars, rings), same materials and colours, same face; nothing added; the head square-on, both striking faces edge-on. A strict front with a changed design is rejected, however good its numbers.
+7. When accepted, in `landmarks/CODE.json` set `"front": "strict"`. From here on the tools take the strict front as the front. `python3 tools/make_refs.py CODE` writes `CODE/ref_strict_front.jpg`.
+8. Side view: steps 2 to 9 above, with **`CODE/ref_strict_front.jpg` as the reference image** and the `side` prompt. `"own"` should say that the head is now seen end-on: the round striking face fills the head's outline, the face on it looks at the camera. `place.py CODE side ...` places it on the strict front; `landmarks.py CODE` gates it against the strict front.
+9. `sheet.py` writes four columns (APPROVED | STRICT FRONT | SIDE | BACK = strict front mirrored) and also `... strict front view - 2160x3840.png`. `notes.py` adds a "Strict front" section with its gate table by itself. In `findings.md` list the strict front's takes in the Takes table too, and under Faults say every way the strict front differs from the approved picture: the modeller must know that the approved picture rules where they differ.
+
+If no strict front passes within the cap: say so plainly, then make the side view from the approved picture (the plain path), name in the notes that the head rows cannot be compared, and report.
+
+### C. Two weapons in one picture (TR157 Mirror-shard daggers)
+
+- `place.py` places the **whole picture** with one scale factor: the topmost and the bottommost weapon row of the pair. That is right if each dagger kept its own place and size in the take. Ask in `"own"` for each dagger turned 90 degrees on its own long axis, staying in its own place, the same gap between them.
+- Gate **each dagger on its own** with `"cols": [x0, x1]` (the dagger's column range in the front, with some air either side; the same range is used in the side view): `{"name": "left dagger tip", "kind": "top", "cols": [300, 1000]}`, `{"name": "left dagger pommel end", "kind": "bottom", "cols": [300, 1000]}`, `{"name": "left dagger guard widest", "kind": "widest_ext", "rows": [..], "cols": [300, 1000], "round": false}` and the same for the right dagger. Plain `widest` / `narrowest` do not work here (they measure through the picture's one axis, which lies between the daggers): use the `_ext` kinds with `cols`. A `top` or `bottom` with `cols` is a real check of that dagger's ends.
+- `profile.py`'s "run through the axis" columns mean nothing for two weapons; read the full-extent columns, or use `ruled.py`.
+- If the gate fails because the two daggers moved or were scaled differently from each other (one passes, the other is off as a whole), the tools cannot place each dagger by itself. Do not mend it by hand: message the lead; it needs a change to `place.py` by the tools' owner.

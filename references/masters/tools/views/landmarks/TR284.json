@@ -1,0 +1,97 @@
+{
+ "name": "Spring trap great maul",
+ "side": "side_t1",
+ "direction": "right",
+ "landmarks": [
+  {
+   "name": "crown points top",
+   "kind": "top"
+  },
+  {
+   "name": "crown points widest",
+   "kind": "widest_ext",
+   "rows": [
+    170,
+    250
+   ],
+   "half_cols": 320,
+   "round": true
+  },
+  {
+   "name": "crown band lower edge on the hat",
+   "kind": "by_eye",
+   "front_row": 306,
+   "side_row": 307
+  },
+  {
+   "name": "hat's side button, middle",
+   "kind": "by_eye",
+   "front_row": 479,
+   "side_row": 430
+  },
+  {
+   "name": "lever top end",
+   "kind": "by_eye",
+   "front_row": 492,
+   "side_row": 397
+  },
+  {
+   "name": "hat's lower stud, middle",
+   "kind": "by_eye",
+   "front_row": 714,
+   "side_row": 700
+  },
+  {
+   "name": "eye, middle of the spiral",
+   "kind": "by_eye",
+   "front_row": 874,
+   "side_row": 882
+  },
+  {
+   "name": "spring axis at the jaw hinge",
+   "kind": "by_eye",
+   "front_row": 1332,
+   "side_row": 1330
+  },
+  {
+   "name": "gold collar above the grip widest",
+   "kind": "widest",
+   "rows": [
+    2640,
+    2730
+   ],
+   "round": true
+  },
+  {
+   "name": "ring above the end bell's neck widest",
+   "kind": "widest",
+   "rows": [
+    3425,
+    3490
+   ],
+   "round": true
+  },
+  {
+   "name": "neck above the end bell narrowest",
+   "kind": "narrowest",
+   "rows": [
+    3470,
+    3530
+   ],
+   "round": true
+  },
+  {
+   "name": "end bell widest",
+   "kind": "widest",
+   "rows": [
+    3540,
+    3640
+   ],
+   "round": true
+  },
+  {
+   "name": "end bell bottom",
+   "kind": "bottom"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "name": "Triple heart flail",
+ "side": "side_t3s",
+ "direction": "right",
+ "side_title": "SIDE: head turned a quarter turn; handle and chain as in the front",
+ "landmarks": [
+  {
+   "name": "chain top (highest link)",
+   "kind": "top"
+  },
+  {
+   "name": "crown widest",
+   "kind": "widest_ext",
+   "rows": [
+    1070,
+    1250
+   ],
+   "cols": [
+    700,
+    1250
+   ],
+   "round": true
+  },
+  {
+   "name": "link under the cage's cone narrowest",
+   "kind": "narrowest_ext",
+   "rows": [
+    2400,
+    2540
+   ],
+   "cols": [
+    700,
+    1250
+   ]
+  },
+  {
+   "name": "tassel large pearl widest",
+   "kind": "widest_ext",
+   "rows": [
+    2530,
+    2645
+   ],
+   "cols": [
+    700,
+    1250
+   ],
+   "round": true
+  },
+  {
+   "name": "handle top collar upper rim widest",
+   "kind": "widest_ext",
+   "rows": [
+    1850,
+    1895
+   ],
+   "cols": [
+    1840,
+    2110
+   ]
+  },
+  {
+   "name": "handle middle collar widest",
+   "kind": "widest_ext",
+   "rows": [
+    2625,
+    2760
+   ],
+   "cols": [
+    1840,
+    2110
+   ]
+  },
+  {
+   "name": "handle end pearl widest",
+   "kind": "widest_ext",
+   "rows": [
+    3335,
+    3470
+   ],
+   "cols": [
+    1840,
+    2110
+   ]
+  },
+  {
+   "name": "handle end pearl bottom",
+   "kind": "bottom",
+   "cols": [
+    1840,
+    2110
+   ]
+  },
+  {
+   "name": "tassel drop tip (bottom)",
+   "kind": "bottom"
+  }
+ ]
+}
