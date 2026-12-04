@@ -1,0 +1,591 @@
+{
+ "part": "bytes",
+ "results": {
+  "SW184": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe approved picture outline mask - 2160x3840.png",
+     "source": "mw/SW184/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe side view outline mask - 2160x3840.png",
+     "source": "mw/views/SW184/work/side_t4_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "SW190": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff approved picture outline mask - 2160x3840.png",
+     "source": "mw/SW190/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side view outline mask - 2160x3840.png",
+     "source": "mw/views/SW190/work/side_t8_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "SW218": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail approved picture outline mask - 2160x3840.png",
+     "source": "mw/SW218/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail side view outline mask - 2160x3840.png",
+     "source": "mw/views/SW218/work/side_t3s_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "SW127": {
+   "copied_same_bytes": 17,
+   "copied_differ": 0,
+   "source_files": 17,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar approved picture outline mask - 2160x3840.png",
+     "source": "mw/SW127/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar side view outline mask - 2160x3840.png",
+     "source": "mw/views/SW127/work/side_t5_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "SW187": {
+   "copied_same_bytes": 17,
+   "copied_differ": 0,
+   "source_files": 17,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword approved picture outline mask - 2160x3840.png",
+     "source": "mw/SW187/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword side view outline mask - 2160x3840.png",
+     "source": "mw/views/SW187/work/side_t1m_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "SW216": {
+   "copied_same_bytes": 17,
+   "copied_differ": 0,
+   "source_files": 17,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe approved picture outline mask - 2160x3840.png",
+     "source": "mw/SW216/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view outline mask - 2160x3840.png",
+     "source": "mw/views/SW216/work/side_t3mf_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "BD191": {
+   "copied_same_bytes": 21,
+   "copied_differ": 0,
+   "source_files": 21,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "approved": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer approved picture outline mask - 2160x3840.png",
+     "source": "mw/BD191/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer strict front view outline mask - 2160x3840.png",
+     "source": "mw/views/BD191/work/front_t2_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer side view outline mask - 2160x3840.png",
+     "source": "mw/views/BD191/work/side_t1_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "BD197": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail approved picture outline mask - 2160x3840.png",
+     "source": "mw/BD197/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail side view outline mask - 2160x3840.png",
+     "source": "mw/views/BD197/work/side_t2_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "BD201": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon approved picture outline mask - 3840x2160.png",
+     "source": "mw/BD201/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      3840,
+      2160
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "topview": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon top view outline mask - 3840x2160.png",
+     "source": "mw/views/BD201/work/top_t3_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "a quarter turn anticlockwise (numpy rot90 k=1)",
+     "same_bytes": false
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "BD77": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow approved picture outline mask - 2160x3840.png",
+     "source": "mw/BD77/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow side view outline mask - 2160x3840.png",
+     "source": "mw/views/BD77/work/side_t3_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "BD140": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword approved picture outline mask - 2160x3840.png",
+     "source": "mw/BD140/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword side view outline mask - 2160x3840.png",
+     "source": "mw/views/BD140/work/side_t2_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "TR251": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre approved picture outline mask - 2160x3840.png",
+     "source": "mw/TR251/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre side view outline mask - 2160x3840.png",
+     "source": "mw/views/TR251/work/side_t5m_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "TR287": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe approved picture outline mask - 2160x3840.png",
+     "source": "mw/TR287/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe side view outline mask - 2160x3840.png",
+     "source": "mw/views/TR287/work/side_t4_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "TR284": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul approved picture outline mask - 2160x3840.png",
+     "source": "mw/TR284/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view outline mask - 2160x3840.png",
+     "source": "mw/views/TR284/work/side_t1f_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "TR157": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers approved picture outline mask - 2160x3840.png",
+     "source": "mw/TR157/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view outline mask - 2160x3840.png",
+     "source": "mw/views/TR157/work/side_t1f_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "TR94": {
+   "copied_same_bytes": 21,
+   "copied_differ": 0,
+   "source_files": 21,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "approved": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet approved picture outline mask - 2160x3840.png",
+     "source": "mw/TR94/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet strict front view outline mask - 2160x3840.png",
+     "source": "mw/views/TR94/work/front_t1_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side view outline mask - 2160x3840.png",
+     "source": "mw/views/TR94/work/side_t2_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  },
+  "TR54": {
+   "copied_same_bytes": 18,
+   "copied_differ": 0,
+   "source_files": 18,
+   "approved_same_in_clone_and_wap2": true,
+   "masks": {
+    "front": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre approved picture outline mask - 2160x3840.png",
+     "source": "mw/TR54/final_alpha.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    },
+    "side": {
+     "package": "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre side view outline mask - 2160x3840.png",
+     "source": "mw/views/TR54/work/side_t3_mask.png",
+     "source_mode": "L",
+     "source_size": [
+      2160,
+      3840
+     ],
+     "pixels_equal": true,
+     "source_laid": "as it is",
+     "same_bytes": true
+    }
+   },
+   "landmarks_files_same_as_source": true
+  }
+ },
+ "findings": []
+}

@@ -1,0 +1,382 @@
+{
+ "pack SW184 front": {
+  "evenodd_px": 1542482,
+  "nonzero_px": 1542482,
+  "differ_px": 0
+ },
+ "pack SW184 side": {
+  "evenodd_px": 365972,
+  "nonzero_px": 365972,
+  "differ_px": 0
+ },
+ "pack SW190 front": {
+  "evenodd_px": 2129366,
+  "nonzero_px": 2129366,
+  "differ_px": 0
+ },
+ "pack SW190 side": {
+  "evenodd_px": 653360,
+  "nonzero_px": 653360,
+  "differ_px": 0
+ },
+ "pack SW218 front": {
+  "evenodd_px": 1419720,
+  "nonzero_px": 1419720,
+  "differ_px": 0
+ },
+ "pack SW218 side": {
+  "evenodd_px": 1042852,
+  "nonzero_px": 1042852,
+  "differ_px": 0
+ },
+ "pack SW127 front": {
+  "evenodd_px": 1405525,
+  "nonzero_px": 1405525,
+  "differ_px": 0
+ },
+ "pack SW127 side": {
+  "evenodd_px": 406237,
+  "nonzero_px": 406237,
+  "differ_px": 0
+ },
+ "pack SW187 front": {
+  "evenodd_px": 1268213,
+  "nonzero_px": 1268213,
+  "differ_px": 0
+ },
+ "pack SW187 side": {
+  "evenodd_px": 485626,
+  "nonzero_px": 485626,
+  "differ_px": 0
+ },
+ "pack SW216 front": {
+  "evenodd_px": 1945968,
+  "nonzero_px": 1945968,
+  "differ_px": 0
+ },
+ "pack SW216 side": {
+  "evenodd_px": 543332,
+  "nonzero_px": 543332,
+  "differ_px": 0
+ },
+ "pack BD191 front": {
+  "evenodd_px": 2255253,
+  "nonzero_px": 2255253,
+  "differ_px": 0
+ },
+ "pack BD191 strict_front": {
+  "evenodd_px": 2229182,
+  "nonzero_px": 2229182,
+  "differ_px": 0
+ },
+ "pack BD191 side": {
+  "evenodd_px": 1380290,
+  "nonzero_px": 1380290,
+  "differ_px": 0
+ },
+ "pack BD197 front": {
+  "evenodd_px": 2290275,
+  "nonzero_px": 2290275,
+  "differ_px": 0
+ },
+ "pack BD197 side": {
+  "evenodd_px": 1684731,
+  "nonzero_px": 1684731,
+  "differ_px": 0
+ },
+ "pack BD201 front": {
+  "evenodd_px": 2202749,
+  "nonzero_px": 2202749,
+  "differ_px": 0
+ },
+ "pack BD201 top": {
+  "evenodd_px": 1419727,
+  "nonzero_px": 1419727,
+  "differ_px": 0
+ },
+ "pack BD77 front": {
+  "evenodd_px": 1298162,
+  "nonzero_px": 1298162,
+  "differ_px": 0
+ },
+ "pack BD77 side": {
+  "evenodd_px": 593930,
+  "nonzero_px": 593930,
+  "differ_px": 0
+ },
+ "pack BD140 front": {
+  "evenodd_px": 881113,
+  "nonzero_px": 881113,
+  "differ_px": 0
+ },
+ "pack BD140 side": {
+  "evenodd_px": 348989,
+  "nonzero_px": 348989,
+  "differ_px": 0
+ },
+ "pack TR251 front": {
+  "evenodd_px": 2340402,
+  "nonzero_px": 2340402,
+  "differ_px": 0
+ },
+ "pack TR251 side": {
+  "evenodd_px": 937471,
+  "nonzero_px": 937471,
+  "differ_px": 0
+ },
+ "pack TR287 front": {
+  "evenodd_px": 2166555,
+  "nonzero_px": 2166555,
+  "differ_px": 0
+ },
+ "pack TR287 side": {
+  "evenodd_px": 1194264,
+  "nonzero_px": 1194264,
+  "differ_px": 0
+ },
+ "pack TR284 front": {
+  "evenodd_px": 1452480,
+  "nonzero_px": 1452480,
+  "differ_px": 0
+ },
+ "pack TR284 side": {
+  "evenodd_px": 1141474,
+  "nonzero_px": 1141474,
+  "differ_px": 0
+ },
+ "pack TR157 front": {
+  "evenodd_px": 2540796,
+  "nonzero_px": 2540796,
+  "differ_px": 0
+ },
+ "pack TR157 side": {
+  "evenodd_px": 1076191,
+  "nonzero_px": 1076191,
+  "differ_px": 0
+ },
+ "pack TR94 front": {
+  "evenodd_px": 2401282,
+  "nonzero_px": 2401282,
+  "differ_px": 0
+ },
+ "pack TR94 strict_front": {
+  "evenodd_px": 2198015,
+  "nonzero_px": 2198015,
+  "differ_px": 0
+ },
+ "pack TR94 side": {
+  "evenodd_px": 1491635,
+  "nonzero_px": 1491635,
+  "differ_px": 0
+ },
+ "pack TR54 front": {
+  "evenodd_px": 1844543,
+  "nonzero_px": 1844543,
+  "differ_px": 0
+ },
+ "pack TR54 side": {
+  "evenodd_px": 711815,
+  "nonzero_px": 711815,
+  "differ_px": 0
+ },
+ "pack BD195 front": {
+  "evenodd_px": 1708102,
+  "nonzero_px": 1708102,
+  "differ_px": 0
+ },
+ "pack BD195 side": {
+  "evenodd_px": 307258,
+  "nonzero_px": 307258,
+  "differ_px": 0
+ },
+ "source SW184 front": {
+  "evenodd_px": 1542482,
+  "nonzero_px": 1542482,
+  "differ_px": 0
+ },
+ "source SW184 side": {
+  "evenodd_px": 366049,
+  "nonzero_px": 366049,
+  "differ_px": 0
+ },
+ "source SW190 front": {
+  "evenodd_px": 2129412,
+  "nonzero_px": 2129412,
+  "differ_px": 0
+ },
+ "source SW190 side": {
+  "evenodd_px": 653677,
+  "nonzero_px": 653677,
+  "differ_px": 0
+ },
+ "source SW218 front": {
+  "evenodd_px": 1419767,
+  "nonzero_px": 1419767,
+  "differ_px": 0
+ },
+ "source SW218 side": {
+  "evenodd_px": 1043076,
+  "nonzero_px": 1043076,
+  "differ_px": 0
+ },
+ "source SW127 front": {
+  "evenodd_px": 1405610,
+  "nonzero_px": 1405610,
+  "differ_px": 0
+ },
+ "source SW127 side": {
+  "evenodd_px": 406726,
+  "nonzero_px": 406726,
+  "differ_px": 0
+ },
+ "source SW187 front": {
+  "evenodd_px": 1268277,
+  "nonzero_px": 1268277,
+  "differ_px": 0
+ },
+ "source SW187 side": {
+  "evenodd_px": 485658,
+  "nonzero_px": 485658,
+  "differ_px": 0
+ },
+ "source SW216 front": {
+  "evenodd_px": 1945968,
+  "nonzero_px": 1945968,
+  "differ_px": 0
+ },
+ "source SW216 side": {
+  "evenodd_px": 543424,
+  "nonzero_px": 543424,
+  "differ_px": 0
+ },
+ "source BD191 front": {
+  "evenodd_px": 2255253,
+  "nonzero_px": 2255253,
+  "differ_px": 0
+ },
+ "source BD191 strict_front": {
+  "evenodd_px": 2229477,
+  "nonzero_px": 2229477,
+  "differ_px": 0
+ },
+ "source BD191 side": {
+  "evenodd_px": 1380659,
+  "nonzero_px": 1380659,
+  "differ_px": 0
+ },
+ "source BD197 front": {
+  "evenodd_px": 2290349,
+  "nonzero_px": 2290349,
+  "differ_px": 0
+ },
+ "source BD197 side": {
+  "evenodd_px": 1684926,
+  "nonzero_px": 1684926,
+  "differ_px": 0
+ },
+ "source BD201 front": {
+  "evenodd_px": 2202812,
+  "nonzero_px": 2202812,
+  "differ_px": 0
+ },
+ "source BD201 top": {
+  "evenodd_px": 1419829,
+  "nonzero_px": 1419829,
+  "differ_px": 0
+ },
+ "source BD77 front": {
+  "evenodd_px": 1298174,
+  "nonzero_px": 1298174,
+  "differ_px": 0
+ },
+ "source BD77 side": {
+  "evenodd_px": 594368,
+  "nonzero_px": 594368,
+  "differ_px": 0
+ },
+ "source BD140 front": {
+  "evenodd_px": 881431,
+  "nonzero_px": 881431,
+  "differ_px": 0
+ },
+ "source BD140 side": {
+  "evenodd_px": 349487,
+  "nonzero_px": 349487,
+  "differ_px": 0
+ },
+ "source TR251 front": {
+  "evenodd_px": 2340610,
+  "nonzero_px": 2340610,
+  "differ_px": 0
+ },
+ "source TR251 side": {
+  "evenodd_px": 937485,
+  "nonzero_px": 937485,
+  "differ_px": 0
+ },
+ "source TR287 front": {
+  "evenodd_px": 2166662,
+  "nonzero_px": 2166662,
+  "differ_px": 0
+ },
+ "source TR287 side": {
+  "evenodd_px": 1194587,
+  "nonzero_px": 1194587,
+  "differ_px": 0
+ },
+ "source TR284 front": {
+  "evenodd_px": 1452506,
+  "nonzero_px": 1452506,
+  "differ_px": 0
+ },
+ "source TR284 side": {
+  "evenodd_px": 1141556,
+  "nonzero_px": 1141556,
+  "differ_px": 0
+ },
+ "source TR157 front": {
+  "evenodd_px": 2540835,
+  "nonzero_px": 2540835,
+  "differ_px": 0
+ },
+ "source TR157 side": {
+  "evenodd_px": 1076449,
+  "nonzero_px": 1076449,
+  "differ_px": 0
+ },
+ "source TR94 front": {
+  "evenodd_px": 2401430,
+  "nonzero_px": 2401430,
+  "differ_px": 0
+ },
+ "source TR94 strict_front": {
+  "evenodd_px": 2198543,
+  "nonzero_px": 2198543,
+  "differ_px": 0
+ },
+ "source TR94 side": {
+  "evenodd_px": 1491997,
+  "nonzero_px": 1491997,
+  "differ_px": 0
+ },
+ "source TR54 front": {
+  "evenodd_px": 1844560,
+  "nonzero_px": 1844560,
+  "differ_px": 0
+ },
+ "source TR54 side": {
+  "evenodd_px": 711911,
+  "nonzero_px": 711911,
+  "differ_px": 0
+ },
+ "source BD195 front": {
+  "evenodd_px": 1708481,
+  "nonzero_px": 1708481,
+  "differ_px": 0
+ },
+ "source BD195 side": {
+  "evenodd_px": 307402,
+  "nonzero_px": 307402,
+  "differ_px": 0
+ }
+}

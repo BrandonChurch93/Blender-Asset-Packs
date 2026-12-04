@@ -1,0 +1,18 @@
+SW184 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+SW190 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+SW218 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+SW127 17 0 17 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+SW187 17 0 17 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+SW216 17 0 17 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+BD191 21 0 21 {'approved': (True, 'as it is', True), 'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+BD197 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+BD201 18 0 18 {'front': (True, 'as it is', True), 'topview': (True, 'a quarter turn anticlockwise (numpy rot90 k=1)', False)}
+BD77 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+BD140 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+TR251 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+TR287 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+TR284 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+TR157 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+TR94 21 0 21 {'approved': (True, 'as it is', True), 'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+TR54 18 0 18 {'front': (True, 'as it is', True), 'side': (True, 'as it is', True)}
+bytes: 0 findings

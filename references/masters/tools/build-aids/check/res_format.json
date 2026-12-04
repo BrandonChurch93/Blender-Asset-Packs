@@ -1,0 +1,2131 @@
+{
+ "part": "format",
+ "results": {
+  "SW184": {
+   "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "SW190": {
+   "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW190 Armillary staff final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "SW218": {
+   "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "SW127": {
+   "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar final picture with recut blade A - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "SW187": {
+   "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "SW216": {
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "BD191": {
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer strict front view - 2160x3840.png": {
+    "role": "strict_front",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer strict front view outline mask - 2160x3840.png": {
+    "role": "strict_front_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "BD197": {
+   "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "BD201": {
+   "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view at rendered resolution - 6400x3600.png": {
+    "role": "front_hires",
+    "size": [
+     6400,
+     3600
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view outline mask - 6400x3600.png": {
+    "role": "front_hires_mask",
+    "size": [
+     6400,
+     3600
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view outline mask closed for tracing - 6400x3600.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     6400,
+     3600
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon top view - 3840x2160.png": {
+    "role": "top",
+    "size": [
+     3840,
+     2160
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon approved picture outline mask - 3840x2160.png": {
+    "role": "approved_mask",
+    "size": [
+     3840,
+     2160
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon top view outline mask - 3840x2160.png": {
+    "role": "top_mask",
+    "size": [
+     3840,
+     2160
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon final picture - 3840x2160.png": {
+    "role": "approved_picture",
+    "size": [
+     3840,
+     2160
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "BD77": {
+   "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD77 Harp great bow final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "BD140": {
+   "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "TR251": {
+   "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "TR287": {
+   "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "TR284": {
+   "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "TR157": {
+   "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "TR94": {
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet strict front view - 2160x3840.png": {
+    "role": "strict_front",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet strict front view outline mask - 2160x3840.png": {
+    "role": "strict_front_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  },
+  "TR54": {
+   "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre front view at rendered resolution - 3600x6400.png": {
+    "role": "front_hires",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre front view outline mask - 3600x6400.png": {
+    "role": "front_hires_mask",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre front view outline mask closed for tracing - 3600x6400.png": {
+    "role": "front_hires_mask_closed",
+    "size": [
+     3600,
+     6400
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre side view - 2160x3840.png": {
+    "role": "side",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre approved picture outline mask - 2160x3840.png": {
+    "role": "approved_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre side view outline mask - 2160x3840.png": {
+    "role": "side_mask",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 0,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   },
+   "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre final picture - 2160x3840.png": {
+    "role": "approved_picture",
+    "size": [
+     2160,
+     3840
+    ],
+    "bit_depth": 8,
+    "colour_type": 2,
+    "interlace": 0,
+    "chunks": [
+     "IDAT",
+     "IEND",
+     "IHDR"
+    ],
+    "other_chunks": [],
+    "bad": []
+   }
+  }
+ },
+ "findings": []
+}

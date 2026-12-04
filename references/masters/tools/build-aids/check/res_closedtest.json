@@ -1,0 +1,667 @@
+{
+ "TR94": {
+  "code": "TR94",
+  "plain_mask": "Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet front view outline mask - 3600x6400.png",
+  "plain_mask_sha256": "baa066e7167f2652577edbd180f08cf1a0b4a8b467023f5f84aa9bb1d0bd74db",
+  "size": [
+   3600,
+   6400
+  ],
+  "input_left_untouched": true,
+  "same_shape_and_type": true,
+  "t1_px_closed_lower_than_plain": 0,
+  "t2": {
+   "px_that_differ": 4635,
+   "closed_values_there": [
+    255
+   ],
+   "px_not_255_in_closed": 0,
+   "px_that_were_128_or_more_in_plain": 0,
+   "plain_highest_there": 127,
+   "plain_was_0": 1,
+   "plain_1_to_63": 1282,
+   "plain_64_to_127": 3352,
+   "on_exact_ground_colour_in_picture": 1,
+   "on_other_colour_in_picture": 4634,
+   "half_cover_px_added": 4635,
+   "half_cover_px_removed": 0
+  },
+  "t4": {
+   "px_raised": 4635,
+   "raised_px_with_no_mask_px_among_its_8_neighbours": 0,
+   "raised_px_touching_the_mask_only_by_a_corner": 72,
+   "regions": 995,
+   "largest": [
+    {
+     "px": 113,
+     "box": [
+      839,
+      360,
+      899,
+      372
+     ]
+    },
+    {
+     "px": 112,
+     "box": [
+      1324,
+      268,
+      1392,
+      285
+     ]
+    },
+    {
+     "px": 80,
+     "box": [
+      201,
+      1128,
+      203,
+      1168
+     ]
+    },
+    {
+     "px": 71,
+     "box": [
+      1667,
+      5294,
+      1670,
+      5330
+     ]
+    },
+    {
+     "px": 65,
+     "box": [
+      1587,
+      6016,
+      1611,
+      6049
+     ]
+    }
+   ],
+   "squares_3x3_all_raised": 0,
+   "px_with_all_4_neighbours_raised": 56,
+   "squares_2x2_all_raised": 710
+  },
+  "t3": {
+   "holes_before": 905,
+   "real_openings": 1,
+   "real_openings_over_200": 1,
+   "real_not_one_hole_after": [],
+   "real_that_lost_a_deep_px": [],
+   "real_that_lost_rim": [],
+   "real_px_before": 218,
+   "real_px_after": 218,
+   "real_fell_from_over_200_to_200_or_under": [],
+   "real_smallest": {
+    "box": [
+     2019,
+     5992,
+     2064,
+     6062
+    ],
+    "px_before": 218,
+    "px_after": 218,
+    "deepest_px_from_mask": 2.24,
+    "holes_after": 1,
+    "largest_after": 218,
+    "px_deeper_than_2": 2,
+    "px_deeper_than_2_raised": 0
+   },
+   "real_all": [
+    {
+     "box": [
+      2019,
+      5992,
+      2064,
+      6062
+     ],
+     "px_before": 218,
+     "px_after": 218,
+     "deepest_px_from_mask": 2.24,
+     "holes_after": 1,
+     "largest_after": 218,
+     "px_deeper_than_2": 2,
+     "px_deeper_than_2_raised": 0
+    }
+   ],
+   "slits": 904,
+   "slits_shut": 903,
+   "slits_over_200": [],
+   "slits_over_200_shut_or_200_or_under": [],
+   "slits_over_200_cut_in_pieces_none_over_200": [],
+   "holes_after": 4,
+   "holes_over_200_before": 1,
+   "holes_over_200_after": 1,
+   "new_holes_from_open_ground": 1,
+   "new_holes_px": 9,
+   "new_holes_over_200": 0,
+   "new_holes_largest": [
+    {
+     "box": [
+      1691,
+      6108,
+      1694,
+      6111
+     ],
+     "px": 9,
+     "deepest_px_from_closed_mask": 2.0
+    }
+   ]
+  },
+  "t5": {
+   "pieces_before": 116,
+   "pieces_after": 22,
+   "joined": 94,
+   "groups_that_join": 1,
+   "joined_pieces_6_px_or_under": 77,
+   "joined_pieces_7_to_200": 17,
+   "joined_pieces_over_200": 0,
+   "largest_joined_piece_px": 71,
+   "pieces_over_200_before": 1,
+   "joins": [
+    {
+     "pieces_px": [
+      6668220,
+      71,
+      39,
+      17,
+      15,
+      14
+     ],
+     "n": 95,
+     "second_px": 71,
+     "second_box": [
+      1836,
+      6135,
+      1858,
+      6140
+     ]
+    }
+   ],
+   "bridges": [
+    {
+     "region_px": 42,
+     "region_box": [
+      1834,
+      6133,
+      1851,
+      6140
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      71
+     ],
+     "second_piece_px": 71,
+     "second_piece_box": [
+      1836,
+      6135,
+      1858,
+      6140
+     ]
+    },
+    {
+     "region_px": 80,
+     "region_box": [
+      201,
+      1128,
+      203,
+      1168
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      39
+     ],
+     "second_piece_px": 39,
+     "second_piece_box": [
+      200,
+      1129,
+      201,
+      1168
+     ]
+    },
+    {
+     "region_px": 113,
+     "region_box": [
+      839,
+      360,
+      899,
+      372
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      17,
+      14,
+      8,
+      2
+     ],
+     "second_piece_px": 17,
+     "second_piece_box": [
+      846,
+      362,
+      863,
+      363
+     ]
+    },
+    {
+     "region_px": 26,
+     "region_box": [
+      206,
+      1362,
+      209,
+      1376
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      15
+     ],
+     "second_piece_px": 15,
+     "second_piece_box": [
+      204,
+      1362,
+      207,
+      1372
+     ]
+    },
+    {
+     "region_px": 112,
+     "region_box": [
+      1324,
+      268,
+      1392,
+      285
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      14
+     ],
+     "second_piece_px": 14,
+     "second_piece_box": [
+      1365,
+      270,
+      1374,
+      273
+     ]
+    },
+    {
+     "region_px": 25,
+     "region_box": [
+      1663,
+      4574,
+      1665,
+      4587
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      12
+     ],
+     "second_piece_px": 12,
+     "second_piece_box": [
+      1662,
+      4574,
+      1663,
+      4586
+     ]
+    },
+    {
+     "region_px": 20,
+     "region_box": [
+      1661,
+      4594,
+      1663,
+      4604
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      10
+     ],
+     "second_piece_px": 10,
+     "second_piece_box": [
+      1660,
+      4594,
+      1661,
+      4604
+     ]
+    },
+    {
+     "region_px": 2,
+     "region_box": [
+      1879,
+      6129,
+      1880,
+      6131
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      10
+     ],
+     "second_piece_px": 10,
+     "second_piece_box": [
+      1874,
+      6131,
+      1882,
+      6133
+     ]
+    },
+    {
+     "region_px": 61,
+     "region_box": [
+      1670,
+      6097,
+      1692,
+      6110
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      9,
+      7
+     ],
+     "second_piece_px": 9,
+     "second_piece_box": [
+      1682,
+      6106,
+      1688,
+      6110
+     ]
+    },
+    {
+     "region_px": 19,
+     "region_box": [
+      198,
+      1204,
+      201,
+      1214
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      9
+     ],
+     "second_piece_px": 9,
+     "second_piece_box": [
+      197,
+      1204,
+      199,
+      1212
+     ]
+    },
+    {
+     "region_px": 4,
+     "region_box": [
+      1694,
+      6109,
+      1697,
+      6111
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      9
+     ],
+     "second_piece_px": 9,
+     "second_piece_box": [
+      1690,
+      6111,
+      1695,
+      6113
+     ]
+    },
+    {
+     "region_px": 4,
+     "region_box": [
+      1888,
+      6128,
+      1890,
+      6130
+     ],
+     "on_exact_ground_px": 0,
+     "pieces_px": [
+      6668220,
+      9
+     ],
+     "second_piece_px": 9,
+     "second_piece_box": [
+      1888,
+      6130,
+      1895,
+      6132
+     ]
+    }
+   ],
+   "bridges_n": 75,
+   "bridge_px_on_exact_ground": 1
+  },
+  "facts_beside_mine": [
+   {
+    "what": "px lower",
+    "its": 0,
+    "mine": 0,
+    "same": true
+   },
+   {
+    "what": "px raised",
+    "its": 4635,
+    "mine": 4635,
+    "same": true
+   },
+   {
+    "what": "raised regions",
+    "its": 995,
+    "mine": 995,
+    "same": true
+   },
+   {
+    "what": "largest region px",
+    "its": 113,
+    "mine": 113,
+    "same": true
+   },
+   {
+    "what": "raised on exact ground",
+    "its": 1,
+    "mine": 1,
+    "same": true
+   },
+   {
+    "what": "holes before",
+    "its": 905,
+    "mine": 905,
+    "same": true
+   },
+   {
+    "what": "holes after",
+    "its": 4,
+    "mine": 4,
+    "same": true
+   },
+   {
+    "what": "new holes from open ground",
+    "its": 1,
+    "mine": 1,
+    "same": true
+   },
+   {
+    "what": "holes over 200 before",
+    "its": null,
+    "mine": 1,
+    "same": false
+   },
+   {
+    "what": "holes over 200 after",
+    "its": null,
+    "mine": 1,
+    "same": false
+   },
+   {
+    "what": "pieces before",
+    "its": 116,
+    "mine": 116,
+    "same": true
+   },
+   {
+    "what": "pieces after",
+    "its": 22,
+    "mine": 22,
+    "same": true
+   }
+  ],
+  "lost_or_shrunk_list_same_as_its": true,
+  "its_lost_or_shrunk_list": null,
+  "its_facts": {
+   "made_by": "closed_from_plain",
+   "gap_px": 2,
+   "raised_to": 255,
+   "size": [
+    3600,
+    6400
+   ],
+   "level": 128,
+   "deep_px": 2.0,
+   "px_lower_than_plain": 0,
+   "px_raised": 4635,
+   "raised_values": [
+    255
+   ],
+   "raised_px_that_were_at_half_cover_already": 0,
+   "raised_px_where_plain_was_0": 1,
+   "px_added_at_half_cover": 4635,
+   "px_removed_at_half_cover": 0,
+   "nothing_removed": true,
+   "places_raised": 995,
+   "largest_places": [
+    {
+     "box": [
+      839,
+      360,
+      899,
+      372
+     ],
+     "px": 113
+    },
+    {
+     "box": [
+      1324,
+      268,
+      1392,
+      285
+     ],
+     "px": 112
+    },
+    {
+     "box": [
+      201,
+      1128,
+      203,
+      1168
+     ],
+     "px": 80
+    },
+    {
+     "box": [
+      1667,
+      5294,
+      1670,
+      5330
+     ],
+     "px": 71
+    },
+    {
+     "box": [
+      1587,
+      6016,
+      1611,
+      6049
+     ],
+     "px": 65
+    }
+   ],
+   "farthest_raised_from_plain_half_cover_px": 1.41,
+   "real_openings_rule_holds": true,
+   "holes": {
+    "before": 905,
+    "after": 4,
+    "real_openings_before": 1,
+    "real_openings_after": 1,
+    "real_openings_lost": 0,
+    "real_openings_split": 0,
+    "real_openings_with_a_piece_cut_off_the_rim": 0,
+    "real_openings_deep_px_raised": 0,
+    "real_openings_px_before": 218,
+    "real_openings_px_after": 218,
+    "real_openings_not_touched": 1,
+    "real_openings_smallest_share_kept": 1.0,
+    "slits_before": 904,
+    "slits_after": 2,
+    "slits_shut": 903,
+    "slits_shut_in_part": 1,
+    "slits_not_touched": 0,
+    "slits_over_200_before": 0,
+    "slits_over_200_shut_or_now_200_or_under": 0,
+    "slits_over_200_list": [],
+    "small_slits_before": 904,
+    "small_slits_shut": 903,
+    "small_slits_shut_px": 2580,
+    "small_slits_shut_in_part": 1,
+    "small_slits_shut_in_part_px_raised": 87,
+    "small_slits_not_touched": 0,
+    "pinholes_6_or_under_before": 836,
+    "pinholes_6_or_under_after": 0,
+    "new_from_bays_whose_mouth_was_shut": 1,
+    "new_deeper_than_2": 0,
+    "new_largest_px": 9,
+    "new_five_largest": [
+     {
+      "box": [
+       1691,
+       6108,
+       1694,
+       6111
+      ],
+      "px": 9,
+      "deepest_px": 2.0
+     }
+    ],
+    "real_openings_breaking_the_rule": []
+   },
+   "pieces": {
+    "before": 116,
+    "after": 22,
+    "joined": 94,
+    "specks_6_or_under_before": 95,
+    "specks_6_or_under_after": 18
+   },
+   "raised_px_on_exact_ground": 1,
+   "closed_0_but_not_ground_px": 0,
+   "plain_0_but_not_ground_px": 0,
+   "px_the_plain_closing_would_raise": 4811,
+   "deep_px_put_back": 0,
+   "real_openings_left_alone": 1,
+   "real_openings_left_alone_px_put_back": 176,
+   "real_openings_left_alone_list": [
+    {
+     "box": [
+      2019,
+      5992,
+      2064,
+      6062
+     ],
+     "px": 218,
+     "deepest_px": 2.24,
+     "holes_it_would_have_become": 3,
+     "px_put_back": 176
+    }
+   ]
+  },
+  "seconds": 10.4,
+  "closed_py_sha256": "9d7d8967f48d134bb001049e5004978be346d5194c402136802e27d665b8ed8a",
+  "closed_py_same_at_end": true
+ }
+}

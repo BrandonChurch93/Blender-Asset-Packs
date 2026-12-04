@@ -1,0 +1,1336 @@
+{
+ "part": "outline",
+ "results": {
+  "SW184": {
+   "front": {
+    "x_range": [
+     85.036,
+     2075.505
+    ],
+    "y_range": [
+     589.264,
+     3252.983
+    ],
+    "paths": 2,
+    "pieces": 2,
+    "slivers": 0,
+    "rings": 11,
+    "holes": 9,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1543062.5,
+    "mask_px_at_128": 1541778,
+    "area_minus_mask_px": 1284.5,
+    "area_off_pct": 0.0833,
+    "index_mask_px_at_half_cover": 1541778,
+    "json_polygon_area_px": 1543062.6,
+    "json_mask_pixels": 1541778,
+    "weapon_ends_index": [
+     589,
+     3252
+    ],
+    "mask_first_last": [
+     589,
+     3252
+    ],
+    "curve_first_last": [
+     589.264,
+     3252.983
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     755.0,
+     1282.0
+    ],
+    "y_range": [
+     587.0,
+     3255.0
+    ],
+    "paths": 4,
+    "pieces": 2,
+    "slivers": 2,
+    "rings": 9,
+    "holes": 5,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 365972.5,
+    "mask_px_at_128": 365898,
+    "area_minus_mask_px": 74.5,
+    "area_off_pct": 0.0204,
+    "index_mask_px_at_half_cover": 365898,
+    "json_polygon_area_px": 365972.5,
+    "json_mask_pixels": 365898,
+    "weapon_ends_index": [
+     587,
+     3254
+    ],
+    "mask_first_last": [
+     587,
+     3254
+    ],
+    "curve_first_last": [
+     587.0,
+     3255.0
+    ],
+    "bad": []
+   }
+  },
+  "SW190": {
+   "front": {
+    "x_range": [
+     288.899,
+     1869.424
+    ],
+    "y_range": [
+     153.253,
+     3683.5
+    ],
+    "paths": 11,
+    "pieces": 1,
+    "slivers": 10,
+    "rings": 37,
+    "holes": 26,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2132525.9,
+    "mask_px_at_128": 2129629,
+    "area_minus_mask_px": 2896.9,
+    "area_off_pct": 0.136,
+    "index_mask_px_at_half_cover": 2129629,
+    "json_polygon_area_px": 2132525.8,
+    "json_mask_pixels": 2129629,
+    "weapon_ends_index": [
+     153,
+     3685
+    ],
+    "mask_first_last": [
+     153,
+     3685
+    ],
+    "curve_first_last": [
+     153.253,
+     3683.5
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     619.0,
+     1544.0
+    ],
+    "y_range": [
+     150.0,
+     3687.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings": 17,
+    "holes": 15,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 653365.5,
+    "mask_px_at_128": 653193,
+    "area_minus_mask_px": 172.5,
+    "area_off_pct": 0.0264,
+    "index_mask_px_at_half_cover": 653193,
+    "json_polygon_area_px": 653365.5,
+    "json_mask_pixels": 653193,
+    "weapon_ends_index": [
+     150,
+     3686
+    ],
+    "mask_first_last": [
+     150,
+     3686
+    ],
+    "curve_first_last": [
+     150.0,
+     3687.0
+    ],
+    "bad": []
+   }
+  },
+  "SW218": {
+   "front": {
+    "x_range": [
+     85.074,
+     2075.072
+    ],
+    "y_range": [
+     325.89,
+     3513.779
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings": 40,
+    "holes": 39,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1422291.4,
+    "mask_px_at_128": 1419331,
+    "area_minus_mask_px": 2960.4,
+    "area_off_pct": 0.2086,
+    "index_mask_px_at_half_cover": 1419331,
+    "json_polygon_area_px": 1422291.4,
+    "json_mask_pixels": 1419331,
+    "weapon_ends_index": [
+     326,
+     3513
+    ],
+    "mask_first_last": [
+     326,
+     3513
+    ],
+    "curve_first_last": [
+     325.89,
+     3513.779
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     700.0,
+     2075.0
+    ],
+    "y_range": [
+     322.0,
+     3517.0
+    ],
+    "paths": 4,
+    "pieces": 1,
+    "slivers": 3,
+    "rings": 47,
+    "holes": 43,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1042870.5,
+    "mask_px_at_128": 1042440,
+    "area_minus_mask_px": 430.5,
+    "area_off_pct": 0.0413,
+    "index_mask_px_at_half_cover": 1042440,
+    "json_polygon_area_px": 1042870.5,
+    "json_mask_pixels": 1042440,
+    "weapon_ends_index": [
+     322,
+     3516
+    ],
+    "mask_first_last": [
+     322,
+     3516
+    ],
+    "curve_first_last": [
+     322.0,
+     3517.0
+    ],
+    "bad": []
+   }
+  },
+  "SW127": {
+   "front": {
+    "x_range": [
+     658.141,
+     1498.752
+    ],
+    "y_range": [
+     153.617,
+     3685.796
+    ],
+    "paths": 7,
+    "pieces": 1,
+    "slivers": 6,
+    "rings": 12,
+    "holes": 5,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1406025.5,
+    "mask_px_at_128": 1405861,
+    "area_minus_mask_px": 164.5,
+    "area_off_pct": 0.0117,
+    "index_mask_px_at_half_cover": 1405861,
+    "json_polygon_area_px": 1406025.6,
+    "json_mask_pixels": 1405861,
+    "weapon_ends_index": [
+     154,
+     3685
+    ],
+    "mask_first_last": [
+     154,
+     3685
+    ],
+    "curve_first_last": [
+     153.617,
+     3685.796
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     931.0,
+     1175.0
+    ],
+    "y_range": [
+     153.0,
+     3688.0
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings": 14,
+    "holes": 13,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 406243.0,
+    "mask_px_at_128": 406121,
+    "area_minus_mask_px": 122.0,
+    "area_off_pct": 0.03,
+    "index_mask_px_at_half_cover": 406121,
+    "json_polygon_area_px": 406243.0,
+    "json_mask_pixels": 406121,
+    "weapon_ends_index": [
+     153,
+     3688
+    ],
+    "mask_first_last": [
+     153,
+     3688
+    ],
+    "curve_first_last": [
+     153.0,
+     3688.0
+    ],
+    "bad": []
+   }
+  },
+  "SW187": {
+   "front": {
+    "x_range": [
+     348.095,
+     1811.547
+    ],
+    "y_range": [
+     149.243,
+     3687.955
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings": 17,
+    "holes": 15,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1268840.8,
+    "mask_px_at_128": 1267160,
+    "area_minus_mask_px": 1680.8,
+    "area_off_pct": 0.1326,
+    "index_mask_px_at_half_cover": 1267160,
+    "json_polygon_area_px": 1268841.4,
+    "json_mask_pixels": 1267160,
+    "weapon_ends_index": [
+     149,
+     3687
+    ],
+    "mask_first_last": [
+     149,
+     3687
+    ],
+    "curve_first_last": [
+     149.243,
+     3687.955
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     712.0,
+     1459.0
+    ],
+    "y_range": [
+     148.0,
+     3692.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings": 10,
+    "holes": 8,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 485629.0,
+    "mask_px_at_128": 485445,
+    "area_minus_mask_px": 184.0,
+    "area_off_pct": 0.0379,
+    "index_mask_px_at_half_cover": 485445,
+    "json_polygon_area_px": 485629.0,
+    "json_mask_pixels": 485445,
+    "weapon_ends_index": [
+     148,
+     3691
+    ],
+    "mask_first_last": [
+     148,
+     3691
+    ],
+    "curve_first_last": [
+     148.0,
+     3692.0
+    ],
+    "bad": []
+   }
+  },
+  "SW216": {
+   "front": {
+    "x_range": [
+     145.877,
+     2013.078
+    ],
+    "y_range": [
+     153.246,
+     3684.964
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings": 5,
+    "holes": 4,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1946527.7,
+    "mask_px_at_128": 1945506,
+    "area_minus_mask_px": 1021.7,
+    "area_off_pct": 0.0525,
+    "index_mask_px_at_half_cover": 1945506,
+    "json_polygon_area_px": 1946528.0,
+    "json_mask_pixels": 1945506,
+    "weapon_ends_index": [
+     153,
+     3685
+    ],
+    "mask_first_last": [
+     153,
+     3685
+    ],
+    "curve_first_last": [
+     153.246,
+     3684.964
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     927.0,
+     1234.0
+    ],
+    "y_range": [
+     150.0,
+     3688.0
+    ],
+    "paths": 4,
+    "pieces": 1,
+    "slivers": 3,
+    "rings": 9,
+    "holes": 5,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 543332.5,
+    "mask_px_at_128": 543327,
+    "area_minus_mask_px": 5.5,
+    "area_off_pct": 0.001,
+    "index_mask_px_at_half_cover": 543327,
+    "json_polygon_area_px": 543332.5,
+    "json_mask_pixels": 543327,
+    "weapon_ends_index": [
+     150,
+     3687
+    ],
+    "mask_first_last": [
+     150,
+     3687
+    ],
+    "curve_first_last": [
+     150.0,
+     3688.0
+    ],
+    "bad": []
+   }
+  },
+  "BD191": {
+   "front": {
+    "x_range": [
+     206.563,
+     1952.879
+    ],
+    "y_range": [
+     152.116,
+     3685.89
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings": 1,
+    "holes": 0,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2255586.3,
+    "mask_px_at_128": 2254808,
+    "area_minus_mask_px": 778.3,
+    "area_off_pct": 0.0345,
+    "index_mask_px_at_half_cover": 2254808,
+    "json_polygon_area_px": 2255586.4,
+    "json_mask_pixels": 2254808,
+    "weapon_ends_index": [
+     151,
+     3685
+    ],
+    "mask_first_last": [
+     151,
+     3685
+    ],
+    "curve_first_last": [
+     152.116,
+     3685.89
+    ],
+    "bad": []
+   },
+   "strict_front": {
+    "x_range": [
+     148.0,
+     2030.0
+    ],
+    "y_range": [
+     150.0,
+     3689.0
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings": 18,
+    "holes": 17,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2229190.0,
+    "mask_px_at_128": 2228882,
+    "area_minus_mask_px": 308.0,
+    "area_off_pct": 0.0138,
+    "index_mask_px_at_half_cover": 2228882,
+    "json_polygon_area_px": 2229190.0,
+    "json_mask_pixels": 2228882,
+    "weapon_ends_index": [
+     150,
+     3688
+    ],
+    "mask_first_last": [
+     150,
+     3688
+    ],
+    "curve_first_last": [
+     150.0,
+     3689.0
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     542.0,
+     1626.0
+    ],
+    "y_range": [
+     147.0,
+     3693.0
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings": 18,
+    "holes": 17,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1380298.0,
+    "mask_px_at_128": 1379845,
+    "area_minus_mask_px": 453.0,
+    "area_off_pct": 0.0328,
+    "index_mask_px_at_half_cover": 1379845,
+    "json_polygon_area_px": 1380298.0,
+    "json_mask_pixels": 1379845,
+    "weapon_ends_index": [
+     147,
+     3692
+    ],
+    "mask_first_last": [
+     147,
+     3692
+    ],
+    "curve_first_last": [
+     147.0,
+     3693.0
+    ],
+    "bad": []
+   }
+  },
+  "BD197": {
+   "front": {
+    "x_range": [
+     86.165,
+     2073.677
+    ],
+    "y_range": [
+     283.754,
+     3555.0
+    ],
+    "paths": 7,
+    "pieces": 1,
+    "slivers": 6,
+    "rings": 24,
+    "holes": 17,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2291478.0,
+    "mask_px_at_128": 2289933,
+    "area_minus_mask_px": 1545.0,
+    "area_off_pct": 0.0675,
+    "index_mask_px_at_half_cover": 2289933,
+    "json_polygon_area_px": 2291477.9,
+    "json_mask_pixels": 2289933,
+    "weapon_ends_index": [
+     284,
+     3554
+    ],
+    "mask_first_last": [
+     284,
+     3554
+    ],
+    "curve_first_last": [
+     283.754,
+     3555.0
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     408.0,
+     2073.0
+    ],
+    "y_range": [
+     280.0,
+     3556.0
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings": 20,
+    "holes": 17,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1684737.0,
+    "mask_px_at_128": 1684509,
+    "area_minus_mask_px": 228.0,
+    "area_off_pct": 0.0135,
+    "index_mask_px_at_half_cover": 1684509,
+    "json_polygon_area_px": 1684737.0,
+    "json_mask_pixels": 1684509,
+    "weapon_ends_index": [
+     280,
+     3555
+    ],
+    "mask_first_last": [
+     280,
+     3555
+    ],
+    "curve_first_last": [
+     280.0,
+     3556.0
+    ],
+    "bad": []
+   }
+  },
+  "BD201": {
+   "front": {
+    "x_range": [
+     153.425,
+     3687.208
+    ],
+    "y_range": [
+     123.5,
+     2035.782
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings": 15,
+    "holes": 13,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2203153.6,
+    "mask_px_at_128": 2202269,
+    "area_minus_mask_px": 884.6,
+    "area_off_pct": 0.0402,
+    "index_mask_px_at_half_cover": 2202269,
+    "json_polygon_area_px": 2203153.9,
+    "json_mask_pixels": 2202269,
+    "weapon_ends_index": [
+     153,
+     3687
+    ],
+    "mask_first_last": [
+     153,
+     3687
+    ],
+    "curve_first_last": [
+     153.425,
+     3687.208
+    ],
+    "bad": []
+   },
+   "top": {
+    "x_range": [
+     150.0,
+     3690.0
+    ],
+    "y_range": [
+     712.0,
+     1446.0
+    ],
+    "paths": 5,
+    "pieces": 1,
+    "slivers": 4,
+    "rings": 11,
+    "holes": 6,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1419726.5,
+    "mask_px_at_128": 1419677,
+    "area_minus_mask_px": 49.5,
+    "area_off_pct": 0.0035,
+    "index_mask_px_at_half_cover": 1419677,
+    "json_polygon_area_px": 1419726.5,
+    "json_mask_pixels": 1419677,
+    "weapon_ends_index": [
+     150,
+     3689
+    ],
+    "mask_first_last": [
+     150,
+     3689
+    ],
+    "curve_first_last": [
+     150.0,
+     3690.0
+    ],
+    "bad": []
+   }
+  },
+  "BD77": {
+   "front": {
+    "x_range": [
+     216.708,
+     1943.182
+    ],
+    "y_range": [
+     153.639,
+     3685.0
+    ],
+    "paths": 5,
+    "pieces": 2,
+    "slivers": 3,
+    "rings": 15,
+    "holes": 10,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1300494.2,
+    "mask_px_at_128": 1297491,
+    "area_minus_mask_px": 3003.2,
+    "area_off_pct": 0.2315,
+    "index_mask_px_at_half_cover": 1297491,
+    "json_polygon_area_px": 1300494.4,
+    "json_mask_pixels": 1297491,
+    "weapon_ends_index": [
+     154,
+     3684
+    ],
+    "mask_first_last": [
+     154,
+     3684
+    ],
+    "curve_first_last": [
+     153.639,
+     3685.0
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     1388.0,
+     2055.0
+    ],
+    "y_range": [
+     151.0,
+     3685.0
+    ],
+    "paths": 10,
+    "pieces": 2,
+    "slivers": 8,
+    "rings": 27,
+    "holes": 17,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 593933.5,
+    "mask_px_at_128": 593936,
+    "area_minus_mask_px": -2.5,
+    "area_off_pct": -0.0004,
+    "index_mask_px_at_half_cover": 593936,
+    "json_polygon_area_px": 593933.5,
+    "json_mask_pixels": 593936,
+    "weapon_ends_index": [
+     151,
+     3684
+    ],
+    "mask_first_last": [
+     151,
+     3684
+    ],
+    "curve_first_last": [
+     151.0,
+     3685.0
+    ],
+    "bad": []
+   }
+  },
+  "BD140": {
+   "front": {
+    "x_range": [
+     636.562,
+     1524.072
+    ],
+    "y_range": [
+     153.228,
+     3685.973
+    ],
+    "paths": 6,
+    "pieces": 1,
+    "slivers": 5,
+    "rings": 28,
+    "holes": 22,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 881454.5,
+    "mask_px_at_128": 880429,
+    "area_minus_mask_px": 1025.5,
+    "area_off_pct": 0.1165,
+    "index_mask_px_at_half_cover": 880429,
+    "json_polygon_area_px": 881454.4,
+    "json_mask_pixels": 880429,
+    "weapon_ends_index": [
+     153,
+     3685
+    ],
+    "mask_first_last": [
+     153,
+     3685
+    ],
+    "curve_first_last": [
+     153.228,
+     3685.973
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     1024.0,
+     1240.0
+    ],
+    "y_range": [
+     150.0,
+     3688.0
+    ],
+    "paths": 6,
+    "pieces": 2,
+    "slivers": 4,
+    "rings": 19,
+    "holes": 13,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 348992.5,
+    "mask_px_at_128": 348992,
+    "area_minus_mask_px": 0.5,
+    "area_off_pct": 0.0001,
+    "index_mask_px_at_half_cover": 348992,
+    "json_polygon_area_px": 348992.5,
+    "json_mask_pixels": 348992,
+    "weapon_ends_index": [
+     150,
+     3687
+    ],
+    "mask_first_last": [
+     150,
+     3687
+    ],
+    "curve_first_last": [
+     150.0,
+     3688.0
+    ],
+    "bad": []
+   }
+  },
+  "TR251": {
+   "front": {
+    "x_range": [
+     157.658,
+     2003.268
+    ],
+    "y_range": [
+     153.643,
+     3684.938
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings": 40,
+    "holes": 38,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2340953.7,
+    "mask_px_at_128": 2339119,
+    "area_minus_mask_px": 1834.7,
+    "area_off_pct": 0.0784,
+    "index_mask_px_at_half_cover": 2339119,
+    "json_polygon_area_px": 2340953.6,
+    "json_mask_pixels": 2339119,
+    "weapon_ends_index": [
+     154,
+     3684
+    ],
+    "mask_first_last": [
+     154,
+     3684
+    ],
+    "curve_first_last": [
+     153.643,
+     3684.938
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     726.0,
+     1359.0
+    ],
+    "y_range": [
+     152.0,
+     3685.0
+    ],
+    "paths": 5,
+    "pieces": 1,
+    "slivers": 4,
+    "rings": 6,
+    "holes": 1,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 937469.0,
+    "mask_px_at_128": 937428,
+    "area_minus_mask_px": 41.0,
+    "area_off_pct": 0.0044,
+    "index_mask_px_at_half_cover": 937428,
+    "json_polygon_area_px": 937469.0,
+    "json_mask_pixels": 937428,
+    "weapon_ends_index": [
+     152,
+     3685
+    ],
+    "mask_first_last": [
+     152,
+     3685
+    ],
+    "curve_first_last": [
+     152.0,
+     3685.0
+    ],
+    "bad": []
+   }
+  },
+  "TR287": {
+   "front": {
+    "x_range": [
+     153.769,
+     2004.68
+    ],
+    "y_range": [
+     152.849,
+     3683.92
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings": 15,
+    "holes": 12,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2167281.1,
+    "mask_px_at_128": 2165963,
+    "area_minus_mask_px": 1318.1,
+    "area_off_pct": 0.0609,
+    "index_mask_px_at_half_cover": 2165963,
+    "json_polygon_area_px": 2167281.1,
+    "json_mask_pixels": 2165963,
+    "weapon_ends_index": [
+     153,
+     3683
+    ],
+    "mask_first_last": [
+     153,
+     3683
+    ],
+    "curve_first_last": [
+     152.849,
+     3683.92
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     753.0,
+     1568.0
+    ],
+    "y_range": [
+     149.0,
+     3685.0
+    ],
+    "paths": 4,
+    "pieces": 1,
+    "slivers": 3,
+    "rings": 23,
+    "holes": 19,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1194270.5,
+    "mask_px_at_128": 1193816,
+    "area_minus_mask_px": 454.5,
+    "area_off_pct": 0.0381,
+    "index_mask_px_at_half_cover": 1193816,
+    "json_polygon_area_px": 1194270.5,
+    "json_mask_pixels": 1193816,
+    "weapon_ends_index": [
+     149,
+     3684
+    ],
+    "mask_first_last": [
+     149,
+     3684
+    ],
+    "curve_first_last": [
+     149.0,
+     3685.0
+    ],
+    "bad": []
+   }
+  },
+  "TR284": {
+   "front": {
+    "x_range": [
+     423.165,
+     1738.56
+    ],
+    "y_range": [
+     151.952,
+     3685.933
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings": 22,
+    "holes": 19,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1452956.0,
+    "mask_px_at_128": 1451722,
+    "area_minus_mask_px": 1234.0,
+    "area_off_pct": 0.085,
+    "index_mask_px_at_half_cover": 1451722,
+    "json_polygon_area_px": 1452956.1,
+    "json_mask_pixels": 1451722,
+    "weapon_ends_index": [
+     152,
+     3685
+    ],
+    "mask_first_last": [
+     152,
+     3685
+    ],
+    "curve_first_last": [
+     151.952,
+     3685.933
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     656.0,
+     1495.0
+    ],
+    "y_range": [
+     150.0,
+     3687.0
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings": 12,
+    "holes": 9,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1141476.0,
+    "mask_px_at_128": 1141240,
+    "area_minus_mask_px": 236.0,
+    "area_off_pct": 0.0207,
+    "index_mask_px_at_half_cover": 1141240,
+    "json_polygon_area_px": 1141476.0,
+    "json_mask_pixels": 1141240,
+    "weapon_ends_index": [
+     150,
+     3686
+    ],
+    "mask_first_last": [
+     150,
+     3686
+    ],
+    "curve_first_last": [
+     150.0,
+     3687.0
+    ],
+    "bad": []
+   }
+  },
+  "TR157": {
+   "front": {
+    "x_range": [
+     86.03,
+     2072.783
+    ],
+    "y_range": [
+     246.061,
+     3591.89
+    ],
+    "paths": 2,
+    "pieces": 2,
+    "slivers": 0,
+    "rings": 5,
+    "holes": 3,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2541340.8,
+    "mask_px_at_128": 2540309,
+    "area_minus_mask_px": 1031.8,
+    "area_off_pct": 0.0406,
+    "index_mask_px_at_half_cover": 2540309,
+    "json_polygon_area_px": 2541341.0,
+    "json_mask_pixels": 2540309,
+    "weapon_ends_index": [
+     246,
+     3591
+    ],
+    "mask_first_last": [
+     246,
+     3591
+    ],
+    "curve_first_last": [
+     246.061,
+     3591.89
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     418.0,
+     1740.0
+    ],
+    "y_range": [
+     243.0,
+     3594.0
+    ],
+    "paths": 3,
+    "pieces": 2,
+    "slivers": 1,
+    "rings": 11,
+    "holes": 8,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1076193.5,
+    "mask_px_at_128": 1076008,
+    "area_minus_mask_px": 185.5,
+    "area_off_pct": 0.0172,
+    "index_mask_px_at_half_cover": 1076008,
+    "json_polygon_area_px": 1076193.5,
+    "json_mask_pixels": 1076008,
+    "weapon_ends_index": [
+     243,
+     3593
+    ],
+    "mask_first_last": [
+     243,
+     3593
+    ],
+    "curve_first_last": [
+     243.0,
+     3594.0
+    ],
+    "bad": []
+   }
+  },
+  "TR94": {
+   "front": {
+    "x_range": [
+     119.708,
+     2041.506
+    ],
+    "y_range": [
+     153.111,
+     3684.688
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings": 7,
+    "holes": 4,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2401519.8,
+    "mask_px_at_128": 2400985,
+    "area_minus_mask_px": 534.8,
+    "area_off_pct": 0.0223,
+    "index_mask_px_at_half_cover": 2400985,
+    "json_polygon_area_px": 2401519.8,
+    "json_mask_pixels": 2400985,
+    "weapon_ends_index": [
+     153,
+     3684
+    ],
+    "mask_first_last": [
+     153,
+     3684
+    ],
+    "curve_first_last": [
+     153.111,
+     3684.688
+    ],
+    "bad": []
+   },
+   "strict_front": {
+    "x_range": [
+     272.0,
+     1957.0
+    ],
+    "y_range": [
+     152.0,
+     3686.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings": 18,
+    "holes": 16,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 2198022.0,
+    "mask_px_at_128": 2197381,
+    "area_minus_mask_px": 641.0,
+    "area_off_pct": 0.0292,
+    "index_mask_px_at_half_cover": 2197381,
+    "json_polygon_area_px": 2198022.0,
+    "json_mask_pixels": 2197381,
+    "weapon_ends_index": [
+     152,
+     3685
+    ],
+    "mask_first_last": [
+     152,
+     3685
+    ],
+    "curve_first_last": [
+     152.0,
+     3686.0
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     487.0,
+     1679.0
+    ],
+    "y_range": [
+     150.0,
+     3690.0
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings": 18,
+    "holes": 15,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1491641.0,
+    "mask_px_at_128": 1491203,
+    "area_minus_mask_px": 438.0,
+    "area_off_pct": 0.0294,
+    "index_mask_px_at_half_cover": 1491203,
+    "json_polygon_area_px": 1491641.0,
+    "json_mask_pixels": 1491203,
+    "weapon_ends_index": [
+     150,
+     3689
+    ],
+    "mask_first_last": [
+     150,
+     3689
+    ],
+    "curve_first_last": [
+     150.0,
+     3690.0
+    ],
+    "bad": []
+   }
+  },
+  "TR54": {
+   "front": {
+    "x_range": [
+     533.046,
+     1626.386
+    ],
+    "y_range": [
+     153.117,
+     3688.583
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings": 8,
+    "holes": 5,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 1844880.5,
+    "mask_px_at_128": 1843927,
+    "area_minus_mask_px": 953.5,
+    "area_off_pct": 0.0517,
+    "index_mask_px_at_half_cover": 1843927,
+    "json_polygon_area_px": 1844880.7,
+    "json_mask_pixels": 1843927,
+    "weapon_ends_index": [
+     153,
+     3688
+    ],
+    "mask_first_last": [
+     153,
+     3688
+    ],
+    "curve_first_last": [
+     153.117,
+     3688.583
+    ],
+    "bad": []
+   },
+   "side": {
+    "x_range": [
+     837.0,
+     1413.0
+    ],
+    "y_range": [
+     152.0,
+     3689.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings": 8,
+    "holes": 6,
+    "largest_coordinate_difference_svg_json": 0.0,
+    "rings_area_px": 711816.0,
+    "mask_px_at_128": 711522,
+    "area_minus_mask_px": 294.0,
+    "area_off_pct": 0.0413,
+    "index_mask_px_at_half_cover": 711522,
+    "json_polygon_area_px": 711816.0,
+    "json_mask_pixels": 711522,
+    "weapon_ends_index": [
+     152,
+     3688
+    ],
+    "mask_first_last": [
+     152,
+     3688
+    ],
+    "curve_first_last": [
+     152.0,
+     3689.0
+    ],
+    "bad": []
+   }
+  }
+ },
+ "findings": []
+}

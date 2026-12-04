@@ -1,0 +1,35 @@
+{'manifest_lines': 375, 'files_on_disk_without_the_manifest_itself': 376, 'sha_ok': 375, 'weapon_folders': 18, 'weapons_in_index': 17, 'files_named_in_index': 345, 'per_weapon_files': {'SW184': 20, 'SW190': 20, 'SW218': 20, 'SW127': 19, 'SW187': 19, 'SW216': 19, 'BD191': 24, 'BD197': 20, 'BD201': 20, 'BD77': 20, 'BD140': 20, 'TR251': 20, 'TR287': 20, 'TR284': 20, 'TR157': 20, 'TR94': 24, 'TR54': 20}}
+manifest: 33 findings
+  FINDING {"w": 2, "what": "file in the folders that the manifest does not list", "file": "README.md"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "README.md"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - 2160x3840.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture - notes.md"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff final picture with invented marks - 2160x3840.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline for Blender.svg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline mask - 2160x3840.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline polygons.json"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft as picked) - 3600x6400.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft as picked) - measures.json"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft as picked) - notes.md"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft with invented marks) - 3600x6400.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft with invented marks) - measures.json"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view at rendered resolution (shaft with invented marks) - notes.md"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask (shaft as picked) - 3600x6400.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask (shaft with invented marks) - 3600x6400.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask closed for tracing (shaft as picked) - 3600x6400.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view outline mask closed for tracing (shaft with invented marks) - 3600x6400.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front, side and back views - 3670x2076.jpg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff landmarks.json"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff outline by row drawn back on the pictures - 1436x2000.jpg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff outline by row, front and side.csv"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff outline curves drawn on the pictures - 2212x2000.jpg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff rendered resolution beside the final picture enlarged (shaft as picked), full-size details - 2060x1648.jpg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff rendered resolution beside the final picture enlarged (shaft with invented marks), full-size details - 2060x1648.jpg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff shaft marks as picked and invented - 1128x1144.jpg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side and back views - notes.md"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view - 2160x3840.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline for Blender.svg"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline mask - 2160x3840.png"}
+  FINDING {"w": 2, "what": "file in the folders that index.json does not name", "file": "not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline polygons.json"}
+  FINDING {"w": 2, "what": "folder that index.json does not name", "file": "not-approved"}
+  FINDING {"w": 2, "what": "folders inside a weapon folder", "file": ["/home/user/workspace/access-test/lead/references/build-aids/not-approved"]}

@@ -1,0 +1,6934 @@
+{
+ "set": "pack",
+ "library": "cairosvg 2.9.1, cairocffi 1.17.2, cairo 1.18.4",
+ "results": {
+  "SW184 front": {
+   "folder": "SW184",
+   "svg": "access-test/lead/references/build-aids/SW184/Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe front view outline for Blender.svg",
+   "sha256_svg": "17d1422af63b906d74466a03bb5c647ea91ac1635caf5b376ddbd95a50f4bc97",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     85.036,
+     2075.505
+    ],
+    "y_range": [
+     589.264,
+     3252.983
+    ],
+    "paths": 2,
+    "pieces": 2,
+    "slivers": 0,
+    "rings_in_svg": 11,
+    "holes_in_svg": 9,
+    "holes_in_json": 9,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 0,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2547,
+     "share_of_mask_pixels_pct": 0.1652,
+     "share_of_all_pixels_pct": 0.03071,
+     "intersection_over_union": 0.99835,
+     "mask_pixels": 1541778,
+     "filled_pixels": 1542317
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1543062.5,
+    "area_svg_rings_px": 1543062.5,
+    "json_polygon_area_px": 1543062.6,
+    "mask_px_at_128": 1541778,
+    "area_all_json_rings_minus_mask_px": 1284.5,
+    "area_svg_rings_minus_mask_px": 1284.5,
+    "area_svg_off_pct": 0.0833,
+    "index_mask_px_at_half_cover": 1541778,
+    "json_mask_pixels": 1541778,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     589,
+     3252
+    ],
+    "mask_first_last": [
+     589,
+     3252
+    ],
+    "curve_first_last": [
+     589.264,
+     3252.983
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1542482,
+     "differ_px": 3512,
+     "only_in_fill_px": 2108,
+     "only_in_mask_px": 1404,
+     "overlap": 0.997725,
+     "surplus_px": 704,
+     "differ_largest_clump_px": 32,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2302
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1542482,
+     "differ_px": 3512,
+     "only_in_fill_px": 2108,
+     "only_in_mask_px": 1404,
+     "overlap": 0.997725,
+     "surplus_px": 704,
+     "differ_largest_clump_px": 32,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2302
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1542824,
+     "differ_px": 3064,
+     "only_in_fill_px": 2055,
+     "only_in_mask_px": 1009,
+     "overlap": 0.998015,
+     "surplus_px": 1046,
+     "differ_largest_clump_px": 31,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2010
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1542319,
+     "differ_px": 2545,
+     "only_in_fill_px": 1543,
+     "only_in_mask_px": 1002,
+     "overlap": 0.998351,
+     "surplus_px": 541,
+     "differ_largest_clump_px": 31,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1814
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1542319,
+     "differ_px": 2545,
+     "only_in_fill_px": 1543,
+     "only_in_mask_px": 1002,
+     "overlap": 0.998351,
+     "surplus_px": 541,
+     "differ_largest_clump_px": 31,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1814
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1542482,
+     "differ_px": 995,
+     "only_in_fill_px": 579,
+     "only_in_mask_px": 416,
+     "overlap": 0.999355,
+     "surplus_px": 163,
+     "differ_largest_clump_px": 9,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 767
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1542482,
+     "differ_px": 995,
+     "only_in_fill_px": 579,
+     "only_in_mask_px": 416,
+     "overlap": 0.999355,
+     "surplus_px": 163,
+     "differ_largest_clump_px": 9,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 767
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1542824,
+     "differ_px": 599,
+     "only_in_fill_px": 552,
+     "only_in_mask_px": 47,
+     "overlap": 0.999612,
+     "surplus_px": 505,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 402
+    },
+    "cairo_cover_area_all_paths_px": 1543063.6,
+    "cairo_cover_area_pieces_only_px": 1543063.6,
+    "sliver_px_cairo": 0
+   }
+  },
+  "SW184 side": {
+   "folder": "SW184",
+   "svg": "access-test/lead/references/build-aids/SW184/Fantasy RPG Weapon Pack 2 - SW184 Archangel scythe side view outline for Blender.svg",
+   "sha256_svg": "9e426daf92f297a9a0733a61fe196a887f2b66a2c2b2aa563b26490d0e90baf4",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     755.0,
+     1282.0
+    ],
+    "y_range": [
+     587.0,
+     3255.0
+    ],
+    "paths": 4,
+    "pieces": 2,
+    "slivers": 2,
+    "rings_in_svg": 9,
+    "holes_in_svg": 5,
+    "holes_in_json": 5,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 3,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 588,
+     "share_of_mask_pixels_pct": 0.1607,
+     "share_of_all_pixels_pct": 0.00709,
+     "intersection_over_union": 0.998394,
+     "mask_pixels": 365898,
+     "filled_pixels": 365972
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 365972.5,
+    "area_svg_rings_px": 365972.5,
+    "json_polygon_area_px": 365972.5,
+    "mask_px_at_128": 365898,
+    "area_all_json_rings_minus_mask_px": 74.5,
+    "area_svg_rings_minus_mask_px": 74.5,
+    "area_svg_off_pct": 0.0204,
+    "index_mask_px_at_half_cover": 365898,
+    "json_mask_pixels": 365898,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     587,
+     3254
+    ],
+    "mask_first_last": [
+     587,
+     3254
+    ],
+    "curve_first_last": [
+     587.0,
+     3255.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 4,
+     "stroke to none": 4,
+     "paths": 4
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 365972,
+     "differ_px": 588,
+     "only_in_fill_px": 331,
+     "only_in_mask_px": 257,
+     "overlap": 0.998394,
+     "surplus_px": 74,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 236
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 365943,
+     "differ_px": 617,
+     "only_in_fill_px": 331,
+     "only_in_mask_px": 286,
+     "overlap": 0.998315,
+     "surplus_px": 45,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 2.0,
+     "differ_clumps": 238
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 366383,
+     "differ_px": 999,
+     "only_in_fill_px": 742,
+     "only_in_mask_px": 257,
+     "overlap": 0.997275,
+     "surplus_px": 485,
+     "differ_largest_clump_px": 38,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 393
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 365972,
+     "differ_px": 588,
+     "only_in_fill_px": 331,
+     "only_in_mask_px": 257,
+     "overlap": 0.998394,
+     "surplus_px": 74,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 236
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 365943,
+     "differ_px": 617,
+     "only_in_fill_px": 331,
+     "only_in_mask_px": 286,
+     "overlap": 0.998315,
+     "surplus_px": 45,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 2.0,
+     "differ_clumps": 238
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 365972,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 365943,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 366383,
+     "differ_px": 411,
+     "only_in_fill_px": 411,
+     "only_in_mask_px": 0,
+     "overlap": 0.998878,
+     "surplus_px": 411,
+     "differ_largest_clump_px": 38,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 159
+    },
+    "cairo_cover_area_all_paths_px": 365972.5,
+    "cairo_cover_area_pieces_only_px": 365944.5,
+    "sliver_px_cairo": 29
+   }
+  },
+  "SW190 front": {
+   "folder": "SW190",
+   "svg": "access-test/lead/references/build-aids/SW190/Fantasy RPG Weapon Pack 2 - SW190 Armillary staff front view outline for Blender.svg",
+   "sha256_svg": "b5d7f6979c115716a3035f11dccef44623b8c168a872118e9fc2194274843792",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     288.899,
+     1869.424
+    ],
+    "y_range": [
+     153.253,
+     3683.5
+    ],
+    "paths": 11,
+    "pieces": 1,
+    "slivers": 10,
+    "rings_in_svg": 37,
+    "holes_in_svg": 26,
+    "holes_in_json": 26,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 2,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 4482,
+     "share_of_mask_pixels_pct": 0.2105,
+     "share_of_all_pixels_pct": 0.05404,
+     "intersection_over_union": 0.997897,
+     "mask_pixels": 2129629,
+     "filled_pixels": 2128935
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2132525.9,
+    "area_svg_rings_px": 2132525.9,
+    "json_polygon_area_px": 2132525.8,
+    "mask_px_at_128": 2129629,
+    "area_all_json_rings_minus_mask_px": 2896.9,
+    "area_svg_rings_minus_mask_px": 2896.9,
+    "area_svg_off_pct": 0.136,
+    "index_mask_px_at_half_cover": 2129629,
+    "json_mask_pixels": 2129629,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3685
+    ],
+    "mask_first_last": [
+     153,
+     3685
+    ],
+    "curve_first_last": [
+     153.253,
+     3683.5
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 11,
+     "stroke to none": 11,
+     "paths": 11
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2129366,
+     "differ_px": 5767,
+     "only_in_fill_px": 2752,
+     "only_in_mask_px": 3015,
+     "overlap": 0.997296,
+     "surplus_px": -263,
+     "differ_largest_clump_px": 59,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2983
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2128952,
+     "differ_px": 6027,
+     "only_in_fill_px": 2675,
+     "only_in_mask_px": 3352,
+     "overlap": 0.997173,
+     "surplus_px": -677,
+     "differ_largest_clump_px": 202,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2964
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2129560,
+     "differ_px": 5099,
+     "only_in_fill_px": 2515,
+     "only_in_mask_px": 2584,
+     "overlap": 0.997609,
+     "surplus_px": -69,
+     "differ_largest_clump_px": 58,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2399
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2128930,
+     "differ_px": 4481,
+     "only_in_fill_px": 1891,
+     "only_in_mask_px": 2590,
+     "overlap": 0.997898,
+     "surplus_px": -699,
+     "differ_largest_clump_px": 60,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2217
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2128473,
+     "differ_px": 4782,
+     "only_in_fill_px": 1813,
+     "only_in_mask_px": 2969,
+     "overlap": 0.997756,
+     "surplus_px": -1156,
+     "differ_largest_clump_px": 202,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2204
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2129366,
+     "differ_px": 1298,
+     "only_in_fill_px": 867,
+     "only_in_mask_px": 431,
+     "overlap": 0.999391,
+     "surplus_px": 436,
+     "differ_largest_clump_px": 15,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1050
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2128952,
+     "differ_px": 1255,
+     "only_in_fill_px": 867,
+     "only_in_mask_px": 388,
+     "overlap": 0.999411,
+     "surplus_px": 479,
+     "differ_largest_clump_px": 9,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1037
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2129560,
+     "differ_px": 672,
+     "only_in_fill_px": 651,
+     "only_in_mask_px": 21,
+     "overlap": 0.999684,
+     "surplus_px": 630,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 406
+    },
+    "cairo_cover_area_all_paths_px": 2132523.3,
+    "cairo_cover_area_pieces_only_px": 2132113.4,
+    "sliver_px_cairo": 414
+   }
+  },
+  "SW190 side": {
+   "folder": "SW190",
+   "svg": "access-test/lead/references/build-aids/SW190/Fantasy RPG Weapon Pack 2 - SW190 Armillary staff side view outline for Blender.svg",
+   "sha256_svg": "9030543cfba8cc60946505f39843e927731146328c351ac509dd3259392a56fa",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     619.0,
+     1544.0
+    ],
+    "y_range": [
+     150.0,
+     3687.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 17,
+    "holes_in_svg": 15,
+    "holes_in_json": 15,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 11,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 420,
+     "share_of_mask_pixels_pct": 0.0643,
+     "share_of_all_pixels_pct": 0.00506,
+     "intersection_over_union": 0.999357,
+     "mask_pixels": 653193,
+     "filled_pixels": 653359
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 653365.5,
+    "area_svg_rings_px": 653365.5,
+    "json_polygon_area_px": 653365.5,
+    "mask_px_at_128": 653193,
+    "area_all_json_rings_minus_mask_px": 172.5,
+    "area_svg_rings_minus_mask_px": 172.5,
+    "area_svg_off_pct": 0.0264,
+    "index_mask_px_at_half_cover": 653193,
+    "json_mask_pixels": 653193,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     150,
+     3686
+    ],
+    "mask_first_last": [
+     150,
+     3686
+    ],
+    "curve_first_last": [
+     150.0,
+     3687.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 653360,
+     "differ_px": 421,
+     "only_in_fill_px": 294,
+     "only_in_mask_px": 127,
+     "overlap": 0.999356,
+     "surplus_px": 167,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 173
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 653329,
+     "differ_px": 452,
+     "only_in_fill_px": 294,
+     "only_in_mask_px": 158,
+     "overlap": 0.999308,
+     "surplus_px": 136,
+     "differ_largest_clump_px": 32,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 173
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 653735,
+     "differ_px": 796,
+     "only_in_fill_px": 669,
+     "only_in_mask_px": 127,
+     "overlap": 0.998783,
+     "surplus_px": 542,
+     "differ_largest_clump_px": 29,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 337
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 653359,
+     "differ_px": 420,
+     "only_in_fill_px": 293,
+     "only_in_mask_px": 127,
+     "overlap": 0.999357,
+     "surplus_px": 166,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 172
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 653328,
+     "differ_px": 451,
+     "only_in_fill_px": 293,
+     "only_in_mask_px": 158,
+     "overlap": 0.99931,
+     "surplus_px": 135,
+     "differ_largest_clump_px": 32,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 172
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 653360,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999998,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 653329,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999998,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 653735,
+     "differ_px": 376,
+     "only_in_fill_px": 376,
+     "only_in_mask_px": 0,
+     "overlap": 0.999425,
+     "surplus_px": 376,
+     "differ_largest_clump_px": 29,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 172
+    },
+    "cairo_cover_area_all_paths_px": 653364.2,
+    "cairo_cover_area_pieces_only_px": 653333.7,
+    "sliver_px_cairo": 31
+   }
+  },
+  "SW218 front": {
+   "folder": "SW218",
+   "svg": "access-test/lead/references/build-aids/SW218/Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail front view outline for Blender.svg",
+   "sha256_svg": "c43f6ef8a29bd2fee63044d8a670ef2246bf5d30085693da15a8fc3cc86017fb",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     85.074,
+     2075.072
+    ],
+    "y_range": [
+     325.89,
+     3513.779
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings_in_svg": 40,
+    "holes_in_svg": 39,
+    "holes_in_json": 39,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 2,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 4076,
+     "share_of_mask_pixels_pct": 0.2872,
+     "share_of_all_pixels_pct": 0.04914,
+     "intersection_over_union": 0.997133,
+     "mask_pixels": 1419331,
+     "filled_pixels": 1419491
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1422291.4,
+    "area_svg_rings_px": 1422291.4,
+    "json_polygon_area_px": 1422291.4,
+    "mask_px_at_128": 1419331,
+    "area_all_json_rings_minus_mask_px": 2960.4,
+    "area_svg_rings_minus_mask_px": 2960.4,
+    "area_svg_off_pct": 0.2086,
+    "index_mask_px_at_half_cover": 1419331,
+    "json_mask_pixels": 1419331,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     326,
+     3513
+    ],
+    "mask_first_last": [
+     326,
+     3513
+    ],
+    "curve_first_last": [
+     325.89,
+     3513.779
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 1,
+     "stroke to none": 1,
+     "paths": 1
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1419720,
+     "differ_px": 5561,
+     "only_in_fill_px": 2975,
+     "only_in_mask_px": 2586,
+     "overlap": 0.99609,
+     "surplus_px": 389,
+     "differ_largest_clump_px": 29,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2992
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1419720,
+     "differ_px": 5561,
+     "only_in_fill_px": 2975,
+     "only_in_mask_px": 2586,
+     "overlap": 0.99609,
+     "surplus_px": 389,
+     "differ_largest_clump_px": 29,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2992
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1420503,
+     "differ_px": 5088,
+     "only_in_fill_px": 3130,
+     "only_in_mask_px": 1958,
+     "overlap": 0.996423,
+     "surplus_px": 1172,
+     "differ_largest_clump_px": 46,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2463
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1419489,
+     "differ_px": 4072,
+     "only_in_fill_px": 2115,
+     "only_in_mask_px": 1957,
+     "overlap": 0.997135,
+     "surplus_px": 158,
+     "differ_largest_clump_px": 28,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2269
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1419489,
+     "differ_px": 4072,
+     "only_in_fill_px": 2115,
+     "only_in_mask_px": 1957,
+     "overlap": 0.997135,
+     "surplus_px": 158,
+     "differ_largest_clump_px": 28,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2269
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1419720,
+     "differ_px": 1517,
+     "only_in_fill_px": 874,
+     "only_in_mask_px": 643,
+     "overlap": 0.998932,
+     "surplus_px": 231,
+     "differ_largest_clump_px": 25,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1126
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1419720,
+     "differ_px": 1517,
+     "only_in_fill_px": 874,
+     "only_in_mask_px": 643,
+     "overlap": 0.998932,
+     "surplus_px": 231,
+     "differ_largest_clump_px": 25,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1126
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1420503,
+     "differ_px": 1082,
+     "only_in_fill_px": 1048,
+     "only_in_mask_px": 34,
+     "overlap": 0.999238,
+     "surplus_px": 1014,
+     "differ_largest_clump_px": 28,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 630
+    },
+    "cairo_cover_area_all_paths_px": 1422288.6,
+    "cairo_cover_area_pieces_only_px": 1422288.6,
+    "sliver_px_cairo": 0
+   }
+  },
+  "SW218 side": {
+   "folder": "SW218",
+   "svg": "access-test/lead/references/build-aids/SW218/Fantasy RPG Weapon Pack 2 - SW218 Triple heart flail side view outline for Blender.svg",
+   "sha256_svg": "90097534674fa19769188f77b38dadfe03c2bc99eb8b8c1cf0a5d2282b1e0f67",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     700.0,
+     2075.0
+    ],
+    "y_range": [
+     322.0,
+     3517.0
+    ],
+    "paths": 4,
+    "pieces": 1,
+    "slivers": 3,
+    "rings_in_svg": 47,
+    "holes_in_svg": 43,
+    "holes_in_json": 43,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 8,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 907,
+     "share_of_mask_pixels_pct": 0.087,
+     "share_of_all_pixels_pct": 0.01094,
+     "intersection_over_union": 0.99913,
+     "mask_pixels": 1042440,
+     "filled_pixels": 1042851
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1042870.5,
+    "area_svg_rings_px": 1042870.5,
+    "json_polygon_area_px": 1042870.5,
+    "mask_px_at_128": 1042440,
+    "area_all_json_rings_minus_mask_px": 430.5,
+    "area_svg_rings_minus_mask_px": 430.5,
+    "area_svg_off_pct": 0.0413,
+    "index_mask_px_at_half_cover": 1042440,
+    "json_mask_pixels": 1042440,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     322,
+     3516
+    ],
+    "mask_first_last": [
+     322,
+     3516
+    ],
+    "curve_first_last": [
+     322.0,
+     3517.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 4,
+     "stroke to none": 4,
+     "paths": 4
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1042852,
+     "differ_px": 908,
+     "only_in_fill_px": 660,
+     "only_in_mask_px": 248,
+     "overlap": 0.99913,
+     "surplus_px": 412,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 387
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1042767,
+     "differ_px": 993,
+     "only_in_fill_px": 660,
+     "only_in_mask_px": 333,
+     "overlap": 0.999048,
+     "surplus_px": 327,
+     "differ_largest_clump_px": 37,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 389
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1043513,
+     "differ_px": 1569,
+     "only_in_fill_px": 1321,
+     "only_in_mask_px": 248,
+     "overlap": 0.998497,
+     "surplus_px": 1073,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 788
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1042851,
+     "differ_px": 907,
+     "only_in_fill_px": 659,
+     "only_in_mask_px": 248,
+     "overlap": 0.99913,
+     "surplus_px": 411,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 386
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1042766,
+     "differ_px": 992,
+     "only_in_fill_px": 659,
+     "only_in_mask_px": 333,
+     "overlap": 0.999049,
+     "surplus_px": 326,
+     "differ_largest_clump_px": 37,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 388
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1042852,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1042767,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1043513,
+     "differ_px": 662,
+     "only_in_fill_px": 662,
+     "only_in_mask_px": 0,
+     "overlap": 0.999366,
+     "surplus_px": 662,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 413
+    },
+    "cairo_cover_area_all_paths_px": 1042869.8,
+    "cairo_cover_area_pieces_only_px": 1042786.3,
+    "sliver_px_cairo": 85
+   }
+  },
+  "SW127 front": {
+   "folder": "SW127",
+   "svg": "access-test/lead/references/build-aids/SW127/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar front view outline for Blender.svg",
+   "sha256_svg": "2ba3dcc12cc29e3623263ffd91fd5671cfc2fd338ecb808800ddc917ae3c3df5",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     658.141,
+     1498.752
+    ],
+    "y_range": [
+     153.617,
+     3685.796
+    ],
+    "paths": 7,
+    "pieces": 1,
+    "slivers": 6,
+    "rings_in_svg": 12,
+    "holes_in_svg": 5,
+    "holes_in_json": 5,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 4,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1483,
+     "share_of_mask_pixels_pct": 0.1055,
+     "share_of_all_pixels_pct": 0.01788,
+     "intersection_over_union": 0.998946,
+     "mask_pixels": 1405861,
+     "filled_pixels": 1405560
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1406025.5,
+    "area_svg_rings_px": 1406025.5,
+    "json_polygon_area_px": 1406025.6,
+    "mask_px_at_128": 1405861,
+    "area_all_json_rings_minus_mask_px": 164.5,
+    "area_svg_rings_minus_mask_px": 164.5,
+    "area_svg_off_pct": 0.0117,
+    "index_mask_px_at_half_cover": 1405861,
+    "json_mask_pixels": 1405861,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     154,
+     3685
+    ],
+    "mask_first_last": [
+     154,
+     3685
+    ],
+    "curve_first_last": [
+     153.617,
+     3685.796
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 7,
+     "stroke to none": 7,
+     "paths": 7
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1405525,
+     "differ_px": 1932,
+     "only_in_fill_px": 798,
+     "only_in_mask_px": 1134,
+     "overlap": 0.998627,
+     "surplus_px": -336,
+     "differ_largest_clump_px": 64,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1003
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1405385,
+     "differ_px": 2070,
+     "only_in_fill_px": 797,
+     "only_in_mask_px": 1273,
+     "overlap": 0.998528,
+     "surplus_px": -476,
+     "differ_largest_clump_px": 64,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 996
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1405818,
+     "differ_px": 1741,
+     "only_in_fill_px": 849,
+     "only_in_mask_px": 892,
+     "overlap": 0.998762,
+     "surplus_px": -43,
+     "differ_largest_clump_px": 66,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 824
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1405562,
+     "differ_px": 1485,
+     "only_in_fill_px": 593,
+     "only_in_mask_px": 892,
+     "overlap": 0.998944,
+     "surplus_px": -299,
+     "differ_largest_clump_px": 63,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 747
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1405396,
+     "differ_px": 1647,
+     "only_in_fill_px": 591,
+     "only_in_mask_px": 1056,
+     "overlap": 0.998829,
+     "surplus_px": -465,
+     "differ_largest_clump_px": 63,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 748
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1405525,
+     "differ_px": 469,
+     "only_in_fill_px": 216,
+     "only_in_mask_px": 253,
+     "overlap": 0.999666,
+     "surplus_px": -37,
+     "differ_largest_clump_px": 8,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 357
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1405385,
+     "differ_px": 443,
+     "only_in_fill_px": 216,
+     "only_in_mask_px": 227,
+     "overlap": 0.999685,
+     "surplus_px": -11,
+     "differ_largest_clump_px": 8,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 344
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1405818,
+     "differ_px": 294,
+     "only_in_fill_px": 275,
+     "only_in_mask_px": 19,
+     "overlap": 0.999791,
+     "surplus_px": 256,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 169
+    },
+    "cairo_cover_area_all_paths_px": 1406019.5,
+    "cairo_cover_area_pieces_only_px": 1405887.0,
+    "sliver_px_cairo": 140
+   }
+  },
+  "SW127 side": {
+   "folder": "SW127",
+   "svg": "access-test/lead/references/build-aids/SW127/Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar side view outline for Blender.svg",
+   "sha256_svg": "e16af804fb2ccbdfb43b271f9fbe95e229e7a67c742d4803be523e183bc75484",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     931.0,
+     1175.0
+    ],
+    "y_range": [
+     153.0,
+     3688.0
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings_in_svg": 14,
+    "holes_in_svg": 13,
+    "holes_in_json": 13,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 13,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 242,
+     "share_of_mask_pixels_pct": 0.0596,
+     "share_of_all_pixels_pct": 0.00292,
+     "intersection_over_union": 0.999404,
+     "mask_pixels": 406121,
+     "filled_pixels": 406237
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 406243.0,
+    "area_svg_rings_px": 406243.0,
+    "json_polygon_area_px": 406243.0,
+    "mask_px_at_128": 406121,
+    "area_all_json_rings_minus_mask_px": 122.0,
+    "area_svg_rings_minus_mask_px": 122.0,
+    "area_svg_off_pct": 0.03,
+    "index_mask_px_at_half_cover": 406121,
+    "json_mask_pixels": 406121,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3688
+    ],
+    "mask_first_last": [
+     153,
+     3688
+    ],
+    "curve_first_last": [
+     153.0,
+     3688.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 1,
+     "stroke to none": 1,
+     "paths": 1
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 406237,
+     "differ_px": 242,
+     "only_in_fill_px": 179,
+     "only_in_mask_px": 63,
+     "overlap": 0.999404,
+     "surplus_px": 116,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 103
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 406237,
+     "differ_px": 242,
+     "only_in_fill_px": 179,
+     "only_in_mask_px": 63,
+     "overlap": 0.999404,
+     "surplus_px": 116,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 103
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 406752,
+     "differ_px": 757,
+     "only_in_fill_px": 694,
+     "only_in_mask_px": 63,
+     "overlap": 0.998139,
+     "surplus_px": 631,
+     "differ_largest_clump_px": 39,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 218
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 406237,
+     "differ_px": 242,
+     "only_in_fill_px": 179,
+     "only_in_mask_px": 63,
+     "overlap": 0.999404,
+     "surplus_px": 116,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 103
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 406237,
+     "differ_px": 242,
+     "only_in_fill_px": 179,
+     "only_in_mask_px": 63,
+     "overlap": 0.999404,
+     "surplus_px": 116,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 103
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 406237,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 406237,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 406752,
+     "differ_px": 515,
+     "only_in_fill_px": 515,
+     "only_in_mask_px": 0,
+     "overlap": 0.998734,
+     "surplus_px": 515,
+     "differ_largest_clump_px": 39,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 117
+    },
+    "cairo_cover_area_all_paths_px": 406243.0,
+    "cairo_cover_area_pieces_only_px": 406243.0,
+    "sliver_px_cairo": 0
+   }
+  },
+  "SW187 front": {
+   "folder": "SW187",
+   "svg": "access-test/lead/references/build-aids/SW187/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword front view outline for Blender.svg",
+   "sha256_svg": "14719599ebe400cb178d6e4ada012cf89af3c05a9bb876dd9e694f00a5bc7462",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     348.095,
+     1811.547
+    ],
+    "y_range": [
+     149.243,
+     3687.955
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 17,
+    "holes_in_svg": 15,
+    "holes_in_json": 15,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 3,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3016,
+     "share_of_mask_pixels_pct": 0.238,
+     "share_of_all_pixels_pct": 0.03636,
+     "intersection_over_union": 0.997623,
+     "mask_pixels": 1267160,
+     "filled_pixels": 1267986
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1268840.8,
+    "area_svg_rings_px": 1268840.8,
+    "json_polygon_area_px": 1268841.4,
+    "mask_px_at_128": 1267160,
+    "area_all_json_rings_minus_mask_px": 1680.8,
+    "area_svg_rings_minus_mask_px": 1680.8,
+    "area_svg_off_pct": 0.1326,
+    "index_mask_px_at_half_cover": 1267160,
+    "json_mask_pixels": 1267160,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     149,
+     3687
+    ],
+    "mask_first_last": [
+     149,
+     3687
+    ],
+    "curve_first_last": [
+     149.243,
+     3687.955
+    ],
+    "bad": [
+     "JSON polygon_area_px 1268841.4, all rings of the JSON give 1268840.8"
+    ]
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1268213,
+     "differ_px": 3845,
+     "only_in_fill_px": 2449,
+     "only_in_mask_px": 1396,
+     "overlap": 0.996972,
+     "surplus_px": 1053,
+     "differ_largest_clump_px": 43,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1900
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1268195,
+     "differ_px": 3861,
+     "only_in_fill_px": 2448,
+     "only_in_mask_px": 1413,
+     "overlap": 0.996959,
+     "surplus_px": 1035,
+     "differ_largest_clump_px": 43,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1898
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1268465,
+     "differ_px": 3483,
+     "only_in_fill_px": 2394,
+     "only_in_mask_px": 1089,
+     "overlap": 0.997257,
+     "surplus_px": 1305,
+     "differ_largest_clump_px": 41,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1630
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1267989,
+     "differ_px": 3015,
+     "only_in_fill_px": 1922,
+     "only_in_mask_px": 1093,
+     "overlap": 0.997624,
+     "surplus_px": 829,
+     "differ_largest_clump_px": 42,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1508
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1267968,
+     "differ_px": 3034,
+     "only_in_fill_px": 1921,
+     "only_in_mask_px": 1113,
+     "overlap": 0.997609,
+     "surplus_px": 808,
+     "differ_largest_clump_px": 42,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1508
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1268213,
+     "differ_px": 868,
+     "only_in_fill_px": 546,
+     "only_in_mask_px": 322,
+     "overlap": 0.999316,
+     "surplus_px": 224,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 616
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1268195,
+     "differ_px": 865,
+     "only_in_fill_px": 546,
+     "only_in_mask_px": 319,
+     "overlap": 0.999318,
+     "surplus_px": 227,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 614
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1268465,
+     "differ_px": 550,
+     "only_in_fill_px": 513,
+     "only_in_mask_px": 37,
+     "overlap": 0.999566,
+     "surplus_px": 476,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 322
+    },
+    "cairo_cover_area_all_paths_px": 1268842.0,
+    "cairo_cover_area_pieces_only_px": 1268826.9,
+    "sliver_px_cairo": 18
+   }
+  },
+  "SW187 side": {
+   "folder": "SW187",
+   "svg": "access-test/lead/references/build-aids/SW187/Fantasy RPG Weapon Pack 2 - SW187 Seraph's oath long sword side view outline for Blender.svg",
+   "sha256_svg": "c3029621f9b8813a0bfc862182f8524763169128f13fb407dd09a38e27a1403f",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     712.0,
+     1459.0
+    ],
+    "y_range": [
+     148.0,
+     3692.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 10,
+    "holes_in_svg": 8,
+    "holes_in_json": 8,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 2,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 321,
+     "share_of_mask_pixels_pct": 0.0661,
+     "share_of_all_pixels_pct": 0.00387,
+     "intersection_over_union": 0.999339,
+     "mask_pixels": 485445,
+     "filled_pixels": 485626
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 485629.0,
+    "area_svg_rings_px": 485629.0,
+    "json_polygon_area_px": 485629.0,
+    "mask_px_at_128": 485445,
+    "area_all_json_rings_minus_mask_px": 184.0,
+    "area_svg_rings_minus_mask_px": 184.0,
+    "area_svg_off_pct": 0.0379,
+    "index_mask_px_at_half_cover": 485445,
+    "json_mask_pixels": 485445,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     148,
+     3691
+    ],
+    "mask_first_last": [
+     148,
+     3691
+    ],
+    "curve_first_last": [
+     148.0,
+     3692.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 485626,
+     "differ_px": 321,
+     "only_in_fill_px": 251,
+     "only_in_mask_px": 70,
+     "overlap": 0.999339,
+     "surplus_px": 181,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 119
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 485613,
+     "differ_px": 334,
+     "only_in_fill_px": 251,
+     "only_in_mask_px": 83,
+     "overlap": 0.999312,
+     "surplus_px": 168,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 120
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 485756,
+     "differ_px": 451,
+     "only_in_fill_px": 381,
+     "only_in_mask_px": 70,
+     "overlap": 0.999072,
+     "surplus_px": 311,
+     "differ_largest_clump_px": 22,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 198
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 485626,
+     "differ_px": 321,
+     "only_in_fill_px": 251,
+     "only_in_mask_px": 70,
+     "overlap": 0.999339,
+     "surplus_px": 181,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 119
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 485613,
+     "differ_px": 334,
+     "only_in_fill_px": 251,
+     "only_in_mask_px": 83,
+     "overlap": 0.999312,
+     "surplus_px": 168,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 120
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 485626,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 485613,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 485756,
+     "differ_px": 130,
+     "only_in_fill_px": 130,
+     "only_in_mask_px": 0,
+     "overlap": 0.999732,
+     "surplus_px": 130,
+     "differ_largest_clump_px": 22,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 79
+    },
+    "cairo_cover_area_all_paths_px": 485628.7,
+    "cairo_cover_area_pieces_only_px": 485616.2,
+    "sliver_px_cairo": 13
+   }
+  },
+  "SW216 front": {
+   "folder": "SW216",
+   "svg": "access-test/lead/references/build-aids/SW216/Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe front view outline for Blender.svg",
+   "sha256_svg": "8d50891e89feb378d08a0c10aada1bc74ccc444be5e56d93c0f5f71b4e801f1c",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     145.877,
+     2013.078
+    ],
+    "y_range": [
+     153.246,
+     3684.964
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings_in_svg": 5,
+    "holes_in_svg": 4,
+    "holes_in_json": 4,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 0,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1600,
+     "share_of_mask_pixels_pct": 0.0822,
+     "share_of_all_pixels_pct": 0.01929,
+     "intersection_over_union": 0.999178,
+     "mask_pixels": 1945506,
+     "filled_pixels": 1945862
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1946527.7,
+    "area_svg_rings_px": 1946527.7,
+    "json_polygon_area_px": 1946528.0,
+    "mask_px_at_128": 1945506,
+    "area_all_json_rings_minus_mask_px": 1021.7,
+    "area_svg_rings_minus_mask_px": 1021.7,
+    "area_svg_off_pct": 0.0525,
+    "index_mask_px_at_half_cover": 1945506,
+    "json_mask_pixels": 1945506,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3685
+    ],
+    "mask_first_last": [
+     153,
+     3685
+    ],
+    "curve_first_last": [
+     153.246,
+     3684.964
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 1,
+     "stroke to none": 1,
+     "paths": 1
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1945968,
+     "differ_px": 2088,
+     "only_in_fill_px": 1275,
+     "only_in_mask_px": 813,
+     "overlap": 0.998927,
+     "surplus_px": 462,
+     "differ_largest_clump_px": 46,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1414
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1945968,
+     "differ_px": 2088,
+     "only_in_fill_px": 1275,
+     "only_in_mask_px": 813,
+     "overlap": 0.998927,
+     "surplus_px": 462,
+     "differ_largest_clump_px": 46,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1414
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1946091,
+     "differ_px": 1827,
+     "only_in_fill_px": 1206,
+     "only_in_mask_px": 621,
+     "overlap": 0.999061,
+     "surplus_px": 585,
+     "differ_largest_clump_px": 50,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1191
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1945863,
+     "differ_px": 1601,
+     "only_in_fill_px": 979,
+     "only_in_mask_px": 622,
+     "overlap": 0.999177,
+     "surplus_px": 357,
+     "differ_largest_clump_px": 43,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1108
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1945863,
+     "differ_px": 1601,
+     "only_in_fill_px": 979,
+     "only_in_mask_px": 622,
+     "overlap": 0.999177,
+     "surplus_px": 357,
+     "differ_largest_clump_px": 43,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1108
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1945968,
+     "differ_px": 549,
+     "only_in_fill_px": 327,
+     "only_in_mask_px": 222,
+     "overlap": 0.999718,
+     "surplus_px": 105,
+     "differ_largest_clump_px": 7,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 439
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1945968,
+     "differ_px": 549,
+     "only_in_fill_px": 327,
+     "only_in_mask_px": 222,
+     "overlap": 0.999718,
+     "surplus_px": 105,
+     "differ_largest_clump_px": 7,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 439
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1946091,
+     "differ_px": 278,
+     "only_in_fill_px": 253,
+     "only_in_mask_px": 25,
+     "overlap": 0.999857,
+     "surplus_px": 228,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 190
+    },
+    "cairo_cover_area_all_paths_px": 1946524.1,
+    "cairo_cover_area_pieces_only_px": 1946524.1,
+    "sliver_px_cairo": 0
+   }
+  },
+  "SW216 side": {
+   "folder": "SW216",
+   "svg": "access-test/lead/references/build-aids/SW216/Fantasy RPG Weapon Pack 2 - SW216 Rose in bloom great axe side view outline for Blender.svg",
+   "sha256_svg": "a5017a5ff97b675f6db0dfd9cdd1ca2bbdc94aac08f2eb28b71904e7bce6dd28",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     927.0,
+     1234.0
+    ],
+    "y_range": [
+     150.0,
+     3688.0
+    ],
+    "paths": 4,
+    "pieces": 1,
+    "slivers": 3,
+    "rings_in_svg": 9,
+    "holes_in_svg": 5,
+    "holes_in_json": 5,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 4,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 209,
+     "share_of_mask_pixels_pct": 0.0385,
+     "share_of_all_pixels_pct": 0.00252,
+     "intersection_over_union": 0.999615,
+     "mask_pixels": 543327,
+     "filled_pixels": 543332
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 543332.5,
+    "area_svg_rings_px": 543332.5,
+    "json_polygon_area_px": 543332.5,
+    "mask_px_at_128": 543327,
+    "area_all_json_rings_minus_mask_px": 5.5,
+    "area_svg_rings_minus_mask_px": 5.5,
+    "area_svg_off_pct": 0.001,
+    "index_mask_px_at_half_cover": 543327,
+    "json_mask_pixels": 543327,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     150,
+     3687
+    ],
+    "mask_first_last": [
+     150,
+     3687
+    ],
+    "curve_first_last": [
+     150.0,
+     3688.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 4,
+     "stroke to none": 4,
+     "paths": 4
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 543332,
+     "differ_px": 209,
+     "only_in_fill_px": 107,
+     "only_in_mask_px": 102,
+     "overlap": 0.999615,
+     "surplus_px": 5,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 85
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 543138,
+     "differ_px": 403,
+     "only_in_fill_px": 107,
+     "only_in_mask_px": 296,
+     "overlap": 0.999258,
+     "surplus_px": -189,
+     "differ_largest_clump_px": 100,
+     "differ_deepest_px": 2.0,
+     "differ_clumps": 86
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 543532,
+     "differ_px": 409,
+     "only_in_fill_px": 307,
+     "only_in_mask_px": 102,
+     "overlap": 0.999248,
+     "surplus_px": 205,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 192
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 543332,
+     "differ_px": 209,
+     "only_in_fill_px": 107,
+     "only_in_mask_px": 102,
+     "overlap": 0.999615,
+     "surplus_px": 5,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 85
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 543138,
+     "differ_px": 403,
+     "only_in_fill_px": 107,
+     "only_in_mask_px": 296,
+     "overlap": 0.999258,
+     "surplus_px": -189,
+     "differ_largest_clump_px": 100,
+     "differ_deepest_px": 2.0,
+     "differ_clumps": 86
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 543332,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 543138,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 543532,
+     "differ_px": 200,
+     "only_in_fill_px": 200,
+     "only_in_mask_px": 0,
+     "overlap": 0.999632,
+     "surplus_px": 200,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 107
+    },
+    "cairo_cover_area_all_paths_px": 543332.6,
+    "cairo_cover_area_pieces_only_px": 543140.1,
+    "sliver_px_cairo": 194
+   }
+  },
+  "BD191 front": {
+   "folder": "BD191",
+   "svg": "access-test/lead/references/build-aids/BD191/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer approved picture outline for Blender.svg",
+   "sha256_svg": "6b89d87459e3fc54745ac9da998e14fe302b858909d6319e0b6ad4b9b6860d9a",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     206.563,
+     1952.879
+    ],
+    "y_range": [
+     152.116,
+     3685.89
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings_in_svg": 1,
+    "holes_in_svg": 0,
+    "holes_in_json": 0,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 0,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1615,
+     "share_of_mask_pixels_pct": 0.0716,
+     "share_of_all_pixels_pct": 0.01947,
+     "intersection_over_union": 0.999284,
+     "mask_pixels": 2254808,
+     "filled_pixels": 2255105
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2255586.3,
+    "area_svg_rings_px": 2255586.3,
+    "json_polygon_area_px": 2255586.4,
+    "mask_px_at_128": 2254808,
+    "area_all_json_rings_minus_mask_px": 778.3,
+    "area_svg_rings_minus_mask_px": 778.3,
+    "area_svg_off_pct": 0.0345,
+    "index_mask_px_at_half_cover": 2254808,
+    "json_mask_pixels": 2254808,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     151,
+     3685
+    ],
+    "mask_first_last": [
+     151,
+     3685
+    ],
+    "curve_first_last": [
+     152.116,
+     3685.89
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 1,
+     "stroke to none": 1,
+     "paths": 1
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2255253,
+     "differ_px": 1995,
+     "only_in_fill_px": 1220,
+     "only_in_mask_px": 775,
+     "overlap": 0.999116,
+     "surplus_px": 445,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1324
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2255253,
+     "differ_px": 1995,
+     "only_in_fill_px": 1220,
+     "only_in_mask_px": 775,
+     "overlap": 0.999116,
+     "surplus_px": 445,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1324
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2255279,
+     "differ_px": 1779,
+     "only_in_fill_px": 1125,
+     "only_in_mask_px": 654,
+     "overlap": 0.999211,
+     "surplus_px": 471,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1160
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2255108,
+     "differ_px": 1618,
+     "only_in_fill_px": 959,
+     "only_in_mask_px": 659,
+     "overlap": 0.999283,
+     "surplus_px": 300,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1104
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2255108,
+     "differ_px": 1618,
+     "only_in_fill_px": 959,
+     "only_in_mask_px": 659,
+     "overlap": 0.999283,
+     "surplus_px": 300,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1104
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2255253,
+     "differ_px": 431,
+     "only_in_fill_px": 288,
+     "only_in_mask_px": 143,
+     "overlap": 0.999809,
+     "surplus_px": 145,
+     "differ_largest_clump_px": 7,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 350
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2255253,
+     "differ_px": 431,
+     "only_in_fill_px": 288,
+     "only_in_mask_px": 143,
+     "overlap": 0.999809,
+     "surplus_px": 145,
+     "differ_largest_clump_px": 7,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 350
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2255279,
+     "differ_px": 215,
+     "only_in_fill_px": 193,
+     "only_in_mask_px": 22,
+     "overlap": 0.999905,
+     "surplus_px": 171,
+     "differ_largest_clump_px": 6,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 164
+    },
+    "cairo_cover_area_all_paths_px": 2255585.1,
+    "cairo_cover_area_pieces_only_px": 2255585.1,
+    "sliver_px_cairo": 0
+   }
+  },
+  "BD191 strict_front": {
+   "folder": "BD191",
+   "svg": "access-test/lead/references/build-aids/BD191/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer strict front view outline for Blender.svg",
+   "sha256_svg": "2c9c581a58a5ad549d738dce496ea155c5ea78525ca08fb9095a8da481ddc7cf",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     148.0,
+     2030.0
+    ],
+    "y_range": [
+     150.0,
+     3689.0
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings_in_svg": 18,
+    "holes_in_svg": 17,
+    "holes_in_json": 17,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 12,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1018,
+     "share_of_mask_pixels_pct": 0.0457,
+     "share_of_all_pixels_pct": 0.01227,
+     "intersection_over_union": 0.999543,
+     "mask_pixels": 2228882,
+     "filled_pixels": 2229182
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2229190.0,
+    "area_svg_rings_px": 2229190.0,
+    "json_polygon_area_px": 2229190.0,
+    "mask_px_at_128": 2228882,
+    "area_all_json_rings_minus_mask_px": 308.0,
+    "area_svg_rings_minus_mask_px": 308.0,
+    "area_svg_off_pct": 0.0138,
+    "index_mask_px_at_half_cover": 2228882,
+    "json_mask_pixels": 2228882,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     150,
+     3688
+    ],
+    "mask_first_last": [
+     150,
+     3688
+    ],
+    "curve_first_last": [
+     150.0,
+     3689.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 1,
+     "stroke to none": 1,
+     "paths": 1
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2229182,
+     "differ_px": 1018,
+     "only_in_fill_px": 659,
+     "only_in_mask_px": 359,
+     "overlap": 0.999543,
+     "surplus_px": 300,
+     "differ_largest_clump_px": 14,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 387
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2229182,
+     "differ_px": 1018,
+     "only_in_fill_px": 659,
+     "only_in_mask_px": 359,
+     "overlap": 0.999543,
+     "surplus_px": 300,
+     "differ_largest_clump_px": 14,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 387
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2230098,
+     "differ_px": 1934,
+     "only_in_fill_px": 1575,
+     "only_in_mask_px": 359,
+     "overlap": 0.999133,
+     "surplus_px": 1216,
+     "differ_largest_clump_px": 144,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 679
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2229182,
+     "differ_px": 1018,
+     "only_in_fill_px": 659,
+     "only_in_mask_px": 359,
+     "overlap": 0.999543,
+     "surplus_px": 300,
+     "differ_largest_clump_px": 14,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 387
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2229182,
+     "differ_px": 1018,
+     "only_in_fill_px": 659,
+     "only_in_mask_px": 359,
+     "overlap": 0.999543,
+     "surplus_px": 300,
+     "differ_largest_clump_px": 14,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 387
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2229182,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2229182,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2230098,
+     "differ_px": 916,
+     "only_in_fill_px": 916,
+     "only_in_mask_px": 0,
+     "overlap": 0.999589,
+     "surplus_px": 916,
+     "differ_largest_clump_px": 144,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 298
+    },
+    "cairo_cover_area_all_paths_px": 2229189.6,
+    "cairo_cover_area_pieces_only_px": 2229189.6,
+    "sliver_px_cairo": 0
+   }
+  },
+  "BD191 side": {
+   "folder": "BD191",
+   "svg": "access-test/lead/references/build-aids/BD191/Fantasy RPG Weapon Pack 2 - BD191 Pride of lions hammer side view outline for Blender.svg",
+   "sha256_svg": "9c0da49c3604073a8ce9f197a530d00e2f44b670aff748d7349d3b9829f5eef3",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     542.0,
+     1626.0
+    ],
+    "y_range": [
+     147.0,
+     3693.0
+    ],
+    "paths": 1,
+    "pieces": 1,
+    "slivers": 0,
+    "rings_in_svg": 18,
+    "holes_in_svg": 17,
+    "holes_in_json": 17,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 12,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 575,
+     "share_of_mask_pixels_pct": 0.0417,
+     "share_of_all_pixels_pct": 0.00693,
+     "intersection_over_union": 0.999583,
+     "mask_pixels": 1379845,
+     "filled_pixels": 1380290
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1380298.0,
+    "area_svg_rings_px": 1380298.0,
+    "json_polygon_area_px": 1380298.0,
+    "mask_px_at_128": 1379845,
+    "area_all_json_rings_minus_mask_px": 453.0,
+    "area_svg_rings_minus_mask_px": 453.0,
+    "area_svg_off_pct": 0.0328,
+    "index_mask_px_at_half_cover": 1379845,
+    "json_mask_pixels": 1379845,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     147,
+     3692
+    ],
+    "mask_first_last": [
+     147,
+     3692
+    ],
+    "curve_first_last": [
+     147.0,
+     3693.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 1,
+     "stroke to none": 1,
+     "paths": 1
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1380290,
+     "differ_px": 575,
+     "only_in_fill_px": 510,
+     "only_in_mask_px": 65,
+     "overlap": 0.999583,
+     "surplus_px": 445,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 219
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1380290,
+     "differ_px": 575,
+     "only_in_fill_px": 510,
+     "only_in_mask_px": 65,
+     "overlap": 0.999583,
+     "surplus_px": 445,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 219
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1380892,
+     "differ_px": 1177,
+     "only_in_fill_px": 1112,
+     "only_in_mask_px": 65,
+     "overlap": 0.999148,
+     "surplus_px": 1047,
+     "differ_largest_clump_px": 91,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 408
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1380290,
+     "differ_px": 575,
+     "only_in_fill_px": 510,
+     "only_in_mask_px": 65,
+     "overlap": 0.999583,
+     "surplus_px": 445,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 219
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1380290,
+     "differ_px": 575,
+     "only_in_fill_px": 510,
+     "only_in_mask_px": 65,
+     "overlap": 0.999583,
+     "surplus_px": 445,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 219
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1380290,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1380290,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1380892,
+     "differ_px": 602,
+     "only_in_fill_px": 602,
+     "only_in_mask_px": 0,
+     "overlap": 0.999564,
+     "surplus_px": 602,
+     "differ_largest_clump_px": 91,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 191
+    },
+    "cairo_cover_area_all_paths_px": 1380297.8,
+    "cairo_cover_area_pieces_only_px": 1380297.8,
+    "sliver_px_cairo": 0
+   }
+  },
+  "BD197 front": {
+   "folder": "BD197",
+   "svg": "access-test/lead/references/build-aids/BD197/Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail front view outline for Blender.svg",
+   "sha256_svg": "5285f21d6a275a12aa189bd7660b43739d261383491dd754cbb781456450bf96",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     86.165,
+     2073.677
+    ],
+    "y_range": [
+     283.754,
+     3555.0
+    ],
+    "paths": 7,
+    "pieces": 1,
+    "slivers": 6,
+    "rings_in_svg": 24,
+    "holes_in_svg": 17,
+    "holes_in_json": 17,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 3,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3329,
+     "share_of_mask_pixels_pct": 0.1454,
+     "share_of_all_pixels_pct": 0.04014,
+     "intersection_over_union": 0.998547,
+     "mask_pixels": 2289933,
+     "filled_pixels": 2290072
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2291478.0,
+    "area_svg_rings_px": 2291478.0,
+    "json_polygon_area_px": 2291477.9,
+    "mask_px_at_128": 2289933,
+    "area_all_json_rings_minus_mask_px": 1545.0,
+    "area_svg_rings_minus_mask_px": 1545.0,
+    "area_svg_off_pct": 0.0675,
+    "index_mask_px_at_half_cover": 2289933,
+    "json_mask_pixels": 2289933,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     284,
+     3554
+    ],
+    "mask_first_last": [
+     284,
+     3554
+    ],
+    "curve_first_last": [
+     283.754,
+     3555.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 7,
+     "stroke to none": 7,
+     "paths": 7
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2290275,
+     "differ_px": 4364,
+     "only_in_fill_px": 2353,
+     "only_in_mask_px": 2011,
+     "overlap": 0.998096,
+     "surplus_px": 342,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2489
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2290183,
+     "differ_px": 4450,
+     "only_in_fill_px": 2350,
+     "only_in_mask_px": 2100,
+     "overlap": 0.998059,
+     "surplus_px": 250,
+     "differ_largest_clump_px": 36,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2484
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2290962,
+     "differ_px": 4203,
+     "only_in_fill_px": 2616,
+     "only_in_mask_px": 1587,
+     "overlap": 0.998167,
+     "surplus_px": 1029,
+     "differ_largest_clump_px": 38,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2140
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2290073,
+     "differ_px": 3328,
+     "only_in_fill_px": 1734,
+     "only_in_mask_px": 1594,
+     "overlap": 0.998548,
+     "surplus_px": 140,
+     "differ_largest_clump_px": 26,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1887
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2289971,
+     "differ_px": 3424,
+     "only_in_fill_px": 1731,
+     "only_in_mask_px": 1693,
+     "overlap": 0.998506,
+     "surplus_px": 38,
+     "differ_largest_clump_px": 35,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1886
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2290275,
+     "differ_px": 1050,
+     "only_in_fill_px": 626,
+     "only_in_mask_px": 424,
+     "overlap": 0.999542,
+     "surplus_px": 202,
+     "differ_largest_clump_px": 7,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 847
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2290183,
+     "differ_px": 1040,
+     "only_in_fill_px": 626,
+     "only_in_mask_px": 414,
+     "overlap": 0.999546,
+     "surplus_px": 212,
+     "differ_largest_clump_px": 7,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 840
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2290962,
+     "differ_px": 939,
+     "only_in_fill_px": 914,
+     "only_in_mask_px": 25,
+     "overlap": 0.99959,
+     "surplus_px": 889,
+     "differ_largest_clump_px": 15,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 471
+    },
+    "cairo_cover_area_all_paths_px": 2291479.8,
+    "cairo_cover_area_pieces_only_px": 2291389.9,
+    "sliver_px_cairo": 92
+   }
+  },
+  "BD197 side": {
+   "folder": "BD197",
+   "svg": "access-test/lead/references/build-aids/BD197/Fantasy RPG Weapon Pack 2 - BD197 Cathedral bell flail side view outline for Blender.svg",
+   "sha256_svg": "4a58054178ed01da931e5214c0615a1ffc04e2609775c9c27c75fa5369138654",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     408.0,
+     2073.0
+    ],
+    "y_range": [
+     280.0,
+     3556.0
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings_in_svg": 20,
+    "holes_in_svg": 17,
+    "holes_in_json": 17,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 10,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1071,
+     "share_of_mask_pixels_pct": 0.0636,
+     "share_of_all_pixels_pct": 0.01291,
+     "intersection_over_union": 0.999364,
+     "mask_pixels": 1684509,
+     "filled_pixels": 1684730
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1684737.0,
+    "area_svg_rings_px": 1684737.0,
+    "json_polygon_area_px": 1684737.0,
+    "mask_px_at_128": 1684509,
+    "area_all_json_rings_minus_mask_px": 228.0,
+    "area_svg_rings_minus_mask_px": 228.0,
+    "area_svg_off_pct": 0.0135,
+    "index_mask_px_at_half_cover": 1684509,
+    "json_mask_pixels": 1684509,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     280,
+     3555
+    ],
+    "mask_first_last": [
+     280,
+     3555
+    ],
+    "curve_first_last": [
+     280.0,
+     3556.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1684731,
+     "differ_px": 1072,
+     "only_in_fill_px": 647,
+     "only_in_mask_px": 425,
+     "overlap": 0.999364,
+     "surplus_px": 222,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 406
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1684660,
+     "differ_px": 1143,
+     "only_in_fill_px": 647,
+     "only_in_mask_px": 496,
+     "overlap": 0.999322,
+     "surplus_px": 151,
+     "differ_largest_clump_px": 55,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 406
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1685359,
+     "differ_px": 1700,
+     "only_in_fill_px": 1275,
+     "only_in_mask_px": 425,
+     "overlap": 0.998992,
+     "surplus_px": 850,
+     "differ_largest_clump_px": 19,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 689
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1684730,
+     "differ_px": 1071,
+     "only_in_fill_px": 646,
+     "only_in_mask_px": 425,
+     "overlap": 0.999364,
+     "surplus_px": 221,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 405
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1684659,
+     "differ_px": 1142,
+     "only_in_fill_px": 646,
+     "only_in_mask_px": 496,
+     "overlap": 0.999322,
+     "surplus_px": 150,
+     "differ_largest_clump_px": 55,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 405
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1684731,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1684660,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1685359,
+     "differ_px": 629,
+     "only_in_fill_px": 629,
+     "only_in_mask_px": 0,
+     "overlap": 0.999627,
+     "surplus_px": 629,
+     "differ_largest_clump_px": 19,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 288
+    },
+    "cairo_cover_area_all_paths_px": 1684736.9,
+    "cairo_cover_area_pieces_only_px": 1684666.9,
+    "sliver_px_cairo": 71
+   }
+  },
+  "BD201 front": {
+   "folder": "BD201",
+   "svg": "access-test/lead/references/build-aids/BD201/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon front view outline for Blender.svg",
+   "sha256_svg": "bae888db8cc06a799927657fc810701d8f6b107cee5498db0c17bf7ef2f531c2",
+   "frame": [
+    3840,
+    2160
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     153.425,
+     3687.208
+    ],
+    "y_range": [
+     123.5,
+     2035.782
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 15,
+    "holes_in_svg": 13,
+    "holes_in_json": 13,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 4,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      3840,
+      2160
+     ],
+     "pixels_that_differ": 2477,
+     "share_of_mask_pixels_pct": 0.1125,
+     "share_of_all_pixels_pct": 0.02986,
+     "intersection_over_union": 0.998876,
+     "mask_pixels": 2202269,
+     "filled_pixels": 2202770
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2203153.6,
+    "area_svg_rings_px": 2203153.6,
+    "json_polygon_area_px": 2203153.9,
+    "mask_px_at_128": 2202269,
+    "area_all_json_rings_minus_mask_px": 884.6,
+    "area_svg_rings_minus_mask_px": 884.6,
+    "area_svg_off_pct": 0.0402,
+    "index_mask_px_at_half_cover": 2202269,
+    "json_mask_pixels": 2202269,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3687
+    ],
+    "mask_first_last": [
+     153,
+     3687
+    ],
+    "curve_first_last": [
+     153.425,
+     3687.208
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2202749,
+     "differ_px": 3308,
+     "only_in_fill_px": 1894,
+     "only_in_mask_px": 1414,
+     "overlap": 0.998499,
+     "surplus_px": 480,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1842
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2202731,
+     "differ_px": 3326,
+     "only_in_fill_px": 1894,
+     "only_in_mask_px": 1432,
+     "overlap": 0.998491,
+     "surplus_px": 462,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1840
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2203225,
+     "differ_px": 2972,
+     "only_in_fill_px": 1964,
+     "only_in_mask_px": 1008,
+     "overlap": 0.998652,
+     "surplus_px": 956,
+     "differ_largest_clump_px": 66,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1599
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2202768,
+     "differ_px": 2479,
+     "only_in_fill_px": 1489,
+     "only_in_mask_px": 990,
+     "overlap": 0.998875,
+     "surplus_px": 499,
+     "differ_largest_clump_px": 28,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1415
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2202742,
+     "differ_px": 2505,
+     "only_in_fill_px": 1489,
+     "only_in_mask_px": 1016,
+     "overlap": 0.998863,
+     "surplus_px": 473,
+     "differ_largest_clump_px": 28,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1416
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2202749,
+     "differ_px": 853,
+     "only_in_fill_px": 417,
+     "only_in_mask_px": 436,
+     "overlap": 0.999613,
+     "surplus_px": -19,
+     "differ_largest_clump_px": 24,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 617
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2202731,
+     "differ_px": 845,
+     "only_in_fill_px": 417,
+     "only_in_mask_px": 428,
+     "overlap": 0.999616,
+     "surplus_px": -11,
+     "differ_largest_clump_px": 24,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 614
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2203225,
+     "differ_px": 531,
+     "only_in_fill_px": 494,
+     "only_in_mask_px": 37,
+     "overlap": 0.999759,
+     "surplus_px": 457,
+     "differ_largest_clump_px": 65,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 352
+    },
+    "cairo_cover_area_all_paths_px": 2203153.8,
+    "cairo_cover_area_pieces_only_px": 2203140.8,
+    "sliver_px_cairo": 18
+   }
+  },
+  "BD201 top": {
+   "folder": "BD201",
+   "svg": "access-test/lead/references/build-aids/BD201/Fantasy RPG Weapon Pack 2 - BD201 Lion's fanfare hand cannon top view outline for Blender.svg",
+   "sha256_svg": "017bcd2d0407b5e93bc13e6b764734abf820c8dbc4186799034a6b6f294b20be",
+   "frame": [
+    3840,
+    2160
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     150.0,
+     3690.0
+    ],
+    "y_range": [
+     712.0,
+     1446.0
+    ],
+    "paths": 5,
+    "pieces": 1,
+    "slivers": 4,
+    "rings_in_svg": 11,
+    "holes_in_svg": 6,
+    "holes_in_json": 6,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 6,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      3840,
+      2160
+     ],
+     "pixels_that_differ": 677,
+     "share_of_mask_pixels_pct": 0.0477,
+     "share_of_all_pixels_pct": 0.00816,
+     "intersection_over_union": 0.999523,
+     "mask_pixels": 1419677,
+     "filled_pixels": 1419726
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1419726.5,
+    "area_svg_rings_px": 1419726.5,
+    "json_polygon_area_px": 1419726.5,
+    "mask_px_at_128": 1419677,
+    "area_all_json_rings_minus_mask_px": 49.5,
+    "area_svg_rings_minus_mask_px": 49.5,
+    "area_svg_off_pct": 0.0035,
+    "index_mask_px_at_half_cover": 1419677,
+    "json_mask_pixels": 1419677,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     150,
+     3689
+    ],
+    "mask_first_last": [
+     150,
+     3689
+    ],
+    "curve_first_last": [
+     150.0,
+     3690.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 5,
+     "stroke to none": 5,
+     "paths": 5
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1419727,
+     "differ_px": 678,
+     "only_in_fill_px": 364,
+     "only_in_mask_px": 314,
+     "overlap": 0.999523,
+     "surplus_px": 50,
+     "differ_largest_clump_px": 30,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 238
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1419624,
+     "differ_px": 781,
+     "only_in_fill_px": 364,
+     "only_in_mask_px": 417,
+     "overlap": 0.99945,
+     "surplus_px": -53,
+     "differ_largest_clump_px": 59,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 239
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1419856,
+     "differ_px": 807,
+     "only_in_fill_px": 493,
+     "only_in_mask_px": 314,
+     "overlap": 0.999432,
+     "surplus_px": 179,
+     "differ_largest_clump_px": 30,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 330
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1419726,
+     "differ_px": 677,
+     "only_in_fill_px": 363,
+     "only_in_mask_px": 314,
+     "overlap": 0.999523,
+     "surplus_px": 49,
+     "differ_largest_clump_px": 30,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 237
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1419623,
+     "differ_px": 780,
+     "only_in_fill_px": 363,
+     "only_in_mask_px": 417,
+     "overlap": 0.999451,
+     "surplus_px": -54,
+     "differ_largest_clump_px": 59,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 238
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1419727,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1419624,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1419856,
+     "differ_px": 130,
+     "only_in_fill_px": 130,
+     "only_in_mask_px": 0,
+     "overlap": 0.999908,
+     "surplus_px": 130,
+     "differ_largest_clump_px": 8,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 95
+    },
+    "cairo_cover_area_all_paths_px": 1419726.5,
+    "cairo_cover_area_pieces_only_px": 1419625.5,
+    "sliver_px_cairo": 103
+   }
+  },
+  "BD77 front": {
+   "folder": "BD77",
+   "svg": "access-test/lead/references/build-aids/BD77/Fantasy RPG Weapon Pack 2 - BD77 Harp great bow front view outline for Blender.svg",
+   "sha256_svg": "121a1ee57b8e199ccfad0375b3f39fb7d6267f148186f0ed3490db2bb1f98489",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     216.708,
+     1943.182
+    ],
+    "y_range": [
+     153.639,
+     3685.0
+    ],
+    "paths": 5,
+    "pieces": 2,
+    "slivers": 3,
+    "rings_in_svg": 15,
+    "holes_in_svg": 10,
+    "holes_in_json": 10,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 1,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2841,
+     "share_of_mask_pixels_pct": 0.219,
+     "share_of_all_pixels_pct": 0.03425,
+     "intersection_over_union": 0.997813,
+     "mask_pixels": 1297491,
+     "filled_pixels": 1297922
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1300494.2,
+    "area_svg_rings_px": 1300494.2,
+    "json_polygon_area_px": 1300494.4,
+    "mask_px_at_128": 1297491,
+    "area_all_json_rings_minus_mask_px": 3003.2,
+    "area_svg_rings_minus_mask_px": 3003.2,
+    "area_svg_off_pct": 0.2315,
+    "index_mask_px_at_half_cover": 1297491,
+    "json_mask_pixels": 1297491,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     154,
+     3684
+    ],
+    "mask_first_last": [
+     154,
+     3684
+    ],
+    "curve_first_last": [
+     153.639,
+     3685.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 5,
+     "stroke to none": 5,
+     "paths": 5
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1298162,
+     "differ_px": 4285,
+     "only_in_fill_px": 2478,
+     "only_in_mask_px": 1807,
+     "overlap": 0.996704,
+     "surplus_px": 671,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2673
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1297869,
+     "differ_px": 4568,
+     "only_in_fill_px": 2473,
+     "only_in_mask_px": 2095,
+     "overlap": 0.996486,
+     "surplus_px": 378,
+     "differ_largest_clump_px": 215,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2669
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1298714,
+     "differ_px": 3665,
+     "only_in_fill_px": 2444,
+     "only_in_mask_px": 1221,
+     "overlap": 0.997181,
+     "surplus_px": 1223,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2086
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1297920,
+     "differ_px": 2839,
+     "only_in_fill_px": 1634,
+     "only_in_mask_px": 1205,
+     "overlap": 0.997815,
+     "surplus_px": 429,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1824
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1297614,
+     "differ_px": 3145,
+     "only_in_fill_px": 1634,
+     "only_in_mask_px": 1511,
+     "overlap": 0.997579,
+     "surplus_px": 123,
+     "differ_largest_clump_px": 215,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1826
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1298162,
+     "differ_px": 1488,
+     "only_in_fill_px": 865,
+     "only_in_mask_px": 623,
+     "overlap": 0.998854,
+     "surplus_px": 242,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1122
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1297869,
+     "differ_px": 1449,
+     "only_in_fill_px": 852,
+     "only_in_mask_px": 597,
+     "overlap": 0.998884,
+     "surplus_px": 255,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1117
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1298714,
+     "differ_px": 902,
+     "only_in_fill_px": 848,
+     "only_in_mask_px": 54,
+     "overlap": 0.999305,
+     "surplus_px": 794,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 446
+    },
+    "cairo_cover_area_all_paths_px": 1300493.4,
+    "cairo_cover_area_pieces_only_px": 1300185.4,
+    "sliver_px_cairo": 293
+   }
+  },
+  "BD77 side": {
+   "folder": "BD77",
+   "svg": "access-test/lead/references/build-aids/BD77/Fantasy RPG Weapon Pack 2 - BD77 Harp great bow side view outline for Blender.svg",
+   "sha256_svg": "1eacb4c9ad7d5c83b6c6b78f1644d16b85b48ea98f507b594a26b6b688453980",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     1388.0,
+     2055.0
+    ],
+    "y_range": [
+     151.0,
+     3685.0
+    ],
+    "paths": 10,
+    "pieces": 2,
+    "slivers": 8,
+    "rings_in_svg": 27,
+    "holes_in_svg": 17,
+    "holes_in_json": 17,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 17,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 438,
+     "share_of_mask_pixels_pct": 0.0737,
+     "share_of_all_pixels_pct": 0.00528,
+     "intersection_over_union": 0.999263,
+     "mask_pixels": 593936,
+     "filled_pixels": 593930
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 593933.5,
+    "area_svg_rings_px": 593933.5,
+    "json_polygon_area_px": 593933.5,
+    "mask_px_at_128": 593936,
+    "area_all_json_rings_minus_mask_px": -2.5,
+    "area_svg_rings_minus_mask_px": -2.5,
+    "area_svg_off_pct": -0.0004,
+    "index_mask_px_at_half_cover": 593936,
+    "json_mask_pixels": 593936,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     151,
+     3684
+    ],
+    "mask_first_last": [
+     151,
+     3684
+    ],
+    "curve_first_last": [
+     151.0,
+     3685.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 10,
+     "stroke to none": 10,
+     "paths": 10
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 593930,
+     "differ_px": 438,
+     "only_in_fill_px": 216,
+     "only_in_mask_px": 222,
+     "overlap": 0.999263,
+     "surplus_px": -6,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 156
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 593790,
+     "differ_px": 578,
+     "only_in_fill_px": 216,
+     "only_in_mask_px": 362,
+     "overlap": 0.999027,
+     "surplus_px": -146,
+     "differ_largest_clump_px": 24,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 164
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 594527,
+     "differ_px": 1035,
+     "only_in_fill_px": 813,
+     "only_in_mask_px": 222,
+     "overlap": 0.99826,
+     "surplus_px": 591,
+     "differ_largest_clump_px": 49,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 306
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 593930,
+     "differ_px": 438,
+     "only_in_fill_px": 216,
+     "only_in_mask_px": 222,
+     "overlap": 0.999263,
+     "surplus_px": -6,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 156
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 593790,
+     "differ_px": 578,
+     "only_in_fill_px": 216,
+     "only_in_mask_px": 362,
+     "overlap": 0.999027,
+     "surplus_px": -146,
+     "differ_largest_clump_px": 24,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 164
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 593930,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 593790,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 594527,
+     "differ_px": 597,
+     "only_in_fill_px": 597,
+     "only_in_mask_px": 0,
+     "overlap": 0.998996,
+     "surplus_px": 597,
+     "differ_largest_clump_px": 49,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 152
+    },
+    "cairo_cover_area_all_paths_px": 593933.7,
+    "cairo_cover_area_pieces_only_px": 593797.7,
+    "sliver_px_cairo": 140
+   }
+  },
+  "BD140 front": {
+   "folder": "BD140",
+   "svg": "access-test/lead/references/build-aids/BD140/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword front view outline for Blender.svg",
+   "sha256_svg": "97db4d198b1059231fb008bcaa50d9248743f5be0653a5bf2063c94107228e51",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     636.562,
+     1524.072
+    ],
+    "y_range": [
+     153.228,
+     3685.973
+    ],
+    "paths": 6,
+    "pieces": 1,
+    "slivers": 5,
+    "rings_in_svg": 28,
+    "holes_in_svg": 22,
+    "holes_in_json": 22,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 15,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2158,
+     "share_of_mask_pixels_pct": 0.2451,
+     "share_of_all_pixels_pct": 0.02602,
+     "intersection_over_union": 0.997553,
+     "mask_pixels": 880429,
+     "filled_pixels": 881011
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 881454.5,
+    "area_svg_rings_px": 881454.5,
+    "json_polygon_area_px": 881454.4,
+    "mask_px_at_128": 880429,
+    "area_all_json_rings_minus_mask_px": 1025.5,
+    "area_svg_rings_minus_mask_px": 1025.5,
+    "area_svg_off_pct": 0.1165,
+    "index_mask_px_at_half_cover": 880429,
+    "json_mask_pixels": 880429,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3685
+    ],
+    "mask_first_last": [
+     153,
+     3685
+    ],
+    "curve_first_last": [
+     153.228,
+     3685.973
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 6,
+     "stroke to none": 6,
+     "paths": 6
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 881113,
+     "differ_px": 2856,
+     "only_in_fill_px": 1770,
+     "only_in_mask_px": 1086,
+     "overlap": 0.996763,
+     "surplus_px": 684,
+     "differ_largest_clump_px": 26,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1275
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 880981,
+     "differ_px": 2984,
+     "only_in_fill_px": 1768,
+     "only_in_mask_px": 1216,
+     "overlap": 0.996618,
+     "surplus_px": 552,
+     "differ_largest_clump_px": 65,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1262
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 881867,
+     "differ_px": 3022,
+     "only_in_fill_px": 2230,
+     "only_in_mask_px": 792,
+     "overlap": 0.996576,
+     "surplus_px": 1438,
+     "differ_largest_clump_px": 47,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1097
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 881012,
+     "differ_px": 2159,
+     "only_in_fill_px": 1371,
+     "only_in_mask_px": 788,
+     "overlap": 0.997552,
+     "surplus_px": 583,
+     "differ_largest_clump_px": 26,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 985
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 880860,
+     "differ_px": 2307,
+     "only_in_fill_px": 1369,
+     "only_in_mask_px": 938,
+     "overlap": 0.997384,
+     "surplus_px": 431,
+     "differ_largest_clump_px": 65,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 983
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 881113,
+     "differ_px": 719,
+     "only_in_fill_px": 410,
+     "only_in_mask_px": 309,
+     "overlap": 0.999184,
+     "surplus_px": 101,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 424
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 880981,
+     "differ_px": 699,
+     "only_in_fill_px": 410,
+     "only_in_mask_px": 289,
+     "overlap": 0.999207,
+     "surplus_px": 121,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 413
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 881867,
+     "differ_px": 895,
+     "only_in_fill_px": 875,
+     "only_in_mask_px": 20,
+     "overlap": 0.998985,
+     "surplus_px": 855,
+     "differ_largest_clump_px": 47,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 204
+    },
+    "cairo_cover_area_all_paths_px": 881454.9,
+    "cairo_cover_area_pieces_only_px": 881317.9,
+    "sliver_px_cairo": 132
+   }
+  },
+  "BD140 side": {
+   "folder": "BD140",
+   "svg": "access-test/lead/references/build-aids/BD140/Fantasy RPG Weapon Pack 2 - BD140 Treble-clef great sword side view outline for Blender.svg",
+   "sha256_svg": "234e273977ed71b47b339aafca52cfdd181ee889cb095c933c0c26eb4b2085a1",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     1024.0,
+     1240.0
+    ],
+    "y_range": [
+     150.0,
+     3688.0
+    ],
+    "paths": 6,
+    "pieces": 2,
+    "slivers": 4,
+    "rings_in_svg": 19,
+    "holes_in_svg": 13,
+    "holes_in_json": 13,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 12,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 381,
+     "share_of_mask_pixels_pct": 0.1092,
+     "share_of_all_pixels_pct": 0.00459,
+     "intersection_over_union": 0.998909,
+     "mask_pixels": 348992,
+     "filled_pixels": 348989
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 348992.5,
+    "area_svg_rings_px": 348992.5,
+    "json_polygon_area_px": 348992.5,
+    "mask_px_at_128": 348992,
+    "area_all_json_rings_minus_mask_px": 0.5,
+    "area_svg_rings_minus_mask_px": 0.5,
+    "area_svg_off_pct": 0.0001,
+    "index_mask_px_at_half_cover": 348992,
+    "json_mask_pixels": 348992,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     150,
+     3687
+    ],
+    "mask_first_last": [
+     150,
+     3687
+    ],
+    "curve_first_last": [
+     150.0,
+     3688.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 6,
+     "stroke to none": 6,
+     "paths": 6
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 348989,
+     "differ_px": 381,
+     "only_in_fill_px": 189,
+     "only_in_mask_px": 192,
+     "overlap": 0.998909,
+     "surplus_px": -3,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 148
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 348892,
+     "differ_px": 478,
+     "only_in_fill_px": 189,
+     "only_in_mask_px": 289,
+     "overlap": 0.998631,
+     "surplus_px": -100,
+     "differ_largest_clump_px": 44,
+     "differ_deepest_px": 2.0,
+     "differ_clumps": 152
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 350022,
+     "differ_px": 1414,
+     "only_in_fill_px": 1222,
+     "only_in_mask_px": 192,
+     "overlap": 0.995962,
+     "surplus_px": 1030,
+     "differ_largest_clump_px": 138,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 292
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 348989,
+     "differ_px": 381,
+     "only_in_fill_px": 189,
+     "only_in_mask_px": 192,
+     "overlap": 0.998909,
+     "surplus_px": -3,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 148
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 348892,
+     "differ_px": 478,
+     "only_in_fill_px": 189,
+     "only_in_mask_px": 289,
+     "overlap": 0.998631,
+     "surplus_px": -100,
+     "differ_largest_clump_px": 44,
+     "differ_deepest_px": 2.0,
+     "differ_clumps": 152
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 348989,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 348892,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 350022,
+     "differ_px": 1033,
+     "only_in_fill_px": 1033,
+     "only_in_mask_px": 0,
+     "overlap": 0.997049,
+     "surplus_px": 1033,
+     "differ_largest_clump_px": 138,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 144
+    },
+    "cairo_cover_area_all_paths_px": 348992.3,
+    "cairo_cover_area_pieces_only_px": 348897.3,
+    "sliver_px_cairo": 97
+   }
+  },
+  "TR251 front": {
+   "folder": "TR251",
+   "svg": "access-test/lead/references/build-aids/TR251/Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre front view outline for Blender.svg",
+   "sha256_svg": "d05f42193512974fd6447a7d8e6abb9bd478d1bb09cd1430bba19c303a3112d0",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     157.658,
+     2003.268
+    ],
+    "y_range": [
+     153.643,
+     3684.938
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 40,
+    "holes_in_svg": 38,
+    "holes_in_json": 38,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 6,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2980,
+     "share_of_mask_pixels_pct": 0.1274,
+     "share_of_all_pixels_pct": 0.03593,
+     "intersection_over_union": 0.998727,
+     "mask_pixels": 2339119,
+     "filled_pixels": 2340189
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2340953.7,
+    "area_svg_rings_px": 2340953.7,
+    "json_polygon_area_px": 2340953.6,
+    "mask_px_at_128": 2339119,
+    "area_all_json_rings_minus_mask_px": 1834.7,
+    "area_svg_rings_minus_mask_px": 1834.7,
+    "area_svg_off_pct": 0.0784,
+    "index_mask_px_at_half_cover": 2339119,
+    "json_mask_pixels": 2339119,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     154,
+     3684
+    ],
+    "mask_first_last": [
+     154,
+     3684
+    ],
+    "curve_first_last": [
+     153.643,
+     3684.938
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2340402,
+     "differ_px": 3751,
+     "only_in_fill_px": 2517,
+     "only_in_mask_px": 1234,
+     "overlap": 0.998398,
+     "surplus_px": 1283,
+     "differ_largest_clump_px": 60,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2197
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2340390,
+     "differ_px": 3761,
+     "only_in_fill_px": 2516,
+     "only_in_mask_px": 1245,
+     "overlap": 0.998394,
+     "surplus_px": 1271,
+     "differ_largest_clump_px": 60,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2197
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2340721,
+     "differ_px": 3524,
+     "only_in_fill_px": 2563,
+     "only_in_mask_px": 961,
+     "overlap": 0.998495,
+     "surplus_px": 1602,
+     "differ_largest_clump_px": 60,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1901
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2340185,
+     "differ_px": 2982,
+     "only_in_fill_px": 2024,
+     "only_in_mask_px": 958,
+     "overlap": 0.998726,
+     "surplus_px": 1066,
+     "differ_largest_clump_px": 60,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1743
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2340171,
+     "differ_px": 2994,
+     "only_in_fill_px": 2023,
+     "only_in_mask_px": 971,
+     "overlap": 0.998721,
+     "surplus_px": 1052,
+     "differ_largest_clump_px": 60,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1743
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2340402,
+     "differ_px": 813,
+     "only_in_fill_px": 515,
+     "only_in_mask_px": 298,
+     "overlap": 0.999653,
+     "surplus_px": 217,
+     "differ_largest_clump_px": 14,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 636
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2340390,
+     "differ_px": 811,
+     "only_in_fill_px": 515,
+     "only_in_mask_px": 296,
+     "overlap": 0.999654,
+     "surplus_px": 219,
+     "differ_largest_clump_px": 14,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 634
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2340721,
+     "differ_px": 584,
+     "only_in_fill_px": 560,
+     "only_in_mask_px": 24,
+     "overlap": 0.999751,
+     "surplus_px": 536,
+     "differ_largest_clump_px": 20,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 322
+    },
+    "cairo_cover_area_all_paths_px": 2340959.7,
+    "cairo_cover_area_pieces_only_px": 2340947.4,
+    "sliver_px_cairo": 12
+   }
+  },
+  "TR251 side": {
+   "folder": "TR251",
+   "svg": "access-test/lead/references/build-aids/TR251/Fantasy RPG Weapon Pack 2 - TR251 Harvest moon sabre side view outline for Blender.svg",
+   "sha256_svg": "42d82dbe11968c89e5bac1a0b7c582285e7ca22c2d1567384623a2e5ca608708",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     726.0,
+     1359.0
+    ],
+    "y_range": [
+     152.0,
+     3685.0
+    ],
+    "paths": 5,
+    "pieces": 1,
+    "slivers": 4,
+    "rings_in_svg": 6,
+    "holes_in_svg": 1,
+    "holes_in_json": 1,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 1,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 311,
+     "share_of_mask_pixels_pct": 0.0332,
+     "share_of_all_pixels_pct": 0.00375,
+     "intersection_over_union": 0.999668,
+     "mask_pixels": 937428,
+     "filled_pixels": 937471
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 937469.0,
+    "area_svg_rings_px": 937469.0,
+    "json_polygon_area_px": 937469.0,
+    "mask_px_at_128": 937428,
+    "area_all_json_rings_minus_mask_px": 41.0,
+    "area_svg_rings_minus_mask_px": 41.0,
+    "area_svg_off_pct": 0.0044,
+    "index_mask_px_at_half_cover": 937428,
+    "json_mask_pixels": 937428,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     152,
+     3685
+    ],
+    "mask_first_last": [
+     152,
+     3685
+    ],
+    "curve_first_last": [
+     152.0,
+     3685.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 5,
+     "stroke to none": 5,
+     "paths": 5
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 937471,
+     "differ_px": 311,
+     "only_in_fill_px": 177,
+     "only_in_mask_px": 134,
+     "overlap": 0.999668,
+     "surplus_px": 43,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 131
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 937402,
+     "differ_px": 380,
+     "only_in_fill_px": 177,
+     "only_in_mask_px": 203,
+     "overlap": 0.999595,
+     "surplus_px": -26,
+     "differ_largest_clump_px": 37,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 133
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 937742,
+     "differ_px": 582,
+     "only_in_fill_px": 448,
+     "only_in_mask_px": 134,
+     "overlap": 0.999379,
+     "surplus_px": 314,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 265
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 937471,
+     "differ_px": 311,
+     "only_in_fill_px": 177,
+     "only_in_mask_px": 134,
+     "overlap": 0.999668,
+     "surplus_px": 43,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 131
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 937402,
+     "differ_px": 380,
+     "only_in_fill_px": 177,
+     "only_in_mask_px": 203,
+     "overlap": 0.999595,
+     "surplus_px": -26,
+     "differ_largest_clump_px": 37,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 133
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 937471,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 937402,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 937742,
+     "differ_px": 271,
+     "only_in_fill_px": 271,
+     "only_in_mask_px": 0,
+     "overlap": 0.999711,
+     "surplus_px": 271,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 134
+    },
+    "cairo_cover_area_all_paths_px": 937469.0,
+    "cairo_cover_area_pieces_only_px": 937402.0,
+    "sliver_px_cairo": 69
+   }
+  },
+  "TR287 front": {
+   "folder": "TR287",
+   "svg": "access-test/lead/references/build-aids/TR287/Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe front view outline for Blender.svg",
+   "sha256_svg": "3fa18d73863ae7d94c165043ba92867b6c1b85c122bee8c4fca06387ddc27e6d",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     153.769,
+     2004.68
+    ],
+    "y_range": [
+     152.849,
+     3683.92
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings_in_svg": 15,
+    "holes_in_svg": 12,
+    "holes_in_json": 12,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 4,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3367,
+     "share_of_mask_pixels_pct": 0.1555,
+     "share_of_all_pixels_pct": 0.04059,
+     "intersection_over_union": 0.998447,
+     "mask_pixels": 2165963,
+     "filled_pixels": 2166452
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2167281.1,
+    "area_svg_rings_px": 2167281.1,
+    "json_polygon_area_px": 2167281.1,
+    "mask_px_at_128": 2165963,
+    "area_all_json_rings_minus_mask_px": 1318.1,
+    "area_svg_rings_minus_mask_px": 1318.1,
+    "area_svg_off_pct": 0.0609,
+    "index_mask_px_at_half_cover": 2165963,
+    "json_mask_pixels": 2165963,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3683
+    ],
+    "mask_first_last": [
+     153,
+     3683
+    ],
+    "curve_first_last": [
+     152.849,
+     3683.92
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2166555,
+     "differ_px": 4252,
+     "only_in_fill_px": 2422,
+     "only_in_mask_px": 1830,
+     "overlap": 0.998039,
+     "surplus_px": 592,
+     "differ_largest_clump_px": 57,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2241
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2166538,
+     "differ_px": 4269,
+     "only_in_fill_px": 2422,
+     "only_in_mask_px": 1847,
+     "overlap": 0.998031,
+     "surplus_px": 575,
+     "differ_largest_clump_px": 57,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2239
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2167239,
+     "differ_px": 4158,
+     "only_in_fill_px": 2717,
+     "only_in_mask_px": 1441,
+     "overlap": 0.998083,
+     "surplus_px": 1276,
+     "differ_largest_clump_px": 61,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 2004
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2166454,
+     "differ_px": 3367,
+     "only_in_fill_px": 1929,
+     "only_in_mask_px": 1438,
+     "overlap": 0.998447,
+     "surplus_px": 491,
+     "differ_largest_clump_px": 57,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1832
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2166428,
+     "differ_px": 3393,
+     "only_in_fill_px": 1929,
+     "only_in_mask_px": 1464,
+     "overlap": 0.998435,
+     "surplus_px": 465,
+     "differ_largest_clump_px": 57,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1832
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2166555,
+     "differ_px": 929,
+     "only_in_fill_px": 515,
+     "only_in_mask_px": 414,
+     "overlap": 0.999571,
+     "surplus_px": 101,
+     "differ_largest_clump_px": 31,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 618
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2166538,
+     "differ_px": 920,
+     "only_in_fill_px": 515,
+     "only_in_mask_px": 405,
+     "overlap": 0.999575,
+     "surplus_px": 110,
+     "differ_largest_clump_px": 31,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 616
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2167239,
+     "differ_px": 835,
+     "only_in_fill_px": 810,
+     "only_in_mask_px": 25,
+     "overlap": 0.999615,
+     "surplus_px": 785,
+     "differ_largest_clump_px": 61,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 370
+    },
+    "cairo_cover_area_all_paths_px": 2167282.0,
+    "cairo_cover_area_pieces_only_px": 2167259.1,
+    "sliver_px_cairo": 17
+   }
+  },
+  "TR287 side": {
+   "folder": "TR287",
+   "svg": "access-test/lead/references/build-aids/TR287/Fantasy RPG Weapon Pack 2 - TR287 Carousel charger war axe side view outline for Blender.svg",
+   "sha256_svg": "1d46fc45b56934f01d02404289bec80e538e8a73645b8c9b8f49d6427dd77049",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     753.0,
+     1568.0
+    ],
+    "y_range": [
+     149.0,
+     3685.0
+    ],
+    "paths": 4,
+    "pieces": 1,
+    "slivers": 3,
+    "rings_in_svg": 23,
+    "holes_in_svg": 19,
+    "holes_in_json": 19,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 14,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 927,
+     "share_of_mask_pixels_pct": 0.0777,
+     "share_of_all_pixels_pct": 0.01118,
+     "intersection_over_union": 0.999224,
+     "mask_pixels": 1193816,
+     "filled_pixels": 1194263
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1194270.5,
+    "area_svg_rings_px": 1194270.5,
+    "json_polygon_area_px": 1194270.5,
+    "mask_px_at_128": 1193816,
+    "area_all_json_rings_minus_mask_px": 454.5,
+    "area_svg_rings_minus_mask_px": 454.5,
+    "area_svg_off_pct": 0.0381,
+    "index_mask_px_at_half_cover": 1193816,
+    "json_mask_pixels": 1193816,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     149,
+     3684
+    ],
+    "mask_first_last": [
+     149,
+     3684
+    ],
+    "curve_first_last": [
+     149.0,
+     3685.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 4,
+     "stroke to none": 4,
+     "paths": 4
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1194264,
+     "differ_px": 928,
+     "only_in_fill_px": 688,
+     "only_in_mask_px": 240,
+     "overlap": 0.999223,
+     "surplus_px": 448,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 384
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1194178,
+     "differ_px": 1014,
+     "only_in_fill_px": 688,
+     "only_in_mask_px": 326,
+     "overlap": 0.999151,
+     "surplus_px": 362,
+     "differ_largest_clump_px": 51,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 385
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1194835,
+     "differ_px": 1499,
+     "only_in_fill_px": 1259,
+     "only_in_mask_px": 240,
+     "overlap": 0.998746,
+     "surplus_px": 1019,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 643
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1194263,
+     "differ_px": 927,
+     "only_in_fill_px": 687,
+     "only_in_mask_px": 240,
+     "overlap": 0.999224,
+     "surplus_px": 447,
+     "differ_largest_clump_px": 16,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 383
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1194177,
+     "differ_px": 1013,
+     "only_in_fill_px": 687,
+     "only_in_mask_px": 326,
+     "overlap": 0.999152,
+     "surplus_px": 361,
+     "differ_largest_clump_px": 51,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 384
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1194264,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1194178,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1194835,
+     "differ_px": 572,
+     "only_in_fill_px": 572,
+     "only_in_mask_px": 0,
+     "overlap": 0.999521,
+     "surplus_px": 572,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 265
+    },
+    "cairo_cover_area_all_paths_px": 1194269.9,
+    "cairo_cover_area_pieces_only_px": 1194185.6,
+    "sliver_px_cairo": 86
+   }
+  },
+  "TR284 front": {
+   "folder": "TR284",
+   "svg": "access-test/lead/references/build-aids/TR284/Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul front view outline for Blender.svg",
+   "sha256_svg": "c92f058fad514f221917aee08478164e5391fa811e771af10ac75eed69081f54",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     423.165,
+     1738.56
+    ],
+    "y_range": [
+     151.952,
+     3685.933
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings_in_svg": 22,
+    "holes_in_svg": 19,
+    "holes_in_json": 19,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 2,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2340,
+     "share_of_mask_pixels_pct": 0.1612,
+     "share_of_all_pixels_pct": 0.02821,
+     "intersection_over_union": 0.99839,
+     "mask_pixels": 1451722,
+     "filled_pixels": 1452358
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1452956.0,
+    "area_svg_rings_px": 1452956.0,
+    "json_polygon_area_px": 1452956.1,
+    "mask_px_at_128": 1451722,
+    "area_all_json_rings_minus_mask_px": 1234.0,
+    "area_svg_rings_minus_mask_px": 1234.0,
+    "area_svg_off_pct": 0.085,
+    "index_mask_px_at_half_cover": 1451722,
+    "json_mask_pixels": 1451722,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     152,
+     3685
+    ],
+    "mask_first_last": [
+     152,
+     3685
+    ],
+    "curve_first_last": [
+     151.952,
+     3685.933
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1452480,
+     "differ_px": 3128,
+     "only_in_fill_px": 1943,
+     "only_in_mask_px": 1185,
+     "overlap": 0.997848,
+     "surplus_px": 758,
+     "differ_largest_clump_px": 22,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1830
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1452451,
+     "differ_px": 3151,
+     "only_in_fill_px": 1940,
+     "only_in_mask_px": 1211,
+     "overlap": 0.997832,
+     "surplus_px": 729,
+     "differ_largest_clump_px": 23,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1826
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1453016,
+     "differ_px": 3016,
+     "only_in_fill_px": 2155,
+     "only_in_mask_px": 861,
+     "overlap": 0.997926,
+     "surplus_px": 1294,
+     "differ_largest_clump_px": 26,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1617
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1452355,
+     "differ_px": 2341,
+     "only_in_fill_px": 1487,
+     "only_in_mask_px": 854,
+     "overlap": 0.998389,
+     "surplus_px": 633,
+     "differ_largest_clump_px": 21,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1390
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1452320,
+     "differ_px": 2376,
+     "only_in_fill_px": 1487,
+     "only_in_mask_px": 889,
+     "overlap": 0.998365,
+     "surplus_px": 598,
+     "differ_largest_clump_px": 23,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1388
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1452480,
+     "differ_px": 807,
+     "only_in_fill_px": 466,
+     "only_in_mask_px": 341,
+     "overlap": 0.999445,
+     "surplus_px": 125,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 585
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1452451,
+     "differ_px": 795,
+     "only_in_fill_px": 463,
+     "only_in_mask_px": 332,
+     "overlap": 0.999453,
+     "surplus_px": 131,
+     "differ_largest_clump_px": 11,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 582
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1453016,
+     "differ_px": 707,
+     "only_in_fill_px": 684,
+     "only_in_mask_px": 23,
+     "overlap": 0.999513,
+     "surplus_px": 661,
+     "differ_largest_clump_px": 26,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 356
+    },
+    "cairo_cover_area_all_paths_px": 1452956.5,
+    "cairo_cover_area_pieces_only_px": 1452930.6,
+    "sliver_px_cairo": 29
+   }
+  },
+  "TR284 side": {
+   "folder": "TR284",
+   "svg": "access-test/lead/references/build-aids/TR284/Fantasy RPG Weapon Pack 2 - TR284 Spring trap great maul side view outline for Blender.svg",
+   "sha256_svg": "ea280be1d8cee81a5f3ef26bdfe7763c20fb37528e724ca60c3bd92612060869",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     656.0,
+     1495.0
+    ],
+    "y_range": [
+     150.0,
+     3687.0
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings_in_svg": 12,
+    "holes_in_svg": 9,
+    "holes_in_json": 9,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 4,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 625,
+     "share_of_mask_pixels_pct": 0.0548,
+     "share_of_all_pixels_pct": 0.00754,
+     "intersection_over_union": 0.999453,
+     "mask_pixels": 1141240,
+     "filled_pixels": 1141473
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1141476.0,
+    "area_svg_rings_px": 1141476.0,
+    "json_polygon_area_px": 1141476.0,
+    "mask_px_at_128": 1141240,
+    "area_all_json_rings_minus_mask_px": 236.0,
+    "area_svg_rings_minus_mask_px": 236.0,
+    "area_svg_off_pct": 0.0207,
+    "index_mask_px_at_half_cover": 1141240,
+    "json_mask_pixels": 1141240,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     150,
+     3686
+    ],
+    "mask_first_last": [
+     150,
+     3686
+    ],
+    "curve_first_last": [
+     150.0,
+     3687.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1141474,
+     "differ_px": 626,
+     "only_in_fill_px": 430,
+     "only_in_mask_px": 196,
+     "overlap": 0.999452,
+     "surplus_px": 234,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 222
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1141386,
+     "differ_px": 714,
+     "only_in_fill_px": 430,
+     "only_in_mask_px": 284,
+     "overlap": 0.999375,
+     "surplus_px": 146,
+     "differ_largest_clump_px": 68,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 223
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1141738,
+     "differ_px": 890,
+     "only_in_fill_px": 694,
+     "only_in_mask_px": 196,
+     "overlap": 0.999221,
+     "surplus_px": 498,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 374
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1141473,
+     "differ_px": 625,
+     "only_in_fill_px": 429,
+     "only_in_mask_px": 196,
+     "overlap": 0.999453,
+     "surplus_px": 233,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 221
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1141385,
+     "differ_px": 713,
+     "only_in_fill_px": 429,
+     "only_in_mask_px": 284,
+     "overlap": 0.999375,
+     "surplus_px": 145,
+     "differ_largest_clump_px": 68,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 222
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1141474,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1141386,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1141738,
+     "differ_px": 265,
+     "only_in_fill_px": 265,
+     "only_in_mask_px": 0,
+     "overlap": 0.999768,
+     "surplus_px": 265,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 155
+    },
+    "cairo_cover_area_all_paths_px": 1141475.3,
+    "cairo_cover_area_pieces_only_px": 1141388.3,
+    "sliver_px_cairo": 88
+   }
+  },
+  "TR157 front": {
+   "folder": "TR157",
+   "svg": "access-test/lead/references/build-aids/TR157/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers front view outline for Blender.svg",
+   "sha256_svg": "9d5ad197492fb3620386a395bc24941e757679775b89fc93473065184be0b814",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     86.03,
+     2072.783
+    ],
+    "y_range": [
+     246.061,
+     3591.89
+    ],
+    "paths": 2,
+    "pieces": 2,
+    "slivers": 0,
+    "rings_in_svg": 5,
+    "holes_in_svg": 3,
+    "holes_in_json": 3,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 3,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 1447,
+     "share_of_mask_pixels_pct": 0.057,
+     "share_of_all_pixels_pct": 0.01745,
+     "intersection_over_union": 0.999431,
+     "mask_pixels": 2540309,
+     "filled_pixels": 2540658
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2541340.8,
+    "area_svg_rings_px": 2541340.8,
+    "json_polygon_area_px": 2541341.0,
+    "mask_px_at_128": 2540309,
+    "area_all_json_rings_minus_mask_px": 1031.8,
+    "area_svg_rings_minus_mask_px": 1031.8,
+    "area_svg_off_pct": 0.0406,
+    "index_mask_px_at_half_cover": 2540309,
+    "json_mask_pixels": 2540309,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     246,
+     3591
+    ],
+    "mask_first_last": [
+     246,
+     3591
+    ],
+    "curve_first_last": [
+     246.061,
+     3591.89
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2540796,
+     "differ_px": 1737,
+     "only_in_fill_px": 1112,
+     "only_in_mask_px": 625,
+     "overlap": 0.999317,
+     "surplus_px": 487,
+     "differ_largest_clump_px": 33,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1007
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2540796,
+     "differ_px": 1737,
+     "only_in_fill_px": 1112,
+     "only_in_mask_px": 625,
+     "overlap": 0.999317,
+     "surplus_px": 487,
+     "differ_largest_clump_px": 33,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1007
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2540945,
+     "differ_px": 1726,
+     "only_in_fill_px": 1181,
+     "only_in_mask_px": 545,
+     "overlap": 0.999321,
+     "surplus_px": 636,
+     "differ_largest_clump_px": 53,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 896
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2540658,
+     "differ_px": 1447,
+     "only_in_fill_px": 898,
+     "only_in_mask_px": 549,
+     "overlap": 0.999431,
+     "surplus_px": 349,
+     "differ_largest_clump_px": 24,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 866
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2540658,
+     "differ_px": 1447,
+     "only_in_fill_px": 898,
+     "only_in_mask_px": 549,
+     "overlap": 0.999431,
+     "surplus_px": 349,
+     "differ_largest_clump_px": 24,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 866
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2540796,
+     "differ_px": 322,
+     "only_in_fill_px": 230,
+     "only_in_mask_px": 92,
+     "overlap": 0.999873,
+     "surplus_px": 138,
+     "differ_largest_clump_px": 33,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 210
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2540796,
+     "differ_px": 322,
+     "only_in_fill_px": 230,
+     "only_in_mask_px": 92,
+     "overlap": 0.999873,
+     "surplus_px": 138,
+     "differ_largest_clump_px": 33,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 210
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2540945,
+     "differ_px": 321,
+     "only_in_fill_px": 304,
+     "only_in_mask_px": 17,
+     "overlap": 0.999874,
+     "surplus_px": 287,
+     "differ_largest_clump_px": 53,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 100
+    },
+    "cairo_cover_area_all_paths_px": 2541343.7,
+    "cairo_cover_area_pieces_only_px": 2541343.7,
+    "sliver_px_cairo": 0
+   }
+  },
+  "TR157 side": {
+   "folder": "TR157",
+   "svg": "access-test/lead/references/build-aids/TR157/Fantasy RPG Weapon Pack 2 - TR157 Mirror-shard daggers side view outline for Blender.svg",
+   "sha256_svg": "94b2cc70549b7cb8799111915a2d862b9d47481cb76f3ff4951dc97093752cc2",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     418.0,
+     1740.0
+    ],
+    "y_range": [
+     243.0,
+     3594.0
+    ],
+    "paths": 3,
+    "pieces": 2,
+    "slivers": 1,
+    "rings_in_svg": 11,
+    "holes_in_svg": 8,
+    "holes_in_json": 8,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 7,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 293,
+     "share_of_mask_pixels_pct": 0.0272,
+     "share_of_all_pixels_pct": 0.00353,
+     "intersection_over_union": 0.999728,
+     "mask_pixels": 1076008,
+     "filled_pixels": 1076191
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1076193.5,
+    "area_svg_rings_px": 1076193.5,
+    "json_polygon_area_px": 1076193.5,
+    "mask_px_at_128": 1076008,
+    "area_all_json_rings_minus_mask_px": 185.5,
+    "area_svg_rings_minus_mask_px": 185.5,
+    "area_svg_off_pct": 0.0172,
+    "index_mask_px_at_half_cover": 1076008,
+    "json_mask_pixels": 1076008,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     243,
+     3593
+    ],
+    "mask_first_last": [
+     243,
+     3593
+    ],
+    "curve_first_last": [
+     243.0,
+     3594.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1076191,
+     "differ_px": 293,
+     "only_in_fill_px": 238,
+     "only_in_mask_px": 55,
+     "overlap": 0.999728,
+     "surplus_px": 183,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 113
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1076170,
+     "differ_px": 314,
+     "only_in_fill_px": 238,
+     "only_in_mask_px": 76,
+     "overlap": 0.999708,
+     "surplus_px": 162,
+     "differ_largest_clump_px": 21,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 114
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1076596,
+     "differ_px": 698,
+     "only_in_fill_px": 643,
+     "only_in_mask_px": 55,
+     "overlap": 0.999352,
+     "surplus_px": 588,
+     "differ_largest_clump_px": 126,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 217
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1076191,
+     "differ_px": 293,
+     "only_in_fill_px": 238,
+     "only_in_mask_px": 55,
+     "overlap": 0.999728,
+     "surplus_px": 183,
+     "differ_largest_clump_px": 13,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 113
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1076170,
+     "differ_px": 314,
+     "only_in_fill_px": 238,
+     "only_in_mask_px": 76,
+     "overlap": 0.999708,
+     "surplus_px": 162,
+     "differ_largest_clump_px": 21,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 114
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1076191,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1076170,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1076596,
+     "differ_px": 405,
+     "only_in_fill_px": 405,
+     "only_in_mask_px": 0,
+     "overlap": 0.999624,
+     "surplus_px": 405,
+     "differ_largest_clump_px": 126,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 104
+    },
+    "cairo_cover_area_all_paths_px": 1076193.8,
+    "cairo_cover_area_pieces_only_px": 1076173.3,
+    "sliver_px_cairo": 21
+   }
+  },
+  "TR94 front": {
+   "folder": "TR94",
+   "svg": "access-test/lead/references/build-aids/TR94/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet approved picture outline for Blender.svg",
+   "sha256_svg": "8a06fe639150973920fae89fedcf9054889790b839e9dda964c521f92626e716",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     119.708,
+     2041.506
+    ],
+    "y_range": [
+     153.111,
+     3684.688
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings_in_svg": 7,
+    "holes_in_svg": 4,
+    "holes_in_json": 4,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 4,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 990,
+     "share_of_mask_pixels_pct": 0.0412,
+     "share_of_all_pixels_pct": 0.01194,
+     "intersection_over_union": 0.999588,
+     "mask_pixels": 2400985,
+     "filled_pixels": 2401303
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2401519.8,
+    "area_svg_rings_px": 2401519.8,
+    "json_polygon_area_px": 2401519.8,
+    "mask_px_at_128": 2400985,
+    "area_all_json_rings_minus_mask_px": 534.8,
+    "area_svg_rings_minus_mask_px": 534.8,
+    "area_svg_off_pct": 0.0223,
+    "index_mask_px_at_half_cover": 2400985,
+    "json_mask_pixels": 2400985,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3684
+    ],
+    "mask_first_last": [
+     153,
+     3684
+    ],
+    "curve_first_last": [
+     153.111,
+     3684.688
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2401282,
+     "differ_px": 1219,
+     "only_in_fill_px": 758,
+     "only_in_mask_px": 461,
+     "overlap": 0.999492,
+     "surplus_px": 297,
+     "differ_largest_clump_px": 23,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 770
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2401245,
+     "differ_px": 1254,
+     "only_in_fill_px": 757,
+     "only_in_mask_px": 497,
+     "overlap": 0.999478,
+     "surplus_px": 260,
+     "differ_largest_clump_px": 25,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 768
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2401471,
+     "differ_px": 1152,
+     "only_in_fill_px": 819,
+     "only_in_mask_px": 333,
+     "overlap": 0.99952,
+     "surplus_px": 486,
+     "differ_largest_clump_px": 23,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 700
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2401301,
+     "differ_px": 992,
+     "only_in_fill_px": 654,
+     "only_in_mask_px": 338,
+     "overlap": 0.999587,
+     "surplus_px": 316,
+     "differ_largest_clump_px": 23,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 633
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2401260,
+     "differ_px": 1031,
+     "only_in_fill_px": 653,
+     "only_in_mask_px": 378,
+     "overlap": 0.999571,
+     "surplus_px": 275,
+     "differ_largest_clump_px": 25,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 634
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2401282,
+     "differ_px": 249,
+     "only_in_fill_px": 115,
+     "only_in_mask_px": 134,
+     "overlap": 0.999896,
+     "surplus_px": -19,
+     "differ_largest_clump_px": 5,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 193
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2401245,
+     "differ_px": 245,
+     "only_in_fill_px": 115,
+     "only_in_mask_px": 130,
+     "overlap": 0.999898,
+     "surplus_px": -15,
+     "differ_largest_clump_px": 5,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 190
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2401471,
+     "differ_px": 190,
+     "only_in_fill_px": 180,
+     "only_in_mask_px": 10,
+     "overlap": 0.999921,
+     "surplus_px": 170,
+     "differ_largest_clump_px": 6,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 125
+    },
+    "cairo_cover_area_all_paths_px": 2401518.2,
+    "cairo_cover_area_pieces_only_px": 2401480.9,
+    "sliver_px_cairo": 37
+   }
+  },
+  "TR94 strict_front": {
+   "folder": "TR94",
+   "svg": "access-test/lead/references/build-aids/TR94/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet strict front view outline for Blender.svg",
+   "sha256_svg": "a68cf60337baf7a33bcf538b82a8bb725e076c94efec27aa5b9a879f57da685a",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     272.0,
+     1957.0
+    ],
+    "y_range": [
+     152.0,
+     3686.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 18,
+    "holes_in_svg": 16,
+    "holes_in_json": 16,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 16,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 750,
+     "share_of_mask_pixels_pct": 0.0341,
+     "share_of_all_pixels_pct": 0.00904,
+     "intersection_over_union": 0.999659,
+     "mask_pixels": 2197381,
+     "filled_pixels": 2198015
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 2198022.0,
+    "area_svg_rings_px": 2198022.0,
+    "json_polygon_area_px": 2198022.0,
+    "mask_px_at_128": 2197381,
+    "area_all_json_rings_minus_mask_px": 641.0,
+    "area_svg_rings_minus_mask_px": 641.0,
+    "area_svg_off_pct": 0.0292,
+    "index_mask_px_at_half_cover": 2197381,
+    "json_mask_pixels": 2197381,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     152,
+     3685
+    ],
+    "mask_first_last": [
+     152,
+     3685
+    ],
+    "curve_first_last": [
+     152.0,
+     3686.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 2198015,
+     "differ_px": 750,
+     "only_in_fill_px": 692,
+     "only_in_mask_px": 58,
+     "overlap": 0.999659,
+     "surplus_px": 634,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 250
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 2197998,
+     "differ_px": 767,
+     "only_in_fill_px": 692,
+     "only_in_mask_px": 75,
+     "overlap": 0.999651,
+     "surplus_px": 617,
+     "differ_largest_clump_px": 17,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 251
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 2198295,
+     "differ_px": 1030,
+     "only_in_fill_px": 972,
+     "only_in_mask_px": 58,
+     "overlap": 0.999531,
+     "surplus_px": 914,
+     "differ_largest_clump_px": 25,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 364
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 2198015,
+     "differ_px": 750,
+     "only_in_fill_px": 692,
+     "only_in_mask_px": 58,
+     "overlap": 0.999659,
+     "surplus_px": 634,
+     "differ_largest_clump_px": 12,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 250
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 2197998,
+     "differ_px": 767,
+     "only_in_fill_px": 692,
+     "only_in_mask_px": 75,
+     "overlap": 0.999651,
+     "surplus_px": 617,
+     "differ_largest_clump_px": 17,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 251
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 2198015,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 2197998,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 2198295,
+     "differ_px": 280,
+     "only_in_fill_px": 280,
+     "only_in_mask_px": 0,
+     "overlap": 0.999873,
+     "surplus_px": 280,
+     "differ_largest_clump_px": 25,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 115
+    },
+    "cairo_cover_area_all_paths_px": 2198022.2,
+    "cairo_cover_area_pieces_only_px": 2198005.7,
+    "sliver_px_cairo": 17
+   }
+  },
+  "TR94 side": {
+   "folder": "TR94",
+   "svg": "access-test/lead/references/build-aids/TR94/Fantasy RPG Weapon Pack 2 - TR94 Strongman's great mallet side view outline for Blender.svg",
+   "sha256_svg": "900b58ce1e57ad0b28be09e41cc9f1db5b565c317b094ca32febd84897187e7f",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     487.0,
+     1679.0
+    ],
+    "y_range": [
+     150.0,
+     3690.0
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings_in_svg": 18,
+    "holes_in_svg": 15,
+    "holes_in_json": 15,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 15,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 584,
+     "share_of_mask_pixels_pct": 0.0392,
+     "share_of_all_pixels_pct": 0.00704,
+     "intersection_over_union": 0.999609,
+     "mask_pixels": 1491203,
+     "filled_pixels": 1491635
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1491641.0,
+    "area_svg_rings_px": 1491641.0,
+    "json_polygon_area_px": 1491641.0,
+    "mask_px_at_128": 1491203,
+    "area_all_json_rings_minus_mask_px": 438.0,
+    "area_svg_rings_minus_mask_px": 438.0,
+    "area_svg_off_pct": 0.0294,
+    "index_mask_px_at_half_cover": 1491203,
+    "json_mask_pixels": 1491203,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     150,
+     3689
+    ],
+    "mask_first_last": [
+     150,
+     3689
+    ],
+    "curve_first_last": [
+     150.0,
+     3690.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1491635,
+     "differ_px": 584,
+     "only_in_fill_px": 508,
+     "only_in_mask_px": 76,
+     "overlap": 0.999609,
+     "surplus_px": 432,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 198
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1491605,
+     "differ_px": 614,
+     "only_in_fill_px": 508,
+     "only_in_mask_px": 106,
+     "overlap": 0.999588,
+     "surplus_px": 402,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 199
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1491990,
+     "differ_px": 939,
+     "only_in_fill_px": 863,
+     "only_in_mask_px": 76,
+     "overlap": 0.999371,
+     "surplus_px": 787,
+     "differ_largest_clump_px": 19,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 321
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1491635,
+     "differ_px": 584,
+     "only_in_fill_px": 508,
+     "only_in_mask_px": 76,
+     "overlap": 0.999609,
+     "surplus_px": 432,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 198
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1491605,
+     "differ_px": 614,
+     "only_in_fill_px": 508,
+     "only_in_mask_px": 106,
+     "overlap": 0.999588,
+     "surplus_px": 402,
+     "differ_largest_clump_px": 18,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 199
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1491635,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1491605,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1491990,
+     "differ_px": 355,
+     "only_in_fill_px": 355,
+     "only_in_mask_px": 0,
+     "overlap": 0.999762,
+     "surplus_px": 355,
+     "differ_largest_clump_px": 19,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 124
+    },
+    "cairo_cover_area_all_paths_px": 1491641.0,
+    "cairo_cover_area_pieces_only_px": 1491611.9,
+    "sliver_px_cairo": 30
+   }
+  },
+  "TR54 front": {
+   "folder": "TR54",
+   "svg": "access-test/lead/references/build-aids/TR54/Fantasy RPG Weapon Pack 2 - TR54 Masked sabre front view outline for Blender.svg",
+   "sha256_svg": "9aced481a270e51fceb46837ca83d859a8075ef7fc5de0284385e4e1a1ad42c4",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     533.046,
+     1626.386
+    ],
+    "y_range": [
+     153.117,
+     3688.583
+    ],
+    "paths": 3,
+    "pieces": 1,
+    "slivers": 2,
+    "rings_in_svg": 8,
+    "holes_in_svg": 5,
+    "holes_in_json": 5,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 1,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 2092,
+     "share_of_mask_pixels_pct": 0.1135,
+     "share_of_all_pixels_pct": 0.02522,
+     "intersection_over_union": 0.998866,
+     "mask_pixels": 1843927,
+     "filled_pixels": 1844333
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1844880.5,
+    "area_svg_rings_px": 1844880.5,
+    "json_polygon_area_px": 1844880.7,
+    "mask_px_at_128": 1843927,
+    "area_all_json_rings_minus_mask_px": 953.5,
+    "area_svg_rings_minus_mask_px": 953.5,
+    "area_svg_off_pct": 0.0517,
+    "index_mask_px_at_half_cover": 1843927,
+    "json_mask_pixels": 1843927,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3688
+    ],
+    "mask_first_last": [
+     153,
+     3688
+    ],
+    "curve_first_last": [
+     153.117,
+     3688.583
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 3,
+     "stroke to none": 3,
+     "paths": 3
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1844543,
+     "differ_px": 2882,
+     "only_in_fill_px": 1749,
+     "only_in_mask_px": 1133,
+     "overlap": 0.998439,
+     "surplus_px": 616,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1925
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1844481,
+     "differ_px": 2944,
+     "only_in_fill_px": 1749,
+     "only_in_mask_px": 1195,
+     "overlap": 0.998405,
+     "surplus_px": 554,
+     "differ_largest_clump_px": 40,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1925
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1844648,
+     "differ_px": 2437,
+     "only_in_fill_px": 1579,
+     "only_in_mask_px": 858,
+     "overlap": 0.998679,
+     "surplus_px": 721,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1599
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1844333,
+     "differ_px": 2092,
+     "only_in_fill_px": 1249,
+     "only_in_mask_px": 843,
+     "overlap": 0.998866,
+     "surplus_px": 406,
+     "differ_largest_clump_px": 27,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1441
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1844266,
+     "differ_px": 2159,
+     "only_in_fill_px": 1249,
+     "only_in_mask_px": 910,
+     "overlap": 0.99883,
+     "surplus_px": 339,
+     "differ_largest_clump_px": 38,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1443
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1844543,
+     "differ_px": 826,
+     "only_in_fill_px": 518,
+     "only_in_mask_px": 308,
+     "overlap": 0.999552,
+     "surplus_px": 210,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 659
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1844481,
+     "differ_px": 821,
+     "only_in_fill_px": 518,
+     "only_in_mask_px": 303,
+     "overlap": 0.999555,
+     "surplus_px": 215,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 658
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1844648,
+     "differ_px": 379,
+     "only_in_fill_px": 347,
+     "only_in_mask_px": 32,
+     "overlap": 0.999795,
+     "surplus_px": 315,
+     "differ_largest_clump_px": 14,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 257
+    },
+    "cairo_cover_area_all_paths_px": 1844881.4,
+    "cairo_cover_area_pieces_only_px": 1844818.8,
+    "sliver_px_cairo": 62
+   }
+  },
+  "TR54 side": {
+   "folder": "TR54",
+   "svg": "access-test/lead/references/build-aids/TR54/Fantasy RPG Weapon Pack 2 - TR54 Masked sabre side view outline for Blender.svg",
+   "sha256_svg": "1125475c9e894dd91aa06e18aeb0828dddc12d997b18d2866c0eac68a607da54",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     837.0,
+     1413.0
+    ],
+    "y_range": [
+     152.0,
+     3689.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 8,
+    "holes_in_svg": 6,
+    "holes_in_json": 6,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 5,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 474,
+     "share_of_mask_pixels_pct": 0.0666,
+     "share_of_all_pixels_pct": 0.00571,
+     "intersection_over_union": 0.999334,
+     "mask_pixels": 711522,
+     "filled_pixels": 711814
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 711816.0,
+    "area_svg_rings_px": 711816.0,
+    "json_polygon_area_px": 711816.0,
+    "mask_px_at_128": 711522,
+    "area_all_json_rings_minus_mask_px": 294.0,
+    "area_svg_rings_minus_mask_px": 294.0,
+    "area_svg_off_pct": 0.0413,
+    "index_mask_px_at_half_cover": 711522,
+    "json_mask_pixels": 711522,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     152,
+     3688
+    ],
+    "mask_first_last": [
+     152,
+     3688
+    ],
+    "curve_first_last": [
+     152.0,
+     3689.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 711815,
+     "differ_px": 475,
+     "only_in_fill_px": 384,
+     "only_in_mask_px": 91,
+     "overlap": 0.999333,
+     "surplus_px": 293,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 213
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 711800,
+     "differ_px": 490,
+     "only_in_fill_px": 384,
+     "only_in_mask_px": 106,
+     "overlap": 0.999312,
+     "surplus_px": 278,
+     "differ_largest_clump_px": 15,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 214
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 712234,
+     "differ_px": 894,
+     "only_in_fill_px": 803,
+     "only_in_mask_px": 91,
+     "overlap": 0.998745,
+     "surplus_px": 712,
+     "differ_largest_clump_px": 33,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 386
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 711814,
+     "differ_px": 474,
+     "only_in_fill_px": 383,
+     "only_in_mask_px": 91,
+     "overlap": 0.999334,
+     "surplus_px": 292,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 212
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 711799,
+     "differ_px": 489,
+     "only_in_fill_px": 383,
+     "only_in_mask_px": 106,
+     "overlap": 0.999313,
+     "surplus_px": 277,
+     "differ_largest_clump_px": 15,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 213
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 711815,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 711800,
+     "differ_px": 1,
+     "only_in_fill_px": 1,
+     "only_in_mask_px": 0,
+     "overlap": 0.999999,
+     "surplus_px": 1,
+     "differ_largest_clump_px": 1,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 1
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 712234,
+     "differ_px": 420,
+     "only_in_fill_px": 420,
+     "only_in_mask_px": 0,
+     "overlap": 0.99941,
+     "surplus_px": 420,
+     "differ_largest_clump_px": 33,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 176
+    },
+    "cairo_cover_area_all_paths_px": 711816.4,
+    "cairo_cover_area_pieces_only_px": 711801.9,
+    "sliver_px_cairo": 15
+   }
+  },
+  "BD195 front": {
+   "folder": "not-approved/BD195",
+   "svg": "access-test/lead/references/build-aids/not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff front view (not approved) outline for Blender.svg",
+   "sha256_svg": "276e2d8b00cc04b7f823e10f58bd74ab0a0491b14d675aa13d2c7b98d2c54605",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     167.398,
+     1992.192
+    ],
+    "y_range": [
+     152.684,
+     3684.901
+    ],
+    "paths": 4,
+    "pieces": 1,
+    "slivers": 3,
+    "rings_in_svg": 24,
+    "holes_in_svg": 20,
+    "holes_in_json": 20,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 10,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 3799,
+     "share_of_mask_pixels_pct": 0.2226,
+     "share_of_all_pixels_pct": 0.0458,
+     "intersection_over_union": 0.997777,
+     "mask_pixels": 1706350,
+     "filled_pixels": 1707979
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 1708885.3,
+    "area_svg_rings_px": 1708885.3,
+    "json_polygon_area_px": 1708884.8,
+    "mask_px_at_128": 1706350,
+    "area_all_json_rings_minus_mask_px": 2535.3,
+    "area_svg_rings_minus_mask_px": 2535.3,
+    "area_svg_off_pct": 0.1486,
+    "index_mask_px_at_half_cover": 1706350,
+    "json_mask_pixels": 1706350,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     153,
+     3684
+    ],
+    "mask_first_last": [
+     153,
+     3684
+    ],
+    "curve_first_last": [
+     152.684,
+     3684.901
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 4,
+     "stroke to none": 4,
+     "paths": 4
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 1708102,
+     "differ_px": 4720,
+     "only_in_fill_px": 3236,
+     "only_in_mask_px": 1484,
+     "overlap": 0.997239,
+     "surplus_px": 1752,
+     "differ_largest_clump_px": 85,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2321
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 1708031,
+     "differ_px": 4791,
+     "only_in_fill_px": 3236,
+     "only_in_mask_px": 1555,
+     "overlap": 0.997198,
+     "surplus_px": 1681,
+     "differ_largest_clump_px": 91,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2317
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 1708819,
+     "differ_px": 4631,
+     "only_in_fill_px": 3550,
+     "only_in_mask_px": 1081,
+     "overlap": 0.997292,
+     "surplus_px": 2469,
+     "differ_largest_clump_px": 98,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 2114
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 1707978,
+     "differ_px": 3798,
+     "only_in_fill_px": 2713,
+     "only_in_mask_px": 1085,
+     "overlap": 0.997778,
+     "surplus_px": 1628,
+     "differ_largest_clump_px": 65,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1996
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 1707796,
+     "differ_px": 3980,
+     "only_in_fill_px": 2713,
+     "only_in_mask_px": 1267,
+     "overlap": 0.997671,
+     "surplus_px": 1446,
+     "differ_largest_clump_px": 91,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 1999
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 1708102,
+     "differ_px": 992,
+     "only_in_fill_px": 558,
+     "only_in_mask_px": 434,
+     "overlap": 0.999419,
+     "surplus_px": 124,
+     "differ_largest_clump_px": 85,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 491
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 1708031,
+     "differ_px": 881,
+     "only_in_fill_px": 558,
+     "only_in_mask_px": 323,
+     "overlap": 0.999484,
+     "surplus_px": 235,
+     "differ_largest_clump_px": 85,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 484
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 1708819,
+     "differ_px": 947,
+     "only_in_fill_px": 894,
+     "only_in_mask_px": 53,
+     "overlap": 0.999446,
+     "surplus_px": 841,
+     "differ_largest_clump_px": 98,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 311
+    },
+    "cairo_cover_area_all_paths_px": 1708886.7,
+    "cairo_cover_area_pieces_only_px": 1708812.6,
+    "sliver_px_cairo": 71
+   }
+  },
+  "BD195 side": {
+   "folder": "not-approved/BD195",
+   "svg": "access-test/lead/references/build-aids/not-approved/BD195/Fantasy RPG Weapon Pack 2 - BD195 Eclipse staff side view outline for Blender.svg",
+   "sha256_svg": "1d5bfebbd5b220f4067b7b14537d5f42315415bd764bea818b19e22801a1f1d6",
+   "frame": [
+    2160,
+    3840
+   ],
+   "A": {
+    "svg_attributes": {
+     "fill": [
+      "none"
+     ],
+     "stroke": [
+      "#00a000"
+     ],
+     "fill_rule": [
+      "evenodd"
+     ]
+    },
+    "x_range": [
+     989.0,
+     1169.0
+    ],
+    "y_range": [
+     151.0,
+     3688.0
+    ],
+    "paths": 2,
+    "pieces": 1,
+    "slivers": 1,
+    "rings_in_svg": 8,
+    "holes_in_svg": 6,
+    "holes_in_json": 6,
+    "holes_flagged_slit_in_json": 0,
+    "slit_holes_left_out_of_svg_counted": 0,
+    "slit_holes_left_out_area_px_counted": 0,
+    "json_thin_slit_holes": 5,
+    "json_slit_holes_written_to_svg": null,
+    "json_svg_as_written": null,
+    "json_svg_as_written_fill": null,
+    "json_fill_all_rings": {
+     "times": 1,
+     "raster": [
+      2160,
+      3840
+     ],
+     "pixels_that_differ": 318,
+     "share_of_mask_pixels_pct": 0.1035,
+     "share_of_all_pixels_pct": 0.00383,
+     "intersection_over_union": 0.998965,
+     "mask_pixels": 307194,
+     "filled_pixels": 307258
+    },
+    "largest_coordinate_difference_svg_json": 0.0,
+    "area_all_json_rings_px": 307260.0,
+    "area_svg_rings_px": 307260.0,
+    "json_polygon_area_px": 307260.0,
+    "mask_px_at_128": 307194,
+    "area_all_json_rings_minus_mask_px": 66.0,
+    "area_svg_rings_minus_mask_px": 66.0,
+    "area_svg_off_pct": 0.0215,
+    "index_mask_px_at_half_cover": 307194,
+    "json_mask_pixels": 307194,
+    "svg_comment_says_left_out": null,
+    "weapon_ends_index": [
+     151,
+     3687
+    ],
+    "mask_first_last": [
+     151,
+     3687
+    ],
+    "curve_first_last": [
+     151.0,
+     3688.0
+    ],
+    "bad": []
+   },
+   "B": {
+    "copies_changed": {
+     "fill none to white": 2,
+     "stroke to none": 2,
+     "paths": 2
+    },
+    "grey_levels_crisp": [
+     0,
+     255
+    ],
+    "cairo_all_paths_vs_mask": {
+     "filled_px": 307258,
+     "differ_px": 318,
+     "only_in_fill_px": 191,
+     "only_in_mask_px": 127,
+     "overlap": 0.998965,
+     "surplus_px": 64,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 117
+    },
+    "cairo_pieces_only_vs_mask": {
+     "filled_px": 307239,
+     "differ_px": 337,
+     "only_in_fill_px": 191,
+     "only_in_mask_px": 146,
+     "overlap": 0.998904,
+     "surplus_px": 45,
+     "differ_largest_clump_px": 19,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 118
+    },
+    "cairo_crisp_all_paths_vs_mask": {
+     "filled_px": 307529,
+     "differ_px": 589,
+     "only_in_fill_px": 462,
+     "only_in_mask_px": 127,
+     "overlap": 0.998086,
+     "surplus_px": 335,
+     "differ_largest_clump_px": 34,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 196
+    },
+    "own_fill_all_paths_vs_mask": {
+     "filled_px": 307258,
+     "differ_px": 318,
+     "only_in_fill_px": 191,
+     "only_in_mask_px": 127,
+     "overlap": 0.998965,
+     "surplus_px": 64,
+     "differ_largest_clump_px": 10,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 117
+    },
+    "own_fill_pieces_only_vs_mask": {
+     "filled_px": 307239,
+     "differ_px": 337,
+     "only_in_fill_px": 191,
+     "only_in_mask_px": 146,
+     "overlap": 0.998904,
+     "surplus_px": 45,
+     "differ_largest_clump_px": 19,
+     "differ_deepest_px": 1.4,
+     "differ_clumps": 118
+    },
+    "cairo_all_paths_vs_own_fill": {
+     "filled_px": 307258,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_pieces_only_vs_own_fill": {
+     "filled_px": 307239,
+     "differ_px": 0,
+     "only_in_fill_px": 0,
+     "only_in_mask_px": 0,
+     "overlap": 1.0,
+     "surplus_px": 0,
+     "differ_largest_clump_px": 0,
+     "differ_deepest_px": 0.0,
+     "differ_clumps": 0
+    },
+    "cairo_crisp_all_paths_vs_own_fill": {
+     "filled_px": 307529,
+     "differ_px": 271,
+     "only_in_fill_px": 271,
+     "only_in_mask_px": 0,
+     "overlap": 0.999119,
+     "surplus_px": 271,
+     "differ_largest_clump_px": 34,
+     "differ_deepest_px": 1.0,
+     "differ_clumps": 80
+    },
+    "cairo_cover_area_all_paths_px": 307259.9,
+    "cairo_cover_area_pieces_only_px": 307241.4,
+    "sliver_px_cairo": 19
+   }
+  }
+ },
+ "findings": [
+  {
+   "w": 2,
+   "view": "SW187 front",
+   "what": "outline files",
+   "bad": [
+    "JSON polygon_area_px 1268841.4, all rings of the JSON give 1268840.8"
+   ]
+  }
+ ]
+}

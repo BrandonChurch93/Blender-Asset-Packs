@@ -1,0 +1,138 @@
+{
+ "SW184": {
+  "removed_at_half_cover_frame_px": 11,
+  "added_at_half_cover_frame_px": 2646,
+  "added_farthest_from_open_px": 3.6,
+  "largest_drop_levels": 13.0,
+  "px_dropping_more_than_8_levels": 5,
+  "notes_say": "nothing removed, 2,647 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 6; intersection over union with the approved outline 0.9983"
+ },
+ "SW190": {
+  "removed_at_half_cover_frame_px": 19,
+  "added_at_half_cover_frame_px": 7617,
+  "added_farthest_from_open_px": 2.8,
+  "largest_drop_levels": 12.0,
+  "px_dropping_more_than_8_levels": 5,
+  "notes_say": "nothing removed, 7,519 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 16; intersection over union with the approved outline 0.9965"
+ },
+ "SW218": {
+  "removed_at_half_cover_frame_px": 35,
+  "added_at_half_cover_frame_px": 5306,
+  "added_farthest_from_open_px": 2.2,
+  "largest_drop_levels": 23.0,
+  "px_dropping_more_than_8_levels": 33,
+  "notes_say": "nothing removed, 5,239 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 3; intersection over union with the approved outline 0.9963"
+ },
+ "SW127": {
+  "removed_at_half_cover_frame_px": 7,
+  "added_at_half_cover_frame_px": 2217,
+  "added_farthest_from_open_px": 4.0,
+  "largest_drop_levels": 18.0,
+  "px_dropping_more_than_8_levels": 7,
+  "notes_say": "nothing removed, 2,172 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 3; intersection over union with the approved outline 0.9985"
+ },
+ "SW187": {
+  "removed_at_half_cover_frame_px": 12,
+  "added_at_half_cover_frame_px": 3680,
+  "added_farthest_from_open_px": 1.4,
+  "largest_drop_levels": 16.0,
+  "px_dropping_more_than_8_levels": 30,
+  "notes_say": "nothing removed, 3,652 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 6; intersection over union with the approved outline 0.9971"
+ },
+ "SW216": {
+  "removed_at_half_cover_frame_px": 12,
+  "added_at_half_cover_frame_px": 1353,
+  "added_farthest_from_open_px": 1.4,
+  "largest_drop_levels": 18.0,
+  "px_dropping_more_than_8_levels": 12,
+  "notes_say": "nothing removed, 1,343 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 3; intersection over union with the approved outline 0.9993"
+ },
+ "BD191": {
+  "removed_at_half_cover_frame_px": 8,
+  "added_at_half_cover_frame_px": 1381,
+  "added_farthest_from_open_px": 2.0,
+  "largest_drop_levels": 13.0,
+  "px_dropping_more_than_8_levels": 5,
+  "notes_say": "nothing removed, 1,385 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 0; intersection over union with the approved outline 0.9994"
+ },
+ "BD197": {
+  "removed_at_half_cover_frame_px": 18,
+  "added_at_half_cover_frame_px": 5086,
+  "added_farthest_from_open_px": 2.2,
+  "largest_drop_levels": 13.0,
+  "px_dropping_more_than_8_levels": 27,
+  "notes_say": "nothing removed, 5,023 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 1; intersection over union with the approved outline 0.9978"
+ },
+ "BD201": {
+  "removed_at_half_cover_frame_px": 28,
+  "added_at_half_cover_frame_px": 3362,
+  "added_farthest_from_open_px": 2.0,
+  "largest_drop_levels": 15.0,
+  "px_dropping_more_than_8_levels": 53,
+  "notes_say": "nothing removed, 3,316 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 1; intersection over union with the approved outline 0.9985"
+ },
+ "BD77": {
+  "removed_at_half_cover_frame_px": 11,
+  "added_at_half_cover_frame_px": 3957,
+  "added_farthest_from_open_px": 3.0,
+  "largest_drop_levels": 14.0,
+  "px_dropping_more_than_8_levels": 11,
+  "notes_say": "nothing removed, 3,926 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 4; intersection over union with the approved outline 0.9970"
+ },
+ "BD140": {
+  "removed_at_half_cover_frame_px": 7,
+  "added_at_half_cover_frame_px": 3850,
+  "added_farthest_from_open_px": 2.0,
+  "largest_drop_levels": 14.0,
+  "px_dropping_more_than_8_levels": 29,
+  "notes_say": "nothing removed, 3,877 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 2; intersection over union with the approved outline 0.9956"
+ },
+ "TR251": {
+  "removed_at_half_cover_frame_px": 17,
+  "added_at_half_cover_frame_px": 3749,
+  "added_farthest_from_open_px": 2.0,
+  "largest_drop_levels": 22.0,
+  "px_dropping_more_than_8_levels": 29,
+  "notes_say": "nothing removed, 3,728 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 0; intersection over union with the approved outline 0.9984"
+ },
+ "TR287": {
+  "removed_at_half_cover_frame_px": 19,
+  "added_at_half_cover_frame_px": 4272,
+  "added_farthest_from_open_px": 2.2,
+  "largest_drop_levels": 17.0,
+  "px_dropping_more_than_8_levels": 17,
+  "notes_say": "nothing removed, 4,256 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 9; intersection over union with the approved outline 0.9980"
+ },
+ "TR284": {
+  "removed_at_half_cover_frame_px": 16,
+  "added_at_half_cover_frame_px": 3082,
+  "added_farthest_from_open_px": 2.0,
+  "largest_drop_levels": 13.0,
+  "px_dropping_more_than_8_levels": 19,
+  "notes_say": "nothing removed, 3,044 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 5; intersection over union with the approved outline 0.9979"
+ },
+ "TR157": {
+  "removed_at_half_cover_frame_px": 11,
+  "added_at_half_cover_frame_px": 1255,
+  "added_farthest_from_open_px": 2.0,
+  "largest_drop_levels": 12.0,
+  "px_dropping_more_than_8_levels": 6,
+  "notes_say": "nothing removed, 1,250 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 1; intersection over union with the approved outline 0.9995"
+ },
+ "TR94": {
+  "removed_at_half_cover_frame_px": 4,
+  "added_at_half_cover_frame_px": 1073,
+  "added_farthest_from_open_px": 2.0,
+  "largest_drop_levels": 9.0,
+  "px_dropping_more_than_8_levels": 1,
+  "notes_say": "nothing removed, 1,087 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 9; intersection over union with the approved outline 0.9995"
+ },
+ "TR54": {
+  "removed_at_half_cover_frame_px": 8,
+  "added_at_half_cover_frame_px": 2306,
+  "added_farthest_from_open_px": 1.4,
+  "largest_drop_levels": 15.0,
+  "px_dropping_more_than_8_levels": 10,
+  "notes_say": "nothing removed, 2,323 frame pixels added at half cover, none more than 1 frame pixel outside; pinholes 0, specks 3; intersection over union with the approved outline 0.9987"
+ }
+}

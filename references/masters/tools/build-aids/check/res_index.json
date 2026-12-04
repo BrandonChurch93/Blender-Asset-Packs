@@ -1,0 +1,195 @@
+{
+ "part": "index",
+ "results": {
+  "SW184": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "S1",
+   "set": "Sweetheart",
+   "gate_first_words": "PASS: 6 landmarks, largest row offset +0"
+  },
+  "SW190": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "S2",
+   "set": "Sweetheart",
+   "gate_first_words": "PASS: 9 landmarks, largest row offset -0"
+  },
+  "SW218": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "S3",
+   "set": "Sweetheart",
+   "gate_first_words": "PASS: 7 landmarks, largest row offset -0"
+  },
+  "SW127": {
+   "files": 19,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "S4",
+   "set": "Sweetheart",
+   "gate_first_words": "PASS: 7 landmarks, largest row offset -0"
+  },
+  "SW187": {
+   "files": 19,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "S6",
+   "set": "Sweetheart",
+   "gate_first_words": "PASS: 6 landmarks, largest row offset 0."
+  },
+  "SW216": {
+   "files": 19,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "S7",
+   "set": "Sweetheart",
+   "gate_first_words": "NOT PASSED: 2 of 5 landmarks fail, the c"
+  },
+  "BD191": {
+   "files": 24,
+   "views": [
+    "front",
+    "strict_front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "B2",
+   "set": "Bardic",
+   "gate_first_words": "PASS, twice. Strict front against the ap"
+  },
+  "BD197": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "B3",
+   "set": "Bardic",
+   "gate_first_words": "PASS: 7 landmarks, largest row offset +0"
+  },
+  "BD201": {
+   "files": 20,
+   "views": [
+    "front",
+    "top"
+   ],
+   "bad": [],
+   "slot": "B4",
+   "set": "Bardic",
+   "gate_first_words": "NOT PASSED: 3 of 6 landmarks are off by "
+  },
+  "BD77": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "B5",
+   "set": "Bardic",
+   "gate_first_words": "NOT PASSED: 1 of 9 landmarks fails, the "
+  },
+  "BD140": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "B6",
+   "set": "Bardic",
+   "gate_first_words": "NOT PASSED: 1 of 7 landmarks fails, the "
+  },
+  "TR251": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "T1",
+   "set": "Trickster",
+   "gate_first_words": "PASS: 9 landmarks, largest row offset +0"
+  },
+  "TR287": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "T2",
+   "set": "Trickster",
+   "gate_first_words": "PASS: 10 landmarks, largest row offset -"
+  },
+  "TR284": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "T3",
+   "set": "Trickster",
+   "gate_first_words": "NOT PASSED: 2 of 11 landmarks fail, the "
+  },
+  "TR157": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "T4",
+   "set": "Trickster",
+   "gate_first_words": "PASS, each dagger on its own: 9 landmark"
+  },
+  "TR94": {
+   "files": 24,
+   "views": [
+    "front",
+    "strict_front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "T5",
+   "set": "Trickster",
+   "gate_first_words": "PASS, twice. Strict front against the ap"
+  },
+  "TR54": {
+   "files": 20,
+   "views": [
+    "front",
+    "side"
+   ],
+   "bad": [],
+   "slot": "T6",
+   "set": "Trickster",
+   "gate_first_words": "PASS: 9 landmarks, largest row offset -0"
+  }
+ },
+ "findings": []
+}

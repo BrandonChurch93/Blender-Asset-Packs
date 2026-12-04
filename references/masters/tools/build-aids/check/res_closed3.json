@@ -1,0 +1,98 @@
+{
+ "TR54": {
+  "size": [
+   3600,
+   6400
+  ],
+  "px_closed_lower_than_plain": 54461,
+  "px_closed_higher_than_plain": 111421,
+  "px_same": 22874118,
+  "px_plain_under_128_closed_128_up": 7299,
+  "px_plain_128_up_closed_under_128": 896,
+  "px_plain_0_closed_over_0": 448,
+  "plain_px_at_128": 5122114,
+  "closed_px_at_128": 5128517,
+  "largest_lowering_levels": 131,
+  "raised_clumps": 11275,
+  "largest_raised_clumps_x_y_w_h_px": [
+   [
+    2639,
+    1444,
+    30,
+    657,
+    2804
+   ],
+   [
+    2508,
+    2654,
+    63,
+    568,
+    1908
+   ],
+   [
+    2573,
+    2178,
+    71,
+    458,
+    1270
+   ],
+   [
+    1257,
+    686,
+    281,
+    149,
+    1224
+   ],
+   [
+    1466,
+    4443,
+    141,
+    215,
+    1102
+   ],
+   [
+    2044,
+    6019,
+    158,
+    123,
+    999
+   ],
+   [
+    2033,
+    5788,
+    139,
+    163,
+    994
+   ],
+   [
+    1474,
+    3290,
+    43,
+    156,
+    989
+   ]
+  ],
+  "raised_box_x0_y0_x1_y1": [
+   883,
+   254,
+   2714,
+   6151
+  ],
+  "frame_px_added_at_half_cover": 2306,
+  "frame_px_removed_at_half_cover": 8,
+  "measures_closed_mask": {
+   "file": "Fantasy RPG Weapon Pack 2 - TR54 Masked sabre front view outline mask closed for tracing - 3600x6400.png",
+   "pinholes_before_after": [
+    482,
+    0
+   ],
+   "specks_before_after": [
+    71,
+    3
+   ],
+   "frame_px_added_at_half_level": 2323,
+   "frame_px_removed": 0,
+   "iou_with_approved_outline": 0.998742
+  }
+ }
+}
