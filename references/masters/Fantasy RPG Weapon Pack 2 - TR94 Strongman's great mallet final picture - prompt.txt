@@ -1,22 +1,27 @@
 Fantasy RPG Weapon Pack 2 - T5 TR94 Strongman's great mallet - prompt for the final picture
 
-Written December 3, 2026, 4:34 PM Mountain Time by masters.py.
+Written December 3, 2026, 5:26 PM Mountain Time by masters.py.
 
 Picture model: nano_banana_pro (the model the close-ups were made with).
 Source: references/drafts/round-5/clean/TR94 - Strongman's great mallet close-up sheet.jpg
 Base: the source cut from its ground, set on flat grey RGB [110, 110, 112], enlarged 1.364 times to fill 92% of the 2160x3840 frame. No picture model in this step.
-Sections: 6, each 1440x1080 px of the frame, rendered at 2400x1792 with the one prompt below and joined.
+Sections: 7, all rendered with the one prompt below and joined. section 1: 1440x1080 px of the frame, rendered at 2400x1792; section 2: 1440x1080 px of the frame, rendered at 2400x1792; section 3: 1440x1080 px of the frame, rendered at 2400x1792; section 4: 1440x1080 px of the frame, rendered at 2400x1792; section 5: 1440x1080 px of the frame, rendered at 2400x1792; section 6: 1440x1080 px of the frame, rendered at 2400x1792; section 7: 640x480 px of the frame, rendered at 2400x1792 (a closer section of one part, set over the joined rows).
 
 Prompt, the same for every section (image 1 is the section cut from the base):
 
-Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+Image 1 is a close crop from a 3D render of one fantasy weapon on a plain grey background. Render image 1 again at higher resolution and fidelity: the exact same picture, with the same framing edge to edge, made pin-sharp. Keep every shape, part, position, material, colour and brightness exactly as in image 1: dark parts stay dark, steel stays steel, brass stays brass, wood keeps its colour, and plain surfaces stay plain. Do not add ornaments, engraving, patterns, gems or parts that are not in image 1, and do not remove or move any. Only resolve what is already there more finely: crisp edges and bevels, clean engraved lines, fine true-to-material surface grain, accurate reflections, as a finished 3D game model in a high-end real-time engine render; not a drawing, no ink outlines. Effects are switched off: no sparkles, flares, smoke, mist, light rays or loose particles; glow comes only from the parts that already glow, and those parts keep exactly the colour and brightness they have in image 1. The gold collar is smooth, clean polished metal with soft reflections, exactly as in image 1, with no scratches, pits or brush lines; the purple grip is velvet cloth, not leather. Background: the plain, flat, even mid-grey of image 1, unchanged, no gradient, no floor, no shadow. No text, letters, numbers, logos or watermarks. No characters, hands, stands or props.
+
+The weapon's own sentence in that prompt: "The gold collar is smooth, clean polished metal with soft reflections, exactly as in image 1, with no scratches, pits or brush lines; the purple grip is velvet cloth, not leather."
+
+Until 5:16 PM Mountain Time the prompt had no own sentence for this weapon. It was changed after a misreading came back in the takes. Takes rendered with that wording: TR94_s1_t1.png, TR94_s2_t1.png, TR94_s3_t1.png, TR94_s4_t1.png, TR94_s4_t2.png, TR94_s4_t3.png, TR94_s5_t1.png, TR94_s5_t2.png, TR94_s5_t3.png, TR94_s6_t1.png, TR94_s7_t1.png, TR94_s7_t2.png.
 
 Sections used (the truest take of each; MEASURED against the base):
   section 1: row 1, column 1, at x 58 y 93; TR94_s1_t1.png, 1 take(s) rendered; fit 1.000, colour drift 4.1, changed 0.00%
   section 2: row 1, column 2, at x 662 y 93; TR94_s2_t1.png, 1 take(s) rendered; fit 0.997, colour drift 5.8, changed 0.07%
   section 3: row 2, column 1, at x 87 y 951; TR94_s3_t1.png, 1 take(s) rendered; fit 0.998, colour drift 4.9, changed 0.00%
-  section 4: row 2, column 2, at x 639 y 951; TR94_s4_t2.png, 3 take(s) rendered; fit 0.991, colour drift 7.1, changed 0.00%; base pixels kept where it changed
+  section 4: row 2, column 2, at x 639 y 951; TR94_s4_t2.png, 3 take(s) rendered; fit 0.991, colour drift 7.1, changed 0.00%
   section 5: row 3, column 1, at x 370 y 1808; TR94_s5_t1.png, 3 take(s) rendered; fit 0.984, colour drift 8.7, changed 0.46%; base pixels kept where it changed
   section 6: row 4, column 1, at x 372 y 2666; TR94_s6_t1.png, 1 take(s) rendered; fit 0.998, colour drift 3.6, changed 0.00%
+  section 7: set over the joined rows, at x 770 y 2370; TR94_s7_t3.png, 3 take(s) rendered; fit 0.988, colour drift 4.7, changed 0.00%
 
-Joined picture (MEASURED): outline match with the close-up 99.7%, sharpness 1.44 times the enlarged close-up, ground exactly flat: True.
+Joined picture (MEASURED): outline match with the close-up 99.8%, sharpness 1.43 times the enlarged close-up, ground exactly flat: True.
