@@ -6,7 +6,20 @@ A picking tool for the film's backgrounds. Brandon asked for it on December 3, 2
 
 Nothing on the page is a decision until Brandon sends his list. The film is not planned here; that is Stage 4, in the build repo.
 
-## Changed on December 4, 2026
+## Changed on December 4, 2026, after Brandon's word of 12:53 PM
+
+Uploaded again from the Building chat to the same address between 1:16 and 1:18 PM Mountain Time (clock readings taken before and after, not the upload's own time). STATED by the upload tool: uploaded. It is not published. MEASURED: the uploaded folder held 1,419 files.
+
+- Brandon's Bardic picks (`../../backgrounds/README.md` has his words) carry the mark "Your pick": BDBG4 behind the whole set, BDBG15 behind B1 BD195 Eclipse staff, the main weapon. "My picks" now opens with six when the page address holds no picks: SW207, SWFX41, BDBG4, BDBG15, TR274, TRFX74.
+- Two new pictures, BDBG4A and BDBG4B (tag "New, December 4, 1 PM"), stand next to BDBG4: `../../backgrounds/bardic-round-2/`. They are BDBG4 with a stronger aurora, two strengths of that one change. The page now holds 698 pictures, 268 of them Bardic.
+- The box under "How to pick" now starts "Picked on December 4:" and names the open choice: keep BDBG4 as it is, or pick BDBG4A or BDBG4B.
+- `build/add_dec4_round2.py` makes these changes to `site/data.js` after `build/add_dec4.py`; the words on the page are in `site/app.js` and `site/index.html`.
+- MEASURED on the uploaded copy between 1:16 and 1:19 PM Mountain Time, in a fresh browser through the upload's test address (Chromium, 1440 wide, and 375 wide for the overflow point): the page answers 200 and opens on Bardic (268) with 6 in "My picks"; Sweetheart 183 and Trickster 247, together 698; the first cards are BDBG4 (Your pick), BDBG4A, BDBG4B, BDBG15 (Your pick), BDBG1; their small pictures load at 720 x 402; the large view of BDBG4B opens at 1600 x 893 and Previous gives BDBG4A; each of the eight filters shows as many cards as its count (268, 30, 81, 138, 32, 2, 15, 17); searching "aurora" finds BDBG4, BDBG4A, BDBG4B and BDBG14; pressing "Set background" on BDBG4B makes 7 picks, a reload keeps 7, pressing it again gives 6; the copied list names the six picks; each set tab marks its two picks; no sideways scroll at 375; no failed requests and no console errors. A screenshot of the uploaded copy shows the box, the note and the four cards in that order.
+- MEASURED from the Building chat's machine at 1:18 PM: the full-size links of BDBG4A and BDBG4B (raw GitHub addresses at commit `3ac847e`) answer 200 with 917,210 and 953,970 bytes.
+- MEASURED on the local copy only, between 1:10 and 1:16 PM, with real clicks (`FLOWS.md` in this folder lists the flows): Oldest and Newest flip the order; S, M and L change the card width (259, 328, 672); the weapon chooser lists the six Bardic weapons and adds a special-weapon pick; remove in "My picks" works; "Clear all" asks first, then leaves 0 and the address `#p=~|~|~`, still 0 after a reload; a page opened with no address shows six.
+- UNKNOWN from here: how the page looks inside Brandon's signed-in view.
+
+## Changed on December 4, 2026, after Brandon's word of 10:30 AM
 
 Uploaded again from the Building chat on December 4, 2026, to the same address: first between 11:03 and 11:05 AM Mountain Time, then once more between 11:07 and 11:12 AM with the same files, so that the uploaded copy could be tested through the upload's own test address. STATED by the upload tool at the second upload: uploaded, 1,415 files, not published. The times are clock readings taken before and after each step, not the upload's own time.
 
@@ -48,6 +61,8 @@ Every effect, background and set-reveal sheet kept in `references/drafts/` for S
 ## Make it again
 
     python3 build/build.py --repo /path/to/Blender-Asset-Packs --sha <commit the full-size links point at>
+    python3 build/add_dec4.py --raw <folder of the 16 round 1 pictures> --sheets <folder of the round 1 sheets> --sha <commit>
+    python3 build/add_dec4_round2.py --raw <folder holding BDBG4A.png and BDBG4B.png> --sha <commit>
 
 Needs Python 3 with Pillow. The full-size links on the page point at raw GitHub addresses of this public repo at that commit. Then upload `site/`.
 

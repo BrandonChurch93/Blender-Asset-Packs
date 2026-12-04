@@ -26,7 +26,7 @@
   };
   var START_NOTE = {
     SW: 'Your picks of December 4 carry the mark "Your pick": SWFX41 behind the scythe and SW207 behind the whole set. The rest is as it was: what you liked, then the sheets the Generations chat put forward on December 2.',
-    BD: 'New on December 4: sixteen options with more atmosphere, made because everything before was built on music notes. BDBG1 to BDBG8 stand behind the whole set; BDBG11 to BDBG18 show the same idea behind one weapon. The weapons in them are stand-ins. After them, what was here before: BDFX2, which you liked, and the Generations chat\'s sheets.',
+    BD: 'Your picks of December 4 carry the mark "Your pick": BDBG4 behind the whole set and BDBG15 behind the Eclipse staff, the main weapon. You asked for a cooler-looking aurora in BDBG4, with the floor reflections kept: BDBG4A and BDBG4B stand next to it, two strengths of that one change. Pick one of the two, or keep BDBG4 as it is. After them come the other fourteen options of December 4, then what was here before: BDFX2, which you liked, and the Generations chat\'s sheets. The weapons in the BDBG pictures are stand-ins.',
     TR: 'Your picks of December 4 carry the mark "Your pick": TR274 behind the whole set, and TRFX74, its top right panel, behind the Harvest moon sabre. The rest is as it was: what you liked, then the Generations chat\'s sheets and finalists.'
   };
   var FILTERS = [
