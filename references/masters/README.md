@@ -4,13 +4,15 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 
 - `PLAN.md`: the plan, the one prompt, what the pilot changed and what the run changed.
 - `tools/`: the recipe (`masters.py`, `matte.py`, `prep.py`, `weapons.json`).
+- `tools/recut-SW127/`: the working scripts of the Prism scimitar blade recut.
+- `tools/backgrounds-review/`: the source of the backgrounds review page Brandon asked for on December 3, 2026, 10:56 PM Mountain Time: a picking tool for the film's backgrounds, read from `references/drafts/` without changing it. It is not part of the final pictures and decides nothing; see its README.
 - `full/`: the full-size PNGs that are not approved (2160x3840). The approved ones are in `../approved/`, with `MANIFEST.sha256`.
 - Beside this file, per weapon: a reduced JPG, the prompt with its section record, and notes (what was unclear and my reading; what is hard to build in Blender).
 - `pilot/`: reduced working pictures from the pilot, B1 BD195 Eclipse staff: its base, the model test, the six sections used, and the close-up beside the final picture.
 
 ## Where it stands
 
-December 3, 2026, 11:05 PM Mountain Time.
+December 3, 2026, 11:39 PM Mountain Time.
 
 Brandon's word, December 3, 2026, 10:56 PM Mountain Time, in the Building chat (voice-typed, as written):
 
