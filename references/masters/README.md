@@ -18,7 +18,7 @@ Brandon approves each picture. An approved full-size picture moves to `reference
 
 ## Where it stands
 
-December 4, 2026, 1:46 PM Mountain Time. Stage 1 is closed: all 18 final pictures are approved. Stage 2 (plan and kit) is open, in the build repo.
+December 4, 2026, 2:35 PM Mountain Time. Stage 1 is closed (recorded 1:46 PM): all 18 final pictures are approved. Stage 2 (plan and kit) was closed at 2:34 PM: the plan, the film plan, the config and the kit are in the build repo `BrandonChurch93/Fantasy-RPG-Weapon-Pack-2` (private), commit `4b1d00e`. Stage 3 (the Blender build) is in work there since 2:34 PM, on Brandon's word of 1:41 PM; its live record is that repo's `kit/PROGRESS.md`.
 
 Brandon's word, December 3, 2026, 10:56 PM Mountain Time, in the Building chat (voice-typed, as written):
 
@@ -69,7 +69,7 @@ Read as:
 | Not approved, kept, 3 | BD195 Eclipse staff with shaft version A (the marks as in the picked close-up, which read as real runes). Brandon chose B. SW127 Prism scimitar as first delivered, and with recut blade B. Brandon chose recut A. Notes: `Fantasy RPG Weapon Pack 2 - SW127 Prism scimitar recut blade A and B - notes.md` | `full/` |
 | Cut, 1 | SW87 Rose bouquet mace. Kept as made, not deleted | `full/` |
 
-- The same 17 approved pictures are copied, with the same checksum list, into `references/approved/` of the build repo `BrandonChurch93/Fantasy-RPG-Weapon-Pack-2` (step 11 of the brief).
+- The same 18 approved pictures are copied, with a checksum list of 18 lines, into `references/approved/` of the build repo `BrandonChurch93/Fantasy-RPG-Weapon-Pack-2` (step 11 of the brief). The 18th, BD195 with shaft version B, went in on December 4 (its commit `75212c7`); MEASURED there at 2:21 PM: 18 of 18 checksums OK.
 - Delivered to Brandon on December 3, 2026, from 6:20 PM Mountain Time, in three messages: each final picture beside its close-up, with sheets of full-size details and of the faults and doubts named in the notes. Every fault still in a picture is named in that picture's notes.
 - What the run changed against the plan (takes, sections, cut-outs, the join, the known limit): `PLAN.md`, "What the run changed".
 
