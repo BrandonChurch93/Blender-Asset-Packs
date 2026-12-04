@@ -168,5 +168,6 @@ Written by the lead, December 4, 2026, 1:13 AM Mountain Time.
 
 - NAMED, approved front, not sure: three small leaves pointing down from one stem under the cap bell (rows about 2240 to 2310, cols about 1060 to 1100) come close to a small fleur-de-lis upside down. The lead looked at 5x: leaf ornament between two curls.
 - The notches and near-ground grey on the top spike are the spike's own drawing, not holes. The nicks and scratches are added to the do-not-mirror list in the notes above.
+- Added 2:29 AM, from the independent check of the build-aid package (bardic_worker), measured again by the lead: at the blade tip, side view rows 159 to 179, the cut-out mask is narrower than the drawing: 5 px a row (median) where the picture has 8 px more than 12 levels off the ground. It is under the line of the narrow-mask rule (5 px), so it is not in the list of narrow places; it is the soft rim of the cut-out at a very thin part. The side view's outline curve and outline numbers are that much too narrow at the tip: take the tip's shape from the picture.
 
 <!-- second look: end -->
