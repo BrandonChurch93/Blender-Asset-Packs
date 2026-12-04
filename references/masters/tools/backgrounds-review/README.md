@@ -6,6 +6,15 @@ A picking tool for the film's backgrounds. Brandon asked for it on December 3, 2
 
 Nothing on the page is a decision until Brandon sends his list. The film is not planned here; that is Stage 4, in the build repo.
 
+## Changed on December 4, 2026
+
+Uploaded again from the Building chat on December 4, 2026, 11:05 AM Mountain Time, to the same address.
+
+- 16 new Bardic background options (codes BDBG, tag "New, December 4") stand first in the Bardic "Start here": `../../backgrounds/bardic-round-1/`. The page now holds 696 pictures and opens on Bardic.
+- Brandon's picks of December 4, 10:30 AM Mountain Time (`../../backgrounds/README.md`) carry the mark "Your pick" (SWFX41, SW207, TR274, and TRFX74 as read) and are in "My picks" when the page address holds no picks.
+- `build/add_dec4.py` makes these changes to `site/data.js` after `build.py`; the changes to the page itself are in `site/app.js`, `site/index.html` and `site/style.css`.
+- MEASURED after the change, on the local copy and on the uploaded page in a fresh browser: every flow of the page (set tabs, filters, search, order, size, large view, both pick buttons, My picks, copy text, reload keeps picks, Clear all stays cleared), no console errors, no sideways scroll at 375 px.
+
 ## Where it is
 
 - The page: https://www.perplexity.ai/computer/a/fantasy-rpg-weapon-pack-2-back-wVQa3U5lTBuQQlDlz9fRbw, uploaded from the Building chat on December 3, 2026, 11:37 PM Mountain Time as a private preview. STATED by the upload tool: only Brandon can open it until he shares or publishes it. It is not published.

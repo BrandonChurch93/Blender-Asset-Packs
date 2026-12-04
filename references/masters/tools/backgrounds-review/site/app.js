@@ -25,9 +25,9 @@
       note: 'The same shots with nothing switched on, so you can see what each background adds. Not something to pick.' }
   };
   var START_NOTE = {
-    SW: 'First what you liked: SWFX41, the halo coming down over the scythe. Then the sheets the Generations chat put forward on December 2: the ones closest to it, and its set-reveal finalists.',
-    BD: 'First what you liked: BDFX2, the first picture of the music notes. Then the Generations chat\'s sheets on how the notes could look, and its set-reveal finalists.',
-    TR: 'First what you liked: reveals A and B (TR17 and TR18). Then the Generations chat\'s sheets on how big each is and on using both, and its finalists.'
+    SW: 'Your picks of December 4 carry the mark "Your pick": SWFX41 behind the scythe and SW207 behind the whole set. The rest is as it was: what you liked, then the sheets the Generations chat put forward on December 2.',
+    BD: 'New on December 4: sixteen options with more atmosphere, made because everything before was built on music notes. BDBG1 to BDBG8 stand behind the whole set; BDBG11 to BDBG18 show the same idea behind one weapon. The weapons in them are stand-ins. After them, what was here before: BDFX2, which you liked, and the Generations chat\'s sheets.',
+    TR: 'Your picks of December 4 carry the mark "Your pick": TR274 behind the whole set, and TRFX74, its top right panel, behind the Harvest moon sabre. The rest is as it was: what you liked, then the Generations chat\'s sheets and finalists.'
   };
   var FILTERS = [
     { id: 'all', label: 'All' },
@@ -46,7 +46,7 @@
     up: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>'
   };
 
-  var state = { set: 'SW', filter: 'all', q: '', order: 'new', size: 'm' };
+  var state = { set: D.open || 'SW', filter: 'all', q: '', order: 'new', size: 'm' };
   var picks = {};
   SET_KEYS.forEach(function (k) { picks[k] = { set: [], sp: [] }; });
   var viewList = [];          // codes in the order they are on screen
@@ -140,12 +140,14 @@
     });
   }
   function writeAddress() {
-    var h = countAll() ? '#p=' + encodePicks() : '#';
+    /* With picks already made by Brandon in the data (D.seed), an emptied list is written too, so a reload does not bring them back. */
+    var h = countAll() || D.seed ? '#p=' + encodePicks() : '#';
     try { window.history.replaceState(null, '', h); } catch (e) { /* a framed page may refuse; picks then live in memory only */ }
   }
   function readAddress() {
     var m = /[#&]p=([^&]*)/.exec(window.location.hash || '');
     if (m) { try { decodePicks(decodeURIComponent(m[1])); } catch (e) { /* ignore a broken address */ } }
+    else if (D.seed) decodePicks(D.seed);
   }
 
   /* ---------- The list in view ---------- */
@@ -202,9 +204,10 @@
 
   function tagsHTML(it) {
     var t = '';
+    if (it.pick) t += '<span class="tag tag--pick">Your pick</span>';
     if (it.liked) t += '<span class="tag tag--liked">You liked this</span>';
     t += '<span class="tag">' + KINDS[it.k].tag + (it.k === 'seq' && it.of ? (it.of === 'set' ? ', whole set' : ', one weapon') : '') + '</span>';
-    t += '<span class="tag">Round ' + it.r + '</span>';
+    t += '<span class="tag' + (it.rl ? ' tag--new' : '') + '">' + (it.rl || 'Round ' + it.r) + '</span>';
     if (it.sl) t += '<span class="tag">Shortlist</span>';
     if (it.flaw) t += '<span class="tag">Known flaw</span>';
     return t;
@@ -323,6 +326,8 @@
     el('vName').textContent = it.n;
     el('vTags').innerHTML = tagsHTML(it);
     el('vCap').textContent = it.cap || '';
+    el('vPick').hidden = !it.pick;
+    el('vPick').textContent = it.pick || '';
     el('vLiked').hidden = !it.liked;
     el('vLiked').textContent = it.liked || '';
     el('vFlaw').hidden = !it.flaw;
@@ -330,7 +335,7 @@
     var flag = hasSet(code) || spIndex(code) !== -1 ? '<p class="note note--liked">Picked: ' + esc(flagText(code)) + '</p>' : '';
     el('vActions').innerHTML = it.k === 'off' ? '<p class="note note--flaw">An effects-off frame, shown for comparison. Not something to pick.</p>' : actionsHTML(code) + flag;
     paintButtons(el('vActions'));
-    el('vOrig').href = D.raw + it.p;
+    el('vOrig').href = /^https?:/.test(it.p) ? it.p : D.raw + it.p;
     el('vOrig').textContent = it.r === 4 ? 'Open the full-size original sheet' : 'Open the full-size original';
     el('vPrev').disabled = viewer.i === 0;
     el('vNext').disabled = viewer.i === viewer.list.length - 1;
@@ -566,6 +571,7 @@
 
   /* ---------- Start ---------- */
   el('totalAll').textContent = D.items.length;
+  document.body.setAttribute('data-set', state.set);
   readAddress();
   renderSets(); renderChips(); renderView(); renderPicks();
   var n0 = countAll();
