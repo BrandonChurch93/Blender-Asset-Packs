@@ -6,6 +6,20 @@ A picking tool for the film's backgrounds. Brandon asked for it on December 3, 2
 
 Nothing on the page is a decision until Brandon sends his list. The film is not planned here; that is Stage 4, in the build repo.
 
+## Changed on December 4, 2026, after Brandon's words of 1:41 PM and 1:42 PM
+
+STATED, Brandon in the Building chat: 1:41 PM Mountain Time, "Here is the background effect I like for the bar set BDBG4B"; 1:42 PM, "Go with version B for the eclipse staff". This section was written at 2:09 PM Mountain Time. The files here hold the change; the upload to the page's address is the Building chat's step and is not recorded in this section.
+
+- BDBG4B carries the mark "Your pick" for the Bardic set. BDBG4 no longer carries it; its caption starts "Your pick at 12:53 PM on December 4, replaced by BDBG4B at 1:41 PM." BDBG15 keeps its mark.
+- The box under "How to pick" names BDBG4B behind the Bardic set and, where it said "Open:", states the pick. The Bardic "Start here" note says the same.
+- "My picks" opens with these six when the page address holds no picks: SW207, SWFX41, BDBG4B, BDBG15, TR274, TRFX74 (`SW207~SWFX41-SW184|BDBG4B~BDBG15-BD195|TR274~TRFX74-TR251`). A page address that still holds earlier picks after `#p=` keeps showing those, not the new six.
+- BDBG15's caption says the Eclipse staff is approved with shaft version B (it said "not approved").
+- TRFX74, top right panel, behind the Harvest moon sabre is still the Building chat's reading of Brandon's words, not confirmed by him. The page says "read as TRFX74 (top right panel)", as before.
+- Nothing else changed: 698 pictures, the same order, the same counts. The changes are in `build/add_dec4_round2.py` (which writes them into `site/data.js`), `site/app.js` and `site/index.html`. Only that last build step was run again, on the data the first two steps had made; the two first steps were not run again.
+- MEASURED on the local copy only, after 1:59 PM and before 2:08 PM Mountain Time, with real clicks (Chromium, 1440 wide, and 375 wide for the overflow point): every flow in `FLOWS.md` passed, with no console errors and no failed requests; the measured values are at the end of `FLOWS.md`.
+- One side effect, MEASURED: searching "BDBG4B" now finds two pictures, BDBG4B and BDBG4, because BDBG4's caption names BDBG4B. Before it found one.
+- UNKNOWN from here: the uploaded page after this change, and how it looks inside Brandon's signed-in view.
+
 ## Changed on December 4, 2026, after Brandon's word of 12:53 PM
 
 Uploaded again from the Building chat to the same address between 1:16 and 1:18 PM Mountain Time (clock readings taken before and after, not the upload's own time). STATED by the upload tool: uploaded. It is not published. MEASURED: the uploaded folder held 1,419 files.

@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Backgrounds review page: what Brandon's word of December 4, 2026, 12:53 PM Mountain Time added.
+"""Backgrounds review page: what Brandon's words of December 4, 2026, 12:53 PM, 1:41 PM and 1:42 PM Mountain Time added.
 Run after add_dec4.py (it patches site/data.js, and can be run again).
 
 1. His Bardic picks, marked on their pictures and put into "My picks" when the page address holds no picks:
-   BDBG4 behind the whole set, BDBG15 behind B1 BD195 Eclipse staff, the main weapon.
+   BDBG4B behind the whole set (1:41 PM; it replaces BDBG4, his pick of 12:53 PM, which keeps a sentence saying so
+   and no longer carries the mark), BDBG15 behind B1 BD195 Eclipse staff, the main weapon (12:53 PM).
 2. The two stronger auroras he asked for in BDBG4 (BDBG4A, BDBG4B): small and large copies into site/t and site/f,
    and their entries, right after BDBG4 at the head of the Bardic "Start here".
+3. The Eclipse staff is approved with shaft version B (1:42 PM): the caption of BDBG15, which add_dec4.py takes
+   from the round 1 sheets and which still called the staff not approved, is corrected.
 
     python3 add_dec4_round2.py --raw /home/user/workspace/mw/bdbg2/raw \
         --sha <main repo commit that holds references/masters/backgrounds/bardic-round-2>
@@ -24,12 +27,14 @@ NEW = [
              'The floor mirrors them. The weapons are stand-ins.'),
 ]
 PICKS = {
-    'BDBG4': 'Your pick, December 4, 12:53 PM MT: behind the whole Bardic set when it is revealed. You asked for a cooler-looking aurora with the floor reflections kept: '
-             'BDBG4A and BDBG4B, next to this one, are two strengths of that change.',
+    'BDBG4B': 'Your pick, December 4, 1:41 PM MT: behind the whole Bardic set when it is revealed. It replaces BDBG4, your pick of 12:53 PM.',
     'BDBG15': 'Your pick, December 4, 12:53 PM MT: behind B1 Eclipse staff, the main weapon of Bardic.',
 }
-SEED = 'SW207~SWFX41-SW184|BDBG4~BDBG15-BD195|TR274~TRFX74-TR251'      # same form as the page address: per set, set codes ~ code-weapon
-HEAD = ['BDBG4', 'BDBG4A', 'BDBG4B', 'BDBG15']                            # the head of the Bardic "Start here"
+NOT_PICKED = ['BDBG4']                                                   # carried the mark until 1:41 PM
+WAS = {'BDBG4': 'Your pick at 12:53 PM on December 4, replaced by BDBG4B at 1:41 PM. '}      # put in front of the caption, once
+CAPTION_FIX = {'BDBG15': ('(not approved; shaft version B)', '(approved with shaft version B, December 4, 1:42 PM)')}
+SEED = 'SW207~SWFX41-SW184|BDBG4B~BDBG15-BD195|TR274~TRFX74-TR251'     # same form as the page address: per set, set codes ~ code-weapon
+HEAD = ['BDBG4', 'BDBG4A', 'BDBG4B', 'BDBG15']                            # the head of the Bardic "Start here" (order kept as it was at 12:53 PM)
 
 
 def main():
@@ -55,12 +60,18 @@ def main():
         im.resize((SMALL_W, round(h * SMALL_W / w)), Image.LANCZOS).save(f"{site}/t/{n['c']}.webp", 'WEBP', quality=74, method=4)
         fn = f"{P} - Bardic backgrounds round 2 {n['c']} Aurora of song {n['lab']} - 2752x1536.jpg"
         new.append({'c': n['c'], 'n': n['n'], 's': 'BD', 'k': 'reveal', 'r': 8, 'rl': 'New, December 4, 1 PM', 'cap': n['cap'], 'p': base + urllib.parse.quote(fn)})
-    by = {i['c']: i for i in items}
-    for c, text in PICKS.items(): by[c]['pick'] = text
     # the two new ones stand right after BDBG4 in the file
     k = next(j for j, i in enumerate(items) if i['c'] == 'BDBG4') + 1
     items = items[:k] + new + items[k:]
-    # "Start here" of Bardic: his picks and the open choice first, then everything else in the order it had
+    by = {i['c']: i for i in items}
+    for c in NOT_PICKED: by[c].pop('pick', None)
+    for c, text in PICKS.items(): by[c]['pick'] = text
+    for c, text in WAS.items():
+        if not by[c]['cap'].startswith(text): by[c]['cap'] = text + by[c]['cap']
+    for c, (old, good) in CAPTION_FIX.items():
+        assert old in by[c]['cap'] or good in by[c]['cap'], (c, by[c]['cap'])
+        by[c]['cap'] = by[c]['cap'].replace(old, good)
+    # "Start here" of Bardic: BDBG4 and its two stronger auroras and BDBG15 first, then everything else in the order it had
     start = sorted([i for i in items if i['s'] == 'BD' and 'st' in i and i['c'] not in HEAD], key=lambda i: i['st'])
     by = {i['c']: i for i in items}
     for n, i in enumerate([by[c] for c in HEAD] + start): i['st'] = n
