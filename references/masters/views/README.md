@@ -4,10 +4,31 @@ Step 11 of the brief: after approval, side and back views of each weapon as buil
 
 ## Where it stands
 
-December 4, 2026, 12:06 AM Mountain Time.
+December 4, 2026, 12:27 AM Mountain Time.
 
-- Pilot done on two approved weapons: S6 SW187 Seraph's oath long sword (flat) and T2 TR287 Carousel charger war axe (deep, one-sided). Its files are in `pilot/`, as the worker delivered them: the side view, the picture model's back view, a sheet of the three views with the front's landmark rows drawn across, and notes with every number and fault.
-- The other 14 approved weapons are being made now with the pilot's recipe. BD195 Eclipse staff and SW127 Prism scimitar follow when Brandon has chosen their version.
+- 5 of the 17 approved weapons have their side view here, each in its own folder with the sheet of the three views and the notes. The numbers are the worker's, made with `landmarks.py`; the lead looked at every sheet and measured each picture again (size, ground colour, top and bottom rows, nothing floating beside the weapon).
+- B1 BD195 Eclipse staff is not approved yet (Brandon has not chosen its shaft) and has no views.
+- The two-weapon pilot is in `pilot/`, unchanged. SW187 and TR287 were made again in the final format without new picture calls.
+
+| Weapon | Folder | Measured against the front | What not to trust in it |
+|---|---|---|---|
+| SW184 S1 Archangel scythe | `SW184/` | PASS: 6 landmarks, largest row offset +0.30 %, largest round-width offset -5.0 % (neck above the end heart, on the line) | Bow drawn on both sides of the shaft (take it from the front); heart crystal bulges out of both faces; wings 41 to 52 px and blade about 50 px thick are the model's guess; which face is the front cannot be told |
+| SW190 S2 Armillary staff | not yet | in work | |
+| SW218 S3 Triple heart flail | `SW218/` | PASS: 7 landmarks, largest row offset -0.19 %, largest round-width offset +2.8 % | Only the head is turned a quarter turn; handle and chain are the front again. Cage depth is a guess (541 px); an upright bar and side scrolls in the cage are invented; count the heart crystals from the front |
+| SW127 S4 Prism scimitar (recut blade A) | not yet | in work | |
+| SW187 S6 Seraph's oath long sword | `SW187/` | PASS: 6 landmarks, largest row offset 0.11 % of the length, largest round-width offset +1.3 % | Heart gem drawn as a round stone on both sides (made up); blade 88 to 90 px thick against 203 to 205 wide (the model's guess, too thick); a pink flare right of the heart was cut out by hand |
+| SW216 S7 Rose in bloom great axe | not yet | in work | |
+| BD191 B2 Pride of lions hammer | not yet | in work | |
+| BD197 B3 Cathedral bell flail | not yet | in work | |
+| BD201 B4 Lion's fanfare hand cannon | not yet | in work | |
+| BD77 B5 Harp great bow | not yet | in work | |
+| BD140 B6 Treble-clef great sword | `BD140/` | One line fails: tassel skirt 109 px in the front, 117 px in the side (+7.3 %), a soft hanging part; every rigid part passes (largest row offset +0.25 %, neck 77/74, ball 216/218). Taken by the lead with the fail named, the gate not changed | The clef is drawn as two brass plates, one in front of and one behind the blade; its depth and layout are made up and differed in all five takes. Blade 24 to 71 px thick is a guess; the ring under the ball is drawn face-on; five cords on the tassel skirt in the front, three here |
+| TR251 T1 Harvest moon sabre | `TR251/` | PASS: 9 landmarks, largest row offset +0.42 % (teeth line, read by eye), largest round-width offset 0.5 % | A floating second star was cut out by hand; the head-on face with two eyes, a steel point on top, a stub above the guard and a slotted pommel knob are made up; blade thickness and the cutting edge's section cannot be told |
+| TR287 T2 Carousel charger war axe | not yet | in work | |
+| TR284 T3 Spring trap great maul | not yet | in work | |
+| TR157 T4 Mirror-shard daggers | not yet | in work | |
+| TR94 T5 Strongman's great mallet | not yet | in work | |
+| TR54 T6 Masked sabre | not yet | in work | |
 
 ## What the pilot found
 
