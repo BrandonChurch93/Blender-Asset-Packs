@@ -136,7 +136,8 @@ def plan_tiles(w, balpha, bbox, margin=60, ov_min=160):
     FW, FH = w["frame"]
     tall = FH >= FW
     if w.get("tiles"):
-        return [dict(row=t[0], col=t[1], x=t[2], y=t[3], w=t[4], h=t[5]) for t in w["tiles"]]
+        return [dict(row=t[0], col=t[1], x=t[2], y=t[3], w=t[4], h=t[5], **({"over": True} if len(t) > 6 and t[6] else {}))
+                for t in w["tiles"]]
     A = balpha if tall else balpha.T
     W_, H_ = (FW, FH) if tall else (FH, FW)
     x0, y0, x1, y1 = bbox if tall else (bbox[1], bbox[0], bbox[3], bbox[2])
@@ -294,7 +295,9 @@ def cmd_join(code, sigma=28.0, feather=4.0):
         # so such a weapon may carry its own, wider limit for tone alone (`drift_max`); changed parts and fit stay as they are
         info["fails"] = bool(drift > w.get("drift_max", DRIFT_MAX) or changed > CHANGED_MAX or info["ecc"] < FIT_MIN)
         badf = cv2.GaussianBlur(cv2.dilate(bad, np.ones((21, 21), np.uint8)).astype(np.float32), (0, 0), 8)
-        m = al + cv2.GaussianBlur(ref - al, (0, 0), sigma)      # the base's colour, the section's detail
+        # the base's colour, the section's detail. `tone_sigma` (a weapon's own, smaller value) makes thin coloured
+        # parts, such as a glowing inlaid line, keep the base's tone too
+        m = al + cv2.GaussianBlur(ref - al, (0, 0), float(w.get("tone_sigma", sigma)))
         m = m * (1 - badf[..., None]) + ref * badf[..., None]
         info.update(section=t["n"], file=os.path.basename(outp), takes=len(takes_of(d, code, t["n"])),
                     changed_px=int(bad.sum()), changed_of_weapon=changed, colour_drift=drift)
@@ -308,7 +311,8 @@ def cmd_join(code, sigma=28.0, feather=4.0):
     # rows: one or two sections side by side; then the rows are stacked. Every cut follows the cheapest path.
     rows = {}
     for t in tiles:
-        rows.setdefault(t["row"], []).append(t)
+        if not t.get("over"):
+            rows.setdefault(t["row"], []).append(t)
     out = base.copy()
     prev_bottom = None
     for r in sorted(rows):
@@ -340,6 +344,23 @@ def cmd_join(code, sigma=28.0, feather=4.0):
             reg = out[y0:y0 + th]
             reg[:] = reg * (1 - mask[..., None]) + strip * mask[..., None]
         prev_bottom = y0 + th
+    # a closer section for one small part (a gem, a collar) is set over the joined rows, with a soft border well
+    # inside its frame; only if it stayed the same picture, else the rows' own rendering of the part stays
+    for t in tiles:
+        if not t.get("over"):
+            continue
+        info = [r for r in report if r["section"] == t["n"]][0]
+        if info["fails"]:
+            info["used"] = False
+            print(f"  section {t['n']} (set over the rows) fails and is left out")
+            continue
+        m, x, y, tw, th = merged[t["n"]]
+        inset = max(16, int(0.06 * min(tw, th)))
+        mask = np.zeros((th, tw), np.float32); mask[inset:th - inset, inset:tw - inset] = 1.0
+        mask = cv2.GaussianBlur(mask, (0, 0), inset / 3.0)
+        reg = out[y:y + th, x:x + tw]
+        reg[:] = reg * (1 - mask[..., None]) + m * mask[..., None]
+        info["used"] = True
     if not tall:
         out = np.ascontiguousarray(out.transpose(1, 0, 2)); balpha = np.ascontiguousarray(balpha.T)
         base = np.ascontiguousarray(base.transpose(1, 0, 2))
@@ -485,14 +506,19 @@ def write_prompt_file(code):
          f"Source: {meta['source']}",
          f"Base: the source cut from its ground, set on flat grey RGB {CFG['ground']}, enlarged {meta['scale']:.3f} times "
          f"to fill {int(CFG['fill']*100)}% of the {w['frame'][0]}x{w['frame'][1]} frame. No picture model in this step.",
-         f"Sections: {len(sec['tiles'])}, each {sec['tiles'][0]['w']}x{sec['tiles'][0]['h']} px of the frame, rendered at "
-         f"{'2400x1792' if sec['tiles'][0]['aspect'] == '4:3' else '1792x2400'} with the one prompt below and joined.", "",
+         _sections_line(sec["tiles"]), "",
          "Prompt, the same for every section (image 1 is the section cut from the base):", "", sec["prompt"], ""]
+    plain = PROMPT.format(extra="")
+    own = lambda pr: _own_sentence(pr, plain)
+    if own(sec["prompt"]):
+        L += [f"The weapon's own sentence in that prompt: \"{own(sec['prompt'])}\"", ""]
+    seen = set()
     for e in sec.get("earlier_prompts", []):
-        extra = CFG["weapons"][code].get("extra", "").strip()
-        L += [f"The weapon's own sentence in that prompt (\"{extra}\") was added at {e['until']}, after the same misreading "
-              f"came back in two takes. These takes were rendered before it, with the prompt without that sentence: "
-              + (", ".join(e["takes"]) or "none") + ".", ""]
+        takes = [t for t in e["takes"] if t not in seen]; seen.update(e["takes"])
+        was = own(e["prompt"])
+        L += [f"Until {e['until']} the prompt " + (f"had this own sentence instead: \"{was}\"" if was else
+              "had no own sentence for this weapon") + ". It was changed after a misreading came back in the takes. "
+              "Takes rendered with that wording: " + (", ".join(takes) or "none") + ".", ""]
     for fn, head in (("source_prompt.txt", "Prompt used to prepare the source before the base (see PLAN.md):"),
                      ("tassel_prompt.txt", "Prompt of the one local edit that lets the tassel hang free:")):
         if os.path.exists(os.path.join(d, fn)):
@@ -504,7 +530,8 @@ def write_prompt_file(code):
               "  " + "; ".join(f"{k}: {len(v)} set" if isinstance(v, list) else f"{k}: {v}" for k, v in cut.items()), ""]
     L += ["Sections used (the truest take of each; MEASURED against the base):"]
     for t, r in zip(sec["tiles"], jn["sections"]):
-        L.append(f"  section {t['n']}: row {t['row']+1}, column {t['col']+1}, at x {t['x']} y {t['y']}; {r['file']}, "
+        L.append(f"  section {t['n']}: " + ("set over the joined rows" if t.get("over") else f"row {t['row']+1}, column {t['col']+1}")
+                 + f", at x {t['x']} y {t['y']}; {r['file']}, "
                  f"{r['takes']} take(s) rendered; fit {r['ecc']:.3f}, colour drift {r['colour_drift']:.1f}, "
                  f"changed {r['changed_of_weapon']*100:.2f}%" + ("; base pixels kept where it changed" if r.get('fails') else ""))
     L += ["", f"Joined picture (MEASURED): outline match with the close-up {jn['outline_match']*100:.1f}%, "
@@ -550,6 +577,26 @@ def cmd_publish(code):
         else:
             raise SystemExit(f"{code}: push failed: {err}")
         print(f"{code}: committed and pushed, {run('git', 'rev-parse', '--short', 'HEAD')}")
+
+
+def _own_sentence(prompt, plain):
+    """The part of a prompt that is not in the wording shared by every weapon."""
+    a = 0
+    while a < min(len(prompt), len(plain)) and prompt[a] == plain[a]:
+        a += 1
+    b = 0
+    while b < min(len(prompt), len(plain)) - a and prompt[-1 - b] == plain[-1 - b]:
+        b += 1
+    return prompt[a:len(prompt) - b].strip()
+
+
+def _sections_line(tiles):
+    size = lambda t: f"{t['w']}x{t['h']} px of the frame, rendered at {'2400x1792' if t['aspect'] == '4:3' else '1792x2400'}"
+    if len({size(t) for t in tiles}) == 1:
+        return f"Sections: {len(tiles)}, each {size(tiles[0])} with the one prompt below and joined."
+    return (f"Sections: {len(tiles)}, all rendered with the one prompt below and joined. "
+            + "; ".join(f"section {t['n']}: {size(t)}" + (" (a closer section of one part, set over the joined rows)"
+                                                           if t.get("over") else "") for t in tiles) + ".")
 
 
 def cmd_prompt(code):
