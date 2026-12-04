@@ -1229,10 +1229,234 @@
        1531.5,
        2235.5
       ]
+     ],
+     [
+      [
+       1590.3,
+       2201.6
+      ],
+      [
+       1591.1,
+       2203.8
+      ],
+      [
+       1592.5,
+       2205.7
+      ],
+      [
+       1593.2,
+       2208.0
+      ],
+      [
+       1594.1,
+       2210.2
+      ],
+      [
+       1594.9,
+       2212.4
+      ],
+      [
+       1595.7,
+       2214.6
+      ],
+      [
+       1596.4,
+       2216.9
+      ],
+      [
+       1597.0,
+       2219.2
+      ],
+      [
+       1597.5,
+       2221.5
+      ],
+      [
+       1598.0,
+       2223.8
+      ],
+      [
+       1598.6,
+       2226.1
+      ],
+      [
+       1598.9,
+       2228.4
+      ],
+      [
+       1599.1,
+       2230.8
+      ],
+      [
+       1599.2,
+       2233.1
+      ],
+      [
+       1599.2,
+       2235.5
+      ],
+      [
+       1599.2,
+       2237.9
+      ],
+      [
+       1599.1,
+       2240.2
+      ],
+      [
+       1598.9,
+       2242.6
+      ],
+      [
+       1598.6,
+       2244.9
+      ],
+      [
+       1598.7,
+       2247.4
+      ],
+      [
+       1598.3,
+       2249.7
+      ],
+      [
+       1597.7,
+       2252.0
+      ],
+      [
+       1597.1,
+       2254.3
+      ],
+      [
+       1596.6,
+       2256.7
+      ],
+      [
+       1595.9,
+       2258.9
+      ],
+      [
+       1595.2,
+       2261.3
+      ],
+      [
+       1594.3,
+       2263.5
+      ],
+      [
+       1593.3,
+       2265.6
+      ],
+      [
+       1592.4,
+       2267.9
+      ],
+      [
+       1591.3,
+       2270.0
+      ],
+      [
+       1590.2,
+       2272.2
+      ],
+      [
+       1588.9,
+       2274.2
+      ],
+      [
+       1587.7,
+       2276.4
+      ],
+      [
+       1586.3,
+       2278.3
+      ],
+      [
+       1584.7,
+       2280.2
+      ],
+      [
+       1583.1,
+       2282.0
+      ],
+      [
+       1581.5,
+       2283.8
+      ],
+      [
+       1531.5,
+       2235.5
+      ]
      ]
     ]
    },
-   "tiles": null,
+   "tiles": [
+    [
+     0,
+     0,
+     220,
+     266,
+     1440,
+     1080
+    ],
+    [
+     0,
+     1,
+     695,
+     266,
+     1440,
+     1080
+    ],
+    [
+     1,
+     0,
+     25,
+     1008,
+     1440,
+     1080
+    ],
+    [
+     1,
+     1,
+     695,
+     1008,
+     1440,
+     1080
+    ],
+    [
+     2,
+     0,
+     206,
+     1751,
+     1440,
+     1080
+    ],
+    [
+     2,
+     1,
+     683,
+     1751,
+     1440,
+     1080
+    ],
+    [
+     3,
+     0,
+     711,
+     2493,
+     1440,
+     1080
+    ],
+    [
+     3,
+     0,
+     711,
+     2493,
+     1440,
+     1080,
+     1
+    ]
+   ],
    "place": [
     [
      1.3935483694076538,
@@ -1245,7 +1469,8 @@
      244.954833984375
     ]
    ],
-   "drift_max": 8.5
+   "drift_max": 8.5,
+   "extra": "The pink wrap on the handle is smooth satin ribbon with stitched edges: an even soft sheen, no weave, no grain and no creases. "
   },
   "SW127": {
    "no": "S4",
@@ -1285,7 +1510,36 @@
    "tiles": null,
    "extra": "For this weapon: the blade is opaque milky white frosted crystal, like sea glass; it is solid and the grey ground does not show through it. The soft pastel rainbow bands lie in it exactly where image 1 has them, and its facet edges and bright white edge lines stay exactly where image 1 has them; keep the blade as light and as softly coloured as in image 1. Along the rose-gold spine sits a row of pearls: each pearl is a smooth, round, glossy pearl with one soft highlight; no speckles, no grain; they stay pearls, not cut gems and not metal balls. The ribbon is smooth satin with a row of white stitching; the grip under it is smooth. Keep the weapon at exactly the same place, angle and size in the frame as in image 1. ",
    "agree": 95.0,
-   "tone_sigma": 9.0
+   "tone_sigma": 4.0,
+   "keep_crisp": {
+    "k": 1.2,
+    "boxes": [
+     [
+      0,
+      0,
+      2160,
+      760
+     ],
+     [
+      600,
+      760,
+      1000,
+      900
+     ]
+    ],
+    "not": [
+     [
+      1360,
+      794,
+      42
+     ],
+     [
+      1336,
+      843,
+      42
+     ]
+    ]
+   }
   },
   "SW87": {
    "no": "S5",
@@ -3503,7 +3757,7 @@
    ],
    "extra": "If image 1 shows the sword's blade: the pale yellow line that runs just inside both edges of the blade keeps exactly the width, colour and soft brightness it has in image 1, no brighter and no wider, and no light spreads from it onto the steel beyond what image 1 shows; the channel down the middle of the blade is smooth dark grey metal in exactly the colour of image 1, not wood. ",
    "agree": 85.0,
-   "tone_sigma": 9.0
+   "tone_sigma": 3.0
   },
   "TR251": {
    "no": "T1",

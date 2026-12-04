@@ -258,6 +258,14 @@ def _cut_mask(A, B, along_rows, feather):
     return m, path
 
 
+def _soft_span(n, lo, hi, s_lo, s_hi):
+    """Over n pixels: 1 from lo to hi, 0 outside, each end a soft step of its own width."""
+    i = np.arange(n)
+    a = cv2.GaussianBlur((i >= lo).astype(np.float32).reshape(-1, 1), (0, 0), s_lo).ravel()
+    b = cv2.GaussianBlur((i < hi).astype(np.float32).reshape(-1, 1), (0, 0), s_hi).ravel()
+    return np.clip(a + b - 1.0, 0.0, 1.0)
+
+
 def cmd_join(code, sigma=28.0, feather=4.0):
     w = CFG["weapons"][code]
     d = wdir(code)
@@ -269,6 +277,22 @@ def cmd_join(code, sigma=28.0, feather=4.0):
     tiles = sec["tiles"]
     if not tall:                                     # work turned on its side, turn back at the end
         base = np.ascontiguousarray(base.transpose(1, 0, 2)); balpha = np.ascontiguousarray(balpha.T)
+    # `keep_crisp` (a weapon's own): {"k": 1.2, "boxes": [[x0, y0, x1, y1], ...], "not": [[x, y, radius], ...]} in
+    # full-frame pixels; it and the weapon's `tone_sigma` work inside the boxes (everywhere if none) and not on the
+    # round parts named in `not` (pearls whose speckle in the base is grain, not detail); the rest is joined plainly
+    kc = w.get("keep_crisp") or {}
+    kc_k = float(kc.get("k", 0)) if isinstance(kc, dict) else float(kc)
+    kc_where = np.ones(base.shape[:2], np.float32)
+    kc_part = bool(isinstance(kc, dict) and (kc.get("boxes") or kc.get("not")))
+    if kc_part:
+        if kc.get("boxes"):
+            kc_where[:] = 0.0
+            for bx in kc["boxes"]:
+                bx = bx if tall else [bx[1], bx[0], bx[3], bx[2]]
+                kc_where[int(bx[1]):int(bx[3]), int(bx[0]):int(bx[2])] = 1.0
+        for cx, cy, r in kc.get("not", []):
+            cv2.circle(kc_where, (int(round(cx)), int(round(cy))) if tall else (int(round(cy)), int(round(cx))), int(r), 0.0, -1)
+        kc_where = cv2.GaussianBlur(kc_where, (0, 0), 4.0)
     merged, report = {}, []
     for t in tiles:
         x, y, tw, th = (t["x"], t["y"], t["w"], t["h"]) if tall else (t["y"], t["x"], t["h"], t["w"])
@@ -283,7 +307,10 @@ def cmd_join(code, sigma=28.0, feather=4.0):
             al, info = align_tile(tile, ref)
             # where a section changed the design, its colour over an area is far from the base
             dlow = np.linalg.norm(cv2.GaussianBlur(al, (0, 0), 6) - cv2.GaussianBlur(ref, (0, 0), 6), axis=2)
-            bad = (dlow > w.get("agree", 60.0)).astype(np.uint8)
+            agree = w.get("agree", 60.0)
+            if kc_part:                                  # the weapon's own `agree` holds where `keep_crisp` works
+                agree = np.where(kc_where[y:y + th, x:x + tw] > 0.5, agree, 60.0)
+            bad = (dlow > agree).astype(np.uint8)
             bad = cv2.morphologyEx(bad, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15)))
             drift = float(dlow[am].mean()) if am.any() else 0.0
             changed = float((bad.astype(bool) & am).sum() / max(1, am.sum()))
@@ -298,6 +325,20 @@ def cmd_join(code, sigma=28.0, feather=4.0):
         # the base's colour, the section's detail. `tone_sigma` (a weapon's own, smaller value) makes thin coloured
         # parts, such as a glowing inlaid line, keep the base's tone too
         m = al + cv2.GaussianBlur(ref - al, (0, 0), float(w.get("tone_sigma", sigma)))
+        if kc_k:
+            # never less crisp than the base: where a section lost a fine line or a facet's edge that the base has
+            # (the base's fine detail is `k` times the section's there), the base's own pixels stay
+            hb = np.abs(ref - cv2.GaussianBlur(ref, (0, 0), 2.0)).sum(axis=2)
+            hm = np.abs(m - cv2.GaussianBlur(m, (0, 0), 2.0)).sum(axis=2)
+            eb, em = cv2.GaussianBlur(hb, (0, 0), 5.0), cv2.GaussianBlur(hm, (0, 0), 5.0)
+            kc = np.clip((eb - kc_k * em - 1.0) / (0.25 * eb + 1.0), 0.0, 1.0)
+            kc = cv2.GaussianBlur(kc, (0, 0), 3.0) * kc_where[y:y + th, x:x + tw]
+            m = m * (1 - kc[..., None]) + ref * kc[..., None]
+            info["kept_crisp_of_weapon"] = float(((kc > 0.5) & am).sum() / max(1, am.sum()))
+            if kc_part:
+                # outside the boxes and on the parts named in `not`, the section stays as the plain recipe joins it
+                wh = kc_where[y:y + th, x:x + tw][..., None]
+                m = m * wh + (al + cv2.GaussianBlur(ref - al, (0, 0), sigma)) * (1 - wh)
         m = m * (1 - badf[..., None]) + ref * badf[..., None]
         info.update(section=t["n"], file=os.path.basename(outp), takes=len(takes_of(d, code, t["n"])),
                     changed_px=int(bad.sum()), changed_of_weapon=changed, colour_drift=drift)
@@ -356,8 +397,18 @@ def cmd_join(code, sigma=28.0, feather=4.0):
             continue
         m, x, y, tw, th = merged[t["n"]]
         inset = max(16, int(0.06 * min(tw, th)))
-        mask = np.zeros((th, tw), np.float32); mask[inset:th - inset, inset:tw - inset] = 1.0
-        mask = cv2.GaussianBlur(mask, (0, 0), inset / 3.0)
+        lo, hi, soft = [inset, inset], [tw - inset, th - inset], [[inset / 3.0] * 2, [inset / 3.0] * 2]
+        if t.get("use"):
+            # `use` (full-frame x0, y0, x1, y1): a side that lies further in than the soft border is put there instead,
+            # on a real edge of the part (a collar's lower edge), with a short step, so no border crosses a plain surface
+            u = t["use"] if tall else [t["use"][1], t["use"][0], t["use"][3], t["use"][2]]
+            e = float(t.get("use_soft", 2.0))
+            for k, o in ((0, x), (1, y)):
+                if u[k] - o > lo[k]:
+                    lo[k], soft[k][0] = u[k] - o, e
+                if u[k + 2] - o < hi[k]:
+                    hi[k], soft[k][1] = u[k + 2] - o, e
+        mask = np.outer(_soft_span(th, lo[1], hi[1], *soft[1]), _soft_span(tw, lo[0], hi[0], *soft[0])).astype(np.float32)
         reg = out[y:y + th, x:x + tw]
         reg[:] = reg * (1 - mask[..., None]) + m * mask[..., None]
         info["used"] = True
